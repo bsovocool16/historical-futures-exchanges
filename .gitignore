@@ -1,0 +1,15 @@
+# Source scans are large and re-downloadable; keep them out of git
+data/raw/**
+!data/raw/.gitkeep
+*.pdf
+*.jp2
+*.jpg
+*.png
+*.tif
+*.tiff
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
