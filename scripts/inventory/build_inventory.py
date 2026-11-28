@@ -4,7 +4,9 @@
     python3 scripts/inventory/build_inventory.py data/interim/hathi_volumes.csv data/interim/ia_volumes.csv
 
 Rows already in sources/inventory.csv with a `checked` date keep their manual
-has_daily_futures / has_freight / notes values.
+has_daily_futures / has_freight / notes values. Other rows take the screening result
+(likely / possible / not found) from data/interim/content_signals.csv when present;
+`unknown` means no page text was available.
 """
 import csv, re, sys, os, collections, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -94,6 +96,18 @@ def main(hathi_path, ia_path):
                 row.update({k: m[k] for k in ("report_title", "holder", "identifier", "url", "access")})
         rows.append(row)
     rows += list(manual.values())  # keep checked rows with no catalog match
+    # Screening results from content_signals.py (page-heading keyword screen), for unchecked rows
+    sig_path = os.path.join(ROOT, "data", "interim", "content_signals.csv")
+    if os.path.exists(sig_path):
+        sig = {r["identifier"]: r for r in csv.DictReader(open(sig_path))}
+        for row in rows:
+            s_ = sig.get(row["identifier"])
+            if row["checked"] or not s_ or s_["error"]:
+                continue
+            row["has_daily_futures"] = s_["futures_screen"]
+            row["has_freight"] = s_["freight_screen"]
+            row["notes"] += (f"; text screen: {s_['daily_pages']} daily-market pages, "
+                             f"{s_['futures_table_pages']} futures-price pages, {s_['freight_rate_pages']} freight-rate pages")
     rows.sort(key=lambda r: (r["exchange"], int(r["report_year"])))
     with open(INV, "w", newline="") as f:
         w = csv.DictWriter(f, COLS); w.writeheader(); w.writerows(rows)

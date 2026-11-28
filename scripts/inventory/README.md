@@ -24,4 +24,19 @@ Known limits:
   (e.g. `v.1`, `v.40-44`) are counted as "undated" and left out of the grid.
 - A two-year span on one numbered volume (e.g. `v.37 1884-1885`) is treated as one
   commercial-year report: Cincinnati by end year (year ended Aug 31), others by start year.
-- `has_daily_futures` and `has_freight` stay `unknown` until a volume is opened and checked.
+- `has_daily_futures` and `has_freight` hold the screening result until someone opens the volume and fills `checked`.
+
+## Content screen
+
+```sh
+# 4. Screen each full-view volume for daily market tables, futures price tables and freight rates
+python3 scripts/inventory/content_signals.py > data/interim/content_signals.csv
+# then re-run step 3 to write the results into sources/inventory.csv
+```
+
+Page text comes from HTRC Extracted Features 2.0 (HathiTrust, per-page token counts) and
+archive.org/stream OCR text (Internet Archive). Files are cached under `data/raw/ef/` (not
+committed). The screen keys on page headings ("daily record of the ... market", "range of
+prices", "future delivery", "freight rates"), because many daily tables are printed
+sideways and their cell OCR is unreadable. Results are `likely` / `possible` / `not found`,
+or `unknown` when no page text was available. Only rows with a `checked` date are confirmed.
