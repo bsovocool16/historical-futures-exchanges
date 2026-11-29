@@ -230,14 +230,36 @@ the December to the May option (`columns_from` in the layout).
   halves across a wider gap), `DASH_NOMERGE`, `ARC_MAX_W`/`ARC_GAP` (0s broken into two arcs), `THIN_RULE_H`,
   `MIN_GLYPH_W`, `MAX_GLYPH_W`. Labelling work is in `models/labels/mpls1893/`.
 
-## Minneapolis 1894 (`coo_31924096326156`): not finished
+## Minneapolis 1894 (`coo_31924096326156`)
 
 Twelfth annual report, printed pp. 55–66 (PDF pp. 62–73), same table design as 1893; August–October add old-crop
 contracts ("Old Aug.", "Old Close") and old/new-crop track grades (`Old ...` grades get the note "old-crop wheat").
-The type is condensed and lightly printed: digits touch each other or break into pieces that join the next digit
-(a 6 joined to the left half of a 3). `SPLIT_FLAT_W` cuts touching pairs that do not hang below the line, and three
-labelling rounds are in `models/labels/mpls1894/`, but about 270 cells are still unreadable, so no output is
-committed for this year.
+The type is condensed and broken: a 0 prints as "()" or as one arc, a 5's top bar is a separate speck, the 3 of ⅜
+often breaks to a stroke like a 1, and digits touch. Connected components therefore do not give glyphs, so this
+year uses fixed-pitch segmentation (`INT_PITCH`, opt-in, see below).
+
+- Result: 3845 prices, 35 checks, all reviewed by eye against the page (0 unresolved). Every value carries `page`
+  (printed) and `pdf_page`.
+- Segmentation: `glyph_params` `INT_PITCH` 14.5 and `LINE_H` 23. In each price cell the ink is split at range
+  dashes; a segment that starts with full-height ink has its first `INT_DIGITS` (2) digits cut every `INT_PITCH`
+  px (each cut moved to the least-inked column within ±`PITCH_SLACK` px) and the rest up to the dash becomes one
+  fraction glyph; a segment narrower than `FRAC_MAX_W` is one glyph (a fraction-only high such as "-⅝"). Anything
+  else falls back to the usual component grouping. Glyphs are clipped to the text line, so ink from the rows above
+  and below does not leak in. Other layouts do not set `INT_PITCH` and are unchanged.
+- Model: `models/mpls1894_glyphs.npz` from cluster labels plus numerator/denominator labels
+  (`models/labels/mpls1894/`; these index the glyph file from before the last segmentation fix, 16,319 glyphs, so
+  rebuilding the model from them needs that cut; the committed model is the one used). `merge_model` stays the
+  1893 model so that glyph cuts do not move when the 1894 model is rebuilt.
+- The model confuses ⅜ with ⅛ (the 3 breaks to a 1-like stroke) and a broken 0 with 1. Every cell read with ⅛ (324)
+  or ⅜ (236), every low-confidence cell (142) and every flagged cell was checked against the full-resolution page;
+  about 35 ⅜s read as ⅛ and a handful of 60s read as 61 are corrected in `coo_31924096326156_cell_overrides.csv`
+  (150 overrides in all, including date cells).
+- Spot check: 150 random price cells (seed 1894) against the full-resolution page: 150 agree.
+- Kept as printed (in `coo_31924096326156_checks_reviewed.csv`): opens or closes outside the day's printed
+  high–low (e.g. Nov 15 December close 58¼–⅜ under a low of 59⅛); old-crop track on Aug 20 (Hard 58½ under
+  No. 1 Northern 59) and Aug 30 (58, 53, 55); Dec 17 track No. 1 Hard 57 under No. 1 Northern 58. July 3 and 4
+  print dots only. Ambiguous: Jan 3 May lowest has a broken numerator (3 or 5) and is read 60⅜ to agree with the
+  opening.
 
 ## Minneapolis 1891 (`coo_31924096326131`)
 
