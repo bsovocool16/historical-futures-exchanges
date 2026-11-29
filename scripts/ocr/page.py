@@ -15,8 +15,13 @@ def load_page(cfg, pcfg):
         g = cv2.resize(g, None, fx=cfg["scale"], fy=cfg["scale"], interpolation=cv2.INTER_AREA)
     if cfg.get("normalize"):
         g = flatten(g)
-    if cfg.get("rotation", "auto") == "auto":
+    rot = cfg.get("rotation", "auto")
+    if rot == "auto":
         rot, u = layout.upright(g)
+    elif rot == "cw":
+        u = cv2.rotate(g, cv2.ROTATE_90_CLOCKWISE)
+    elif rot == "ccw":
+        u = cv2.rotate(g, cv2.ROTATE_90_COUNTERCLOCKWISE)
     else:
         rot, u = "none", g
     u, angle = layout.deskew(u)
@@ -67,9 +72,44 @@ def strong_rule_geometry(u, pcfg, cfg):
     return bounds, centers, drift
 
 
+def regular_geometry(u, pcfg, cfg):
+    """Grid for tables whose columns all have the same printed width but whose
+    rules are faint or dashed on some pages: fit x0 + k * pitch (pitch near
+    cfg["col_pitch"]) to whatever rule fragments are found, weighting each
+    fragment by its length."""
+    ncol = len(pcfg["columns"])
+    cands = layout.vertical_rules(u, min_total=60)
+    xs_c = np.array([c["x"] for c in cands], float)
+    wt = np.array([c["total"] for c in cands], float)
+    p0 = cfg["col_pitch"]
+    best = (-1, None, None)
+    for pitch in np.arange(p0 - 3, p0 + 3.01, 0.25):
+        for x in xs_c:
+            for k in range(ncol):
+                x0 = x - k * pitch
+                if x0 < 150 or ("grid_x0" in pcfg and abs(x0 - pcfg["grid_x0"]) > 12):
+                    continue  # grid_x0: hand-measured date rule for pages whose rules are too faint
+                grid = x0 + pitch * np.arange(ncol)
+                d = np.abs(xs_c[:, None] - grid[None, :]).min(1)
+                score = (wt * np.exp(-0.5 * (d / 3.0) ** 2)).sum()
+                if score > best[0]:
+                    best = (score, x0, pitch)
+    _, x0, pitch = best
+    xs = [int(round(x0 + k * pitch)) for k in range(ncol)]
+    if xs[-1] > u.shape[1]:
+        raise ValueError(f"{pcfg['month']}: regular grid runs off the page: {xs}")
+    left = max(xs[0] - cfg.get("date_tail", 700), 0)
+    bounds = [(left, xs[0])] + list(zip(xs[:-1], xs[1:]))
+    centers = layout.row_centers(u, left, xs[-1], 150, u.shape[0] - 30)
+    drift = [0.0] + layout.column_drift(u, bounds[1:], centers, 150, u.shape[0] - 30)
+    return bounds, centers, drift
+
+
 def geometry(u, pcfg, cfg=None):
     if cfg and cfg.get("grid") == "strong_rules":
         return strong_rule_geometry(u, pcfg, cfg)
+    if cfg and cfg.get("grid") == "regular":
+        return regular_geometry(u, pcfg, cfg)
     ncol = len(pcfg["columns"])
     xs, _ = layout.column_lines(u, ncol)
     if len(xs) != ncol:
