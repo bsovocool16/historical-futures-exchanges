@@ -13,12 +13,13 @@ Draft. Will change once more report layouts have been parsed.
 | `market` | text | `future` or `cash` (cash includes "track" and "on track" quotes) |
 | `contract_month` | text | Delivery month for futures as `YYYY-MM`; empty for cash |
 | `contract_label` | text | Column heading as printed, e.g. `No. 1 Northern May`, `Track No. 1 Hard` |
-| `price_type` | text | `close`, `open`, `high`, `low`; `quote` when the report gives one price without saying which; `range_low` / `range_high` when a range is printed |
+| `price_type` | text | `close`, `open`, `high`, `low`; `quote` when the report gives one price without saying which; `range_low` / `range_high` when a range is printed in a column that does not say which price it is; `<type>_low` / `<type>_high` (e.g. `close_low`, `high_high`) when a range is printed in an open/high/low/close column |
 | `price` | decimal | Cents per bushel, fractions converted to decimals |
 | `source_id` | text | Volume identifier from `sources/inventory.csv` |
 | `page` | integer | Printed page number in the source volume |
+| `pdf_page` | integer | Only for volumes read from a supplied PDF: page number within that PDF (the layout's `scan_page_field`) |
 | `ocr_confidence` | decimal | 0-1, from the parsing step |
-| `note` | text | Anything unusual (old-crop or new-crop contract, holiday, printed as read) |
+| `note` | text | Anything unusual (old-crop or new-crop contract or wheat, holiday, printed as read, read by hand from page image) |
 
 ## `daily_movements`
 

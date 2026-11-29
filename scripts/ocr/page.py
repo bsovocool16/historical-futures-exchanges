@@ -11,8 +11,9 @@ WIN = 24  # half-height of the window cut around a row centre
 def load_page(cfg, pcfg):
     path = ROOT / cfg["image_pattern"].format(leaf=pcfg["leaf"])
     g = layout.load_gray(path)
-    if cfg.get("scale", 1) != 1:
-        g = cv2.resize(g, None, fx=cfg["scale"], fy=cfg["scale"], interpolation=cv2.INTER_AREA)
+    scale = pcfg.get("scale", cfg.get("scale", 1))  # a page scanned at another resolution sets its own
+    if scale != 1:
+        g = cv2.resize(g, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA if scale < 1 else cv2.INTER_CUBIC)
     if cfg.get("normalize"):
         g = flatten(g)
     rot = cfg.get("rotation", "auto")

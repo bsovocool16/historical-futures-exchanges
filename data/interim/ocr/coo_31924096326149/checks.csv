@@ -2,7 +2,6 @@ month,date,column,check,detail,row,col,resolution
 1893-01,1893-01-23,date,day_number,row aligned to 1893-01-23 but its date cell reads '?????1/2-25......',21,0,date cell checked against page image: printed day matches 1893-01-23
 1893-04,1893-04-27,date,day_number,row aligned to 1893-04-27 but its date cell reads '21............',27,0,date cell checked against page image: printed day matches 1893-04-27
 1893-07,1893-07-28,date,day_number,row aligned to 1893-07-28 but its date cell reads '21/8....',26,0,date cell checked against page image: printed day matches 1893-07-28
-1893-08,1893-08-30,date,day_number,row aligned to 1893-08-30 but its date cell reads '31/8',30,0,date cell checked against page image: printed day matches 1893-08-30
 1893-09,1893-09-11,date,day_number,row aligned to 1893-09-11 but its date cell reads '8?????1????1..',13,0,date cell checked against page image: printed day matches 1893-09-11
 1893-09,1893-09-18,date,day_number,row aligned to 1893-09-18 but its date cell reads '8?9?????7?8.',19,0,date cell checked against page image: printed day matches 1893-09-18
 1893-09,1893-09-20,date,day_number,row aligned to 1893-09-20 but its date cell reads '21/8...',21,0,date cell checked against page image: printed day matches 1893-09-20
