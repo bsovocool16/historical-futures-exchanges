@@ -330,7 +330,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-02-03,MPLS,wheat,No. 1 Northern,future,1886-04,Apr.,quote,84.5,coo_31924096326107,51,58,1.0,
 1886-02-03,MPLS,wheat,No. 1 Northern,future,1886-05,May.,quote,86.75,coo_31924096326107,51,58,1.0,
 1886-02-03,MPLS,wheat,No. 2 Northern,future,1886-03,Mar.,quote,77.0,coo_31924096326107,51,58,1.0,
-1886-02-03,MPLS,wheat,No. 2 Northern,future,1886-04,Apr.,quote,78.25,coo_31924096326107,51,58,0.6,
+1886-02-03,MPLS,wheat,No. 2 Northern,future,1886-04,Apr.,quote,78.5,coo_31924096326107,51,58,1.0,read by hand from page image
 1886-02-03,MPLS,wheat,No. 2 Northern,future,1886-05,May.,quote,81.0,coo_31924096326107,51,58,1.0,
 1886-02-04,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,86.25,coo_31924096326107,51,58,1.0,
 1886-02-04,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,81.5,coo_31924096326107,51,58,1.0,
@@ -682,7 +682,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-03-10,MPLS,wheat,No. 2 Northern,future,1886-06,June,quote,79.25,coo_31924096326107,52,59,1.0,
 1886-03-11,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,87.5,coo_31924096326107,52,59,1.0,
 1886-03-11,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,82.0,coo_31924096326107,52,59,1.0,
-1886-03-11,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,75.25,coo_31924096326107,52,59,0.4,
+1886-03-11,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,75.5,coo_31924096326107,52,59,1.0,read by hand from page image
 1886-03-11,MPLS,wheat,No. 1 Hard,future,1886-04,Apr.,quote,88.5,coo_31924096326107,52,59,1.0,
 1886-03-11,MPLS,wheat,No. 1 Hard,future,1886-05,May,quote,91.0,coo_31924096326107,52,59,1.0,
 1886-03-11,MPLS,wheat,No. 1 Hard,future,1886-06,June,quote,92.0,coo_31924096326107,52,59,1.0,
@@ -786,7 +786,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-03-20,MPLS,wheat,No. 1 Northern,future,1886-05,May,quote,85.5,coo_31924096326107,52,59,0.4,
 1886-03-20,MPLS,wheat,No. 1 Northern,future,1886-06,June,quote,83.75,coo_31924096326107,52,59,1.0,
 1886-03-20,MPLS,wheat,No. 2 Northern,future,1886-04,Apr.,quote,72.5,coo_31924096326107,52,59,1.0,
-1886-03-20,MPLS,wheat,No. 2 Northern,future,1886-05,May,quote,74.25,coo_31924096326107,52,59,0.6,
+1886-03-20,MPLS,wheat,No. 2 Northern,future,1886-05,May,quote,74.5,coo_31924096326107,52,59,1.0,read by hand from page image
 1886-03-20,MPLS,wheat,No. 2 Northern,future,1886-06,June,quote,75.75,coo_31924096326107,52,59,1.0,
 1886-03-22,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,85.0,coo_31924096326107,52,59,1.0,
 1886-03-22,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,79.0,coo_31924096326107,52,59,1.0,
@@ -859,7 +859,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-03-27,MPLS,wheat,No. 1 Northern,future,1886-06,June,quote,82.375,coo_31924096326107,52,59,0.8,
 1886-03-27,MPLS,wheat,No. 2 Northern,future,1886-04,Apr.,quote,72.0,coo_31924096326107,52,59,1.0,
 1886-03-27,MPLS,wheat,No. 2 Northern,future,1886-05,May,quote,73.0,coo_31924096326107,52,59,1.0,
-1886-03-27,MPLS,wheat,No. 2 Northern,future,1886-06,June,quote,74.125,coo_31924096326107,52,59,0.4,
+1886-03-27,MPLS,wheat,No. 2 Northern,future,1886-06,June,quote,74.25,coo_31924096326107,52,59,1.0,read by hand from page image
 1886-03-29,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,85.25,coo_31924096326107,52,59,1.0,
 1886-03-29,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,79.0,coo_31924096326107,52,59,1.0,
 1886-03-29,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,72.0,coo_31924096326107,52,59,1.0,
@@ -2001,7 +2001,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-07-26,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,75.25,coo_31924096326107,56,63,1.0,
 1886-07-26,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,73.0,coo_31924096326107,56,63,1.0,
 1886-07-26,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,71.0,coo_31924096326107,56,63,1.0,
-1886-07-26,MPLS,wheat,No. 1 Hard,future,1886-08,Aug.,quote,175.25,coo_31924096326107,56,63,1.0,
+1886-07-26,MPLS,wheat,No. 1 Hard,future,1886-08,Aug.,quote,75.25,coo_31924096326107,56,63,1.0,read by hand from page image
 1886-07-26,MPLS,wheat,No. 1 Hard,future,1886-09,Sept.,quote,76.75,coo_31924096326107,56,63,1.0,
 1886-07-26,MPLS,wheat,No. 1 Hard,future,1886-10,Oct.,quote,78.25,coo_31924096326107,56,63,1.0,
 1886-07-26,MPLS,wheat,No. 1 Northern,future,1886-08,Aug.,quote,73.0,coo_31924096326107,56,63,1.0,
@@ -2013,7 +2013,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-07-27,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,76.0,coo_31924096326107,56,63,1.0,
 1886-07-27,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,74.0,coo_31924096326107,56,63,1.0,
 1886-07-27,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,71.0,coo_31924096326107,56,63,1.0,
-1886-07-27,MPLS,wheat,No. 1 Hard,future,1886-08,Aug.,quote,176.0,coo_31924096326107,56,63,0.6,
+1886-07-27,MPLS,wheat,No. 1 Hard,future,1886-08,Aug.,quote,76.0,coo_31924096326107,56,63,1.0,read by hand from page image
 1886-07-27,MPLS,wheat,No. 1 Hard,future,1886-09,Sept.,quote,77.5,coo_31924096326107,56,63,1.0,
 1886-07-27,MPLS,wheat,No. 1 Hard,future,1886-10,Oct.,quote,79.0,coo_31924096326107,56,63,1.0,
 1886-07-27,MPLS,wheat,No. 1 Northern,future,1886-08,Aug.,quote,74.0,coo_31924096326107,56,63,1.0,
@@ -2035,7 +2035,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-07-28,MPLS,wheat,No. 2 Northern,future,1886-09,Sept.,quote,72.5,coo_31924096326107,56,63,1.0,
 1886-07-28,MPLS,wheat,No. 2 Northern,future,1886-10,Oct.,quote,74.0,coo_31924096326107,56,63,1.0,
 1886-07-29,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,75.5,coo_31924096326107,56,63,0.6,
-1886-07-29,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,173.5,coo_31924096326107,56,63,0.6,
+1886-07-29,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,73.5,coo_31924096326107,56,63,1.0,read by hand from page image
 1886-07-29,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,70.0,coo_31924096326107,56,63,1.0,
 1886-07-29,MPLS,wheat,No. 1 Hard,future,1886-08,Aug.,quote,75.5,coo_31924096326107,56,63,1.0,
 1886-07-29,MPLS,wheat,No. 1 Hard,future,1886-09,Sept.,quote,77.0,coo_31924096326107,56,63,1.0,
@@ -2047,8 +2047,8 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-07-29,MPLS,wheat,No. 2 Northern,future,1886-09,Sept.,quote,71.5,coo_31924096326107,56,63,1.0,
 1886-07-29,MPLS,wheat,No. 2 Northern,future,1886-10,Oct.,quote,73.0,coo_31924096326107,56,63,1.0,
 1886-07-30,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,75.75,coo_31924096326107,56,63,1.0,
-1886-07-30,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,173.875,coo_31924096326107,56,63,0.8,
-1886-07-30,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,171.0,coo_31924096326107,56,63,1.0,
+1886-07-30,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,73.875,coo_31924096326107,56,63,1.0,read by hand from page image
+1886-07-30,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,71.0,coo_31924096326107,56,63,1.0,read by hand from page image
 1886-07-30,MPLS,wheat,No. 1 Hard,future,1886-08,Aug.,quote,75.75,coo_31924096326107,56,63,1.0,
 1886-07-30,MPLS,wheat,No. 1 Hard,future,1886-09,Sept.,quote,77.25,coo_31924096326107,56,63,1.0,
 1886-07-30,MPLS,wheat,No. 1 Hard,future,1886-10,Oct.,quote,78.75,coo_31924096326107,56,63,1.0,
@@ -2060,7 +2060,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-07-30,MPLS,wheat,No. 2 Northern,future,1886-10,Oct.,quote,74.0,coo_31924096326107,56,63,1.0,
 1886-07-31,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,76.0,coo_31924096326107,56,63,1.0,
 1886-07-31,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,74.0,coo_31924096326107,56,63,1.0,
-1886-07-31,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,171.0,coo_31924096326107,56,63,1.0,
+1886-07-31,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,71.0,coo_31924096326107,56,63,1.0,read by hand from page image
 1886-07-31,MPLS,wheat,No. 1 Hard,future,1886-08,Aug.,quote,76.0,coo_31924096326107,56,63,1.0,read by hand from page image
 1886-07-31,MPLS,wheat,No. 1 Hard,future,1886-09,Sept.,quote,77.5,coo_31924096326107,56,63,1.0,read by hand from page image
 1886-07-31,MPLS,wheat,No. 1 Hard,future,1886-10,Oct.,quote,79.0,coo_31924096326107,56,63,1.0,
@@ -2544,7 +2544,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-09-16,MPLS,wheat,No. 1 Hard,future,1886-10,Oct.,quote,73.5,coo_31924096326107,58,65,1.0,
 1886-09-16,MPLS,wheat,No. 1 Hard,future,1886-11,Nov.,quote,75.25,coo_31924096326107,58,65,1.0,
 1886-09-16,MPLS,wheat,No. 1 Hard,future,1886-12,Dec.,quote,76.75,coo_31924096326107,58,65,1.0,
-1886-09-16,MPLS,wheat,No. 1 Northern,future,1886-10,Oct.,quote,71.0,coo_31924096326107,58,65,0.8,
+1886-09-16,MPLS,wheat,No. 1 Northern,future,1886-10,Oct.,quote,71.5,coo_31924096326107,58,65,1.0,"read by hand from page image: fraction faintly printed, reads as 1/2"
 1886-09-16,MPLS,wheat,No. 1 Northern,future,1886-11,Nov.,quote,73.25,coo_31924096326107,58,65,1.0,
 1886-09-16,MPLS,wheat,No. 1 Northern,future,1886-12,Dec.,quote,74.75,coo_31924096326107,58,65,1.0,
 1886-09-16,MPLS,wheat,No. 2 Northern,future,1886-10,Oct.,quote,68.5,coo_31924096326107,58,65,1.0,
@@ -2623,7 +2623,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-09-23,MPLS,wheat,No. 2 Northern,future,1886-11,Nov.,quote,70.0,coo_31924096326107,58,65,1.0,
 1886-09-23,MPLS,wheat,No. 2 Northern,future,1886-12,Dec.,quote,71.5,coo_31924096326107,58,65,1.0,
 1886-09-24,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,71.5,coo_31924096326107,58,65,1.0,
-1886-09-24,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,69.25,coo_31924096326107,58,65,0.6,
+1886-09-24,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,69.5,coo_31924096326107,58,65,1.0,read by hand from page image
 1886-09-24,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,68.0,coo_31924096326107,58,65,1.0,
 1886-09-24,MPLS,wheat,No. 1 Hard,future,1886-10,Oct.,quote,72.0,coo_31924096326107,58,65,1.0,
 1886-09-24,MPLS,wheat,No. 1 Hard,future,1886-11,Nov.,quote,73.5,coo_31924096326107,58,65,1.0,
@@ -3290,7 +3290,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-11-30,MPLS,wheat,No. 1 Northern,future,1887-05,May.,quote,79.5,coo_31924096326107,60,67,1.0,
 1886-11-30,MPLS,wheat,No. 2 Northern,future,1886-12,Dec.,quote,70.0,coo_31924096326107,60,67,1.0,
 1886-11-30,MPLS,wheat,No. 2 Northern,future,1887-01,Jan.,quote,71.5,coo_31924096326107,60,67,1.0,
-1886-11-30,MPLS,wheat,No. 2 Northern,future,1887-05,May.,quote,77.125,coo_31924096326107,60,67,0.8,
+1886-11-30,MPLS,wheat,No. 2 Northern,future,1887-05,May.,quote,77.5,coo_31924096326107,60,67,1.0,read by hand from page image
 1886-12-01,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,74.25,coo_31924096326107,61,68,1.0,
 1886-12-01,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,72.25,coo_31924096326107,61,68,1.0,
 1886-12-01,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,70.25,coo_31924096326107,61,68,1.0,
@@ -3319,14 +3319,14 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-12-03,MPLS,wheat,No. 2 Northern,future,1887-01,Jan.,quote,72.0,coo_31924096326107,61,68,1.0,
 1886-12-03,MPLS,wheat,No. 2 Northern,future,1887-05,May.,quote,79.0,coo_31924096326107,61,68,1.0,
 1886-12-04,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,76.25,coo_31924096326107,61,68,0.8,
-1886-12-04,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,71.5,coo_31924096326107,61,68,0.6,
+1886-12-04,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,74.5,coo_31924096326107,61,68,1.0,read by hand from page image
 1886-12-04,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,72.25,coo_31924096326107,61,68,1.0,
 1886-12-04,MPLS,wheat,No. 1 Hard,future,1887-01,Jan.,quote,77.0,coo_31924096326107,61,68,1.0,
 1886-12-04,MPLS,wheat,No. 1 Hard,future,1887-05,May.,quote,84.125,coo_31924096326107,61,68,0.8,
 1886-12-04,MPLS,wheat,No. 1 Northern,future,1887-01,Jan.,quote,75.0,coo_31924096326107,61,68,1.0,
 1886-12-04,MPLS,wheat,No. 1 Northern,future,1887-05,May.,quote,82.0,coo_31924096326107,61,68,1.0,
 1886-12-04,MPLS,wheat,No. 2 Northern,future,1887-01,Jan.,quote,73.0,coo_31924096326107,61,68,1.0,
-1886-12-04,MPLS,wheat,No. 2 Northern,future,1887-05,May.,quote,80.5,coo_31924096326107,61,68,0.4,
+1886-12-04,MPLS,wheat,No. 2 Northern,future,1887-05,May.,quote,80.375,coo_31924096326107,61,68,1.0,read by hand from page image
 1886-12-06,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,76.0,coo_31924096326107,61,68,1.0,
 1886-12-06,MPLS,wheat,No. 1 Northern,cash,,Cash No. 1 Northern,quote,74.0,coo_31924096326107,61,68,1.0,
 1886-12-06,MPLS,wheat,No. 2 Northern,cash,,Cash No. 2 Northern,quote,72.0,coo_31924096326107,61,68,1.0,
@@ -3441,7 +3441,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-12-20,MPLS,wheat,No. 1 Hard,future,1887-01,Jan.,quote,75.0,coo_31924096326107,61,68,1.0,
 1886-12-20,MPLS,wheat,No. 1 Hard,future,1887-05,May.,quote,82.625,coo_31924096326107,61,68,0.8,
 1886-12-20,MPLS,wheat,No. 1 Northern,future,1887-01,Jan.,quote,73.0,coo_31924096326107,61,68,1.0,
-1886-12-20,MPLS,wheat,No. 1 Northern,future,1887-05,May.,quote,80.25,coo_31924096326107,61,68,0.8,
+1886-12-20,MPLS,wheat,No. 1 Northern,future,1887-05,May.,quote,80.375,coo_31924096326107,61,68,1.0,read by hand from page image
 1886-12-20,MPLS,wheat,No. 2 Northern,future,1887-01,Jan.,quote,71.0,coo_31924096326107,61,68,1.0,
 1886-12-20,MPLS,wheat,No. 2 Northern,future,1887-05,May.,quote,78.625,coo_31924096326107,61,68,0.2,
 1886-12-21,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,74.0,coo_31924096326107,61,68,1.0,
@@ -3468,7 +3468,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1886-12-23,MPLS,wheat,No. 1 Hard,future,1887-01,Jan.,quote,76.0,coo_31924096326107,61,68,0.8,
 1886-12-23,MPLS,wheat,No. 1 Hard,future,1887-05,May.,quote,83.25,coo_31924096326107,61,68,1.0,
 1886-12-23,MPLS,wheat,No. 1 Northern,future,1887-01,Jan.,quote,74.0,coo_31924096326107,61,68,1.0,
-1886-12-23,MPLS,wheat,No. 1 Northern,future,1887-05,May.,quote,81.5,coo_31924096326107,61,68,0.4,
+1886-12-23,MPLS,wheat,No. 1 Northern,future,1887-05,May.,quote,81.25,coo_31924096326107,61,68,1.0,read by hand from page image
 1886-12-23,MPLS,wheat,No. 2 Northern,future,1887-01,Jan.,quote,72.0,coo_31924096326107,61,68,1.0,
 1886-12-23,MPLS,wheat,No. 2 Northern,future,1887-05,May.,quote,79.25,coo_31924096326107,61,68,1.0,
 1886-12-24,MPLS,wheat,No. 1 Hard,cash,,Cash No. 1 Hard,quote,76.5,coo_31924096326107,61,68,0.8,

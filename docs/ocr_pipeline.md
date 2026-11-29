@@ -273,6 +273,47 @@ weekly totals. Prices of a dollar or more (March–July) are printed "1 04" and 
   fraction cut apart; `cell_text` joins them as "1/2" and so on. `contract_month` ignores a trailing comma in a
   header ("June,"). Labels are in `models/labels/mpls1891/` (750 glyphs on top of the 1893 model).
 
+## Minneapolis 1886 (`coo_31924096326107`)
+
+Fourth annual report (year 1886), HathiTrust coo.31924096326107 (Cornell copy), read from the supplied PDF.
+Printed pp. 50–61 (PDF pp. 57–68), sideways, one page per month, "closing prices". Columns: date, receipts,
+shipments, wheat in store (weekly, on the total rows only; not read), then for each of No. 1 Hard, No. 1 Northern
+and No. 2 Northern a cash price and three futures (the same three delivery months for all grades), then two sales
+columns (not read). No track prices and no flax in this year.
+
+- Output: 3,517 prices and 309 movement rows (receipts, shipments), each with printed page and PDF page.
+- 140 checks fired; all reviewed against page images (`models/coo_31924096326107_checks_reviewed.csv`). 143 cells
+  read by hand (`models/coo_31924096326107_cell_overrides.csv`): 90 receipts/shipments figures and weekly totals
+  (until every weekly total either matched its days or was shown to be a source error) and 53 prices, including
+  13 found by reviewing all 185 low-confidence price cells.
+- Spot check of 150 random cells (seed 1886) after that review: 150 correct
+  (`data/interim/ocr/coo_31924096326107/spot_check_sample.csv`).
+- Type: a bold Clarendon-like face, unlike 1891–1893, so a new model. Six pages (PDF 57, 62–65, 67) are 300 dpi
+  grey scans, scaled by 1.14 to match the 600 dpi bilevel ones; the bilevel pages thicken and break the type
+  (December worst). Fractions come in two sorts: a small-figure ½ ¼ ¾ and a heavy-slash ½ / ¼ whose figure 2 can
+  look like an 8. Checked on enlarged glyphs: the heavy-slash sort has a flat-based 2 (½), while ⅛ has a looped 8.
+- Source oddities kept as printed (each with a note in the reviewed checks): weekly totals that do not equal the
+  printed days (Jan 18–23 shipments 31,920 vs 31,926; Apr 5–10 shipments 51,700 vs 51,750; Jun 1–5 shipments
+  68,750 vs 68,650; Jul 19–24 shipments 72,050 vs 82,050; Oct 25–30 shipments 164,450 vs 154,450; Dec 27–31
+  receipts 926,000 vs 946,000, where Dec 28 "180,950" is broken type and may be 160,950); three prices that are
+  probably misprints (May 1 cash No. 1 Northern 73¼, Jun 1 Aug. No. 1 Hard 71½, Aug 6 Nov. No. 1 Northern 87½;
+  Mar 20 May/June No. 1 Northern 85½/83¾ look swapped). Feb 22, Apr 23 (Good Friday), May 31, Jun 19, Jul 3, Nov 2
+  (election day) and Dec 31 have receipts and shipments but no prices. Dec 1 receipts are printed "62 150" without
+  a comma, so the row was missed until a cell override supplied the comma.
+- Layout settings (`layouts/make_mpls_1886.py` writes `mpls_1886.json`): hand `grid_x` per page as in 1891 (rules
+  broken and dashed; fitted with one column template and checked on overlays). `glyph_params` add
+  `SPLIT_RUN_PENALTY` for touching figure pairs and a new opt-in `COMMA_NOMERGE` (`glyphs.py`): a narrow piece
+  hanging from the baseline is a comma and is never joined to a neighbouring figure by a gap rule. A new opt-in
+  layout key `count_parens` (`build_daily_record.clean_int`): a "(" or ")" inside a receipts/shipments figure is
+  half of a 0 split in two or a comma, and the reading that groups as a figure is kept (printed commas first,
+  then most zeros); the weekly totals check the result. Both keys are off for every other layout.
+- Model: `models/mpls1886_base_glyphs.npz` was built by clustering (k=150) and labelling the first extraction
+  (before `COMMA_NOMERGE`; labels and fraction-cluster labels in `models/labels/mpls1886/`), with digit+comma
+  composites and the mixed "0(" / "2(" clusters removed. `models/mpls1886_glyphs.npz` adds 284 hand labels on the
+  current extraction (`models/labels/mpls1886b/glyph_labels.csv`, mostly half-zero pieces "8(", "6(", "9(" that the
+  base model read as "0(") with `augment_model.py`. Glyph overrides (`models/coo_31924096326107_overrides.csv`)
+  hold fraction pieces stuck to a figure ("81^", "^4").
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`). For a PDF, record the PDF page with
