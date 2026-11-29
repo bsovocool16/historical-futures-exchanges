@@ -1,0 +1,31 @@
+month,date,column,check,detail,row,col,resolution
+1887-03,1887-03-04,future|Regular No. 2|April,range,low 74.5 / high 74.0 read from '741/2@74',3,2,checked against page image: printed 74 1/2@74 (high below low as printed)
+1887-03,1887-03-09,cash|No. 2 spring,range,low 79.25 / high 79.125 read from '791/4@791/8',7,1,checked against page image: printed 79 1/4@79 1/8 (high below low as printed)
+1887-03,1887-03-10,cash|No. 2 spring,range,low 76.625 / high 75.875 read from '765/8@757/8',8,1,checked against page image: printed 76 5/8@75 7/8 (high below low as printed)
+1887-03,1887-03-12,cash|No. 2 spring,range,low 76.5 / high 76.25 read from '761/2@761/4',10,1,checked against page image: printed 76 1/2@76 1/4 (high below low as printed)
+1887-03,1887-03-22,date,day_number,row aligned to 1887-03-22 but its date cell reads '2.....',18,0,date cell misread (printed 22); row alignment checked
+1887-06,1887-06-14,cash|No. 2 spring,range,low 73.0 / high 92.0 read from '73@92',10,1,checked against page image: printed 73@92 (collapse of the June 1887 wheat corner)
+1887-06,1887-06-14,future|Regular No. 2|July,range,low 73.5 / high 83.75 read from '731/2@833/4',10,2,checked against page image: printed 73 1/2@83 3/4 (June 1887 corner collapse)
+1887-06,1887-06-15,cash|No. 2 spring,range,low 69.0 / high 78.125 read from '69@781/8',11,1,checked against page image: printed 69@78 1/8 (June 1887 corner collapse)
+1887-06,1887-06-15,future|Regular No. 2|July,range,low 70.0 / high 76.75 read from '70@763/4',11,2,checked against page image: printed 70@76 3/4 (June 1887 corner collapse)
+1887-06,1887-06-15,future|Regular No. 2|August,range,low 72.5 / high 78.0 read from '721/2@78',11,3,checked against page image: printed 72 1/2@78 (June 1887 corner collapse)
+1887-06,1887-06-29,cash|No. 2 spring,range,low 64.625 / high 69.75 read from '645/8@693/4',23,1,checked against page image: printed 64 5/8@69 3/4
+1887-06,1887-06-30,date,day_number,row aligned to 1887-06-30 but its date cell reads '31....',24,0,date cell misread (printed 30); row alignment checked
+1887-07,1887-07-16,future|Regular No. 2|October,range,low 74.875 / high 74.375 read from '747/8@743/8',11,4,checked against page image: printed 74 7/8@74 3/8 (high below low as printed)
+1887-07,1887-07-28,date,day_number,row aligned to 1887-07-28 but its date cell reads '25....',21,0,date cell printed 25 for the 28th (misprint); row alignment checked
+1887-08,1887-08-22,future|Regular No. 2|September,range,low 69.875 / high 69.375 read from '697/8@693/8',18,2,checked against page image: printed 69 7/8@69 3/8 (high below low as printed)
+1887-09,1887-09-20,date,day_number,row aligned to 1887-09-20 but its date cell reads '21....',16,0,date cell misread (printed 20); row alignment checked
+1887-09,1887-09-30,date,day_number,row aligned to 1887-09-30 but its date cell reads '31.....',25,0,date cell misread (printed 30); row alignment checked
+1887-11,1887-11-15,date,day_number,row aligned to 1887-11-15 but its date cell reads '11....',11,0,date cell misread (printed 15); row alignment checked
+1887-11,1887-11-25,future|Regular No. 2|December,range,low 76.375 / high 75.625 read from '763/8@755/8',20,2,checked against page image: printed 76 3/8@75 5/8 (high below low as printed)
+1887-11,1887-11-30,date,day_number,row aligned to 1887-11-30 but its date cell reads '31.....',24,0,date cell misread (printed 30); row alignment checked
+1887-12,1887-12-10,future|Regular No. 2|January,range,low 78.625 / high 78.5 read from '785/8@781/2',8,2,checked against page image: printed 78 5/8@78 1/2 (high below low as printed)
+1887-12,1887-12-16,cash|No. 2 spring,range,low 75.5 / high 75.375 read from '751/2@753/8',13,1,checked against page image: printed 75 1/2@75 3/8 (high below low as printed)
+1887-12,1887-12-20,date,day_number,row aligned to 1887-12-20 but its date cell reads '21....',16,0,date cell misread (printed 20); row alignment checked
+1887-06,1887-06-29,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,69.25 -> 64.625 -> 69.5,23,1,checked against page image: printed 64 5/8@69 3/4
+1887-04,1887-04-25,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,78.25 -> 84.125 -> 80.375,19,1,checked against page image: printed 84 1/8 (single cash quote; neighbours 78 1/4 and 80 3/8)
+1887-03,1887-03-18,Cash No. 2 spring No. 2 spring vs April Regular No. 2,spread,"74.25 vs 75.5: difference -1.250, usually -0.062",15,1/2,checked against page image: cash 74 1/4@75 1/2 and April 75 1/2@76 1/4 printed as read
+1887-03,1887-03-04,April Regular No. 2 vs May Regular No. 2,spread,"74.5 vs 78.75: difference -4.250, usually -5.250",3,2/3,"checked against page image: April printed 74 1/2@74, May 78 3/4@79 7/8"
+1887-07,1887-07-16,August Regular No. 2 vs October Regular No. 2,spread,"70.25 vs 74.875: difference -4.625, usually -3.625",11,2/4,checked against page image: October printed 74 7/8@74 3/8
+1887-07,1887-07-16,September Regular No. 2 vs October Regular No. 2,spread,"72.25 vs 74.875: difference -2.625, usually -1.625",11,3/4,checked against page image: October printed 74 7/8@74 3/8
+1887-08,1887-08-22,September Regular No. 2 vs October Regular No. 2,spread,"69.875 vs 70.5: difference -0.625, usually -1.750",18,2/3,checked against page image: September printed 69 7/8@69 3/8

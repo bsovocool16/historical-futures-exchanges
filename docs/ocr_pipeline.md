@@ -104,6 +104,32 @@ plates), printed pages 148–170. Delivery-month headers read from each page ima
   ranges in June and July, Oct 12 cash 70. April 6 (city election) is not printed.
 - **Residual risk.** Feb 12 June 86⅜@86¾ has a broken numerator (read as ⅜; ⅝ is possible).
 
+## Chicago 1887 (`5222970_30`)
+
+The 1887 report is not on IA as a scanned book; it is microform volume 30 (`5222970_30`). Wheat on leaves
+231–253 odd, printed pages 152–174; same columns and delivery-month pattern as 1886. The microform scan
+reads best with `cbot_microform_glyphs.npz` (95 unresolved before review, against 123–136 with the
+cbot1897 and cbot1888_91 models). `layouts/cbot_1887.json` was copied from `cbot_1894.json` (scale 0.86).
+
+| Year | Prices | Checks (all reviewed) | Cells fixed by hand | Spot check |
+| --- | ---: | ---: | ---: | --- |
+| 1887 | 2,318 | 30 | 70 | 150/150 (seed 1887) |
+
+- **Blank holiday rows.** Single blank rows split the table at the default gap; layout-level
+  `row_max_gap` 70 bridges them. July's first rows still split off, so page-level `row_span`
+  [900, 1700] takes every text row of the table.
+- **April.** A dotted Sunday row "10" is printed; its date cell is blanked by override so the row drops
+  out of calendar alignment.
+- **Misreads.** The scan is soft: 0 read as 1 (80 → 81), light 7 read as 4 or 5, and split fractions.
+  About 60 cells were fixed from the check sheets and 9 more from reading all 113 low-confidence cells.
+- **Printed as read.** The June wheat corner collapse gives very wide ranges on June 14–15 (cash 73@92,
+  July 73½@83¾; cash 69@78⅛, July 70@76¾, August 72½@78) and June 29 cash 64⅝@69¾. High printed below
+  low: Mar 4 April 74½@74, Mar 9 cash 79¼@79⅛, Mar 10 76⅝@75⅞, Mar 12 76½@76¼, Jul 16 October
+  74⅞@74⅜, Aug 22 September 69⅞@69⅜, Nov 25 December 76⅜@75⅝, Dec 10 January 78⅝@78½, Dec 16 cash
+  75½@75⅜. July 28 is printed as "25".
+- **Residual risk.** Fractions are the weak point on this scan; a ⅛/⅜ or ⅝/⅞ confusion in a cell the
+  model was confident about would not show up as a check.
+
 ## Chicago 1888–1891 (`annualreportoftr3118chic`, `3218`, `3318`, `3418`)
 
 Same table as 1892 ("Daily current prices ... cash, and deliverable in succeeding months at sellers'
