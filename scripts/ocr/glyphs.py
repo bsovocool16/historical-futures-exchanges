@@ -96,8 +96,6 @@ def _pitch_cell(lab, comps, line):
         x0 = min(c["x0"] for c in seg)
         x1 = max(c["x1"] for c in seg)
         sf = starts_full(m, x0)
-        if globals().get("DEBUG"):
-            print("   seg", si, x0, x1, sf, [(c["x0"], c["x1"]) for c in seg])
         if sf and x1 - x0 >= INT_DIGITS * INT_PITCH - (4 if si == 0 else 1):
             prof = m[max(line[0] - 2, 0):line[1] + 3].sum(0)
             cuts = [x0]
@@ -110,7 +108,10 @@ def _pitch_cell(lab, comps, line):
                 cuts.append(min(range(lo, hi), key=lambda x: (prof[x], abs(x - nom))))
             if x1 - cuts[-1] > (FRAC_MAX_W or 32):
                 return None
-            cuts.append(x1 + 1)
+            if x1 - cuts[-1] <= 3:  # a sliver of the last digit past the cut, not a fraction
+                cuts[-1] = x1 + 1
+            else:
+                cuts.append(x1 + 1)
         elif si == 0:
             return None  # a lone digit or something narrower than a price: not this layout
         else:
