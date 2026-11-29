@@ -31,4 +31,4 @@ Setup. First step is the inventory of which report years exist for each exchange
 
 ## License
 
-To be decided. Proposed: CC BY 4.0 for the data, MIT for the code.
+Data in `data/` and `sources/`: [CC BY 4.0](data/LICENSE.md). Code: [MIT](LICENSE).
