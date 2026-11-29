@@ -32,8 +32,9 @@ def main(cfg_path):
         def is_pair(lab, g, line):
             return knn(strain, slab, glyphs.feature(lab, g, line)[None])[0][0] == "W"
         glyphs.SPLITTER = (int(sm["min_w"]), is_pair)
-    if cfg.get("merge_fractions_with_model") and (page.ROOT / cfg["glyph_model"]).exists():
-        gm = np.load(page.ROOT / cfg["glyph_model"])
+    merge_model = cfg.get("merge_model", cfg.get("glyph_model", ""))  # a layout may merge with a base model
+    if cfg.get("merge_fractions_with_model") and (page.ROOT / merge_model).exists():
+        gm = np.load(page.ROOT / merge_model)
         mtrain, mlab = gm["feat"].astype(np.float32), gm["label"].astype(object)
 
         def is_fraction(lab, g, line):

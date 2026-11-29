@@ -41,6 +41,8 @@ def cell_text(glyphs):
         lab = {"C": ",", "x": "?"}.get(lab, lab)
         s += lab.replace(" ", "")
     s = s.replace("()", "0")
+    # halves of a fraction cut apart (labels '1^' numerator, '^2' denominator; MPLS 1891)
+    s = s.replace("^^", "/").replace("^", "/")
     return s
 
 
@@ -93,7 +95,7 @@ def row_columns(pcfg, day):
 
 
 def contract_month(label, year, month):
-    key = label.lower().replace("old ", "").replace(" option", "").replace(".", "").strip()
+    key = label.lower().replace("old ", "").replace(" option", "").replace(".", "").replace(",", "").strip()
     if key == "year":
         # Chicago 'year' contract (1889-1891 reports): delivery at seller's option in any month
         # up to the end of the calendar year, so it has no single contract month.
@@ -183,6 +185,9 @@ def main(cfg_path):
         table = []
         for r in range(nrows):
             vals = [cell_text([l for _, l in sorted(cells.get((month, r, c), []))]) for c in range(len(cols))]
+            if cfg.get("dot_is_dash"):  # a short range dash read as '.' between two figures (MPLS 1891)
+                vals = [v if cols[c] in ("date", "receipts", "shipments") else re.sub(r"(?<=[\d/])\.+(?=\d)", "-", v)
+                        for c, v in enumerate(vals)]
             for c in range(len(cols)):
                 if (month, r, c) in cell_ov:
                     vals[c] = cell_ov[(month, r, c)][0]
