@@ -31,6 +31,114 @@ ARC_MAX_W = None  # two narrow tall pieces (<= this wide, <= 4 px apart) are hal
 THIN_RULE_H = 30  # ink <= 3 px wide and at least this tall is a fragment of a column rule
 MIN_GLYPH_W = 0  # narrower glyphs are dropped (rule fragments; no digit is this thin)
 ARC_GAP = 4  # widest gap between the two halves of a broken digit (ARC_MAX_W)
+INT_PITCH = None  # fixed digit advance (px): a cell that starts with a full-height digit has its first
+#                   INT_DIGITS digits cut at this pitch instead of by connected components (broken type,
+#                   where a 0 prints as '()' and digits touch); the cut is moved to the emptiest column
+#                   within +/- PITCH_SLACK px of the nominal one
+INT_DIGITS = 2
+PITCH_SLACK = 3
+
+
+def _box(lab, ids):
+    ys, xs = np.nonzero(np.isin(lab, ids))
+    return {"x0": int(xs.min()), "x1": int(xs.max()) + 1, "y0": int(ys.min()), "y1": int(ys.max()) + 1, "ids": list(ids)}
+
+
+def _pitch_cell(lab, comps, line):
+    """Whole-cell segmentation for broken, tightly set type (INT_PITCH set).
+
+    The cell is split at dashes into numbers. A number that starts with a
+    full-height digit and is at least two digits wide has its first INT_DIGITS
+    digits cut at the fixed pitch; whatever ink follows (up to the next dash)
+    is one glyph, the fraction. A number that does not start with a full digit
+    is one glyph (a fraction on its own, as in '61 1/8-1/4'). Returns None when
+    the cell does not look like that (leader dots, letters, something before
+    the first digit), so the caller falls back to component grouping."""
+    lh = line[1] - line[0]
+
+    def is_dash(c):
+        h, w = c["y1"] - c["y0"], c["x1"] - c["x0"]
+        return h <= 6 and w >= 1.4 * h and w >= 5 and line[0] + 0.4 * lh <= (c["y0"] + c["y1"]) / 2 <= line[0] + 0.75 * lh
+
+    W = lab.shape[1]
+    # leave out slivers of column rules and ink cut by the window edge
+    comps = sorted((c for c in comps if not (c["x1"] - c["x0"] <= 3 and c["y1"] - c["y0"] >= 6)
+                    and not ((c["x0"] <= 1 or c["x1"] >= W - 1) and c["x1"] - c["x0"] <= 6)), key=lambda c: c["x0"])
+    if not comps:
+        return None
+    top, bot = max(line[0] - 5, 0), line[1] + 6  # rows kept in cut glyphs (not the neighbouring rows' ink)
+
+    def starts_full(m, x0):
+        ys = np.nonzero(m[top:bot, x0:x0 + max(int(0.8 * INT_PITCH), 1)].any(1))[0] + top
+        return len(ys) > 0 and ys.min() <= line[0] + 0.35 * lh and ys.max() >= line[1] - 5
+
+    allm = np.isin(lab, [c["id"] for c in comps])
+    if not starts_full(allm, comps[0]["x0"]):
+        return None
+    segs, cur = [], []
+    for c in comps:
+        if is_dash(c):
+            segs.append(cur)
+            segs.append([c])
+            cur = []
+        else:
+            cur.append(c)
+    segs.append(cur)
+    plan = []  # ("ids", ids) for a whole component, or ("cut", mask, a, b) for pixels in [a, b)
+    for si, seg in enumerate(segs):
+        if not seg:
+            continue
+        if len(seg) == 1 and is_dash(seg[0]):
+            plan.append(("ids", [seg[0]["id"]]))
+            continue
+        ids = [c["id"] for c in seg]
+        m = np.isin(lab, ids)
+        x0 = min(c["x0"] for c in seg)
+        x1 = max(c["x1"] for c in seg)
+        sf = starts_full(m, x0)
+        if globals().get("DEBUG"):
+            print("   seg", si, x0, x1, sf, [(c["x0"], c["x1"]) for c in seg])
+        if sf and x1 - x0 >= INT_DIGITS * INT_PITCH - (4 if si == 0 else 1):
+            prof = m[max(line[0] - 2, 0):line[1] + 3].sum(0)
+            cuts = [x0]
+            for k in range(1, INT_DIGITS + 1):
+                nom = int(round(x0 + k * INT_PITCH))
+                lo, hi = nom - PITCH_SLACK, min(nom + PITCH_SLACK + 1, x1)
+                if hi <= lo:
+                    cuts.append(x1)
+                    continue
+                cuts.append(min(range(lo, hi), key=lambda x: (prof[x], abs(x - nom))))
+            if x1 - cuts[-1] > (FRAC_MAX_W or 32):
+                return None
+            cuts.append(x1 + 1)
+        elif si == 0:
+            return None  # a lone digit or something narrower than a price: not this layout
+        else:
+            if x1 - x0 > (FRAC_MAX_W or 32):
+                return None
+            cuts = [x0, x1 + 1]
+        for a, b in zip(cuts[:-1], cuts[1:]):
+            plan.append(("cut", m, a, b))
+    groups = []
+    nxt = int(lab.max()) + 1
+    for step in plan:
+        if step[0] == "ids":
+            groups.append(_box(lab, step[1]))
+            continue
+        _, m, a, b = step
+        sel = m & (lab > 0)
+        sel[:, :a] = False
+        sel[:, b:] = False
+        sel[:top] = False
+        sel[bot:] = False
+        if not sel.any():
+            continue
+        lab[sel] = nxt
+        g = _box(lab, [nxt])
+        nxt += 1
+        if (g["y1"] - g["y0"]) >= 4 or (g["x1"] - g["x0"]) >= 4:
+            groups.append(g)
+    return groups or None
 
 
 def components(win):
@@ -75,6 +183,10 @@ def segment(win, cy, half_pitch=14.5):
     big.sort(key=lambda c: c["x0"])
     mid = (line[0] + line[1]) / 2 if line else cy
     groups = []
+    if INT_PITCH and line:
+        pitched = _pitch_cell(lab, big, line)
+        if pitched is not None:
+            return pitched, lab, line
     def dash(g):
         return DASH_NOMERGE and g["y1"] - g["y0"] <= 6 and g["x1"] - g["x0"] >= 2 * (g["y1"] - g["y0"])
     for c in big:
