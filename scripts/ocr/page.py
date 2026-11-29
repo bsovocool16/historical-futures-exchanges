@@ -137,7 +137,39 @@ def regular_geometry(u, pcfg, cfg):
     return bounds, centers, drift
 
 
+def hand_geometry(u, pcfg, cfg):
+    """Column right edges measured by hand on the upright, scaled page
+    (pcfg["grid_x"], one per column) for pages whose rules are too faint to find."""
+    xs = [int(x) for x in pcfg["grid_x"]]
+    if len(xs) != len(pcfg["columns"]):
+        raise ValueError(f"{pcfg['month']}: {len(xs)} grid_x values for {len(pcfg['columns'])} columns")
+    left = max(xs[0] - cfg.get("date_tail", 700), 0)
+    centers = layout.row_centers(u, left, xs[-1], 150, u.shape[0] - 30)
+    snap = pcfg.get("grid_snap", cfg.get("grid_snap"))
+    if snap:
+        # move each hand edge (within +-snap px) to the column with least ink over
+        # the table rows, so that tight cells (ranges running up to the next
+        # figure) are not cut through a glyph
+        ink = (u < 160).astype(np.int32)
+        band = np.zeros(u.shape[0], bool)
+        for c in centers:
+            band[max(int(c) - 14, 0):int(c) + 15] = True
+        prof = ink[band].sum(0)
+        out = []
+        for x in xs:
+            lo, hi = max(x - snap, 0), min(x + snap + 1, u.shape[1])
+            cand = np.arange(lo, hi)
+            cost = prof[lo:hi] + 0.01 * np.abs(cand - x)
+            out.append(int(cand[np.argmin(cost)]))
+        xs = out
+    bounds = [(left, xs[0])] + list(zip(xs[:-1], xs[1:]))
+    drift = [0.0] + layout.column_drift(u, bounds[1:], centers, 150, u.shape[0] - 30)
+    return bounds, centers, drift
+
+
 def geometry(u, pcfg, cfg=None):
+    if "grid_x" in pcfg:
+        return hand_geometry(u, pcfg, cfg or {})
     if cfg and cfg.get("grid") == "strong_rules":
         return strong_rule_geometry(u, pcfg, cfg)
     if cfg and cfg.get("grid") == "regular":

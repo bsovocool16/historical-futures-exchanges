@@ -239,13 +239,39 @@ The type is condensed and lightly printed: digits touch each other or break into
 labelling rounds are in `models/labels/mpls1894/`, but about 270 cells are still unreadable, so no output is
 committed for this year.
 
-## Minneapolis 1891 (`coo_31924096326131`): not finished
+## Minneapolis 1891 (`coo_31924096326131`)
 
-Ninth annual report, printed pp. 61–72 (PDF pp. 68–79). Same table as 1892 (receipts, shipments, futures by
-grade, track, flax, weekly totals); `layouts/make_mpls_1891.py` has every month's columns copied from the page
-headers. Not read yet: the vertical rules are too faint for `column_lines`, and the columns are not evenly spaced,
-so the grid needs hand column positions per page. Prices of a dollar or more (April–July) are printed "1 04".
-PDF page 71 (April) is a 300 dpi colour scan and gets its own `scale` in the layout.
+Ninth annual report, HathiTrust coo.31924096326131, read from the supplied PDF. Printed pp. 61–72 (PDF pp. 68–79),
+sideways, one page per month. Same table as 1892: receipts, shipments, futures by grade (No. 1 Hard, No. 1 Northern,
+No. 2 Northern, two to four contract months each), track No. 1 Hard / No. 1 Northern / No. 2 Northern, flax, and
+weekly totals. Prices of a dollar or more (March–July) are printed "1 04" and read as 104 (the space is dropped).
+
+- Output: 3,152 prices and 308 movement rows (receipts, shipments, weekly totals), each with printed page and PDF page.
+- 66 checks fired after the final model; all reviewed against page images (`models/coo_31924096326131_checks_reviewed.csv`).
+  231 cells read by hand (`models/coo_31924096326131_cell_overrides.csv`), including 25 found by reviewing all 392
+  low-confidence cells and about 70 receipts/shipments figures whose zeros were read as "(" or "(1".
+- Spot check of 150 random cells (seed 1892) after that review: 150 correct
+  (`data/interim/ocr/coo_31924096326131/spot_check_sample.csv`).
+- Fractions: the ¾ in this type often prints with a broken 3 that looks like a 1, and ½ with a broken 2 that looks
+  like ⅛. The first model read many ¾ as ¼ and ½ as ⅛. Every glyph read as ¼, ⅛, ½, ⅜, ⅝, ¾ or ⅞ in day rows was
+  put on a sheet and the suspect ones read in their cell; about 160 of them were relabelled before the final model.
+  Expect perhaps one cell in 150 still wrong on a fraction.
+- Source oddities kept as printed: weekly totals that do not equal the printed days (Feb 9–14 shipments, Mar 9–14
+  receipts, Jul 20–25 and Jul 27–31 receipts, Oct 26–31 shipments); wide track ranges in August (e.g. 95–101);
+  cells with a low and no high ("1 00 -"), kept as the low; Feb 23, Mar 27 (Good Friday) and Jul 3 have receipts
+  and shipments but only leader dots for prices. Misprints corrected, with a note in the overrides: Mar 31 1 Nor.
+  track "1 06½-1 01" (100½–101), Apr 30 Hard track "2 08½- 9½" (108½–109½), Oct 27 1 Nor. track "94½- 6½"
+  (84½–86½), Nov 7 1 Nor. May "86⅞" (96⅞).
+- Layout settings (`layouts/make_mpls_1891.py` writes `mpls_1891.json`): the vertical rules are too faint for
+  `column_lines` and the columns are unevenly spaced, so each page has a hand list of column right edges,
+  `grid_x` (measured on the upright page after `scale`; `page.hand_geometry`). An optional `grid_snap` moves each
+  edge to the least-inked x within ±snap px; it is not used here because it snapped into the gap in "1 03".
+  PDF page 71 (April) is a 300 dpi colour scan with its own `scale`. `glyph_params` are those of 1893. `dot_is_dash`
+  reads a "." between two figures in a price cell as a range dash (short dashes in this type). `merge_model`
+  names the model used to merge fraction halves in `extract_glyphs.py`, so glyph cuts (and label indices) stay the
+  same when the classifying model `glyph_model` is rebuilt. Labels `1^` / `^2`, `^4`, `^8` are the two halves of a
+  fraction cut apart; `cell_text` joins them as "1/2" and so on. `contract_month` ignores a trailing comma in a
+  header ("June,"). Labels are in `models/labels/mpls1891/` (750 glyphs on top of the 1893 model).
 
 ## Adding a volume
 
