@@ -52,7 +52,17 @@ def strong_rule_geometry(u, pcfg, cfg):
     y0, y1 = int(centers[0] - 20), int(centers[-1] + 20)
     hy = max(y0 - 300, 0)
     rules = layout.vertical_rules(u[hy:y1])
-    xs = [r["x"] for r in rules if r["total"] > 0.75 * (y1 - y0) and r["top"] < (y0 - hy) - 60]
+    strong = [r for r in rules if r["total"] > cfg.get("rule_min_frac", 0.75) * (y1 - y0) and r["top"] < (y0 - hy) - 60]
+    if cfg.get("rule_min_gap"):
+        # opt-in: of two candidate rules closer than a column width, keep the
+        # longer (figures stacked in the header can pass for a short rule)
+        while len(strong) > 1:
+            gaps = [b["x"] - a["x"] for a, b in zip(strong[:-1], strong[1:])]
+            i = int(np.argmin(gaps))
+            if gaps[i] >= cfg["rule_min_gap"]:
+                break
+            strong.pop(i if strong[i]["total"] < strong[i + 1]["total"] else i + 1)
+    xs = [r["x"] for r in strong]
     if len(xs) < ncol - 2:
         raise ValueError(f"{pcfg['month']}: found {len(xs)} strong rules, expected {ncol}")
     while len(xs) < ncol:

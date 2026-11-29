@@ -1,0 +1,13 @@
+month,date,column,check,detail,row,col,resolution
+1894-01,1894-01-12,date,day_number,row aligned to 1894-01-12 but its date cell reads '11.',9,0,checked against page image: date printed 12; date cell misread
+1894-01,1894-01-22,date,day_number,row aligned to 1894-01-22 but its date cell reads '25',17,0,checked against page image: date printed 22; date cell misread
+1894-01,1894-01-23,date,day_number,row aligned to 1894-01-23 but its date cell reads '21.',18,0,checked against page image: date printed 23; date cell misread
+1894-03,1894-03-30,date,day_number,row aligned to 1894-03-30 but its date cell reads '18',24,0,checked against page image: date printed 30; date cell misread
+1894-08,1894-08-23,date,day_number,row aligned to 1894-08-23 but its date cell reads '21.',19,0,checked against page image: date printed 23; date cell misread
+1894-10,1894-10-22,date,day_number,row aligned to 1894-10-22 but its date cell reads '2',18,0,checked against page image: date printed 22; date cell misread
+1894-12,1894-12-21,date,day_number,row aligned to 1894-12-21 but its date cell reads '?1.',17,0,checked against page image: date printed 21; date cell misread
+1894-04,1894-04-13,May Regular No. 2 vs July Regular No. 2,spread,"59.5 vs 63.25: difference -3.750, usually -1.812",9,2/3,checked against page image: printed as read (May 591/2@615/8; July 631/4@635/8)
+1894-04,1894-04-13,July Regular No. 2 vs Sept. Regular No. 2,spread,"63.25 vs 63.25: difference +0.000, usually -1.688",9,3/4,checked against page image: printed as read (July 631/4@635/8; Sept. 631/4@65)
+1894-06,1894-06-25,July Regular No. 2 vs Sept. Regular No. 2,spread,"59.75 vs 59.0: difference +0.750, usually -2.125",20,2/3,checked against page image: printed as read (July 593/4@603/4; Sept. 59@60 looks low against both neighbours but is clearly printed so)
+1894-06,1894-06-25,Sept. Regular No. 2 vs Dec. Regular No. 2,spread,"59.0 vs 64.875: difference -5.875, usually -2.875",20,3/4,checked against page image: printed as read (Sept. 59@60 and Dec. 647/8@65)
+1894-12,1894-12-06,May Regular No. 2 vs July Regular No. 2,spread,"60.375 vs 59.625: difference +0.750, usually -0.750",4,3/4,checked against page image: printed as read (May 603/8@61 above July 595/8@60...)

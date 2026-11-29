@@ -80,6 +80,55 @@ No. 2 spring cash, then three "Regular No. 2" delivery months. Each cell is the 
   with `models/cbot1892_split.npz`, joining fraction halves split along the bar, fixed digit-line height).
   Labelling work (cluster labels, fraction labels, fixes) is kept in `models/labels/cbot1892/`.
 
+## Chicago 1894, 1895, 1898, 1900 (microform scans `5222970_37`, `5222970_38`, `5222970-41`, `5222970-43`)
+
+The same table as 1892 ("Daily current prices ... Cash, and deliverable in succeeding months"), top table of the
+left-hand page of each month, wheat only (corn columns `blank` as in 1892). These volumes are Internet Archive
+microform scans: white background, about 3400 x 2200 px, sharper and larger type than the 1892 scan.
+
+| Year | Source id | Leaves (step 2) | Printed pages | Prices | Checks | Cells fixed by hand | Spot check (150 cells) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1894 | `5222970_37` | 133–155 | 60–82 | 1,975 | 12 | 19 | 150 / 150 |
+| 1895 | `5222970_38` | 141–163 | 60–82 | 1,933 | 25 | 45 | 146 / 150, 4 fixed |
+| 1898 | `5222970-41` | 139–161 | 62–84 | 2,172 | 90 | 38 | 148 / 150, 2 fixed |
+| 1900 | `5222970-43` | 151–173 | 62–84 | 1,913 | 14 | 23 | 150 / 150 |
+
+"Cells fixed by hand" counts `models/<id>_cell_overrides.csv` rows, including date cells and the cells the spot
+check found wrong. Every check that fired was reviewed against the page image (`models/<id>_checks_reviewed.csv`),
+and all four volumes build with 0 unresolved. Spot-check samples are in `data/interim/ocr/<id>/spot_check_sample.csv`.
+
+- **Model.** The 1892 model read these scans poorly (median kNN distance 3 to 4 times that of 1892), so the four
+  volumes share a new model, `models/cbot_microform_glyphs.npz`. It was labelled from all four volumes together
+  (160 clusters, then fraction numerators and denominators, then every fraction class checked by eye on its contact
+  sheet, with about 190 glyph fixes). The labelling work is in `models/labels/cbot_microform/`. To rebuild it, run
+  `extract_glyphs.py` on the four layouts and concatenate their `glyphs.npz` arrays (`rec`, `feat`, `parts`, `img`)
+  in the order 1894, 1895, 1898, 1900 into `data/interim/ocr/cbot_microform/glyphs.npz`. The glyph fixes for each
+  volume are also copied into `models/<id>_overrides.csv`. The 1892 split model and glyph settings are reused
+  unchanged, with `scale: 0.86`, which brings the row pitch (33 px) and digit height in line with 1892 after its
+  0.72 scale.
+- **Grid.** Two opt-in layout keys were added to `page.py` (`strong_rules` grid only; the 1892 layouts do not set
+  them, and their outputs are unchanged). `rule_min_frac` (default 0.75) sets how much of the table body a column rule
+  must cover: the rules on some of these pages are faint and broken, so the microform layouts use 0.15. `rule_min_gap`
+  drops the shorter of two candidate rules closer than that many pixels, because the sharp figures stack into
+  rule-like ridges. The last corn column has no right-hand rule, so the grid stops one column short of 1892's.
+- **Headers.** Delivery months change during the year and were copied from each month's page into the layout file.
+  For example, 1898 January to April shows May, July and Sept., and 1900 from May on shows only two wheat futures.
+  The cash heading is "No. 2 spring" in 1894 and 1895 and "No. 2" in 1898. In 1900 it reads "Cash" or "Regular",
+  as printed.
+- **Prices of $1 and more (1898).** These are printed with a separate "1" (`1 05½@1 07`) and a "$" on the first
+  row of the month. The cutter drops the separate 1, so the pipeline returns `105½@107` correctly. The "$" was
+  sometimes read as a digit, and those first-row cells were fixed by hand.
+- **Source quirks kept as printed.** In 1898, during the Leiter corner and the spring squeeze, cash ranges reach
+  25¢ in a day (May: `1 69 @1 75`, `1 73 @1 85`) and cash in June and July is quoted with wide ranges (`73@87`).
+  These failed the range check and are marked "printed as read" in the checks file.
+- **Dates.** Day numbers in the date column are often misread (`21` for 22, `24` for 21), but rows are aligned to
+  the calendar, so dates come out right. Every misread was checked against the image. Three date cells were set by
+  hand where the alignment would otherwise have picked the wrong missing day (1895-12, 1900-02, 1900-11). Days with
+  no row are exchange holidays, as in 1892.
+- **Residual risk.** The spot-check errors were 6 read as 5 or 1 in the integer part (1895: 60→61, 56→54, 63→65;
+  1898: 90→91), one fraction (¼ for ⅛), and one lost digit that did not change the value. Expect roughly 1 to 2 cells
+  in 150 still wrong in 1895 and 1898, where the type is lighter.
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`).
