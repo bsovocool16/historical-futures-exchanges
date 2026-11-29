@@ -8,11 +8,12 @@ Chicago is Regular No. 2 (midpoint of the printed daily low @ high, or the singl
 Northern (the single quote in 1892, the closing price from 1893). The tariff is the published all-rail wheat rate
 St. Paul to Chicago, 12½¢ per 100 lb = 7½¢/bu throughout (`data/processed/freight_rates_stpaul_chicago.csv`).
 
-Years with both exchanges so far: **1891, 1892 and 1893** (Chicago is extracted for 1888–1900; Minneapolis for
-1891–1893, more years in progress).
+Years with both exchanges so far: **1890–1893** (Chicago is extracted for 1888–1900; Minneapolis for 1890–1893,
+more years in progress).
 
 | Year | Matched days × contracts | Mean gap (¢/bu) | Median | Mean net of tariff | Share of days gap > tariff |
 | --- | ---: | ---: | ---: | ---: | ---: |
+| 1890 | 576 | 2.91 | 3.22 | −4.59 | 0.5% |
 | 1891 | 582 | 2.69 | 3.31 | −4.81 | 1% |
 | 1892 | 535 | 3.30 | 3.44 | −4.20 | 1% |
 | 1893 | 571 | 6.49 | 6.06 | −1.01 | 16% |
@@ -30,6 +31,9 @@ Years with both exchanges so far: **1891, 1892 and 1893** (Chicago is extracted 
   the Chicago May contract to check against contemporary accounts.
 
 ## Caveats
+
+- **Printed oddities pass through.** E.g. Minneapolis 1890-11-21 prints May No. 1 Northern at 87, the same as
+  December and 10¢ off the days either side, so that day's May gap (11⅜¢) is an artefact of the source.
 
 Same as `docs/comparison_1892.md`: grades differ (the No. 1 Northern premium works against the gap), Chicago is a
 range midpoint, the tariff is a published rate that was often cut, and the lake route via Duluth is not yet in.
