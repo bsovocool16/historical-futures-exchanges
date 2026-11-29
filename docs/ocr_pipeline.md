@@ -299,6 +299,9 @@ year uses fixed-pitch segmentation (`INT_PITCH`, opt-in, see below).
   about 35 ⅜s read as ⅛ and a handful of 60s read as 61 are corrected in `coo_31924096326156_cell_overrides.csv`
   (150 overrides in all, including date cells).
 - Spot check: 150 random price cells (seed 1894) against the full-resolution page: 150 agree.
+  A second, independent sample (seed 31894, 150 cells) was read by eye on the crop sheets during the merge: 150
+  agree. Neither sample has a filled-in `spot_check_sample.csv` (no per-cell scored file is committed for 1894);
+  re-draw with `spot_check.py` and fill `read_by_eye` by hand if one is needed.
 - Kept as printed (in `coo_31924096326156_checks_reviewed.csv`): opens or closes outside the day's printed
   high–low (e.g. Nov 15 December close 58¼–⅜ under a low of 59⅛); old-crop track on Aug 20 (Hard 58½ under
   No. 1 Northern 59) and Aug 30 (58, 53, 55); Dec 17 track No. 1 Hard 57 under No. 1 Northern 58. July 3 and 4
