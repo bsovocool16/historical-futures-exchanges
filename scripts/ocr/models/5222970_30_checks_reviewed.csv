@@ -1,0 +1,29 @@
+month,row,col,check,resolution
+1887-03,3,2,range,checked against page image: printed 74 1/2@74 (high below low as printed)
+1887-03,7,1,range,checked against page image: printed 79 1/4@79 1/8 (high below low as printed)
+1887-03,8,1,range,checked against page image: printed 76 5/8@75 7/8 (high below low as printed)
+1887-03,10,1,range,checked against page image: printed 76 1/2@76 1/4 (high below low as printed)
+1887-03,18,0,day_number,date cell misread (printed 22); row alignment checked
+1887-06,10,1,range,checked against page image: printed 73@92 (collapse of the June 1887 wheat corner)
+1887-06,10,2,range,checked against page image: printed 73 1/2@83 3/4 (June 1887 corner collapse)
+1887-06,11,1,range,checked against page image: printed 69@78 1/8 (June 1887 corner collapse)
+1887-06,11,2,range,checked against page image: printed 70@76 3/4 (June 1887 corner collapse)
+1887-06,11,3,range,checked against page image: printed 72 1/2@78 (June 1887 corner collapse)
+1887-06,23,1,range,checked against page image: printed 64 5/8@69 3/4
+1887-06,24,0,day_number,date cell misread (printed 30); row alignment checked
+1887-07,11,4,range,checked against page image: printed 74 7/8@74 3/8 (high below low as printed)
+1887-07,21,0,day_number,date cell printed 25 for the 28th (misprint); row alignment checked
+1887-08,18,2,range,checked against page image: printed 69 7/8@69 3/8 (high below low as printed)
+1887-09,16,0,day_number,date cell misread (printed 20); row alignment checked
+1887-09,25,0,day_number,date cell misread (printed 30); row alignment checked
+1887-11,11,0,day_number,date cell misread (printed 15); row alignment checked
+1887-11,20,2,range,checked against page image: printed 76 3/8@75 5/8 (high below low as printed)
+1887-11,24,0,day_number,date cell misread (printed 30); row alignment checked
+1887-12,8,2,range,checked against page image: printed 78 5/8@78 1/2 (high below low as printed)
+1887-12,13,1,range,checked against page image: printed 75 1/2@75 3/8 (high below low as printed)
+1887-12,16,0,day_number,date cell misread (printed 20); row alignment checked
+1887-06,23,1,price_jump,checked against page image: printed 64 5/8@69 3/4
+1887-04,19,1,price_jump,checked against page image: printed 84 1/8 (single cash quote; neighbours 78 1/4 and 80 3/8)
+1887-07,11,2/4,spread,checked against page image: October printed 74 7/8@74 3/8
+1887-07,11,3/4,spread,checked against page image: October printed 74 7/8@74 3/8
+1887-08,18,2/3,spread,checked against page image: September printed 69 7/8@69 3/8
