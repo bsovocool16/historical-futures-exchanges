@@ -12,12 +12,13 @@ Draft. Will change once more report layouts have been parsed.
 | `grade` | text | Grade as printed, e.g. `No. 1 Northern`, `No. 1 Hard` |
 | `market` | text | `future` or `cash` (cash includes "track" and "on track" quotes) |
 | `contract_month` | text | Delivery month for futures as `YYYY-MM`; empty for cash |
-| `price_type` | text | `close`, `open`, `high`, `low`, or `range_low` / `range_high` when a range is printed |
+| `contract_label` | text | Column heading as printed, e.g. `No. 1 Northern May`, `Track No. 1 Hard` |
+| `price_type` | text | `close`, `open`, `high`, `low`; `quote` when the report gives one price without saying which; `range_low` / `range_high` when a range is printed |
 | `price` | decimal | Cents per bushel, fractions converted to decimals |
 | `source_id` | text | Volume identifier from `sources/inventory.csv` |
 | `page` | integer | Printed page number in the source volume |
 | `ocr_confidence` | decimal | 0-1, from the parsing step |
-| `note` | text | Anything unusual (illegible digit, holiday, market closed) |
+| `note` | text | Anything unusual (old-crop or new-crop contract, holiday, printed as read) |
 
 ## `daily_movements`
 

@@ -1,0 +1,3 @@
+numpy
+opencv-python-headless
+pytesseract  # orientation check only; needs the tesseract binary (apt install tesseract-ocr)

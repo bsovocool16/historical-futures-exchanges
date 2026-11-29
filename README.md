@@ -20,6 +20,7 @@ The goal is to make the data itself a public resource. Chicago is well studied; 
 | `data/processed/` | Cleaned, validated tables ready for analysis |
 | `scripts/` | Download, OCR, parsing and validation code |
 | `docs/schema.md` | Column definitions for the processed tables |
+| `docs/ocr_pipeline.md` | How page images become tables, and accuracy per volume |
 
 ## Provenance
 
@@ -27,8 +28,9 @@ Every processed value carries the source volume identifier and page number, so a
 
 ## Status
 
-Setup. First step is the inventory of which report years exist for each exchange.
+- Inventory of report volumes per exchange and year: `sources/inventory.csv`, `docs/inventory_matrix.md`.
+- OCR pilot: Minneapolis 1892 daily wheat prices and receipts/shipments are extracted and validated (`data/processed/`, method in `docs/ocr_pipeline.md`). Chicago 1892 is next.
 
 ## License
 
-To be decided. Proposed: CC BY 4.0 for the data, MIT for the code.
+CC BY 4.0 for the data, MIT for the code.
