@@ -147,7 +147,11 @@
     "blank",
     "blank"
    ],
-   "corn_columns_not_yet_read": true
+   "corn_columns_not_yet_read": true,
+   "row_span": [
+    865,
+    1680
+   ]
   },
   {
    "month": "1886-08",

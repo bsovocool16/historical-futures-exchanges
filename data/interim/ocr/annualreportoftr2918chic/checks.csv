@@ -1,0 +1,7 @@
+month,date,column,check,detail,row,col,resolution
+1886-02,1886-02-04,wheat|Regular No. 2|future|1886-03|March,price_jump,78.75 -> 75.5 -> 78.75,3,2,checked against page image: March printed 75 1/2@79 5/8 (wide range as printed)
+1886-10,1886-10-12,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,73.125 -> 70.0 -> 73.25,9,1,"checked against page image: cash printed 70 (Oct 11 69 3/4@70 1/2, Oct 13 71 3/8@72)"
+1886-02,1886-02-04,Cash No. 2 spring No. 2 spring vs March Regular No. 2,spread,"78.125 vs 75.5: difference +2.625, usually -0.375",3,1/2,checked against page image: March printed 75 1/2@79 5/8 as read
+1886-02,1886-02-04,March Regular No. 2 vs May Regular No. 2,spread,"75.5 vs 83.625: difference -8.125, usually -5.125",3,2/3,checked against page image: March printed 75 1/2@79 5/8 as read
+1886-02,1886-02-04,March Regular No. 2 vs June Regular No. 2,spread,"75.5 vs 85.125: difference -9.625, usually -6.625",3,2/4,checked against page image: March printed 75 1/2@79 5/8 as read
+1886-04,1886-04-07,June Regular No. 2 vs July Regular No. 2,spread,"78.375 vs 81.25: difference -2.875, usually -1.750",4,3/4,checked against page image: June 78 3/8@80 5/8 and July 81 1/4@82 1/8 printed as read (wide ranges that day)

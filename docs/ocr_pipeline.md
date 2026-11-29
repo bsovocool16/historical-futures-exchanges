@@ -86,6 +86,24 @@ No. 2 spring cash, then three "Regular No. 2" delivery months. Each cell is the 
   with `models/cbot1892_split.npz`, joining fraction halves split along the bar, fixed digit-line height).
   Labelling work (cluster labels, fraction labels, fixes) is kept in `models/labels/cbot1892/`.
 
+## Chicago 1886 (`annualreportoftr2918chic`)
+
+29th annual report (IA metadata says "v.29(1896)"; the text is the 1886 report). Same table and typeface as
+1888–1891, so `layouts/cbot_1886.json` is a copy of `cbot_1888.json` and uses the `cbot1888_91_glyphs.npz` model
+unchanged. Wheat on the left-hand page of each month: leaves 202–210 and 214–226 even (212–213 are blank
+plates), printed pages 148–170. Delivery-month headers read from each page image.
+
+| Year | Prices | Checks (all reviewed) | Cells fixed by hand | Spot check |
+| --- | ---: | ---: | ---: | --- |
+| 1886 | 2,338 | 6 | 14 | 150/150 (seed 18860) |
+
+- **July.** Two blank holiday rows (July 3 and 5) split the table; page-level `row_span` [865, 1680] keeps
+  July 1–2.
+- **Low-confidence review.** All 19 low-confidence cells were read; two were ½ read as ¼ and are overridden.
+- **Printed as read:** Feb 4 March future 75½@79⅝ (a 4¢ range against neighbours of under 1¢), Apr 7 wide
+  ranges in June and July, Oct 12 cash 70. April 6 (city election) is not printed.
+- **Residual risk.** Feb 12 June 86⅜@86¾ has a broken numerator (read as ⅜; ⅝ is possible).
+
 ## Chicago 1888–1891 (`annualreportoftr3118chic`, `3218`, `3318`, `3418`)
 
 Same table as 1892 ("Daily current prices ... cash, and deliverable in succeeding months at sellers'
