@@ -1,0 +1,100 @@
+month,row,col,check,resolution
+1890-02,26,,no_quotes,"checked against page image: Feb 22 (Washington's Birthday) has receipts and shipments, leader dots for every price"
+1890-02,14-20,2,weekly_total,"checked against page image: days print 28,060+12,200+7,730+16,470+12,810+21,350 = 98,620 but the total prints 98,820; kept as printed"
+1890-02,21,0,day_number,"date cell garbled (the month name runs into it); row is Feb 17, weekly totals match"
+1890-04,8,,no_quotes,"checked against page image: Apr 4 (Good Friday) has receipts and shipments, leader dots for every price"
+1890-04,15,0,day_number,date cell is '11' with a speck; row is Apr 11
+1890-05,13,0,day_number,"date cell '9' read as 8; row is May 9, weekly totals match"
+1890-06,26-32,2,weekly_total,"checked against page image: days print 16,335+17,545+18,150+19,360+4,235+21,780 = 97,405 but the total prints 94,405; kept as printed"
+1890-07,8,,no_quotes,"checked against page image: Jul 5 has receipts and shipments, leader dots for every price"
+1890-09,23,14,price_jump,"checked against page image: flax printed 146, 150, 147-8, 144, 150 on Sept 18-23"
+1890-09,26,14,price_jump,"checked against page image: flax printed 146, 150, 147-8, 144, 150 on Sept 18-23"
+1890-11,24,17,price_jump,checked against page image: flax printed as read (120 on Nov 20)
+1890-03,11,16/4,spread,checked against page image: both cells printed as read
+1890-03,11,16/5,spread,checked against page image: both cells printed as read
+1890-03,14,16/5,spread,checked against page image: both cells printed as read
+1890-05,12,16/5,spread,checked against page image: both cells printed as read
+1890-05,21,16/5,spread,checked against page image: both cells printed as read
+1890-10,15,16/4,spread,checked against page image: both cells printed as read
+1890-10,17,16/4,spread,checked against page image: both cells printed as read
+1890-10,31,16/4,spread,checked against page image: both cells printed as read
+1890-11,25,16/4,spread,checked against page image: both cells printed as read
+1890-11,25,16/5,spread,checked against page image: both cells printed as read
+1890-12,5,16/4,spread,checked against page image: both cells printed as read
+1890-12,12,16/4,spread,checked against page image: both cells printed as read
+1890-12,26,16/4,spread,checked against page image: both cells printed as read
+1890-12,19,16/5,spread,checked against page image: both cells printed as read
+1890-02,24,16/8,spread,checked against page image: both cells printed as read
+1890-02,10,16/9,spread,checked against page image: both cells printed as read
+1890-03,5,16/8,spread,checked against page image: both cells printed as read
+1890-03,19,16/9,spread,checked against page image: both cells printed as read
+1890-11,18,16/12,spread,checked against page image: both cells printed as read
+1890-01,13,4/9,spread,checked against page image: both cells printed as read
+1890-01,14,4/12,spread,checked against page image: both cells printed as read
+1890-01,13,4/14,spread,checked against page image: both cells printed as read
+1890-01,14,4/14,spread,checked against page image: both cells printed as read
+1890-02,11,4/6,spread,checked against page image: both cells printed as read
+1890-01,13,5/13,spread,checked against page image: both cells printed as read
+1890-02,7,4/12,spread,checked against page image: both cells printed as read
+1890-03,14,4/5,spread,checked against page image: both cells printed as read
+1890-02,15,5/13,spread,checked against page image: both cells printed as read
+1890-03,5,4/12,spread,checked against page image: both cells printed as read
+1890-03,11,5/8,spread,checked against page image: both cells printed as read
+1890-03,14,5/8,spread,checked against page image: both cells printed as read
+1890-03,11,5/9,spread,checked against page image: both cells printed as read
+1890-03,14,5/9,spread,checked against page image: both cells printed as read
+1890-04,13,4/9,spread,checked against page image: both cells printed as read
+1890-03,11,5/12,spread,checked against page image: both cells printed as read
+1890-03,14,5/12,spread,checked against page image: both cells printed as read
+1890-03,11,5/13,spread,checked against page image: both cells printed as read
+1890-03,14,5/13,spread,checked against page image: both cells printed as read
+1890-05,12,4/5,spread,checked against page image: both cells printed as read
+1890-05,21,4/5,spread,checked against page image: both cells printed as read
+1890-02,10,6/9,spread,checked against page image: both cells printed as read
+1890-02,10,6/10,spread,checked against page image: both cells printed as read
+1890-01,24,6/12,spread,checked against page image: both cells printed as read
+1890-01,24,6/14,spread,checked against page image: both cells printed as read
+1890-02,30,6/14,spread,checked against page image: both cells printed as read
+1890-05,30,4/12,spread,checked against page image: both cells printed as read
+1890-05,30,4/13,spread,checked against page image: both cells printed as read
+1890-05,21,5/6,spread,checked against page image: both cells printed as read
+1890-05,21,5/8,spread,checked against page image: both cells printed as read
+1890-05,21,5/9,spread,checked against page image: both cells printed as read
+1890-05,21,5/12,spread,checked against page image: both cells printed as read
+1890-05,23,6/9,spread,checked against page image: both cells printed as read
+1890-04,28,7/13,spread,checked against page image: both cells printed as read
+1890-04,30,7/13,spread,checked against page image: both cells printed as read
+1890-10,27,4/10,spread,checked against page image: both cells printed as read
+1890-12,28,4/5,spread,checked against page image: both cells printed as read
+1890-12,19,5/8,spread,checked against page image: both cells printed as read
+1890-02,10,8/9,spread,checked against page image: both cells printed as read
+1890-02,12,8/12,spread,checked against page image: both cells printed as read
+1890-02,29,8/12,spread,checked against page image: both cells printed as read
+1890-02,29,8/13,spread,checked against page image: both cells printed as read
+1890-03,19,8/9,spread,checked against page image: both cells printed as read
+1890-03,5,8/10,spread,checked against page image: both cells printed as read
+1890-02,29,9/12,spread,checked against page image: both cells printed as read
+1890-02,29,9/13,spread,checked against page image: both cells printed as read
+1890-03,5,8/12,spread,checked against page image: both cells printed as read
+1890-03,23,8/12,spread,checked against page image: both cells printed as read
+1890-03,5,8/14,spread,checked against page image: both cells printed as read
+1890-03,19,9/12,spread,checked against page image: both cells printed as read
+1890-02,30,10/14,spread,checked against page image: both cells printed as read
+1890-04,30,9/13,spread,checked against page image: both cells printed as read
+1890-05,23,8/12,spread,checked against page image: both cells printed as read
+1890-05,30,8/12,spread,checked against page image: both cells printed as read
+1890-05,23,8/13,spread,checked against page image: both cells printed as read
+1890-05,30,8/13,spread,checked against page image: both cells printed as read
+1890-10,13,8/10,spread,checked against page image: both cells printed as read
+1890-10,13,8/11,spread,checked against page image: both cells printed as read
+1890-09,12,7/10,spread,checked against page image: both cells printed as read
+1890-10,13,8/14,spread,checked against page image: both cells printed as read
+1890-10,13,9/10,spread,checked against page image: both cells printed as read
+1890-11,25,8/9,spread,checked against page image: both cells printed as read
+1890-12,27,8/9,spread,checked against page image: both cells printed as read
+1890-10,26,10/12,spread,checked against page image: both cells printed as read
+1890-05,14,12/13,spread,checked against page image: both cells printed as read
+1890-05,11,12/14,spread,checked against page image: both cells printed as read
+1890-05,14,12/14,spread,checked against page image: both cells printed as read
+1890-10,24,12/14,spread,checked against page image: both cells printed as read
+1890-12,17,12/13,spread,checked against page image: both cells printed as read

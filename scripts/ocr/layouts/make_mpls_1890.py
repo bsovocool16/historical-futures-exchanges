@@ -77,7 +77,7 @@ def main():
         "dot_is_dash": True,
         "merge_fractions_with_model": True,
         "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",  # keeps glyph cuts (and labels/) stable
-        "glyph_model": "scripts/ocr/models/mpls1891_glyphs.npz",
+        "glyph_model": "scripts/ocr/models/mpls1890_glyphs.npz",
         "glyph_overrides": "scripts/ocr/models/hvd_hb2uye_overrides.csv",
         "cell_overrides": "scripts/ocr/models/hvd_hb2uye_cell_overrides.csv",
         "checks_reviewed": "scripts/ocr/models/hvd_hb2uye_checks_reviewed.csv",

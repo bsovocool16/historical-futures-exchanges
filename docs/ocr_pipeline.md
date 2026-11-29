@@ -273,6 +273,33 @@ weekly totals. Prices of a dollar or more (March–July) are printed "1 04" and 
   fraction cut apart; `cell_text` joins them as "1/2" and so on. `contract_month` ignores a trailing comma in a
   header ("June,"). Labels are in `models/labels/mpls1891/` (750 glyphs on top of the 1893 model).
 
+## Minneapolis 1890 (`hvd_hb2uye`)
+
+Eighth annual report (year ending Dec 31 1890), HathiTrust hvd.hb2uye, read from the supplied PDF. Printed pp. 57–68
+(PDF pp. 62–73), sideways, one page per month. Same table as 1891 with one extra column, stocks, after shipments; it
+is not read (`blank`). In August and September track No. 1 Hard is split into "Old" and "New" columns
+(`track|Old No. 1 Hard`, `track|New No. 1 Hard`, which add an old/new crop note) and Hard and No. 2 Northern carry only
+two futures months, so those pages have 15 columns instead of 18. Prices of a dollar or more print as "1 04".
+
+- Output: 3,027 prices and 308 movement rows, each with printed page and PDF page.
+- 98 checks fired after the final model; all reviewed against page images (`models/hvd_hb2uye_checks_reviewed.csv`).
+  66 cells read by hand (`models/hvd_hb2uye_cell_overrides.csv`), including 14 found by reviewing all 232
+  low-confidence cells, weekly totals misread, and Feb 1 receipts/shipments (misread, which made the row look like a
+  header). A tighter lockstep-spread scan (0.45¢ instead of 1¢) found nothing further.
+- Spot check of 150 random cells (seed 1890): 149 correct; the miss (Mar 12 No. 1 Northern May, 77⅜ read as 77⅞, a light
+  3) is now overridden (`data/interim/ocr/hvd_hb2uye/spot_check_sample.csv`). Same fraction caveat as 1891: ¾ with a
+  broken 3 reads as ¼, ⅜ as ⅛, and a light 3 can drop out. Expect perhaps one cell in 150 wrong on a fraction.
+- Source oddities kept as printed: weekly totals that do not equal the printed days (Feb 14–20 shipments, days sum
+  to 98,620 against a printed 98,820; Jun 26–32 shipments, 97,405 against 94,405); Feb 22, Apr 4 (Good Friday) and
+  Jul 5 have receipts and shipments but only leader dots for prices; flax 146, 150, 147–148, 144, 150 on Sept 18–23
+  and 120 on Nov 20. Misprints corrected, with a note in the overrides: Jun 9 No. 1 Hard track "90½-97"
+  (90½–91), Jul 31 No. 1 Hard track first figure like "85½" (95½–97).
+- Layout settings (`layouts/make_mpls_1890.py` writes `mpls_1890.json`): hand `grid_x` per page as in 1891. The
+  rough edges were snapped to the gaps in the rule under the column headers and then checked on overlays; a few were
+  moved by hand where the snap cut digits ($1 cells in September, the Old track column). `glyph_params`,
+  `dot_is_dash` and `merge_model` (the 1893 model) are as in 1891. Labels are in `models/labels/mpls1890/` (240
+  glyphs on top of the 1891 model, giving `models/mpls1890_glyphs.npz`). No pipeline code changed for this year.
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`). For a PDF, record the PDF page with
