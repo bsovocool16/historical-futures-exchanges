@@ -1,0 +1,112 @@
+"""Glyph segmentation and features for printed table cells.
+
+A cell window is taken around a row's centre. Ink components are assigned to
+the row by their vertical centre, the row's own text line is re-measured from
+its full-height digits (pages are slightly warped, so a global row centre can
+be a few px off), and components are grouped into glyphs: components whose
+x-ranges overlap belong together (a printed fraction's numerator, bar and
+denominator overlap in x), and pieces <= MERGE_GAP px apart are joined (faint
+thin strokes split a 0 into two arcs). Separate digits sit 3-6 px apart.
+"""
+import cv2
+import numpy as np
+
+FEAT_W, FEAT_H = 14, 20
+INK = 215
+MERGE_GAP = 2
+MAX_GLYPH_W = 30
+DIGIT_H = (14, 26)
+
+
+def components(win):
+    bw = (win < INK).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(bw, connectivity=8)
+    comps = []
+    for i in range(1, n):
+        x, y, w, h, a = (int(v) for v in st[i])
+        comps.append({"x0": x, "x1": x + w, "y0": y, "y1": y + h, "cy": y + h / 2, "area": a, "id": i})
+    return comps, lab
+
+
+def _is_dot(c):
+    return (c["x1"] - c["x0"]) <= 5 and (c["y1"] - c["y0"]) <= 5
+
+
+def _is_rule(c):
+    return (c["x1"] - c["x0"]) <= 4 and (c["y1"] - c["y0"]) >= 30
+
+
+def segment(win, cy, half_pitch=14.5):
+    """Glyphs of the text line centred near `cy` (window coordinates).
+
+    Returns (glyphs, labels, line) where line = (top, bottom) of the row's
+    full-height digits, or None when the cell holds no digit-sized ink."""
+    comps, lab = components(win)
+    comps = [c for c in comps if not _is_rule(c)]
+    tall = [c for c in comps if DIGIT_H[0] <= c["y1"] - c["y0"] <= DIGIT_H[1] and abs(c["cy"] - cy) < half_pitch]
+    if tall:
+        cy = float(np.median([c["cy"] for c in tall]))
+        line = (int(np.median([c["y0"] for c in tall])), int(np.median([c["y1"] for c in tall])))
+    else:
+        line = None
+    mine = [c for c in comps if abs(c["cy"] - cy) < half_pitch]
+    big = [c for c in mine if not _is_dot(c)]
+    small = [c for c in mine if _is_dot(c)]
+    for s in small:  # specks inside a glyph's x-range are fragments of it
+        if any(s["x0"] < b["x1"] + 1 and s["x1"] > b["x0"] - 1 for b in big):
+            big.append(s)
+    big.sort(key=lambda c: c["x0"])
+    groups = []
+    for c in big:
+        if groups and c["x0"] < groups[-1]["x1"] - 1:
+            g = groups[-1]
+        elif groups and c["x0"] - groups[-1]["x1"] <= MERGE_GAP and c["x1"] - groups[-1]["x0"] <= MAX_GLYPH_W:
+            g = groups[-1]
+        else:
+            groups.append({"x0": c["x0"], "x1": c["x1"], "y0": c["y0"], "y1": c["y1"], "ids": [c["id"]]})
+            continue
+        g["x1"] = max(g["x1"], c["x1"]); g["y0"] = min(g["y0"], c["y0"]); g["y1"] = max(g["y1"], c["y1"])
+        g["ids"].append(c["id"])
+    groups = [g for g in groups if (g["y1"] - g["y0"]) >= 6 or (g["x1"] - g["x0"]) >= 6]
+    if line is None:
+        line = (int(cy) - 8, int(cy) + 9)
+    return groups, lab, line
+
+
+def glyph_mask(lab, g):
+    return np.isin(lab, g["ids"])
+
+
+def feature(lab, g, line):
+    """Glyph ink cropped to its x-range and to the row's digit line +/- 5 px,
+    resized to FEAT_W x FEAT_H, plus width/height/vertical position."""
+    top, bot = line[0] - 5, line[1] + 5
+    m = glyph_mask(lab, g).astype(np.float32)
+    top = max(top, 0)
+    crop = m[top:bot, g["x0"]:g["x1"]]
+    bm = cv2.resize(crop, (FEAT_W, FEAT_H), interpolation=cv2.INTER_AREA)
+    lh = max(line[1] - line[0], 1)
+    w = g["x1"] - g["x0"]
+    extra = np.array([w / lh, (g["y1"] - g["y0"]) / lh, (g["y0"] - line[0]) / lh, (g["y1"] - line[1]) / lh], np.float32)
+    return np.concatenate([bm.ravel(), extra * 3])
+
+
+def fraction_parts(win, lab, g, line, size=12):
+    """Numerator (upper-left) and denominator (lower-right) crops of a printed
+    fraction glyph, each resized to size x size."""
+    m = glyph_mask(lab, g).astype(np.float32)
+    x0, x1 = g["x0"], g["x1"]
+    y0, y1 = g["y0"], g["y1"]
+    w, h = x1 - x0, y1 - y0
+    num = m[y0:y0 + max(int(h * 0.55), 1), x0:x0 + max(int(w * 0.55), 1)]
+    den = m[y0 + int(h * 0.45):y1, x0 + int(w * 0.45):x1]
+    f = lambda a: cv2.resize(a, (size, size), interpolation=cv2.INTER_AREA).ravel()
+    return f(num), f(den)
+
+
+def render(win, lab, g, line, scale=2):
+    m = glyph_mask(lab, g)
+    img = np.where(m, win, 255).astype(np.uint8)
+    top = max(line[0] - 6, 0)
+    img = img[top:line[1] + 6, max(g["x0"] - 1, 0):g["x1"] + 1]
+    return cv2.resize(img, None, fx=scale, fy=scale, interpolation=cv2.INTER_NEAREST)

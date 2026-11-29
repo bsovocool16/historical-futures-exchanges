@@ -1,0 +1,77 @@
+month,date,column,check,detail,row,col,resolution
+1892-01,1892-01-02,date,day_number,row aligned to 1892-01-02 but its date cell reads '7',6,0,
+1892-01,,receipts,weekly_total,"printed total '915,610' vs sum of days 1115610",15-21,1,source error: the six daily receipts (checked by eye) add to 1115610; the printed total is 915610
+1892-02,,receipts,weekly_total,"printed total '1,311,660' vs sum of days 1211660",5-11,1,source error: the daily receipts (checked by eye) add to 1211660; the printed total is 1311660
+1892-02,,shipments,weekly_total,"printed total '357,846' vs sum of days 357840",5-11,2,total misread by OCR; printed 357840 matches the days
+1892-02,,shipments,weekly_total,"printed total '458,900' vs sum of days 458980",19-25,2,source error: the daily shipments (checked by eye) add to 458980; the printed total is 458900
+1892-02,1892-02-29,date,day_number,row aligned to 1892-02-29 but its date cell reads '?0????20..........',33,0,
+1892-03,,shipments,weekly_total,"printed total '691,650?' vs sum of days 691600",24-30,2,source error: the daily shipments (checked by eye) add to 691600; the printed total is 691650
+1892-04,,shipments,weekly_total,printed total '2051/240' vs sum of days 205440,29-35,2,total misread by OCR; printed 205440 matches the days
+1892-05,,receipts,weekly_total,"printed total '821,700' vs sum of days 821760",5-11,1,total misread by OCR; printed 821760 matches the days
+1892-06,1892-06-13,date,day_number,row aligned to 1892-06-13 but its date cell reads '???015.',17,0,
+1892-06,1892-06-20,date,day_number,row aligned to 1892-06-20 but its date cell reads '??629',24,0,
+1892-07,,receipts,weekly_total,"printed total '1,254,260' vs sum of days 1264260",15-21,1,source error: the daily receipts (checked by eye) add to 1264260; the printed total is 1254260
+1892-07,,receipts,weekly_total,"printed total '896,700' vs sum of days 890700",22-28,1,source error: the daily receipts (checked by eye) add to 890700; the printed total is 896700
+1892-08,1892-08-01,date,day_number,row aligned to 1892-08-01 but its date cell reads '??2?811',7,0,
+1892-08,1892-08-08,date,day_number,row aligned to 1892-08-08 but its date cell reads '3??818',14,0,
+1892-08,,receipts,weekly_total,"printed total '775,00' vs sum of days 775000",14-20,1,total printed with a missing digit ('775  00'); the days add to 775000
+1892-09,1892-09-01,date,day_number,row aligned to 1892-09-01 but its date cell reads '8?011..',4,0,
+1892-09,,receipts,weekly_total,"printed total '42-,780?' vs sum of days 425780",4-7,1,total printed with a broken digit ('42 
+1892-09,1892-09-05,date,day_number,row aligned to 1892-09-05 but its date cell reads '8??15....',8,0,
+1892-09,,shipments,weekly_total,"printed total '325,380' vs sum of days 335380",8-14,2,source error: the daily shipments (checked by eye) add to 335380; the printed total is 325380
+1892-09,,shipments,weekly_total,"printed total '386,100' vs sum of days 386060",15-21,2,source error: the daily shipments (checked by eye) add to 386060; the printed total is 386100
+1892-10,,receipts,weekly_total,"printed total '2,330,2002' vs sum of days 2330200",6-12,1,total misread by OCR; printed 2330200 matches the days
+1892-10,,receipts,weekly_total,"printed total '2,540400' vs sum of days 2540400",13-19,1,total misread by OCR; printed 2540400 matches the days
+1892-11,1892-11-08,,no_quotes,dated row with receipts/shipments but no prices (market closed?),11,,Nov. 8 1892 (federal election day): receipts and shipments printed but no prices
+1892-11,1892-11-28,date,day_number,row aligned to 1892-11-28 but its date cell reads '?0?0??0??8',30,0,
+1892-12,1892-12-24,,no_quotes,dated row with receipts/shipments but no prices (market closed?),28,,Dec. 24 1892: receipts and shipments printed but no prices
+1892-12,1892-12-31,,no_quotes,dated row with receipts/shipments but no prices (market closed?),35,,Dec. 31 1892: receipts and shipments printed but no prices
+1892-12,,shipments,weekly_total,printed total '531760?' vs sum of days 633760,23-29,2,total misread by OCR; printed 633760 matches the days
+1892-12,,receipts,weekly_total,printed total '931960' vs sum of days 936960,30-36,1,total misread by OCR; printed 936960 matches the days
+1892-01,1892-01-18,wheat|No. 1 Hard|future|1892-01|Jan.,price_jump,84.75 -> 88.875 -> 85.5,22,3,checked: printed 88 7/8 (No. 1 Northern Jan. printed 87 7/8 the same day); kept as printed
+1892-01,1892-01-18,wheat|No. 1 Northern|future|1892-01|Jan.,price_jump,83.75 -> 87.875 -> 84.5,22,6,checked: printed 87 7/8; kept as printed
+1892-04,1892-04-09,flax||cash||Flax,price_jump,88.5 -> 99.0 -> 88.5,13,15,checked: printed 99; kept as printed
+1892-07,1892-07-26,Track No. 1 Hard No. 1 Hard vs July. No. 1 Hard,spread,"82.0 vs 77.75: difference +4.250, usually +3.000",30,15/3,checked against page image: printed as read
+1892-09,1892-09-12,Track No. 1 Hard No. 1 Hard vs Sept. No. 1 Hard,spread,"73.0 vs 71.0: difference +2.000, usually +1.000",15,14/3,checked against page image: printed as read
+1892-05,1892-05-11,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"83.25 vs 81.25: difference +2.000, usually +1.000",14,13/14,checked against page image: printed as read
+1892-07,1892-07-08,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"77.5 vs 77.0: difference +0.500, usually +1.500",12,15/16,checked against page image: printed as read
+1892-10,1892-10-31,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"69.5 vs 69.0: difference +0.500, usually +1.500",34,12/13,checked against page image: printed as read
+1892-11,1892-11-12,Track No. 1 Hard No. 1 Hard vs Nov. No. 1 Northern,spread,"72.0 vs 66.25: difference +5.750, usually +2.750",15,12/6,checked against page image: printed as read
+1892-04,1892-04-07,Track No. 1 Hard No. 1 Hard vs April. No. 2 Northern,spread,"81.25 vs 74.0: difference +7.250, usually +6.250",11,12/9,checked against page image: printed as read
+1892-09,1892-09-06,Track No. 1 Hard No. 1 Hard vs Sept. No. 2 Northern,spread,"76.0 vs 67.0: difference +9.000, usually +8.000",9,14/11,checked against page image: printed as read
+1892-09,1892-09-07,Track No. 1 Hard No. 1 Hard vs Sept. No. 2 Northern,spread,"75.5 vs 65.0: difference +10.500, usually +8.000",10,14/11,checked against page image: printed as read
+1892-09,1892-09-26,Track No. 1 Hard No. 1 Hard vs Sept. No. 2 Northern,spread,"75.0 vs 68.0: difference +7.000, usually +8.000",29,14/11,checked against page image: printed as read
+1892-01,1892-01-05,Jan. No. 1 Hard vs Jan. No. 1 Northern,spread,"86.75 vs 86.75: difference +0.000, usually +1.000",9,3/6,checked against page image: printed as read
+1892-05,1892-05-05,May. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"83.5 vs 83.0: difference +0.500, usually -0.500",8,3/14,checked against page image: printed as read
+1892-05,1892-05-05,May. No. 1 Hard vs May. No. 1 Northern,spread,"83.5 vs 81.5: difference +2.000, usually +1.000",8,3/6,checked against page image: printed as read
+1892-05,1892-05-18,May. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"81.5 vs 80.0: difference +1.500, usually +2.750",21,3/15,checked against page image: printed as read
+1892-05,1892-05-21,May. No. 1 Hard vs May. No. 2 Northern,spread,"83.5 vs 77.0: difference +6.500, usually +3.750",24,3/10,checked against page image: printed as read
+1892-06,1892-06-18,June. No. 1 Hard vs June No. 1 Northern,spread,"79.0 vs 76.375: difference +2.625, usually +1.500",22,3/6,checked against page image: printed as read
+1892-06,1892-06-18,June. No. 1 Hard vs July No. 1 Northern,spread,"79.0 vs 76.375: difference +2.625, usually +1.500",22,3/7,checked against page image: printed as read
+1892-06,1892-06-18,June. No. 1 Hard vs Aug. No. 1 Northern,spread,"79.0 vs 76.875: difference +2.125, usually +0.875",22,3/8,checked against page image: printed as read
+1892-06,1892-06-18,June. No. 1 Hard vs Sept. No. 1 Northern,spread,"79.0 vs 75.875: difference +3.125, usually +2.125",22,3/10,checked against page image: printed as read
+1892-07,1892-07-26,July. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"77.75 vs 80.5: difference -2.750, usually -1.500",30,3/16,checked against page image: printed as read
+1892-07,1892-07-22,July. No. 1 Hard vs Aug. No. 1 Northern,spread,"78.5 vs 75.5: difference +3.000, usually +1.438",26,3/7,checked against page image: printed as read
+1892-09,1892-09-07,Sept. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"74.0 vs 65.0: difference +9.000, usually +7.250",10,3/16,checked against page image: printed as read
+1892-09,1892-09-07,Sept. No. 1 Hard vs Sept. No. 2 Northern,spread,"74.0 vs 65.0: difference +9.000, usually +7.250",10,3/11,checked against page image: printed as read
+1892-01,1892-01-18,Track No. 1 Northern No. 1 Northern vs Jan. No. 1 Northern,spread,"85.5 vs 87.875: difference -2.375, usually +1.125",22,13/6,checked against page image: printed as read
+1892-11,1892-11-12,Track No. 1 Northern No. 1 Northern vs Nov. No. 1 Northern,spread,"70.5 vs 66.25: difference +4.250, usually +1.062",15,13/6,checked against page image: printed as read
+1892-05,1892-05-23,Track No. 1 Northern No. 1 Northern vs May. No. 2 Northern,spread,"83.75 vs 77.0: difference +6.750, usually +4.500",26,14/10,checked against page image: printed as read
+1892-05,1892-05-21,May. No. 1 Northern vs May. No. 2 Northern,spread,"82.0 vs 77.0: difference +5.000, usually +2.250",24,6/10,checked against page image: printed as read
+1892-07,1892-07-22,Aug. No. 1 Northern vs Old Aug. No. 1 Northern,spread,"75.5 vs 77.0: difference -1.500, usually -0.312",26,7/8,checked against page image: printed as read
+1892-07,1892-07-20,Old Aug. No. 1 Northern vs Dec. No. 1 Northern,spread,"77.0 vs 78.75: difference -1.750, usually -0.625",24,8/11,checked against page image: printed as read
+1892-11,1892-11-12,Nov. No. 1 Northern vs Dec. No. 1 Northern,spread,"66.25 vs 69.375: difference -3.125, usually -0.250",15,6/7,checked against page image: printed as read
+1892-11,1892-11-12,Nov. No. 1 Northern vs May. No. 1 Northern,spread,"66.25 vs 75.375: difference -9.125, usually -6.250",15,6/8,checked against page image: printed as read
+1892-02,1892-02-03,Track No. 2 Northern No. 2 Northern vs Feb. No. 2 Northern,spread,"76.0 vs 75.0: difference +1.000, usually +0.000",7,15/10,checked against page image: printed as read
+1892-02,1892-02-12,Track No. 2 Northern No. 2 Northern vs Feb. No. 2 Northern,spread,"80.0 vs 79.0: difference +1.000, usually +0.000",16,15/10,checked against page image: printed as read
+1892-02,1892-02-13,Track No. 2 Northern No. 2 Northern vs Feb. No. 2 Northern,spread,"82.0 vs 80.0: difference +2.000, usually +0.000",17,15/10,checked against page image: printed as read
+1892-03,1892-03-23,Track No. 2 Northern No. 2 Northern vs Mar. No. 2 Northern,spread,"72.0 vs 73.0: difference -1.000, usually +0.000",26,14/9,checked against page image: printed as read
+1892-04,1892-04-06,Track No. 2 Northern No. 2 Northern vs April. No. 2 Northern,spread,"75.0 vs 74.0: difference +1.000, usually +0.000",10,14/9,checked against page image: printed as read
+1892-05,1892-05-18,Track No. 2 Northern No. 2 Northern vs May. No. 2 Northern,spread,"80.0 vs 78.0: difference +2.000, usually +1.000",21,15/10,checked against page image: printed as read
+1892-05,1892-05-21,Track No. 2 Northern No. 2 Northern vs May. No. 2 Northern,spread,"80.0 vs 77.0: difference +3.000, usually +1.000",24,15/10,checked against page image: printed as read
+1892-05,1892-05-23,Track No. 2 Northern No. 2 Northern vs May. No. 2 Northern,spread,"80.0 vs 77.0: difference +3.000, usually +1.000",26,15/10,checked against page image: printed as read
+1892-07,1892-07-06,Track No. 2 Northern No. 2 Northern vs July. No. 2 Northern,spread,"65.0 vs 68.0: difference -3.000, usually +0.000",10,17/12,checked against page image: printed as read
+1892-08,1892-08-03,Track No. 2 Northern No. 2 Northern vs Aug. No. 2 Northern,spread,"70.0 vs 69.0: difference +1.000, usually +0.000",9,15/11,checked against page image: printed as read
+1892-10,1892-10-11,Track No. 2 Northern No. 2 Northern vs Oct. No. 2 Northern,spread,"64.0 vs 65.0: difference -1.000, usually +0.000",14,14/9,checked against page image: printed as read
+1892-12,1892-12-08,Track No. 2 Northern No. 2 Northern vs Dec. No. 2 Northern,spread,"58.0 vs 59.0: difference -1.000, usually +0.000",12,14/9,checked against page image: printed as read
+1892-12,1892-12-14,Track No. 2 Northern No. 2 Northern vs Dec. No. 2 Northern,spread,"56.0 vs 57.0: difference -1.000, usually +0.000",18,14/9,checked against page image: printed as read

@@ -1,0 +1,68 @@
+month,row,col,check,resolution
+1892-01,15-21,1,weekly_total,source error: the six daily receipts (checked by eye) add to 1115610; the printed total is 915610
+1892-02,5-11,1,weekly_total,source error: the daily receipts (checked by eye) add to 1211660; the printed total is 1311660
+1892-02,5-11,2,weekly_total,total misread by OCR; printed 357840 matches the days
+1892-02,19-25,2,weekly_total,source error: the daily shipments (checked by eye) add to 458980; the printed total is 458900
+1892-03,24-30,2,weekly_total,source error: the daily shipments (checked by eye) add to 691600; the printed total is 691650
+1892-04,29-35,2,weekly_total,total misread by OCR; printed 205440 matches the days
+1892-05,5-11,1,weekly_total,total misread by OCR; printed 821760 matches the days
+1892-07,15-21,1,weekly_total,source error: the daily receipts (checked by eye) add to 1264260; the printed total is 1254260
+1892-07,22-28,1,weekly_total,source error: the daily receipts (checked by eye) add to 890700; the printed total is 896700
+1892-08,14-20,1,weekly_total,total printed with a missing digit ('775  00'); the days add to 775000
+1892-09,4-7,1,weekly_total,total printed with a broken digit ('42 ,780'); the days add to 425780
+1892-09,8-14,2,weekly_total,source error: the daily shipments (checked by eye) add to 335380; the printed total is 325380
+1892-09,15-21,2,weekly_total,source error: the daily shipments (checked by eye) add to 386060; the printed total is 386100
+1892-10,6-12,1,weekly_total,total misread by OCR; printed 2330200 matches the days
+1892-10,13-19,1,weekly_total,total misread by OCR; printed 2540400 matches the days
+1892-12,23-29,2,weekly_total,total misread by OCR; printed 633760 matches the days
+1892-12,30-36,1,weekly_total,total misread by OCR; printed 936960 matches the days
+1892-01,22,3,price_jump,checked: printed 88 7/8 (No. 1 Northern Jan. printed 87 7/8 the same day); kept as printed
+1892-01,22,6,price_jump,checked: printed 87 7/8; kept as printed
+1892-04,13,15,price_jump,checked: printed 99; kept as printed
+1892-11,11,,no_quotes,Nov. 8 1892 (federal election day): receipts and shipments printed but no prices
+1892-12,28,,no_quotes,Dec. 24 1892: receipts and shipments printed but no prices
+1892-12,35,,no_quotes,Dec. 31 1892: receipts and shipments printed but no prices
+1892-07,30,15/3,spread,checked against page image: printed as read
+1892-09,15,14/3,spread,checked against page image: printed as read
+1892-05,14,13/14,spread,checked against page image: printed as read
+1892-07,12,15/16,spread,checked against page image: printed as read
+1892-10,34,12/13,spread,checked against page image: printed as read
+1892-11,15,12/6,spread,checked against page image: printed as read
+1892-04,11,12/9,spread,checked against page image: printed as read
+1892-09,9,14/11,spread,checked against page image: printed as read
+1892-09,10,14/11,spread,checked against page image: printed as read
+1892-09,29,14/11,spread,checked against page image: printed as read
+1892-01,9,3/6,spread,checked against page image: printed as read
+1892-05,8,3/14,spread,checked against page image: printed as read
+1892-05,8,3/6,spread,checked against page image: printed as read
+1892-05,21,3/15,spread,checked against page image: printed as read
+1892-05,24,3/10,spread,checked against page image: printed as read
+1892-06,22,3/6,spread,checked against page image: printed as read
+1892-06,22,3/7,spread,checked against page image: printed as read
+1892-06,22,3/8,spread,checked against page image: printed as read
+1892-06,22,3/10,spread,checked against page image: printed as read
+1892-07,30,3/16,spread,checked against page image: printed as read
+1892-07,26,3/7,spread,checked against page image: printed as read
+1892-09,10,3/16,spread,checked against page image: printed as read
+1892-09,10,3/11,spread,checked against page image: printed as read
+1892-01,22,13/6,spread,checked against page image: printed as read
+1892-11,15,13/6,spread,checked against page image: printed as read
+1892-05,26,14/10,spread,checked against page image: printed as read
+1892-05,24,6/10,spread,checked against page image: printed as read
+1892-07,26,7/8,spread,checked against page image: printed as read
+1892-07,24,8/11,spread,checked against page image: printed as read
+1892-11,15,6/7,spread,checked against page image: printed as read
+1892-11,15,6/8,spread,checked against page image: printed as read
+1892-02,7,15/10,spread,checked against page image: printed as read
+1892-02,16,15/10,spread,checked against page image: printed as read
+1892-02,17,15/10,spread,checked against page image: printed as read
+1892-03,26,14/9,spread,checked against page image: printed as read
+1892-04,10,14/9,spread,checked against page image: printed as read
+1892-05,21,15/10,spread,checked against page image: printed as read
+1892-05,24,15/10,spread,checked against page image: printed as read
+1892-05,26,15/10,spread,checked against page image: printed as read
+1892-07,10,17/12,spread,checked against page image: printed as read
+1892-08,9,15/11,spread,checked against page image: printed as read
+1892-10,14,14/9,spread,checked against page image: printed as read
+1892-12,12,14/9,spread,checked against page image: printed as read
+1892-12,18,14/9,spread,checked against page image: printed as read

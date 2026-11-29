@@ -13,3 +13,6 @@ __pycache__/
 *.pyc
 .venv/
 .ipynb_checkpoints/
+
+# OCR glyph dumps are large and rebuilt by scripts/ocr/extract_glyphs.py
+data/interim/ocr/*/glyphs.npz
