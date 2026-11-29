@@ -17,12 +17,20 @@ MERGE_GAP = 2
 MAX_GLYPH_W = 30
 DIGIT_H = (14, 26)
 SPLIT_W = None  # glyphs at least this wide are touching neighbours: cut them at the thinnest column
+SPLIT_FLAT_W = None  # also cut glyphs this wide that do not reach below the digit line (touching digit
+#                      pairs in condensed type; printed fractions hang below the line and are left alone)
 FRAC_MAX_W = None  # a short piece (fraction numerator) joins the piece right after it up to this width
 LINE_H = None  # fixed digit height: the line top is then baseline - LINE_H (robust to stray tall ink)
 RULE_H = 999  # ink at least this tall is a (double) column rule whatever its width
 MERGER = None  # optional fn(lab, group, line) -> bool: is this pair of pieces one printed fraction?
 SPLITTER = None  # optional (min_w, fn(lab, group, line) -> bool) deciding if a wide glyph is two touching digits
 SPLIT_RUN_PENALTY = None  # if set, a cut column crossing 2+ separate ink runs (the hollow of a 0, 6, 8 or 9) costs this much more
+FRAC_GAP = None  # fraction halves split by a faint bar may lie this far apart (default MERGE_GAP)
+DASH_NOMERGE = False  # a dash (short, wide) is never joined to a neighbour by the MERGE_GAP rule
+ARC_MAX_W = None  # two narrow tall pieces (<= this wide, <= 4 px apart) are halves of one broken digit
+THIN_RULE_H = 30  # ink <= 3 px wide and at least this tall is a fragment of a column rule
+MIN_GLYPH_W = 0  # narrower glyphs are dropped (rule fragments; no digit is this thin)
+ARC_GAP = 4  # widest gap between the two halves of a broken digit (ARC_MAX_W)
 
 
 def components(win):
@@ -41,7 +49,7 @@ def _is_dot(c):
 
 def _is_rule(c):
     w, h = c["x1"] - c["x0"], c["y1"] - c["y0"]
-    return (w <= 4 and h >= 30) or (w <= 10 and h >= RULE_H)
+    return (w <= 4 and h >= 30) or (w <= 3 and h >= THIN_RULE_H) or (w <= 10 and h >= RULE_H)
 
 
 def segment(win, cy, half_pitch=14.5):
@@ -67,12 +75,15 @@ def segment(win, cy, half_pitch=14.5):
     big.sort(key=lambda c: c["x0"])
     mid = (line[0] + line[1]) / 2 if line else cy
     groups = []
+    def dash(g):
+        return DASH_NOMERGE and g["y1"] - g["y0"] <= 6 and g["x1"] - g["x0"] >= 2 * (g["y1"] - g["y0"])
     for c in big:
+        gap_ok = groups and not dash(c) and not dash(groups[-1]) and c["x0"] - groups[-1]["x1"] <= MERGE_GAP
         if groups and c["x0"] < groups[-1]["x1"] - 1:
             g = groups[-1]
-        elif groups and c["x0"] - groups[-1]["x1"] <= MERGE_GAP and c["x1"] - groups[-1]["x0"] <= MAX_GLYPH_W:
+        elif gap_ok and c["x1"] - groups[-1]["x0"] <= MAX_GLYPH_W:
             g = groups[-1]
-        elif (FRAC_MAX_W and groups and c["x0"] - groups[-1]["x1"] <= MERGE_GAP and c["x1"] - groups[-1]["x0"] <= FRAC_MAX_W
+        elif (FRAC_MAX_W and gap_ok and c["x1"] - groups[-1]["x0"] <= FRAC_MAX_W
               and (groups[-1]["y1"] <= mid + 3 or c["y0"] >= mid - 3)):
             g = groups[-1]  # halves of a fraction broken along its bar: numerator above / denominator below mid-line
         else:
@@ -80,12 +91,30 @@ def segment(win, cy, half_pitch=14.5):
             continue
         g["x1"] = max(g["x1"], c["x1"]); g["y0"] = min(g["y0"], c["y0"]); g["y1"] = max(g["y1"], c["y1"])
         g["ids"].append(c["id"])
-    groups = [g for g in groups if (g["y1"] - g["y0"]) >= 6 or (g["x1"] - g["x0"]) >= 6]
+    groups = [g for g in groups if ((g["y1"] - g["y0"]) >= 6 or (g["x1"] - g["x0"]) >= 6) and g["x1"] - g["x0"] >= MIN_GLYPH_W]
+    if ARC_MAX_W and line:  # left and right halves of a digit whose thin strokes did not print
+        lh, out = line[1] - line[0], []
+        for g in groups:
+            p = out[-1] if out else None
+            if (p and not dash(p) and not dash(g) and g["x0"] - p["x1"] <= ARC_GAP
+                    and max(p["x1"] - p["x0"], g["x1"] - g["x0"]) <= ARC_MAX_W
+                    and max(p["y1"] - p["y0"], g["y1"] - g["y0"]) >= 0.8 * lh
+                    and min(p["y1"] - p["y0"], g["y1"] - g["y0"]) >= 0.4 * lh
+                    and abs(p["y1"] - line[1]) <= 3 and abs(g["y1"] - line[1]) <= 3):
+                p["x1"] = g["x1"]; p["y0"] = min(p["y0"], g["y0"]); p["y1"] = max(p["y1"], g["y1"])
+                p["ids"] += g["ids"]
+            else:
+                out.append(g)
+        groups = out
     if FRAC_MAX_W and line:  # left / right halves of a fraction split down its bar: both reach below the digits
         out = []
         for g in groups:
             p = out[-1] if out else None
-            cand = p and g["x0"] - p["x1"] <= MERGE_GAP and g["x1"] - p["x0"] <= FRAC_MAX_W
+            cand = (p and not dash(p) and not dash(g) and g["x0"] - p["x1"] <= (FRAC_GAP or MERGE_GAP)
+                    and g["x1"] - p["x0"] <= FRAC_MAX_W
+                    # across a wider gap only a numerator (above the baseline) and a
+                    # denominator (reaching below it) can be one fraction
+                    and (g["x0"] - p["x1"] <= MERGE_GAP or (p["y0"] <= line[0] + 3 and g["y1"] >= line[1] + 2)))
             if cand:
                 u = {"x0": p["x0"], "x1": max(p["x1"], g["x1"]), "y0": min(p["y0"], g["y0"]),
                      "y1": max(p["y1"], g["y1"]), "ids": p["ids"] + g["ids"]}
@@ -99,13 +128,15 @@ def segment(win, cy, half_pitch=14.5):
         groups = out
     if line is None:
         line = (int(cy) - 8, int(cy) + 9)
-    if SPLIT_W or SPLITTER:
+    if SPLIT_W or SPLITTER or SPLIT_FLAT_W:
         out = []
         todo = list(groups)
         while todo:
             g = todo.pop(0)
             w = g["x1"] - g["x0"]
             wide = SPLIT_W and w >= SPLIT_W
+            if not wide and SPLIT_FLAT_W and w >= SPLIT_FLAT_W and g["y1"] <= line[1] + 1:
+                wide = True
             if not wide and SPLITTER and w >= SPLITTER[0]:
                 wide = SPLITTER[1](lab, g, line)
             if not wide:

@@ -1,6 +1,11 @@
 """Draw a random sample of extracted price cells for checking by eye.
 
     python3 scripts/ocr/spot_check.py scripts/ocr/layouts/mpls_1892.json <n> <out_dir> [seed]
+    python3 scripts/ocr/spot_check.py scripts/ocr/layouts/mpls_1892.json low <out_dir>
+
+With `low` instead of a number, the sheets show every price cell whose glyph
+vote was not unanimous (low_confidence.csv from build_daily_record.py) rather
+than a random sample: most misreads that pass the checks are among them.
 
 Writes sheets with the page crop of each sampled cell next to the value the
 pipeline produced, and sample.csv listing them. Fill in sample.csv's
@@ -36,8 +41,12 @@ def main(cfg_path, n, out_dir, seed=1892):
             if name.startswith(("future", "track", "cash")) and r[f"c{c:02d}"].replace(".", "").strip("?()") \
                     and any(ch.isdigit() for ch in r[f"c{c:02d}"]) and (r["month"], r["row"], str(c)) not in ov:
                 pool.append((r["month"], int(r["row"]), c, r["date"], name, r[f"c{c:02d}"].replace(".", "").strip("?()")))
-    random.seed(seed)
-    sample = random.sample(pool, n)
+    if n == "low":
+        low = {(r["month"], int(r["row"]), int(r["col"])) for r in csv.DictReader(open(idir / "low_confidence.csv"))}
+        sample = [p for p in pool if p[:3] in low]
+    else:
+        random.seed(seed)
+        sample = random.sample(pool, int(n))
     out = Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     with open(out / "sample.csv", "w", newline="") as f:
         w = csv.writer(f)
@@ -67,4 +76,4 @@ def main(cfg_path, n, out_dir, seed=1892):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]), sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 1892)
+    main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 1892)
