@@ -54,8 +54,40 @@ def clean_price(s):
     return s.strip("?()")
 
 
-def clean_int(s):
+def paren_int(s):
+    """A '(' or ')' in a bushel figure is half of a broken 0 or a comma (MPLS
+    1886): try 0, comma and nothing for each, keep the readings that group as
+    a figure, preferring printed commas, then the most zeros."""
+    s = s.replace(".", ",").strip("?,-")
+    ps = [i for i, ch in enumerate(s) if ch in "()"]
+    if not ps or len(ps) > 4:
+        return s
+    best = None
+    for k in range(3 ** len(ps)):
+        t, zeros = list(s), 0
+        for j, i in enumerate(ps):
+            t[i] = "0,"[k // 3 ** j % 3] if k // 3 ** j % 3 < 2 else ""
+            zeros += t[i] == "0"
+        t = "".join(t).strip(",")
+        if t[:1] == "0" or not t:
+            continue
+        if INT.match(t) and "," in t:
+            score = (1, zeros)
+        elif re.fullmatch(r"\d{4,7}", t):
+            score = (0, zeros)
+        elif re.fullmatch(r"\d{1,3}", t):
+            score = (0, zeros)
+        else:
+            continue
+        if best is None or score > best[0]:
+            best = (score, t)
+    return best[1] if best else s
+
+
+def clean_int(s, parens=False):
     """Bushel figures: a comma read as '.' or lost, and specks at either end."""
+    if parens:
+        s = paren_int(s)
     s = s.replace(".", ",").strip("?(),-")
     if re.fullmatch(r"\d{4,7}", s):
         s = f"{int(s):,}"
@@ -238,8 +270,8 @@ def main(cfg_path):
                     low_conf.append({"month": month, "row": i, "col": c, "conf": round(row_conf[c], 2)})
             cell_rows.append({"month": month, "row": i, "kind": kind, "date": day.isoformat() if day else "",
                               **{f"c{c:02d}": v for c, v in enumerate(vals)}})
-            rv = clean_int(vals[cols.index("receipts")]) if "receipts" in cols else ""
-            sv = clean_int(vals[cols.index("shipments")]) if "shipments" in cols else ""
+            rv = clean_int(vals[cols.index("receipts")], cfg.get("count_parens")) if "receipts" in cols else ""
+            sv = clean_int(vals[cols.index("shipments")], cfg.get("count_parens")) if "shipments" in cols else ""
             r_int = int(rv.replace(",", "")) if INT.match(rv) else None
             s_int = int(sv.replace(",", "")) if INT.match(sv) else None
             if kind == "total":
