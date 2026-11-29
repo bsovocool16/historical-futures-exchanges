@@ -1,0 +1,26 @@
+month,date,column,check,detail,row,col,resolution
+1895-02,1895-02-20,date,day_number,row aligned to 1895-02-20 but its date cell reads '19.',15,0,checked against page image: date printed 20; date cell misread
+1895-04,1895-04-13,date,day_number,row aligned to 1895-04-13 but its date cell reads '11',9,0,checked against page image: date printed 13; date cell misread
+1895-04,1895-04-19,date,day_number,row aligned to 1895-04-19 but its date cell reads '10',14,0,checked against page image: date printed 19; date cell misread
+1895-04,1895-04-23,date,day_number,row aligned to 1895-04-23 but its date cell reads '21',17,0,checked against page image: date printed 23; date cell misread
+1895-04,1895-04-24,date,day_number,row aligned to 1895-04-24 but its date cell reads '2.',18,0,checked against page image: date printed 24; date cell misread
+1895-04,1895-04-26,date,day_number,row aligned to 1895-04-26 but its date cell reads '21',20,0,checked against page image: date printed 26; date cell misread
+1895-04,1895-04-29,date,day_number,row aligned to 1895-04-29 but its date cell reads '24.',22,0,checked against page image: date printed 29; date cell misread
+1895-04,1895-04-30,date,day_number,row aligned to 1895-04-30 but its date cell reads '.2',23,0,checked against page image: date printed 30; date cell misread
+1895-05,1895-05-23,date,day_number,row aligned to 1895-05-23 but its date cell reads '21.',19,0,checked against page image: date printed 23; date cell misread
+1895-05,1895-05-25,future|Regular No. 2|Sept.,range,low 75.0 / high 80.25 read from '75@801/4',21,3,checked against page image: printed as read (75@801/4)
+1895-06,1895-06-20,date,day_number,row aligned to 1895-06-20 but its date cell reads '21.',16,0,checked against page image: date printed 20; date cell misread
+1895-07,1895-07-09,future|Regular No. 2|Sept.,range,low 62.5 / high 67.625 read from '621/2@675/8',6,3,checked against page image: printed as read (621/2@675/8)
+1895-07,1895-07-26,date,day_number,row aligned to 1895-07-26 but its date cell reads '21',21,0,checked against page image: date printed 26; date cell misread
+1895-07,1895-07-29,date,day_number,row aligned to 1895-07-29 but its date cell reads '24',23,0,checked against page image: date printed 29; date cell misread
+1895-08,1895-08-23,date,day_number,row aligned to 1895-08-23 but its date cell reads '21',19,0,checked against page image: date printed 23; date cell misread
+1895-09,1895-09-26,date,day_number,row aligned to 1895-09-26 but its date cell reads '21',20,0,checked against page image: date printed 26; date cell misread
+1895-09,1895-09-30,date,day_number,row aligned to 1895-09-30 but its date cell reads '31',23,0,checked against page image: date printed 30; date cell misread
+1895-10,1895-10-12,date,day_number,row aligned to 1895-10-12 but its date cell reads '22',10,0,checked against page image: date printed 12; date cell misread
+1895-10,1895-10-26,date,day_number,row aligned to 1895-10-26 but its date cell reads '22',22,0,checked against page image: date printed 26; date cell misread
+1895-10,1895-10-28,date,day_number,row aligned to 1895-10-28 but its date cell reads '25.',23,0,checked against page image: date printed 28; date cell misread
+1895-10,1895-10-31,date,day_number,row aligned to 1895-10-31 but its date cell reads '.11..',26,0,checked against page image: date printed 31; date cell misread
+1895-11,1895-11-23,date,day_number,row aligned to 1895-11-23 but its date cell reads '21',18,0,checked against page image: date printed 23; date cell misread
+1895-07,1895-07-09,wheat|Regular No. 2|future|1895-08|August,price_jump,67.25 -> 61.625 -> 64.75,6,2,checked against page image: printed as read (615/8@655/8)
+1895-06,1895-06-25,Cash No. 2 spring No. 2 spring vs Dec. Regular No. 2,spread,"70.875 vs 73.75: difference -2.875, usually -4.250",20,1/4,checked against page image: printed as read (cash 707/8@711/4; Dec. 733/4@753/8)
+1895-07,1895-07-05,Sept. Regular No. 2 vs December Regular No. 2,spread,"70.5 vs 71.625: difference -1.125, usually -2.250",3,3/4,checked against page image: printed as read (Sept. 701/2@717/8)

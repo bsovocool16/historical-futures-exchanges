@@ -65,7 +65,7 @@ def ordered(X, lab, cent, k, rng):
 
 
 def cmd_cluster(gpath, wdir, k=140):
-    z = np.load(gpath)
+    z = dict(np.load(gpath))  # load once: indexing an NpzFile re-reads the array
     lab, cent = kmeans(z["feat"], k)
     np.save(wdir / "clusters.npy", lab)
     montage(z, ordered(z["feat"], lab, cent, k, np.random.RandomState(0)), wdir / "clusters.png")
@@ -81,7 +81,7 @@ def fraction_mask(z, wdir):
 
 
 def cmd_fractions(gpath, wdir):
-    z = np.load(gpath)
+    z = dict(np.load(gpath))  # load once: indexing an NpzFile re-reads the array
     pred = fraction_mask(z, wdir)
     F = np.where(pred == "F")[0]
     np.save(wdir / "fraction_index.npy", F)
@@ -95,7 +95,7 @@ def cmd_fractions(gpath, wdir):
 
 
 def cmd_model(gpath, wdir, mpath, cap=150, fcap=400):
-    z = np.load(gpath)
+    z = dict(np.load(gpath))  # load once: indexing an NpzFile re-reads the array
     rec = z["rec"]
     pred = fraction_mask(z, wdir)
     F = np.load(wdir / "fraction_index.npy")
@@ -138,7 +138,7 @@ def cmd_model(gpath, wdir, mpath, cap=150, fcap=400):
 def cmd_splitmodel(gpath, wdir, mpath, min_w=26):
     """Model telling touching digit pairs ('W' clusters) from single wide
     glyphs ('@', fractions), for extract_glyphs' split step."""
-    z = np.load(gpath)
+    z = dict(np.load(gpath))  # load once: indexing an NpzFile re-reads the array
     rec, feat = z["rec"], z["feat"]
     lab = np.load(wdir / "clusters.npy")
     L = {int(a): b for a, b in json.load(open(wdir / "cluster_labels.json")).items()}
