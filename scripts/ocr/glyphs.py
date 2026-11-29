@@ -17,6 +17,8 @@ MERGE_GAP = 2
 MAX_GLYPH_W = 30
 DIGIT_H = (14, 26)
 SPLIT_W = None  # glyphs at least this wide are touching neighbours: cut them at the thinnest column
+SPLIT_FLAT_W = None  # also cut glyphs this wide that do not reach below the digit line (touching digit
+#                      pairs in condensed type; printed fractions hang below the line and are left alone)
 FRAC_MAX_W = None  # a short piece (fraction numerator) joins the piece right after it up to this width
 LINE_H = None  # fixed digit height: the line top is then baseline - LINE_H (robust to stray tall ink)
 RULE_H = 999  # ink at least this tall is a (double) column rule whatever its width
@@ -125,13 +127,15 @@ def segment(win, cy, half_pitch=14.5):
         groups = out
     if line is None:
         line = (int(cy) - 8, int(cy) + 9)
-    if SPLIT_W or SPLITTER:
+    if SPLIT_W or SPLITTER or SPLIT_FLAT_W:
         out = []
         todo = list(groups)
         while todo:
             g = todo.pop(0)
             w = g["x1"] - g["x0"]
             wide = SPLIT_W and w >= SPLIT_W
+            if not wide and SPLIT_FLAT_W and w >= SPLIT_FLAT_W and g["y1"] <= line[1] + 1:
+                wide = True
             if not wide and SPLITTER and w >= SPLITTER[0]:
                 wide = SPLITTER[1](lab, g, line)
             if not wide:
