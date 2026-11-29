@@ -9,7 +9,8 @@ Minneapolis: No. 1 Northern) and the Minneapolis figure is a single quote of
 unstated timing, so this is a first look at the basis, not a clean arbitrage
 test. Writes data/processed/spread_cbot_mpls_1892.csv, a monthly summary table
 docs/figures/spread_cbot_mpls_1892_summary.csv and a chart
-docs/figures/spread_cbot_mpls_1892.png.
+docs/figures/spread_cbot_mpls_1892.png. Also nets off the published St. Paul to
+Chicago all-rail wheat tariff (data/processed/freight_rates_stpaul_chicago.csv).
 """
 from pathlib import Path
 
@@ -43,12 +44,21 @@ def main():
     cp = one_price(c).rename("cbot")
     j = pd.concat([cp, mp], axis=1, join="inner").dropna().reset_index()
     j["chicago_minus_minneapolis"] = j.cbot - j.mpls
+    # published all-rail wheat tariff St. Paul -> Chicago in force that day (ICC 1902 review, Table LVI)
+    fr = pd.read_csv(P / "freight_rates_stpaul_chicago.csv")
+    fr = fr[(fr.rate_type == "published tariff") & fr.rate_cents_per_bushel.notna()]
+    d = pd.to_datetime(j.date)
+    j["rail_tariff_cents_per_bu"] = [
+        fr[(pd.to_datetime(fr.effective_from) <= x) & (x < pd.to_datetime(fr.effective_to))].rate_cents_per_bushel.max()
+        for x in d]
+    j["gap_net_of_tariff"] = j.chicago_minus_minneapolis - j.rail_tariff_cents_per_bu
     j = j.sort_values(["date", "contract_month"])
     j.round(4).to_csv(P / "spread_cbot_mpls_1892.csv", index=False)
 
     j["month"] = j.date.str[:7]
     summ = (j.groupby(["contract_month"]).chicago_minus_minneapolis
             .agg(days="count", mean="mean", std="std", min="min", max="max").round(2))
+    summ["mean_net_of_tariff"] = j.groupby("contract_month").gap_net_of_tariff.mean().round(2)
     fig_dir = ROOT / "docs/figures"
     fig_dir.mkdir(parents=True, exist_ok=True)
     summ.to_csv(fig_dir / "spread_cbot_mpls_1892_summary.csv")
