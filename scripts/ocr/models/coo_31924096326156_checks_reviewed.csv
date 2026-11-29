@@ -1,0 +1,36 @@
+month,row,col,check,resolution
+1894-02,15,4,ohlc,"checked against page image: May opening prints 56 3/4, lowest 56 7/8; kept as printed"
+1894-03,7,4,ohlc,"checked against page image: May prints opening 58 1/4, highest 58 3/8, lowest 58 3/8, close 58; kept as printed"
+1894-06,14,7,ohlc,"checked against page image: July highest prints 60 1/4, close 60 3/4; kept as printed"
+1894-07,18,4,ohlc,"checked against page image: September prints opening 54 7/8, highest 54 7/8, lowest 55, close 55 1/2; kept as printed"
+1894-07,20,7,ohlc,"checked against page image: July Hard 58, July No. 1 Northern 56; September lowest 54 1/4, close 53 5/8; kept as printed"
+1894-08,8,7,ohlc,"checked against page image: September highest prints 52 3/8, close 52 3/4; kept as printed"
+1894-08,16,7,ohlc,"checked against page image: September highest prints 54 3/8, close 54 1/2; kept as printed"
+1894-09,24,7,ohlc,"checked against page image: December highest prints 55 1/2-5/8, close 55 3/4; kept as printed"
+1894-10,26,8,ohlc,"checked against page image: December highest prints 54 7/8, close 55 1/2-5/8; kept as printed"
+1894-11,9,7,ohlc,"checked against page image: December lowest prints 56 1/4, close 55 1/2; kept as printed"
+1894-11,16,7,ohlc,"checked against page image: December lowest prints 59 1/8, close 58 1/4-3/8; kept as printed"
+1894-08,30,14/12,spread,"checked against page image: old-crop track prints 58, 53, 55 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-12,18,11/1,spread,checked against page image: track No. 1 Hard prints 57 (No. 1 Northern 58); kept as printed
+1894-12,18,11/12,spread,checked against page image: track No. 1 Hard prints 57 (No. 1 Northern 58); kept as printed
+1894-12,25,11/12,spread,"checked against page image: track No. 1 Hard prints 61 1/4, No. 1 Northern 59 1/4; kept as printed"
+1894-12,18,11/2,spread,checked against page image: track No. 1 Hard prints 57 (No. 1 Northern 58); kept as printed
+1894-12,18,11/8,spread,checked against page image: track No. 1 Hard prints 57 (No. 1 Northern 58); kept as printed
+1894-12,18,11/13,spread,checked against page image: track No. 1 Hard prints 57 (No. 1 Northern 58); kept as printed
+1894-12,25,11/13,spread,"checked against page image: track No. 1 Hard prints 61 1/4, No. 1 Northern 59 1/4; kept as printed"
+1894-12,18,11/10,spread,checked against page image: track No. 1 Hard prints 57 (No. 1 Northern 58); kept as printed
+1894-08,21,11/12,spread,"checked against page image: old-crop track prints 58 1/2, 59, 55 1/2 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-07,12,1/12,spread,"checked against page image: July No. 1 Hard prints 58 3/4, track No. 1 Northern 60 1/4; kept as printed"
+1894-07,20,1/2,spread,"checked against page image: July Hard 58, July No. 1 Northern 56; September lowest 54 1/4, close 53 5/8; kept as printed"
+1894-10,26,1/8,spread,"checked against page image: December highest prints 54 7/8, close 55 1/2-5/8; kept as printed"
+1894-08,21,15/12,spread,"checked against page image: old-crop track prints 58 1/2, 59, 55 1/2 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-08,30,15/12,spread,"checked against page image: old-crop track prints 58, 53, 55 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-07,14,12/13,spread,"checked against page image: track No. 1 Northern prints 61, track No. 2 Northern 58 1/2; kept as printed"
+1894-08,21,12/7,spread,"checked against page image: old-crop track prints 58 1/2, 59, 55 1/2 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-08,21,12/16,spread,"checked against page image: old-crop track prints 58 1/2, 59, 55 1/2 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-08,30,12/16,spread,"checked against page image: old-crop track prints 58, 53, 55 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-08,21,12/13,spread,"checked against page image: old-crop track prints 58 1/2, 59, 55 1/2 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-08,30,12/13,spread,"checked against page image: old-crop track prints 58, 53, 55 (Hard, No. 1, No. 2 Northern); kept as printed"
+1894-08,6,7/8,spread,"checked against page image: September close prints 52 5/8, December 53 1/4; kept as printed"
+1894-10,26,2/8,spread,"checked against page image: December highest prints 54 7/8, close 55 1/2-5/8; kept as printed"
+1894-08,21,13/10,spread,"checked against page image: old-crop track prints 58 1/2, 59, 55 1/2 (Hard, No. 1, No. 2 Northern); kept as printed"

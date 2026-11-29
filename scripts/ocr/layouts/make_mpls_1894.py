@@ -63,8 +63,9 @@ def main():
         "rotation": "cw",
         "weekly_totals": False,
         "min_row_prices": 3,
-        "glyph_params": {"FRAC_MAX_W": 32, "FRAC_GAP": 10, "SPLIT_W": 28, "DASH_NOMERGE": True, "ARC_MAX_W": 9, "ARC_GAP": 7, "THIN_RULE_H": 12, "MIN_GLYPH_W": 3, "MAX_GLYPH_W": 17, "SPLIT_FLAT_W": 24},
+        "glyph_params": {"FRAC_MAX_W": 32, "FRAC_GAP": 10, "SPLIT_W": 28, "DASH_NOMERGE": True, "ARC_MAX_W": 9, "ARC_GAP": 7, "THIN_RULE_H": 12, "MIN_GLYPH_W": 3, "MAX_GLYPH_W": 17, "SPLIT_FLAT_W": 24, "INT_PITCH": 14.5, "LINE_H": 23},
         "merge_fractions_with_model": True,
+        "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",  # keeps glyph cuts (and labels/) stable when mpls1894 is rebuilt
         "glyph_model": "scripts/ocr/models/mpls1894_glyphs.npz",
         "glyph_overrides": "scripts/ocr/models/coo_31924096326156_overrides.csv",
         "cell_overrides": "scripts/ocr/models/coo_31924096326156_cell_overrides.csv",
