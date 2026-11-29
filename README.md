@@ -34,3 +34,4 @@ Every processed value carries the source volume identifier and page number, so a
 ## License
 
 CC BY 4.0 for the data, MIT for the code.
+Data in `data/` and `sources/`: [CC BY 4.0](data/LICENSE.md). Code: [MIT](LICENSE).
