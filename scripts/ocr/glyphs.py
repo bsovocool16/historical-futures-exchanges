@@ -31,6 +31,7 @@ ARC_MAX_W = None  # two narrow tall pieces (<= this wide, <= 4 px apart) are hal
 THIN_RULE_H = 30  # ink <= 3 px wide and at least this tall is a fragment of a column rule
 MIN_GLYPH_W = 0  # narrower glyphs are dropped (rule fragments; no digit is this thin)
 ARC_GAP = 4  # widest gap between the two halves of a broken digit (ARC_MAX_W)
+COMMA_NOMERGE = False  # a comma (narrow piece hanging from the baseline) is never joined to a neighbour by a gap rule
 
 
 def components(win):
@@ -76,6 +77,8 @@ def segment(win, cy, half_pitch=14.5):
     mid = (line[0] + line[1]) / 2 if line else cy
     groups = []
     def dash(g):
+        if COMMA_NOMERGE and line and g["x1"] - g["x0"] <= 7 and g["y1"] >= line[1] + 2 and g["y0"] >= line[1] - 7:
+            return True  # a comma: kept apart like a dash (MPLS 1886 receipts)
         return DASH_NOMERGE and g["y1"] - g["y0"] <= 6 and g["x1"] - g["x0"] >= 2 * (g["y1"] - g["y0"])
     for c in big:
         gap_ok = groups and not dash(c) and not dash(groups[-1]) and c["x0"] - groups[-1]["x1"] <= MERGE_GAP

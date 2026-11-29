@@ -76,7 +76,7 @@ def main():
         "scale": 0.57,
         "rotation": "cw",
         "glyph_params": {"FRAC_MAX_W": 32, "FRAC_GAP": 10, "SPLIT_W": 27, "SPLIT_RUN_PENALTY": 2, "DASH_NOMERGE": True, "ARC_MAX_W": 9,
-                         "ARC_GAP": 7, "THIN_RULE_H": 12, "MIN_GLYPH_W": 3, "MAX_GLYPH_W": 24},
+                         "ARC_GAP": 7, "COMMA_NOMERGE": True, "THIN_RULE_H": 12, "MIN_GLYPH_W": 3, "MAX_GLYPH_W": 24},
         "merge_fractions_with_model": True,
         "merge_model": "scripts/ocr/models/mpls1891_glyphs.npz",  # fixed, so glyph cuts (and labels/) stay stable
         "glyph_model": "scripts/ocr/models/mpls1886_glyphs.npz",

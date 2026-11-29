@@ -84,7 +84,7 @@ def augment(gpath, wdir, base, out, cap=150, fcap=400):
     for c in sorted(set(label[(label != "") & ~hand])):
         idx = np.where((label == c) & ~hand)[0]
         keep += list(rng.choice(idx, min(fcap if "/" in c else cap, len(idx)), replace=False))
-    keep = np.array(sorted(keep))
+    keep = np.array(sorted(keep), dtype=int)
     feat = np.concatenate([m["feat"], z["feat"][keep]])
     parts = np.concatenate([m["parts"], z["parts"][keep]])
     lbl = np.concatenate([m["label"].astype(str), label[keep].astype(str)])

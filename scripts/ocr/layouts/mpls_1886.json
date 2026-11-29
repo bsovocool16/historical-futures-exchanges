@@ -16,6 +16,7 @@
   "DASH_NOMERGE": true,
   "ARC_MAX_W": 9,
   "ARC_GAP": 7,
+  "COMMA_NOMERGE": true,
   "THIN_RULE_H": 12,
   "MIN_GLYPH_W": 3,
   "MAX_GLYPH_W": 24
