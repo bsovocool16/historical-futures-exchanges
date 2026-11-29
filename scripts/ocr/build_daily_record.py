@@ -27,8 +27,9 @@ ROOT = Path(__file__).resolve().parents[2]
 MONTHS = {"jan": 1, "feb": 2, "mar": 3, "april": 4, "apr": 4, "may": 5, "june": 6, "july": 7,
           "aug": 8, "sept": 9, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
 FRAC = {"1/8": 0.125, "1/4": 0.25, "3/8": 0.375, "1/2": 0.5, "5/8": 0.625, "3/4": 0.75, "7/8": 0.875}
-PRICE = re.compile(r"^(?P<i>\d{2,3})(?P<f>[1357]/[248])?$")
-RANGE = re.compile(r"^(?P<i>\d{2,3})(?P<f>[1357]/[248])?-(?P<j>\d{1,3})(?P<g>[1357]/[248])?$")
+FR = r"(?:1/2|1/4|3/4|[1357]/8)"
+PRICE = re.compile(r"^(?P<i>\d{2,3})(?P<f>" + FR + r")?$")
+RANGE = re.compile(r"^(?P<i>\d{2,3})(?P<f>" + FR + r")?[-@](?P<j>\d{1,3})(?P<g>" + FR + r")?$")
 INT = re.compile(r"^\d{1,3}(,\d{3})*$")
 
 
@@ -81,21 +82,21 @@ def parse_range(s):
 
 def contract_month(label, year, month):
     key = label.lower().replace("old ", "").replace(".", "").strip()
-    cm = MONTHS[key]
+    cm = MONTHS.get(key) or MONTHS[key[:3]]
     cy = year if cm >= month else year + 1
     return f"{cy}-{cm:02d}"
 
 
-def expected_rows(year, month):
+def expected_rows(year, month, totals=True):
     seq = []
     for d in range(1, calendar.monthrange(year, month)[1] + 1):
         day = dt.date(year, month, d)
         if day.weekday() == 6:
             continue
         seq.append(("day", day))
-        if day.weekday() == 5:
+        if totals and day.weekday() == 5:
             seq.append(("total", None))
-    if seq[-1][0] != "total":
+    if totals and seq[-1][0] != "total":
         seq.append(("total", None))
     return seq
 
@@ -122,7 +123,7 @@ def row_kind(vals, cols):
     dn = day_number(vals[0])
     if prices:
         return "day"
-    if len(digits(vals[cols.index("receipts")])) >= 5:
+    if "receipts" in cols and len(digits(vals[cols.index("receipts")])) >= 5:
         return "total"
     if dn is not None and not any(digits(v) for v in vals[1:]):
         return "holiday"
@@ -172,12 +173,15 @@ def main(cfg_path):
         kinds = [row_kind(v, cols) for v in table]
         # data start at the first row with a well-formed receipts figure; a
         # holiday row (date, no figures) directly above it belongs to the data
-        first = next(i for i, v in enumerate(table) if kinds[i] in ("day", "total")
-                     and INT.match(v[cols.index("receipts")].replace(".", ",")))
+        if "receipts" in cols:
+            first = next(i for i, v in enumerate(table) if kinds[i] in ("day", "total")
+                         and INT.match(v[cols.index("receipts")].replace(".", ",")))
+        else:
+            first = next(i for i in range(nrows) if kinds[i] in ("day", "holiday"))
         while first > 0 and kinds[first - 1] == "holiday":
             first -= 1
         data = [i for i in range(first, nrows) if kinds[i] in ("day", "total", "holiday")]
-        exp = expected_rows(year, mon)
+        exp = expected_rows(year, mon, cfg.get("weekly_totals", True))
         feats = []
         for i in data:
             priced = kinds[i] == "day"
@@ -210,8 +214,8 @@ def main(cfg_path):
                     row_conf[c] = 1.0
             cell_rows.append({"month": month, "row": i, "kind": kind, "date": day.isoformat() if day else "",
                               **{f"c{c:02d}": v for c, v in enumerate(vals)}})
-            rv = clean_int(vals[cols.index("receipts")])
-            sv = clean_int(vals[cols.index("shipments")])
+            rv = clean_int(vals[cols.index("receipts")]) if "receipts" in cols else ""
+            sv = clean_int(vals[cols.index("shipments")]) if "shipments" in cols else ""
             r_int = int(rv.replace(",", "")) if INT.match(rv) else None
             s_int = int(sv.replace(",", "")) if INT.match(sv) else None
             if kind == "total":
@@ -235,13 +239,18 @@ def main(cfg_path):
                 if not re.search(r"\d", raw):
                     continue  # no digit at all: leader dots, a rule fragment or half of a broken glyph
                 parts = col.split("|")
+                commodity = cfg["commodity"]
+                if parts[-1].startswith("commodity="):
+                    commodity = parts.pop()[len("commodity="):]
                 if col == "cash_flax":
                     commodity, grade, market, cmonth, label = "flax", "", "cash", "", "Flax"
                 elif parts[0] == "future":
-                    commodity, grade, market, label = cfg["commodity"], parts[1], "future", parts[2]
+                    grade, market, label = parts[1], "future", parts[2]
                     cmonth = contract_month(label, year, mon)
+                elif parts[0] == "cash":
+                    market, cmonth, label, grade = "cash", "", "Cash " + parts[1], parts[1]
                 else:
-                    commodity, market, cmonth, label = cfg["commodity"], "cash", "", "Track " + parts[1]
+                    market, cmonth, label = "cash", "", "Track " + parts[1]
                     grade = parts[1]
                 note = []
                 if (month, i, c) in cell_ov:
@@ -261,6 +270,9 @@ def main(cfg_path):
                 rg = parse_range(raw)
                 if rg is not None:
                     n = note + (["high printed abbreviated"] if rg[2] else [])
+                    if not 0 <= rg[1] - rg[0] <= cfg.get("max_daily_range", 5):
+                        checks.append({"month": month, "date": day.isoformat(), "column": col, "check": "range",
+                                       "detail": f"low {rg[0]} / high {rg[1]} read from {vals[c]!r}", "row": i, "col": c})
                     prices.append({**base, "price_type": "range_low", "price": rg[0], "note": "; ".join(n), "_rc": (i, c)})
                     prices.append({**base, "price_type": "range_high", "price": rg[1], "note": "; ".join(n), "_rc": (i, c)})
                     continue
@@ -282,7 +294,8 @@ def main(cfg_path):
     pcols = ["date", "exchange", "commodity", "grade", "market", "contract_month", "contract_label", "price_type",
              "price", "source_id", "page", "ocr_confidence", "note"]
     write(ROOT / f"data/processed/daily_prices_{src}.csv", sorted(prices, key=lambda r: (r["date"], r["market"], r["grade"], r["contract_month"], r["contract_label"], r["price_type"])), pcols)
-    write(ROOT / f"data/processed/daily_movements_{src}.csv", moves)
+    if moves:  # Chicago's price pages carry no receipts/shipments
+        write(ROOT / f"data/processed/daily_movements_{src}.csv", moves)
     open_ = [c for c in checks if not c["resolution"] and c["check"] != "day_number"]
     print(f"{len(prices)} prices, {len(moves)} movement rows, {len(checks)} checks, {len(open_)} unresolved")
     for c in open_:

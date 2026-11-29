@@ -1,5 +1,6 @@
 """Cut one daily-record page into rows and cells."""
 from pathlib import Path
+import cv2
 import numpy as np
 import layout
 
@@ -10,12 +11,65 @@ WIN = 24  # half-height of the window cut around a row centre
 def load_page(cfg, pcfg):
     path = ROOT / cfg["image_pattern"].format(leaf=pcfg["leaf"])
     g = layout.load_gray(path)
-    rot, u = layout.upright(g)
+    if cfg.get("scale", 1) != 1:
+        g = cv2.resize(g, None, fx=cfg["scale"], fy=cfg["scale"], interpolation=cv2.INTER_AREA)
+    if cfg.get("normalize"):
+        g = flatten(g)
+    if cfg.get("rotation", "auto") == "auto":
+        rot, u = layout.upright(g)
+    else:
+        rot, u = "none", g
     u, angle = layout.deskew(u)
     return u, {"rotation": rot, "deskew_deg": angle}
 
 
-def geometry(u, pcfg):
+def flatten(g):
+    """Divide out the paper tone so the background is white (~250) on grey scans."""
+    bg = cv2.dilate(g, cv2.getStructuringElement(cv2.MORPH_RECT, (25, 25)))
+    bg = cv2.GaussianBlur(bg, (0, 0), 15)
+    return np.clip(g.astype(np.float32) / np.maximum(bg, 1) * 255, 0, 255).astype(np.uint8)
+
+
+def table_rows(u, table_index=0, min_rows=18, max_gap=45):
+    """Row centres of the table_index-th block of >= min_rows evenly spaced
+    text rows on a page holding several tables one above the other."""
+    c = layout.row_centers(u, 60, u.shape[1] - 30, 150, u.shape[0] - 30)
+    groups = [[c[0]]]
+    for a, b in zip(c[:-1], c[1:]):
+        if b - a < max_gap:
+            groups[-1].append(b)
+        else:
+            groups.append([b])
+    return [g for g in groups if len(g) >= min_rows][table_index]
+
+
+def strong_rule_geometry(u, pcfg, cfg):
+    """Grid for portrait pages with stacked tables: column rules are the long
+    rules that start in the table header; the last column's unruled right
+    edge is placed one typical column width further on."""
+    ncol = len(pcfg["columns"])
+    centers = table_rows(u, cfg.get("table_index", 0))
+    y0, y1 = int(centers[0] - 20), int(centers[-1] + 20)
+    hy = max(y0 - 300, 0)
+    rules = layout.vertical_rules(u[hy:y1])
+    xs = [r["x"] for r in rules if r["total"] > 0.75 * (y1 - y0) and r["top"] < (y0 - hy) - 60]
+    if len(xs) < ncol - 2:
+        raise ValueError(f"{pcfg['month']}: found {len(xs)} strong rules, expected {ncol}")
+    while len(xs) < ncol:
+        xs.append(xs[-1] + int(np.median(np.diff(xs[-4:]))))
+    xs = xs[:ncol]
+    widths = np.diff(xs)
+    if widths.min() < 85 or widths.max() > 1.5 * np.median(widths):
+        raise ValueError(f"{pcfg['month']}: implausible column widths {list(widths)}")
+    left = max(xs[0] - cfg.get("date_tail", 700), 0)
+    bounds = [(left, xs[0])] + list(zip(xs[:-1], xs[1:]))
+    drift = [0.0] + layout.column_drift(u, bounds[1:], centers, y0, y1)
+    return bounds, centers, drift
+
+
+def geometry(u, pcfg, cfg=None):
+    if cfg and cfg.get("grid") == "strong_rules":
+        return strong_rule_geometry(u, pcfg, cfg)
     ncol = len(pcfg["columns"])
     xs, _ = layout.column_lines(u, ncol)
     if len(xs) != ncol:

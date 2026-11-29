@@ -135,6 +135,20 @@ def cmd_model(gpath, wdir, mpath, cap=150, fcap=400):
     print(dict(zip(u, n)), f"-> {len(keep)} training glyphs in {mpath}")
 
 
+def cmd_splitmodel(gpath, wdir, mpath, min_w=26):
+    """Model telling touching digit pairs ('W' clusters) from single wide
+    glyphs ('@', fractions), for extract_glyphs' split step."""
+    z = np.load(gpath)
+    rec, feat = z["rec"], z["feat"]
+    lab = np.load(wdir / "clusters.npy")
+    L = {int(a): b for a, b in json.load(open(wdir / "cluster_labels.json")).items()}
+    y = np.array([L[int(c)] for c in lab], dtype=object)
+    wide = (rec["x1"] - rec["x0"] >= min_w) & (y != "?")
+    lbl = np.where(y[wide] == "W", "W", "keep")
+    np.savez_compressed(mpath, feat=feat[wide].astype(np.float16), label=lbl.astype(str), min_w=min_w)
+    print(dict(zip(*np.unique(lbl, return_counts=True))), "->", mpath)
+
+
 if __name__ == "__main__":
     cmd, g, w = sys.argv[1], sys.argv[2], Path(sys.argv[3])
     w.mkdir(parents=True, exist_ok=True)
@@ -144,3 +158,5 @@ if __name__ == "__main__":
         cmd_fractions(g, w)
     elif cmd == "model":
         cmd_model(g, w, sys.argv[4])
+    elif cmd == "splitmodel":
+        cmd_splitmodel(g, w, sys.argv[4])

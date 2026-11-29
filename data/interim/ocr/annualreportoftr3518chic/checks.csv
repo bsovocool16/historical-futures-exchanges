@@ -1,0 +1,15 @@
+month,date,column,check,detail,row,col,resolution
+1892-03,1892-03-22,date,day_number,row aligned to 1892-03-22 but its date cell reads '5/45/4...',18,0,
+1892-03,1892-03-30,date,day_number,row aligned to 1892-03-30 but its date cell reads '31.....',25,0,
+1892-04,1892-04-11,cash|No. 2 spring,range,low 80.375 / high 85.5 read from '803/8@851/2',7,1,checked against page image: printed as read (wide range on Apr 11 in every column)
+1892-04,1892-04-11,future|Regular No. 2|May,range,low 80.375 / high 85.5 read from '803/8@851/2',7,2,checked against page image: printed as read (wide range on Apr 11 in every column)
+1892-05,1892-05-23,date,day_number,row aligned to 1892-05-23 but its date cell reads '21..',18,0,
+1892-07,1892-07-20,date,day_number,row aligned to 1892-07-20 but its date cell reads '21....',15,0,
+1892-07,1892-07-22,date,day_number,row aligned to 1892-07-22 but its date cell reads '5/45/4...',17,0,
+1892-07,1892-07-30,date,day_number,row aligned to 1892-07-30 but its date cell reads '31..',24,0,
+1892-08,1892-08-30,date,day_number,row aligned to 1892-08-30 but its date cell reads '10....',25,0,
+1892-09,1892-09-12,date,day_number,row aligned to 1892-09-12 but its date cell reads '15/4.',8,0,
+1892-08,1892-08-26,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,75.0 -> 78.625 -> 75.0,22,1,checked against page image: printed as read (cash .... 78 5/8 while futures were near 75)
+1892-08,1892-08-26,Cash No. 2 spring No. 2 spring vs Sept. Regular No. 2,spread,"78.625 vs 75.0: difference +3.625, usually -0.375",22,1/2,checked against page image: printed as read (cash .... 78 5/8 while futures were near 75)
+1892-11,1892-11-25,Cash No. 2 spring No. 2 spring vs May Regular No. 2,spread,"72.0 vs 78.0: difference -6.000, usually -7.000",19,1/3,checked against page image: printed as read
+1892-03,1892-03-02,May Regular No. 2 vs July Regular No. 2,spread,"91.125 vs 88.5: difference +2.625, usually +1.625",1,2/4,checked against page image: printed as read

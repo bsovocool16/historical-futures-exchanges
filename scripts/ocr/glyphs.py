@@ -16,6 +16,12 @@ INK = 215
 MERGE_GAP = 2
 MAX_GLYPH_W = 30
 DIGIT_H = (14, 26)
+SPLIT_W = None  # glyphs at least this wide are touching neighbours: cut them at the thinnest column
+FRAC_MAX_W = None  # a short piece (fraction numerator) joins the piece right after it up to this width
+LINE_H = None  # fixed digit height: the line top is then baseline - LINE_H (robust to stray tall ink)
+RULE_H = 999  # ink at least this tall is a (double) column rule whatever its width
+MERGER = None  # optional fn(lab, group, line) -> bool: is this pair of pieces one printed fraction?
+SPLITTER = None  # optional (min_w, fn(lab, group, line) -> bool) deciding if a wide glyph is two touching digits
 
 
 def components(win):
@@ -33,7 +39,8 @@ def _is_dot(c):
 
 
 def _is_rule(c):
-    return (c["x1"] - c["x0"]) <= 4 and (c["y1"] - c["y0"]) >= 30
+    w, h = c["x1"] - c["x0"], c["y1"] - c["y0"]
+    return (w <= 4 and h >= 30) or (w <= 10 and h >= RULE_H)
 
 
 def segment(win, cy, half_pitch=14.5):
@@ -46,7 +53,8 @@ def segment(win, cy, half_pitch=14.5):
     tall = [c for c in comps if DIGIT_H[0] <= c["y1"] - c["y0"] <= DIGIT_H[1] and abs(c["cy"] - cy) < half_pitch]
     if tall:
         cy = float(np.median([c["cy"] for c in tall]))
-        line = (int(np.median([c["y0"] for c in tall])), int(np.median([c["y1"] for c in tall])))
+        bot = int(np.median([c["y1"] for c in tall]))
+        line = (bot - LINE_H, bot) if LINE_H else (int(np.median([c["y0"] for c in tall])), bot)
     else:
         line = None
     mine = [c for c in comps if abs(c["cy"] - cy) < half_pitch]
@@ -56,21 +64,86 @@ def segment(win, cy, half_pitch=14.5):
         if any(s["x0"] < b["x1"] + 1 and s["x1"] > b["x0"] - 1 for b in big):
             big.append(s)
     big.sort(key=lambda c: c["x0"])
+    mid = (line[0] + line[1]) / 2 if line else cy
     groups = []
     for c in big:
         if groups and c["x0"] < groups[-1]["x1"] - 1:
             g = groups[-1]
         elif groups and c["x0"] - groups[-1]["x1"] <= MERGE_GAP and c["x1"] - groups[-1]["x0"] <= MAX_GLYPH_W:
             g = groups[-1]
+        elif (FRAC_MAX_W and groups and c["x0"] - groups[-1]["x1"] <= MERGE_GAP and c["x1"] - groups[-1]["x0"] <= FRAC_MAX_W
+              and (groups[-1]["y1"] <= mid + 3 or c["y0"] >= mid - 3)):
+            g = groups[-1]  # halves of a fraction broken along its bar: numerator above / denominator below mid-line
         else:
             groups.append({"x0": c["x0"], "x1": c["x1"], "y0": c["y0"], "y1": c["y1"], "ids": [c["id"]]})
             continue
         g["x1"] = max(g["x1"], c["x1"]); g["y0"] = min(g["y0"], c["y0"]); g["y1"] = max(g["y1"], c["y1"])
         g["ids"].append(c["id"])
     groups = [g for g in groups if (g["y1"] - g["y0"]) >= 6 or (g["x1"] - g["x0"]) >= 6]
+    if FRAC_MAX_W and line:  # left / right halves of a fraction split down its bar: both reach below the digits
+        out = []
+        for g in groups:
+            p = out[-1] if out else None
+            cand = p and g["x0"] - p["x1"] <= MERGE_GAP and g["x1"] - p["x0"] <= FRAC_MAX_W
+            if cand:
+                u = {"x0": p["x0"], "x1": max(p["x1"], g["x1"]), "y0": min(p["y0"], g["y0"]),
+                     "y1": max(p["y1"], g["y1"]), "ids": p["ids"] + g["ids"]}
+                cand = (min(p["y1"], g["y1"]) >= line[1] + 3
+                        or (MERGER is not None and u["y1"] - u["y0"] >= line[1] - line[0] + 2 and MERGER(lab, u, line)))
+            if cand:
+                p["x1"] = max(p["x1"], g["x1"]); p["y0"] = min(p["y0"], g["y0"]); p["y1"] = max(p["y1"], g["y1"])
+                p["ids"] += g["ids"]
+            else:
+                out.append(g)
+        groups = out
+    if line is None:
+        line = (int(cy) - 8, int(cy) + 9)
+    if SPLIT_W or SPLITTER:
+        out = []
+        todo = list(groups)
+        while todo:
+            g = todo.pop(0)
+            w = g["x1"] - g["x0"]
+            wide = SPLIT_W and w >= SPLIT_W
+            if not wide and SPLITTER and w >= SPLITTER[0]:
+                wide = SPLITTER[1](lab, g, line)
+            if not wide:
+                out.append(g)
+                continue
+            a, b = _split(lab, g)
+            todo[:0] = [a, b]
+        groups = out
     if line is None:
         line = (int(cy) - 8, int(cy) + 9)
     return groups, lab, line
+
+
+def _split(lab, g, margin=10):
+    """Cut a group of touching glyphs at its thinnest column (nearest the
+    middle on ties); pixels right of the cut get fresh component ids."""
+    m = np.isin(lab, g["ids"])
+    prof = m[:, g["x0"]:g["x1"]].sum(0).astype(float)
+    w = g["x1"] - g["x0"]
+    lo, hi = margin, w - margin
+    if hi <= lo:
+        lo, hi = w // 3, max(w - w // 3, w // 3 + 1)
+    mid = (w - 1) / 2
+    cut = g["x0"] + min(range(lo, hi), key=lambda x: (prof[x], abs(x - mid)))
+    right_ids = []
+    nxt = int(lab.max()) + 1
+    for i in g["ids"]:
+        sel = (lab == i)
+        sel[:, :cut] = False
+        if sel.any():
+            lab[sel] = nxt
+            right_ids.append(nxt)
+            nxt += 1
+    left_ids = [i for i in g["ids"] if (lab == i).any()]
+
+    def box(ids):
+        ys, xs = np.nonzero(np.isin(lab, ids))
+        return {"x0": int(xs.min()), "x1": int(xs.max()) + 1, "y0": int(ys.min()), "y1": int(ys.max()) + 1, "ids": ids}
+    return box(left_ids), box(right_ids)
 
 
 def glyph_mask(lab, g):
