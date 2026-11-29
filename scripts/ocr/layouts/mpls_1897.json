@@ -22,7 +22,9 @@
   "MAX_GLYPH_W": 17,
   "SPLIT_FLAT_W": 24,
   "INT_PITCH": 14.5,
-  "LINE_H": 23
+  "LINE_H": 23,
+  "DOLLAR_GAP": 12,
+  "PITCH_SPECKS": true
  },
  "merge_fractions_with_model": true,
  "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
