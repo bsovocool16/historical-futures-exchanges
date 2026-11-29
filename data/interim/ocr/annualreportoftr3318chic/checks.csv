@@ -1,0 +1,9 @@
+month,date,column,check,detail,row,col,resolution
+1890-02,1890-02-03,date,day_number,row aligned to 1890-02-03 but its date cell reads '8.....',1,0,checked against page image: date cell printed 3
+1890-04,1890-04-12,future|Regular No. 2|May,range,low 84.125 / high 91.0 read from '841/8@91',10,2,checked against page image: printed 84 1/8@91
+1890-04,1890-04-12,future|Regular No. 2|June,range,low 84.875 / high 90.0 read from '847/8@90',10,3,checked against page image: printed 84 7/8@90
+1890-05,1890-05-03,cash|No. 2 spring,range,low 93.25 / high 100.0 read from '931/4@100',2,1,checked against page image: printed 93 1/4@1 00
+1890-05,1890-05-03,future|Regular No. 2|June,range,low 93.5 / high 99.0 read from '931/2@99',2,2,checked against page image: printed 93 1/2@99
+1890-09,1890-09-15,future|Regular No. 2|December,range,low 98.0 / high 104.0 read from '98@104',12,3,checked against page image: printed 98@1 04
+1890-02,1890-02-15,May Regular No. 2 vs June Regular No. 2,spread,"74.25 vs 77.375: difference -3.125, usually -0.250",12,2/3,checked against page image: printed May 74 1/4@78 1/8
+1890-02,1890-02-15,May Regular No. 2 vs July Regular No. 2,spread,"74.25 vs 75.375: difference -1.125, usually +1.500",12,2/4,checked against page image: printed May 74 1/4@78 1/8

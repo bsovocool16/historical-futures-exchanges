@@ -48,11 +48,32 @@ def strong_rule_geometry(u, pcfg, cfg):
     rules that start in the table header; the last column's unruled right
     edge is placed one typical column width further on."""
     ncol = len(pcfg["columns"])
-    centers = table_rows(u, cfg.get("table_index", 0))
+    # row_max_gap: raise above 45 (one row pitch plus slack) to bridge a single
+    # blank holiday row that would otherwise split the table in two.
+    centers = table_rows(u, cfg.get("table_index", 0), max_gap=pcfg.get("row_max_gap", cfg.get("row_max_gap", 45)))
+    if "row_span" in pcfg:
+        # page-level override for tables broken by several blank rows (e.g. two
+        # dashed holiday rows): take every text row between these y values
+        # (scaled page pixels) instead.
+        lo, hi = pcfg["row_span"]
+        centers = [c for c in layout.row_centers(u, 60, u.shape[1] - 30, 150, u.shape[0] - 30) if lo <= c <= hi]
     y0, y1 = int(centers[0] - 20), int(centers[-1] + 20)
     hy = max(y0 - 300, 0)
     rules = layout.vertical_rules(u[hy:y1])
     xs = [r["x"] for r in rules if r["total"] > 0.75 * (y1 - y0) and r["top"] < (y0 - hy) - 60]
+    if "extra_rules" in pcfg:
+        # page-level: x (scaled page pixels) of a column rule printed too faintly to be found
+        xs = sorted(xs + list(pcfg["extra_rules"]))
+    mcw = pcfg.get("min_col_width", cfg.get("min_col_width"))
+    if mcw:
+        # drop a rule closer than min_col_width to the last kept one: a long
+        # stroke inside a column (letters of the header, a column of 1s) that
+        # passed as a rule
+        kept = xs[:1]
+        for x in xs[1:]:
+            if x - kept[-1] >= mcw:
+                kept.append(x)
+        xs = kept
     if len(xs) < ncol - 2:
         raise ValueError(f"{pcfg['month']}: found {len(xs)} strong rules, expected {ncol}")
     while len(xs) < ncol:

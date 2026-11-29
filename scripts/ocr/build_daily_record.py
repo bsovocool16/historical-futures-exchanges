@@ -82,6 +82,10 @@ def parse_range(s):
 
 def contract_month(label, year, month):
     key = label.lower().replace("old ", "").replace(".", "").strip()
+    if key == "year":
+        # Chicago 'year' contract (1889-1891 reports): delivery at seller's option in any month
+        # up to the end of the calendar year, so it has no single contract month.
+        return ""
     cm = MONTHS.get(key) or MONTHS[key[:3]]
     cy = year if cm >= month else year + 1
     return f"{cy}-{cm:02d}"
@@ -257,6 +261,8 @@ def main(cfg_path):
                     note.append("read by hand from page image" + (": " + cell_ov[(month, i, c)][1] if cell_ov[(month, i, c)][1] else ""))
                 if label.lower().startswith("old"):
                     note.append("old-crop contract")
+                if market == "future" and label.lower() == "year":
+                    note.append("'year' contract: delivery any month to end of calendar year at seller's option")
                 if grade.startswith("New "):
                     grade = grade[4:]
                     note.append("new-crop wheat")

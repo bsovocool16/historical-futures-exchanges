@@ -22,6 +22,7 @@ LINE_H = None  # fixed digit height: the line top is then baseline - LINE_H (rob
 RULE_H = 999  # ink at least this tall is a (double) column rule whatever its width
 MERGER = None  # optional fn(lab, group, line) -> bool: is this pair of pieces one printed fraction?
 SPLITTER = None  # optional (min_w, fn(lab, group, line) -> bool) deciding if a wide glyph is two touching digits
+SPLIT_RUN_PENALTY = None  # if set, a cut column crossing 2+ separate ink runs (the hollow of a 0, 6, 8 or 9) costs this much more
 
 
 def components(win):
@@ -128,7 +129,12 @@ def _split(lab, g, margin=10):
     if hi <= lo:
         lo, hi = w // 3, max(w - w // 3, w // 3 + 1)
     mid = (w - 1) / 2
-    cut = g["x0"] + min(range(lo, hi), key=lambda x: (prof[x], abs(x - mid)))
+    cost = prof.copy()
+    if SPLIT_RUN_PENALTY:
+        col = m[:, g["x0"]:g["x1"]].astype(np.int8)
+        runs = (np.diff(col, axis=0) == 1).sum(0) + col[0]
+        cost += SPLIT_RUN_PENALTY * np.maximum(runs - 1, 0)
+    cut = g["x0"] + min(range(lo, hi), key=lambda x: (cost[x], abs(x - mid)))
     right_ids = []
     nxt = int(lab.max()) + 1
     for i in g["ids"]:
