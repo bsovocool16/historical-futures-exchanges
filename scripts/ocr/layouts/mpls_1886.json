@@ -22,6 +22,7 @@
   "MAX_GLYPH_W": 24
  },
  "merge_fractions_with_model": true,
+ "count_parens": true,
  "merge_model": "scripts/ocr/models/mpls1891_glyphs.npz",
  "glyph_model": "scripts/ocr/models/mpls1886_glyphs.npz",
  "glyph_overrides": "scripts/ocr/models/coo_31924096326107_overrides.csv",

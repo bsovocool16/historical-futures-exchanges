@@ -78,6 +78,7 @@ def main():
         "glyph_params": {"FRAC_MAX_W": 32, "FRAC_GAP": 10, "SPLIT_W": 27, "SPLIT_RUN_PENALTY": 2, "DASH_NOMERGE": True, "ARC_MAX_W": 9,
                          "ARC_GAP": 7, "COMMA_NOMERGE": True, "THIN_RULE_H": 12, "MIN_GLYPH_W": 3, "MAX_GLYPH_W": 24},
         "merge_fractions_with_model": True,
+        "count_parens": True,  # a ( or ) in receipts/shipments is half a 0 or a comma
         "merge_model": "scripts/ocr/models/mpls1891_glyphs.npz",  # fixed, so glyph cuts (and labels/) stay stable
         "glyph_model": "scripts/ocr/models/mpls1886_glyphs.npz",
         "glyph_overrides": "scripts/ocr/models/coo_31924096326107_overrides.csv",
