@@ -1,0 +1,12 @@
+month,row,col,check,resolution
+1889-02,8,4,range,checked against page image: printed 89 7/8@95 (1889 ranges were wide)
+1889-02,22,0,day_number,checked against page image: date cell printed 27
+1889-03,18,2,range,checked against page image: printed 99@1 05 1/8
+1889-04,2,2,range,checked against page image: printed 93@99 3/4
+1889-07,7,1,range,checked against page image: printed 85@83 1/2 (high below low as printed)
+1889-07,10,4,range,checked against page image: printed 79 3/8@77 3/4 (high below low as printed)
+1889-08,20,4,range,checked against page image: printed 77 1/2@77 (high below low as printed)
+1889-03,23,1,price_jump,checked against page image: printed 99 1/2@99 5/8
+1889-03,23,1,price_jump,checked against page image: printed 99 1/2@99 5/8
+1889-03,19,2,price_jump,checked against page image: printed 1 04 1/4@1 07 3/4
+1889-07,10,3/4,spread,checked against page image: printed 75 3/4@77 1/2

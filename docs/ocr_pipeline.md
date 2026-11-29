@@ -80,6 +80,43 @@ No. 2 spring cash, then three "Regular No. 2" delivery months. Each cell is the 
   with `models/cbot1892_split.npz`, joining fraction halves split along the bar, fixed digit-line height).
   Labelling work (cluster labels, fraction labels, fixes) is kept in `models/labels/cbot1892/`.
 
+## Chicago 1888–1891 (`annualreportoftr3118chic`, `3218`, `3318`, `3418`)
+
+Same table as 1892 ("Daily current prices ... cash, and deliverable in succeeding months at sellers'
+option"), left-hand page of each month, top table: wheat (No. 2 spring cash, then Regular No. 2 delivery
+months as printed in each month's header) and corn (left `blank`, not read). Prices over $1 are printed
+`1 02¼@1 05`; they come out as cents (102.25). Layouts: `layouts/cbot_1888.json` … `cbot_1891.json`
+(written by copying `cbot_1892.json`).
+
+| Year | Volume | Leaves (Jan–Dec) | Printed pages | Prices | Checks | Cells fixed by hand | Spot check |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1888 | `annualreportoftr3118chic` | 224–246 even | 154–176 | 2,361 | 38 | 14 | 150/150 |
+| 1889 | `annualreportoftr3218chic` | 210–232 even | 144–166 | 2,244 | 11 | 6 | 150/150 |
+| 1890 | `annualreportoftr3318chic` | 134–156 even | 58–80 | 2,138 | 8 | 19 | 148/150, both fixed |
+| 1891 | `annualreportoftr3418chic` | 134–156 even | 58–80 | 2,280 | 12 | 9 | 150/150 |
+
+Every check was reviewed against the page image (`models/<id>_checks_reviewed.csv`); 0 unresolved in each
+volume. Spot check samples: `data/interim/ocr/<id>/spot_check_sample.csv`.
+
+- **Typeface.** The cbot1892 model misread these volumes badly (6 read as 8, 0 split in two). One new model,
+  `models/cbot1888_91_glyphs.npz`, was labelled across all four volumes together: their glyph dumps are
+  joined with `combine_glyphs.py` into `data/interim/ocr/cbot1888_91/glyphs.npz` (200 clusters, 16
+  numerator and 12 denominator clusters, 43 glyph fixes after reading every fraction sheet). Labels in
+  `models/labels/cbot1888_91/`.
+- **New layout options** (all opt-in; 1892 layouts unchanged):
+  `row_max_gap` (70 here) keeps a table together across one blank holiday row; page-level `row_span`
+  (Dec 1888, where two dashed holiday rows split the table) takes all text rows between two y values;
+  `min_col_width` (150) drops a "rule" that is really a tall stroke inside a column; page-level
+  `extra_rules` adds a faint rule the detector missed (Feb 1888, first column); `glyph_params.SPLIT_RUN_PENALTY`
+  makes the cutter for touching digits avoid cutting through the hollow of a 0/6/8/9.
+- **"Year" contract.** Oct 1889 and Dec 1891 quote a "Year" future (delivery any month to the end of the
+  calendar year at seller's option). It has no single delivery month, so `contract_month` is empty and the
+  `note` says so.
+- **Source oddities kept as printed** (noted in the checks files): a few cells with high below low
+  (e.g. Feb 1888 77⅝@77⅛, May 1888 cash 88⅞@88, July 1889 cash 85@83½); very wide ranges around the
+  September 1888 corner (cash 104@126, 125@150 on Sept 27–28) and on 15 and 17 August 1891; months where a
+  column is empty or missing (Nov futures in Aug 1890 are all leader dots; Dec 1890 prints no cash column).
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`).

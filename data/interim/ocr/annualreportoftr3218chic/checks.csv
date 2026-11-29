@@ -1,0 +1,12 @@
+month,date,column,check,detail,row,col,resolution
+1889-02,1889-02-11,future|Regular No. 2|July,range,low 89.875 / high 95.0 read from '897/8@95',8,4,checked against page image: printed 89 7/8@95 (1889 ranges were wide)
+1889-02,1889-02-27,date,day_number,row aligned to 1889-02-27 but its date cell reads '?7..',22,0,checked against page image: date cell printed 27
+1889-03,1889-03-22,future|Regular No. 2|May,range,low 99.0 / high 105.125 read from '99@1051/8',18,2,checked against page image: printed 99@1 05 1/8
+1889-04,1889-04-04,future|Regular No. 2|May,range,low 93.0 / high 99.75 read from '93@993/4',2,2,checked against page image: printed 93@99 3/4
+1889-07,1889-07-10,cash|No. 2 spring,range,low 85.0 / high 83.5 read from '85@831/2',7,1,checked against page image: printed 85@83 1/2 (high below low as printed)
+1889-07,1889-07-13,future|Regular No. 2|December,range,low 79.375 / high 77.75 read from '793/8@773/4',10,4,checked against page image: printed 79 3/8@77 3/4 (high below low as printed)
+1889-08,1889-08-24,future|Regular No. 2|December,range,low 77.5 / high 77.0 read from '771/2@77',20,4,checked against page image: printed 77 1/2@77 (high below low as printed)
+1889-03,1889-03-28,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,96.25 -> 99.5 -> 94.375,23,1,checked against page image: printed 99 1/2@99 5/8
+1889-03,1889-03-28,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,96.375 -> 99.625 -> 96.5,23,1,checked against page image: printed 99 1/2@99 5/8
+1889-03,1889-03-23,wheat|Regular No. 2|future|1889-05|May,price_jump,99.0 -> 104.25 -> 101.0,19,2,checked against page image: printed 1 04 1/4@1 07 3/4
+1889-07,1889-07-13,September Regular No. 2 vs December Regular No. 2,spread,"75.75 vs 79.375: difference -3.625, usually -1.812",10,3/4,checked against page image: printed 75 3/4@77 1/2

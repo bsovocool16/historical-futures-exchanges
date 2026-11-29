@@ -1,0 +1,10 @@
+month,row,col,check,resolution
+1890-02,1,0,day_number,checked against page image: date cell printed 3
+1890-04,10,2,range,checked against page image: printed 84 1/8@91
+1890-04,10,3,range,checked against page image: printed 84 7/8@90
+1890-05,2,1,range,checked against page image: printed 93 1/4@1 00
+1890-05,2,2,range,checked against page image: printed 93 1/2@99
+1890-09,12,3,range,checked against page image: printed 98@1 04
+1890-08,22,1,price_jump,checked against page image: printed 1 04 3/4@1 07 3/4
+1890-02,12,2/3,spread,checked against page image: printed May 74 1/4@78 1/8
+1890-02,12,2/4,spread,checked against page image: printed May 74 1/4@78 1/8
