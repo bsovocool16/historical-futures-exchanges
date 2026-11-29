@@ -26,7 +26,7 @@
  },
  "merge_fractions_with_model": true,
  "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
- "glyph_model": "scripts/ocr/models/mpls1894_glyphs.npz",
+ "glyph_model": "scripts/ocr/models/mpls1897_glyphs.npz",
  "glyph_overrides": "scripts/ocr/models/coo_31924096326180_overrides.csv",
  "cell_overrides": "scripts/ocr/models/coo_31924096326180_cell_overrides.csv",
  "checks_reviewed": "scripts/ocr/models/coo_31924096326180_checks_reviewed.csv",

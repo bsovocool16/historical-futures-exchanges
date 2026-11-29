@@ -96,7 +96,7 @@ def main():
                              "SPLIT_FLAT_W": 24, "INT_PITCH": 14.5, "LINE_H": 23},
             "merge_fractions_with_model": True,
             "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
-            "glyph_model": "scripts/ocr/models/mpls1894_glyphs.npz",
+            "glyph_model": f"scripts/ocr/models/mpls{year}_glyphs.npz",
             "glyph_overrides": f"scripts/ocr/models/{src}_overrides.csv",
             "cell_overrides": f"scripts/ocr/models/{src}_cell_overrides.csv",
             "checks_reviewed": f"scripts/ocr/models/{src}_checks_reviewed.csv",
