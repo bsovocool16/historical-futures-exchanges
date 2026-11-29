@@ -1,0 +1,28 @@
+month,row,col,check,resolution
+1897-03,18,0,day_number,checked against page image: date cell prints 22; day number misread
+1897-07,7,0,day_number,checked against page image: date cell prints 12; day number misread
+1897-07,12,0,day_number,checked against page image: date cell prints 17; day number misread
+1897-08,23,0,day_number,checked against page image: date cell prints 28; day number misread
+1897-09,20,0,day_number,checked against page image: date cell prints 25; day number misread
+1897-10,19,0,day_number,checked against page image: date cell prints 25; day number misread
+1897-11,21,0,day_number,checked against page image: date cell prints 26; day number misread
+1897-08,18,3,range,checked against page image: printed as read (94⅝ @ 1 00)
+1897-08,19,2,range,checked against page image: printed as read (91 @ 98; the Aug 24 1897 break)
+1897-08,19,3,range,checked against page image: printed as read (89¾ @ 96½)
+1897-08,19,4,range,checked against page image: printed as read (91⅜ @ 97½)
+1897-12,7,4,range,checked against page image: printed as read (1 00 @ 1 09; December corner)
+1897-12,8,4,range,checked against page image: printed as read (1 02 @ 1 08)
+1897-12,10,4,range,checked against page image: printed as read (96½ @ 1 05)
+1897-12,11,4,range,checked against page image: printed as read (96½ @ 1 03)
+1897-12,22,4,range,checked against page image: printed as read (95 @ 1 00¼)
+1897-08,21,1,price_jump,checked against page image: printed as read (cash .... 1 00 on Aug 26)
+1897-08,21,2,price_jump,checked against page image: printed as read (Dec. 98½ @ 1 03½ on Aug 26)
+1897-08,21,3,price_jump,checked against page image: printed as read (Sept. 93½ @ 96 on Aug 26)
+1897-08,21,4,price_jump,checked against page image: printed as read (May 95½ @ 98 on Aug 26)
+1897-04,13,2,price_jump,checked against page image: printed as read (May 74⅜ @ 78 on Apr 19)
+1897-04,13,3,price_jump,checked against page image: printed as read (July 73⅞ @ 78 on Apr 19)
+1897-04,13,4,price_jump,checked against page image: printed as read (Sept. 71¼ @ 75½ on Apr 19)
+1897-09,9,1,price_jump,checked against page image: printed as read (cash 91½ @ 96½ on Sep 13)
+1897-05,18,2/3,spread,checked against page image: printed as read (June .... 72½ on May 22)
+1897-12,10,3/2,spread,checked against page image: printed as read (red winter .... 1 04 and northern .... 1 03 on Dec 13)
+1897-12,14,3/2,spread,checked against page image: printed as read (red winter .... 1 01 and northern .... 1 00 on Dec 17)

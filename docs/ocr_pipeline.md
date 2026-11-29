@@ -80,9 +80,44 @@ No. 2 spring cash, then three "Regular No. 2" delivery months. Each cell is the 
   with `models/cbot1892_split.npz`, joining fraction halves split along the bar, fixed digit-line height).
   Labelling work (cluster labels, fraction labels, fixes) is kept in `models/labels/cbot1892/`.
 
+## Chicago 1893, 1896, 1897, 1899
+
+Same report series and table as 1892 (left-hand page of each month, wheat columns of the top table; corn left
+`blank`). Layouts `layouts/cbot_1893.json`, `cbot_1896.json`, `cbot_1897.json`, `cbot_1899.json`; delivery-month
+headers were read from each page image.
+
+The typeface is the 1892 one, but the 1892 model misread glyphs it had not seen (8 read as 3 at the 81-82 price
+level, digits touching a leader dot, 9s and 2s cut by a row line). Rather than relabel from scratch, each year's
+model extends the previous one (`augment_model.py`): about 240 glyphs farthest from the old model were labelled by
+eye (`models/labels/cbot<year>/glyph_labels.csv`), plus, for 1893, clean digit clusters. Chain:
+`cbot1892` → `cbot1893` → `cbot1896` → `cbot1897`; 1899 reads well with `cbot1897` unchanged. The split model is
+still `cbot1892_split.npz`.
+
+| Year | Source id | Leaves (pp.) | Wheat prices | Trading days | Checks (all reviewed) | Cells by hand | Spot check |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1893 | `annualreportoftr3618chic` | 116–138 (60–82) | 1,902 | 295 | 10 | 18 | 149/149 (1 sampled cell blank) |
+| 1896 | `annualreportoftr3918chic` | 154–176 (60–82) | 1,745 | 301 | 8 | 12 | 150/150 |
+| 1897 | `annualreportoftr4018chic` | 142–164 (62–84) | 2,344 | 299 | 28 | 15 | 149/150, error fixed |
+| 1899 | `annualreportoftr4218chic` | 154–176 (62–84) | 1,979 | 299 | 9 | 1 | 150/150 |
+
+Spot-check samples are in `data/interim/ocr/<id>/spot_check_sample.csv`.
+
+- **1893.** Late January's February contract is quoted as a high only (`.... @ 74½`); recorded as a single quote.
+- **1896.** One smudged digit (Mar 24 June high) read as 63 from the neighbouring days; noted in the override.
+- **1897.** From October the table adds cash No. 2 red winter and No. 1 northern spring, and December has four
+  delivery months, so those pages have 5–7 wheat columns. December 1897 (the Leiter corner) has prices of $1 and
+  over, printed `1 03`, which parse as 103; ranges of up to 9¢ a day in December and on Aug 24 are as printed.
+  One low printed `24⅜` (Sept., Jul 31) is a misprint for 74⅜. November and December cells are set against the
+  column rule, so those two pages take a narrower left `cell_pad` (a per-page `cell_pad` override, new in
+  `extract_glyphs.py`). The spot check found one cell with a leader-dot speck read as a leading 3 (`3 95¾`); the
+  same error in the next row was fixed too.
+- **1899.** The cash column is headed only "Cash" and the futures "Regular" (no grade); `grade` is recorded as
+  printed ("grade not stated" / "Regular").
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`).
-2. Run `extract_glyphs.py`. If the typeface differs, run `label_glyphs.py` to build a model.
+2. Run `extract_glyphs.py`. If the typeface differs, run `label_glyphs.py` to build a model. If it is the same
+   typeface but the checks show many misreads, label the old model's outliers and extend it with `augment_model.py`.
 3. Run `build_daily_record.py`, review every check, add overrides, repeat until 0 unresolved.
 4. Run `spot_check.py` and read the sample by eye. Record the result here.

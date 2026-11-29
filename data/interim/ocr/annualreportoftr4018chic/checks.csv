@@ -1,0 +1,29 @@
+month,date,column,check,detail,row,col,resolution
+1897-03,1897-03-22,date,day_number,row aligned to 1897-03-22 but its date cell reads '2',18,0,checked against page image: date cell prints 22; day number misread
+1897-07,1897-07-12,date,day_number,row aligned to 1897-07-12 but its date cell reads '1/4.',7,0,checked against page image: date cell prints 12; day number misread
+1897-07,1897-07-17,date,day_number,row aligned to 1897-07-17 but its date cell reads '7..',12,0,checked against page image: date cell prints 17; day number misread
+1897-08,1897-08-23,future|Regular No. 2|Sept.,range,low 94.625 / high 100.0 read from '945/8@100',18,3,checked against page image: printed as read (94⅝ @ 1 00)
+1897-08,1897-08-24,future|Regular No. 2|Dec.,range,low 91.0 / high 98.0 read from '91@98',19,2,checked against page image: printed as read (91 @ 98; the Aug 24 1897 break)
+1897-08,1897-08-24,future|Regular No. 2|Sept.,range,low 89.75 / high 96.5 read from '893/4@961/2',19,3,checked against page image: printed as read (89¾ @ 96½)
+1897-08,1897-08-24,future|Regular No. 2|May,range,low 91.375 / high 97.5 read from '913/8@971/2',19,4,checked against page image: printed as read (91⅜ @ 97½)
+1897-08,1897-08-28,date,day_number,row aligned to 1897-08-28 but its date cell reads '23.',23,0,checked against page image: date cell prints 28; day number misread
+1897-09,1897-09-25,date,day_number,row aligned to 1897-09-25 but its date cell reads '21',20,0,checked against page image: date cell prints 25; day number misread
+1897-10,1897-10-25,date,day_number,row aligned to 1897-10-25 but its date cell reads '23',19,0,checked against page image: date cell prints 25; day number misread
+1897-11,1897-11-26,date,day_number,row aligned to 1897-11-26 but its date cell reads '23.',21,0,checked against page image: date cell prints 26; day number misread
+1897-12,1897-12-09,future|Regular No. 2|Dec.,range,low 100.0 / high 109.0 read from '100@109',7,4,checked against page image: printed as read (1 00 @ 1 09; December corner)
+1897-12,1897-12-10,future|Regular No. 2|Dec.,range,low 102.0 / high 108.0 read from '102@108',8,4,checked against page image: printed as read (1 02 @ 1 08)
+1897-12,1897-12-13,future|Regular No. 2|Dec.,range,low 96.5 / high 105.0 read from '961/2@105',10,4,checked against page image: printed as read (96½ @ 1 05)
+1897-12,1897-12-14,future|Regular No. 2|Dec.,range,low 96.5 / high 103.0 read from '961/2@103',11,4,checked against page image: printed as read (96½ @ 1 03)
+1897-12,1897-12-28,future|Regular No. 2|Dec.,range,low 95.0 / high 100.25 read from '95@1001/4',22,4,checked against page image: printed as read (95 @ 1 00¼)
+1897-08,1897-08-26,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,93.0 -> 100.0 -> 94.25,21,1,checked against page image: printed as read (cash .... 1 00 on Aug 26)
+1897-04,1897-04-19,wheat|Regular No. 2|future|1897-05|May,price_jump,73.75 -> 78.0 -> 74.125,13,2,checked against page image: printed as read (May 74⅜ @ 78 on Apr 19)
+1897-04,1897-04-19,wheat|Regular No. 2|future|1897-07|July,price_jump,73.5 -> 78.0 -> 73.75,13,3,checked against page image: printed as read (July 73⅞ @ 78 on Apr 19)
+1897-09,1897-09-13,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,96.25 -> 91.5 -> 94.875,9,1,checked against page image: printed as read (cash 91½ @ 96½ on Sep 13)
+1897-08,1897-08-26,wheat|Regular No. 2|future|1897-09|Sept.,price_jump,90.375 -> 93.5 -> 88.5,21,3,checked against page image: printed as read (Sept. 93½ @ 96 on Aug 26)
+1897-04,1897-04-19,wheat|Regular No. 2|future|1897-09|Sept.,price_jump,71.0 -> 75.5 -> 71.375,13,4,checked against page image: printed as read (Sept. 71¼ @ 75½ on Apr 19)
+1897-08,1897-08-26,wheat|Regular No. 2|future|1897-12|Dec.,price_jump,92.5 -> 98.5 -> 92.0,21,2,checked against page image: printed as read (Dec. 98½ @ 1 03½ on Aug 26)
+1897-08,1897-08-26,wheat|Regular No. 2|future|1897-12|Dec.,price_jump,97.0 -> 103.5 -> 96.0,21,2,checked against page image: printed as read (Dec. 98½ @ 1 03½ on Aug 26)
+1897-08,1897-08-26,wheat|Regular No. 2|future|1898-05|May,price_jump,92.25 -> 95.5 -> 90.25,21,4,checked against page image: printed as read (May 95½ @ 98 on Aug 26)
+1897-12,1897-12-13,Cash No. 1 northern spring No. 1 northern spring vs Cash No. 2 red winter No. 2 red winter,spread,"103.0 vs 104.0: difference -1.000, usually +0.000",10,3/2,checked against page image: printed as read (red winter .... 1 04 and northern .... 1 03 on Dec 13)
+1897-12,1897-12-17,Cash No. 1 northern spring No. 1 northern spring vs Cash No. 2 red winter No. 2 red winter,spread,"100.0 vs 101.0: difference -1.000, usually +0.000",14,3/2,checked against page image: printed as read (red winter .... 1 01 and northern .... 1 00 on Dec 17)
+1897-05,1897-05-22,June Regular No. 2 vs July Regular No. 2,spread,"72.5 vs 70.75: difference +1.750, usually +0.750",18,2/3,checked against page image: printed as read (June .... 72½ on May 22)

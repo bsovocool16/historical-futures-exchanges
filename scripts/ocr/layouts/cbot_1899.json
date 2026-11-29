@@ -1,0 +1,213 @@
+{
+ "source_id": "annualreportoftr4218chic",
+ "exchange": "CBOT",
+ "commodity": "wheat",
+ "image_pattern": "data/raw/ia/annualreportoftr4218chic/jp2/annualreportoftr4218chic_{leaf:04d}.jp2",
+ "notes": "Chicago Board of Trade 1899 report (v.42), 'Daily current prices for the leading speculative articles. Cash, and deliverable in succeeding months at sellers' option as to time'. Left-hand page of each month, top table only (wheat and corn). Cells are daily low @ high ranges, or a single price after leader dots. Headers copied as printed. Corn columns are set to blank for now: their figures are set so tight that digits touch the '@' and the glyph cutter merges them. In 1899 the cash column is headed only 'Cash, per bu.' (no grade) and the futures 'Regular' (no grade number); recorded as printed.",
+ "rotation": "none",
+ "scale": 0.72,
+ "normalize": true,
+ "grid": "strong_rules",
+ "table_index": 0,
+ "date_tail": 250,
+ "weekly_totals": false,
+ "glyph_model": "scripts/ocr/models/cbot1897_glyphs.npz",
+ "glyph_overrides": "scripts/ocr/models/annualreportoftr4218chic_overrides.csv",
+ "cell_overrides": "scripts/ocr/models/annualreportoftr4218chic_cell_overrides.csv",
+ "checks_reviewed": "scripts/ocr/models/annualreportoftr4218chic_checks_reviewed.csv",
+ "glyph_params": {
+  "MAX_GLYPH_W": 18,
+  "SPLIT_W": 36,
+  "FRAC_MAX_W": 27,
+  "RULE_H": 40,
+  "LINE_H": 23
+ },
+ "split_model": "scripts/ocr/models/cbot1892_split.npz",
+ "merge_fractions_with_model": true,
+ "cell_pad": [
+  7,
+  8
+ ],
+ "pages": [
+  {
+   "month": "1899-01",
+   "leaf": 154,
+   "page": 62,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|February",
+    "future|Regular|May",
+    "future|Regular|July",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-02",
+   "leaf": 156,
+   "page": 64,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|May",
+    "future|Regular|July",
+    "future|Regular|Sept.",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-03",
+   "leaf": 158,
+   "page": 66,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|May",
+    "future|Regular|July",
+    "future|Regular|Sept.",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-04",
+   "leaf": 160,
+   "page": 68,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|May",
+    "future|Regular|July",
+    "future|Regular|Sept.",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-05",
+   "leaf": 162,
+   "page": 70,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|July",
+    "future|Regular|Sept.",
+    "future|Regular|Dec.",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-06",
+   "leaf": 164,
+   "page": 72,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|July",
+    "future|Regular|Sept.",
+    "future|Regular|Dec.",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-07",
+   "leaf": 166,
+   "page": 74,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|Aug.",
+    "future|Regular|Sept.",
+    "future|Regular|Dec.",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-08",
+   "leaf": 168,
+   "page": 76,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|Sept.",
+    "future|Regular|Dec.",
+    "future|Regular|May",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-09",
+   "leaf": 170,
+   "page": 78,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|Oct.",
+    "future|Regular|Dec.",
+    "future|Regular|May",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-10",
+   "leaf": 172,
+   "page": 80,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|Nov.",
+    "future|Regular|Dec.",
+    "future|Regular|May",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-11",
+   "leaf": 174,
+   "page": 82,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|Dec.",
+    "future|Regular|Jan.",
+    "future|Regular|May",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1899-12",
+   "leaf": 176,
+   "page": 84,
+   "columns": [
+    "date",
+    "cash|grade not stated",
+    "future|Regular|Jan.",
+    "future|Regular|May",
+    "future|Regular|July",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  }
+ ]
+}

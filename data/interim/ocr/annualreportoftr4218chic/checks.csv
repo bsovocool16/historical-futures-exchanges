@@ -1,0 +1,10 @@
+month,date,column,check,detail,row,col,resolution
+1899-06,1899-06-26,date,day_number,row aligned to 1899-06-26 but its date cell reads '2(1',21,0,checked against page image: date cell prints 26; day number misread
+1899-07,1899-07-25,date,day_number,row aligned to 1899-07-25 but its date cell reads '2(5.',18,0,checked against page image: date cell prints 25; day number misread
+1899-07,1899-07-26,date,day_number,row aligned to 1899-07-26 but its date cell reads '23',19,0,checked against page image: date cell prints 26; day number misread
+1899-01,1899-01-16,July Regular vs Cash grade not stated grade not stated,spread,"68.75 vs 68.75: difference +0.000, usually +1.062",11,4/1,checked against page image: printed as read (cash 68¾ @ 70; July 68¾ @ 69⅜ on Jan 16)
+1899-04,1899-04-03,July Regular vs Cash grade not stated grade not stated,spread,"71.875 vs 70.5: difference +1.375, usually +0.375",1,3/1,checked against page image: printed as read (cash 70½ @ 73½; July 71⅞ @ 73⅝ on Apr 3)
+1899-05,1899-05-16,Sept. Regular vs Cash grade not stated grade not stated,spread,"69.625 vs 69.875: difference -0.250, usually +0.812",13,3/1,checked against page image: printed as read (cash 69⅞ @ 71¼; Sept. 69⅝ @ 71 on May 16)
+1899-10,1899-10-16,May Regular vs Cash grade not stated grade not stated,spread,"74.375 vs 70.5: difference +3.875, usually +5.000",11,4/1,checked against page image: printed as read (cash 70½ @ 71¾; May 74⅜ @ 74⅞ on Oct 16)
+1899-11,1899-11-23,May Regular vs Cash grade not stated grade not stated,spread,"70.75 vs 67.5: difference +3.250, usually +4.375",19,4/1,checked against page image: printed as read (cash 67½ @ 69½; May 70¾ @ 71⅛ on Nov 23)
+1899-11,1899-11-24,May Regular vs Cash grade not stated grade not stated,spread,"70.25 vs 67.0: difference +3.250, usually +4.375",20,4/1,checked against page image: printed as read (cash 67 @ 68½; May 70¼ @ 70⅞ on Nov 24)
