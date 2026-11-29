@@ -19,10 +19,10 @@ Years with both exchanges so far: **1891, 1892 and 1893** (Chicago is extracted 
 
 ## What it shows
 
-- Chicago is above Minneapolis every year, but nearly always by less than the rail tariff: Minneapolis No. 1
+- Chicago is above Minneapolis in most months, but nearly always by less than the rail tariff: Minneapolis No. 1
   Northern traded above "Chicago less freight". Minneapolis wheat was not priced as wheat waiting to go to Chicago.
 - **Spring 1891 runs the other way.** Minneapolis June and July 1891 futures traded above Chicago (July: on average
-  3.2¢ over, up to 6.6¢ in May), when old-crop spring wheat was short in the Northwest before harvest.
+  3.2¢ over, up to 6.6¢ in May). A plausible reason, not yet checked: old-crop spring wheat short in the Northwest before harvest.
 - The gap roughly doubled from 1892 to 1893 and came close to the tariff for much of 1893.
 - **Spring 1893.** Chicago May 1893 wheat ran away from Minneapolis in March–April 1893, peaking 20¾¢ over on
   April 12 (Chicago 87¢, Minneapolis 66¼¢) and collapsing within days. This is the one stretch where the gap is far
