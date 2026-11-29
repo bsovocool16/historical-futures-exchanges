@@ -1,0 +1,271 @@
+{
+ "source_id": "coo_31924096326198",
+ "source_url": "https://hdl.handle.net/2027/coo.31924096326198",
+ "exchange": "MPLS",
+ "commodity": "wheat",
+ "image_pattern": "data/raw/hathi/coo_31924096326198/coo_31924096326198_{leaf:04d}.png",
+ "scan_page_field": "pdf_page",
+ "notes": "Sixteenth annual report (year 1898), HathiTrust coo.31924096326198 (Cornell copy). Page images from branch raw/mpls-table-pages (lossless 12-page extracts of the PDF Ben supplied); 'leaf' is the page number in the full PDF. Monthly tables 'giving the opening, highest, lowest and closing price of Minneapolis wheat market', sideways, printed page = PDF page - 5. No receipts/shipments on these pages.",
+ "scale": 0.58,
+ "rotation": "cw",
+ "weekly_totals": false,
+ "min_row_prices": 3,
+ "glyph_params": {
+  "FRAC_MAX_W": 32,
+  "FRAC_GAP": 10,
+  "SPLIT_W": 28,
+  "DASH_NOMERGE": true,
+  "ARC_MAX_W": 9,
+  "ARC_GAP": 7,
+  "THIN_RULE_H": 12,
+  "MIN_GLYPH_W": 3,
+  "MAX_GLYPH_W": 17,
+  "SPLIT_FLAT_W": 24,
+  "INT_PITCH": 14.5,
+  "LINE_H": 23
+ },
+ "merge_fractions_with_model": true,
+ "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
+ "glyph_model": "scripts/ocr/models/mpls1894_glyphs.npz",
+ "glyph_overrides": "scripts/ocr/models/coo_31924096326198_overrides.csv",
+ "cell_overrides": "scripts/ocr/models/coo_31924096326198_cell_overrides.csv",
+ "checks_reviewed": "scripts/ocr/models/coo_31924096326198_checks_reviewed.csv",
+ "pages": [
+  {
+   "month": "1898-01",
+   "leaf": 55,
+   "page": 50,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|January.|close",
+    "future|No. 1 Northern|January.|close",
+    "future|No. 1 Northern|May.|open",
+    "future|No. 1 Northern|May.|high",
+    "future|No. 1 Northern|May.|low",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 1 Northern|Sept.|close",
+    "future|No. 2 Northern|January.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-02",
+   "leaf": 56,
+   "page": 51,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|Feb.|close",
+    "future|No. 1 Northern|Feb.|close",
+    "future|No. 1 Northern|May.|open",
+    "future|No. 1 Northern|May.|high",
+    "future|No. 1 Northern|May.|low",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 1 Northern|Sept.|close",
+    "future|No. 2 Northern|Feb.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-03",
+   "leaf": 57,
+   "page": 52,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|March.|close",
+    "future|No. 1 Northern|March.|close",
+    "future|No. 1 Northern|May.|open",
+    "future|No. 1 Northern|May.|high",
+    "future|No. 1 Northern|May.|low",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 1 Northern|September.|close",
+    "future|No. 2 Northern|March.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-04",
+   "leaf": 58,
+   "page": 53,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|April.|close",
+    "future|No. 1 Northern|April.|close",
+    "future|No. 1 Northern|May.|open",
+    "future|No. 1 Northern|May.|high",
+    "future|No. 1 Northern|May.|low",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 1 Northern|Sept.|close",
+    "future|No. 1 Northern|Dec.|close",
+    "future|No. 2 Northern|April.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-05",
+   "leaf": 59,
+   "page": 54,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|May.|close",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 1 Northern|July.|open",
+    "future|No. 1 Northern|July.|high",
+    "future|No. 1 Northern|July.|low",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 1 Northern|Sept.|close",
+    "future|No. 1 Northern|Dec.|close",
+    "future|No. 2 Northern|May.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-06",
+   "leaf": 60,
+   "page": 55,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|June.|close",
+    "future|No. 1 Northern|June.|close",
+    "future|No. 1 Northern|July.|open",
+    "future|No. 1 Northern|July.|high",
+    "future|No. 1 Northern|July.|low",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 1 Northern|September.|close",
+    "future|No. 1 Northern|December.|close",
+    "future|No. 2 Northern|June.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-07",
+   "leaf": 61,
+   "page": 56,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|July.|close",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 1 Northern|September.|open",
+    "future|No. 1 Northern|September.|high",
+    "future|No. 1 Northern|September.|low",
+    "future|No. 1 Northern|September.|close",
+    "future|No. 1 Northern|Dec.|close",
+    "future|No. 2 Northern|July.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-08",
+   "leaf": 62,
+   "page": 57,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|August.|close",
+    "future|No. 1 Northern|August.|close",
+    "future|No. 1 Northern|September.|open",
+    "future|No. 1 Northern|September.|high",
+    "future|No. 1 Northern|September.|low",
+    "future|No. 1 Northern|September.|close",
+    "future|No. 1 Northern|Dec.|close",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 2 Northern|August.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-09",
+   "leaf": 63,
+   "page": 58,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|September.|close",
+    "future|No. 1 Northern|September.|close",
+    "future|No. 1 Northern|December.|open",
+    "future|No. 1 Northern|December.|high",
+    "future|No. 1 Northern|December.|low",
+    "future|No. 1 Northern|December.|close",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 2 Northern|September.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-10",
+   "leaf": 64,
+   "page": 59,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|October.|close",
+    "future|No. 1 Northern|October.|close",
+    "future|No. 1 Northern|December.|open",
+    "future|No. 1 Northern|December.|high",
+    "future|No. 1 Northern|December.|low",
+    "future|No. 1 Northern|December.|close",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 2 Northern|October.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-11",
+   "leaf": 65,
+   "page": 60,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|Nov.|close",
+    "future|No. 1 Northern|Nov.|close",
+    "future|No. 1 Northern|December.|open",
+    "future|No. 1 Northern|December.|high",
+    "future|No. 1 Northern|December.|low",
+    "future|No. 1 Northern|December.|close",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 2 Northern|Nov.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  },
+  {
+   "month": "1898-12",
+   "leaf": 66,
+   "page": 61,
+   "columns": [
+    "date",
+    "future|No. 1 Hard|December.|close",
+    "future|No. 1 Northern|December.|close",
+    "future|No. 1 Northern|May.|open",
+    "future|No. 1 Northern|May.|high",
+    "future|No. 1 Northern|May.|low",
+    "future|No. 1 Northern|May.|close",
+    "future|No. 1 Northern|July.|close",
+    "future|No. 2 Northern|December.|close",
+    "track|No. 1 Hard|close",
+    "track|No. 1 Northern|close",
+    "track|No. 2 Northern|close"
+   ]
+  }
+ ]
+}
