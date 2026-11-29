@@ -8,6 +8,7 @@
  "rotation": "cw",
  "weekly_totals": false,
  "min_row_prices": 3,
+ "dot_is_dash": true,
  "glyph_params": {
   "FRAC_MAX_W": 32,
   "FRAC_GAP": 10,
@@ -20,7 +21,9 @@
   "MAX_GLYPH_W": 17,
   "SPLIT_FLAT_W": 24,
   "INT_PITCH": 14.5,
-  "LINE_H": 23
+  "LINE_H": 23,
+  "LINE_AT_CY": 1,
+  "FRAC_DESC": 2
  },
  "merge_fractions_with_model": true,
  "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
@@ -48,6 +51,20 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    703,
+    886,
+    1088,
+    1271,
+    1452,
+    1650,
+    1851,
+    2033,
+    2216,
+    2414,
+    2616,
+    2871
    ]
   },
   {
@@ -67,6 +84,20 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    769,
+    956,
+    1155,
+    1336,
+    1517,
+    1718,
+    1917,
+    2098,
+    2280,
+    2480,
+    2680,
+    2880
    ]
   },
   {
@@ -87,6 +118,21 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    718,
+    902,
+    1101,
+    1284,
+    1465,
+    1665,
+    1864,
+    2045,
+    2226,
+    2427,
+    2554,
+    2682,
+    2853
    ]
   },
   {
@@ -107,6 +153,21 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    702,
+    886,
+    1087,
+    1270,
+    1452,
+    1651,
+    1850,
+    2033,
+    2216,
+    2414,
+    2544,
+    2670,
+    2860
    ]
   },
   {
@@ -126,7 +187,8 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
-   ]
+   ],
+   "scale": 1.16
   },
   {
    "month": "1895-06",
@@ -146,6 +208,21 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    748,
+    933,
+    1132,
+    1314,
+    1495,
+    1695,
+    1903,
+    2085,
+    2266,
+    2466,
+    2593,
+    2721,
+    2880
    ]
   },
   {
@@ -165,6 +242,20 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    720,
+    902,
+    1101,
+    1285,
+    1466,
+    1665,
+    1865,
+    2048,
+    2230,
+    2430,
+    2630,
+    2877
    ]
   },
   {
@@ -207,6 +298,20 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    708,
+    893,
+    1095,
+    1277,
+    1460,
+    1659,
+    1859,
+    2041,
+    2223,
+    2420,
+    2624,
+    2869
    ]
   },
   {
@@ -226,6 +331,20 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    733,
+    918,
+    1118,
+    1294,
+    1470,
+    1671,
+    1870,
+    2046,
+    2223,
+    2423,
+    2625,
+    2871
    ]
   },
   {
@@ -245,6 +364,20 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    713,
+    897,
+    1097,
+    1280,
+    1462,
+    1661,
+    1861,
+    2044,
+    2226,
+    2425,
+    2627,
+    2871
    ]
   },
   {
@@ -263,6 +396,19 @@
     "track|No. 1 Hard|close",
     "track|No. 1 Northern|close",
     "track|No. 2 Northern|close"
+   ],
+   "grid_x": [
+    915,
+    1115,
+    1291,
+    1468,
+    1668,
+    1867,
+    2044,
+    2220,
+    2420,
+    2623,
+    2869
    ]
   }
  ]

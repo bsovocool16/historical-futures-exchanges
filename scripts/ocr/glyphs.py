@@ -38,6 +38,11 @@ INT_PITCH = None  # fixed digit advance (px): a cell that starts with a full-hei
 #                   within +/- PITCH_SLACK px of the nominal one
 INT_DIGITS = 2
 PITCH_SLACK = 3
+LINE_AT_CY = None  # LINE_H set: when fewer than two full-height pieces are found (broken type, where digits
+#                    fall apart into short pieces and the tall pieces are fraction halves), the text line is
+#                    centred on the row centre plus this offset instead of on the tall pieces
+FRAC_DESC = None  # INT_PITCH: a number after a dash whose ink reaches this many px below the line and that is no
+#                   wider than FRAC_MAX_W is a fraction on its own (its denominator descends), not two digits
 
 
 def _box(lab, ids):
@@ -97,6 +102,9 @@ def _pitch_cell(lab, comps, line):
         x0 = min(c["x0"] for c in seg)
         x1 = max(c["x1"] for c in seg)
         sf = starts_full(m, x0)
+        if FRAC_DESC is not None and si > 0 and x1 - x0 <= (FRAC_MAX_W or 32) \
+                and max(c["y1"] for c in seg) >= line[1] + FRAC_DESC:
+            sf = False
         if sf and x1 - x0 >= INT_DIGITS * INT_PITCH - (4 if si == 0 else 1):
             prof = m[max(line[0] - 2, 0):line[1] + 3].sum(0)
             cuts = [x0]
@@ -167,6 +175,7 @@ def segment(win, cy, half_pitch=14.5):
 
     Returns (glyphs, labels, line) where line = (top, bottom) of the row's
     full-height digits, or None when the cell holds no digit-sized ink."""
+    cy0 = cy
     comps, lab = components(win)
     comps = [c for c in comps if not _is_rule(c)]
     tall = [c for c in comps if DIGIT_H[0] <= c["y1"] - c["y0"] <= DIGIT_H[1] and abs(c["cy"] - cy) < half_pitch]
@@ -176,6 +185,14 @@ def segment(win, cy, half_pitch=14.5):
         line = (bot - LINE_H, bot) if LINE_H else (int(np.median([c["y0"] for c in tall])), bot)
     else:
         line = None
+    if LINE_AT_CY is not None and LINE_H and any(c["y1"] - c["y0"] >= 8 and abs(c["cy"] - cy0) < half_pitch for c in comps):
+        full = [c for c in comps if c["y1"] - c["y0"] >= LINE_H - 4 and abs(c["cy"] - cy0) < half_pitch]
+        if len(full) >= 2:
+            bot = int(np.median([c["y1"] for c in full]))
+        else:
+            bot = int(round(cy0 + LINE_AT_CY + LINE_H / 2))
+        line = (bot - LINE_H, bot)
+        cy = bot - LINE_H / 2
     mine = [c for c in comps if abs(c["cy"] - cy) < half_pitch]
     big = [c for c in mine if not _is_dot(c)]
     small = [c for c in mine if _is_dot(c)]
