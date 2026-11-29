@@ -1,0 +1,11 @@
+month,row,col,check,resolution
+1893-02,17,0,day_number,checked against page image: date cell prints 23; day number misread
+1893-02,20,3,unreadable,checked against page image: no quote printed (leader dots only); a speck was read as a digit
+1893-03,24,2,range,checked against page image: printed as read (75¾ @ 82¾)
+1893-04,8,2,range,checked against page image: printed as read (84 @ 90)
+1893-04,9,2,range,checked against page image: printed as read (80 @ 86)
+1893-12,1,4,unreadable,checked against page image: no quote printed (leader dots only)
+1893-12,10,0,day_number,checked against page image: date cell prints 13; day number misread
+1893-12,13,2,unreadable,checked against page image: no quote printed (leader dots only)
+1893-08,6,1,price_jump,checked against page image: printed as read (cash .. 59 on Aug 8; ranges 59-60 on the days around it)
+1893-01,11,2,price_jump,checked against page image: printed as read (Feb. .... 78⅞ on Jan 16; May fell 4¢ over the same days)

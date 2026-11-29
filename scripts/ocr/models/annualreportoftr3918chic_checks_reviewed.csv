@@ -1,0 +1,9 @@
+month,row,col,check,resolution
+1896-06,20,0,day_number,checked against page image: date cell prints 24; day number misread
+1896-10,20,1,price_jump,checked against page image: printed as read (cash .... 68 on Oct 26 and 67 @ 72 on Oct 27)
+1896-10,21,1,price_jump,checked against page image: printed as read (cash .... 68 on Oct 26 and 67 @ 72 on Oct 27)
+1896-01,20,1/2,spread,checked against page image: printed as read (cash .... 64 on Jan 25)
+1896-06,25,1/4,spread,checked against page image: printed as read (cash .... 55¼ on Jun 30)
+1896-08,9,1/2,spread,checked against page image: printed as read (cash .... 56 on Aug 12)
+1896-08,16,3/4,spread,checked against page image: printed as read (Oct. ... 57⅝ on Aug 20)
+1896-12,3,2/4,spread,checked against page image: printed as read (Jan. 79½ @ 80½ on Dec 4)
