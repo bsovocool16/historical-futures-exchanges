@@ -97,7 +97,7 @@ No. 2 Northern (August adds "New 1 Nor.", printed as dots only). From November 1
 the December to the May option (`columns_from` in the layout).
 
 - Output: 3,613 prices (open, high, low, close, ranges as `<type>_low/_high`), each with printed page and PDF page.
-- 77 checks fired after the final model; all reviewed against page images. About 120 cells read by hand
+- 76 checks fired after the final model; all reviewed against page images. 123 cells read by hand
   (`models/coo_31924096326149_cell_overrides.csv`), most of them found by reviewing all 203 low-confidence cells.
 - Spot check of 150 random cells (seed 4242) after that review: 150 correct
   (`data/interim/ocr/coo_31924096326149/spot_check_sample.csv`). An earlier sample, before the low-confidence
