@@ -1,0 +1,53 @@
+1898-01-07
+90 95
+90.75 93
+92 93
+101 # high position only
+99 # high position only
+96.25 97
+100 103.5
+103 105
+104 105.75
+101 103.5
+100.5 102.5
+102 103.75
+100.5 102
+103.25 104.25
+104.5 106
+-
+112.5 120
+118.5 145
+151 178
+137 148
+150 160
+107 # high position only
+70 91
+92 94
+85 86
+85 # high position only
+86 87
+86 88
+86 88
+73 76
+-
+75 # high position only
+-
+-
+67 # high position only
+62.75 # high position only
+67 # high position only
+67.5 # high position only
+64 67.875
+62.25 63.5
+-
+64.75 65.75
+68 70.125
+66.125 67.125
+65.5 66.125
+-
+67 # high position only
+-
+64.75 65.75
+-
+-
+68.25 # high position only
