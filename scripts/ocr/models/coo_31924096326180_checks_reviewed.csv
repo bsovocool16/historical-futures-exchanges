@@ -32,6 +32,8 @@ month,row,col,check,resolution
 1897-08,23,2,price_jump,checked against page image: kept as printed
 1897-08,24,10,price_jump,checked against page image: kept as printed
 1897-08,26,10,price_jump,checked against page image: kept as printed
+1897-08,14,11,price_jump,checked against page image: kept as printed
+1897-08,15,11,price_jump,checked against page image: kept as printed
 1897-08,22,14,price_jump,checked against page image: kept as printed
 1897-08,22,14,price_jump,checked against page image: kept as printed
 1897-08,24,14,price_jump,checked against page image: kept as printed
@@ -46,7 +48,6 @@ month,row,col,check,resolution
 1897-03,14,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
 1897-03,20,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
 1897-05,11,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
-1897-06,11,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
 1897-06,27,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
 1897-07,10,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
 1897-08,11,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
