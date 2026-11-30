@@ -64,9 +64,10 @@ Rules:
 | 1889 | 258 | Indianapolis Journal |
 | 1890–1892 | 0 | In progress (Indianapolis Journal). |
 | 1893 | 227 | Indianapolis Journal |
-| 1894–1900 | 0 | In progress (Indianapolis Journal). |
+| 1894 | 266 | Indianapolis Journal |
+| 1895–1900 | 0 | In progress (Indianapolis Journal). |
 
-There are 1,241 days and 1,606 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
+There are 1,507 days and 1,873 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
 only futures were quoted), the page search missed the issue, or the crop cut off the price line.
 1889–1900 is next. It goes slowly because Chronicling America rate-limits automated access.
 
@@ -97,7 +98,7 @@ Special cases:
   - Large moves in 1887–88 include the May–June 1887 squeeze (cash 91 bid on 6 June, 84¾ on 14 June) and
     Hutchinson's September 1888 corner (cash 96@100 on 24 Sep up to 115@117 on 8 Oct 1888).
   - Evident misprints are corrected, with the printed value in the note. For example, 16 Sep 1887 printed 63⅜, used
-    73⅜, 20 Jun 1889 printed 74¾, used 84¾, and 24 May 1893 printed 76½, used 70½. Dubious values kept as printed are flagged in the note (24 Feb 1887, 18 Aug 1887, 31 Aug 1887).
+    73⅜, 20 Jun 1889 printed 74¾, used 84¾, 24 May 1893 printed 76½, used 70½, 13 Mar 1894 printed 67¼, used 57¼, and 6 Oct 1894 printed 57¾, used 51¾. Dubious values kept as printed are flagged in the note (24 Feb 1887, 18 Aug 1887, 31 Aug 1887).
 
 ## Freight: `data/processed/freight_rates_toledo_chicago.csv`
 
