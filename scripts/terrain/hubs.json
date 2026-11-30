@@ -1,17 +1,87 @@
 {
   "_doc": "Hubs on the price-dislocation terrain map. Chicago (CBOT) is the datum. For each other hub, implied = Chicago futures price + freight_sign * freight (freight_sign -1: the hub ships to Chicago, so the law of one price puts it at Chicago less freight; +1: the hub buys from Chicago). Elevation = local - implied, in cents per bushel. A hub is drawn from the data as soon as daily_prices_*.csv rows with its exchange code and futures_grade exist and a freight file is listed; until then it shows as 'awaiting data'. Add a hub: add an entry here (and its freight CSV in data/processed/, same columns as freight_rates_stpaul_chicago.csv) and re-run build_terrain.py.",
-  "datum": {"code": "CBOT", "name": "Chicago", "lat": 41.88, "lon": -87.63, "futures_grade": ["Regular No. 2", "Regular"]},
+  "datum": {
+    "code": "CBOT",
+    "name": "Chicago",
+    "lat": 41.88,
+    "lon": -87.63,
+    "futures_grade": [
+      "Regular No. 2",
+      "Regular"
+    ]
+  },
   "hubs": [
-    {"code": "MPLS", "name": "Minneapolis", "lat": 44.98, "lon": -93.27,
-     "futures_grade": ["No. 1 Northern"], "freight_sign": -1,
-     "freight": {"file": "freight_rates_stpaul_chicago.csv",
-                 "route": "St. Paul to Chicago, all rail",
-                 "rate_types": ["published tariff", "reported ruling rate"]}},
-    {"code": "DLTH", "name": "Duluth", "lat": 46.79, "lon": -92.10, "freight_sign": -1},
-    {"code": "MILW", "name": "Milwaukee", "lat": 43.04, "lon": -87.91, "freight_sign": -1},
-    {"code": "STL", "name": "St. Louis", "lat": 38.63, "lon": -90.20, "freight_sign": -1},
-    {"code": "KC", "name": "Kansas City", "lat": 39.10, "lon": -94.58, "freight_sign": -1},
-    {"code": "TOL", "name": "Toledo", "lat": 41.65, "lon": -83.54, "freight_sign": 1},
-    {"code": "CIN", "name": "Cincinnati", "lat": 39.10, "lon": -84.51, "freight_sign": 1}
+    {
+      "code": "MPLS",
+      "name": "Minneapolis",
+      "lat": 44.98,
+      "lon": -93.27,
+      "futures_grade": [
+        "No. 1 Northern"
+      ],
+      "freight_sign": -1,
+      "freight": {
+        "file": "freight_rates_stpaul_chicago.csv",
+        "route": "St. Paul to Chicago, all rail",
+        "rate_types": [
+          "published tariff",
+          "reported ruling rate"
+        ]
+      }
+    },
+    {
+      "code": "DLTH",
+      "name": "Duluth",
+      "lat": 46.79,
+      "lon": -92.1,
+      "freight_sign": -1
+    },
+    {
+      "code": "MILW",
+      "name": "Milwaukee",
+      "lat": 43.04,
+      "lon": -87.91,
+      "freight_sign": -1,
+      "futures_grade": [
+        "No. 2 spring",
+        "No. 1 Northern"
+      ],
+      "freight": {
+        "file": "freight_rates_milwaukee_chicago.csv",
+        "route": "Milwaukee and Chicago to Buffalo by lake (differential)",
+        "rate_types": [
+          "weekly lake differential via Buffalo",
+          "season median lake differential via Buffalo"
+        ]
+      }
+    },
+    {
+      "code": "STL",
+      "name": "St. Louis",
+      "lat": 38.63,
+      "lon": -90.2,
+      "freight_sign": -1
+    },
+    {
+      "code": "KC",
+      "name": "Kansas City",
+      "lat": 39.1,
+      "lon": -94.58,
+      "freight_sign": -1
+    },
+    {
+      "code": "TOL",
+      "name": "Toledo",
+      "lat": 41.65,
+      "lon": -83.54,
+      "freight_sign": 1
+    },
+    {
+      "code": "CIN",
+      "name": "Cincinnati",
+      "lat": 39.1,
+      "lon": -84.51,
+      "freight_sign": 1
+    }
   ]
 }

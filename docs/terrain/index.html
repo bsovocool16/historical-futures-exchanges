@@ -10,7 +10,7 @@
    COLOUR land #fbfbf2, sea #bfe3ee, contour brown #a8551b, ink #13242e, route magenta #d6127e; night #0d1c24
    TYPE Overpass 800 + Overpass
    LAYOUT title and key figures across the top, relief full width with a legend panel in its corner, timeline strip under it; phone stacks title, relief, timeline, legend */
-:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--panel:light-dark(#ffffff,#132a35);--ink:light-dark(#13242e,#e6eef0);--soft:light-dark(#4f6168,#9db2b8);--rule:light-dark(#d9dccd,#26424e);--sea:light-dark(#bfe3ee,#173a4a);--brown:light-dark(#a8551b,#e0965a);--mag:light-dark(#d6127e,#ff5fb0);--off:light-dark(#ebebdf,#10232c);--land:light-dark(#fbfbf2,#1b3340);--deep:light-dark(#1f5f8b,#5fb3e0)}
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--panel:light-dark(#ffffff,#132a35);--ink:light-dark(#13242e,#e6eef0);--soft:light-dark(#4f6168,#9db2b8);--rule:light-dark(#d9dccd,#26424e);--sea:light-dark(#bfe3ee,#173a4a);--brown:light-dark(#a8551b,#e0965a);--mag:light-dark(#d6127e,#ff5fb0);--off:light-dark(#ebebdf,#10232c);--land:light-dark(#fbfbf2,#1b3340);--deep:light-dark(#1f5f8b,#5fb3e0);--h2:light-dark(#2f6b4f,#79c9a0);--h3:light-dark(#6a4c93,#b9a2e0)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -113,7 +113,9 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
     <h2>Read the heights with these in mind</h2>
     <ul>
       <li>Grades differ: Minneapolis is No. 1 Northern, Chicago is Regular No. 2. The Northern premium lifts the Minneapolis ground, so part of every hill is grade, not dislocation.</li>
-      <li>Freight is the published all-rail tariff, which railroads often cut, and the lake route via Duluth is not in yet. A lower actual rate would lower the implied level and raise the hills.</li>
+      <li>Minneapolis freight is the published all-rail tariff, which railroads often cut, and the lake route via Duluth is not in yet. A lower actual rate would lower the implied level and raise the hills.</li>
+      <li>Milwaukee freight is the difference between the Milwaukee and Chicago lake rates to Buffalo, usually a fraction of a cent. In weeks with no lake quote (winter), the season's median difference is used; that fill-in is an assumption: the legend flags it, and magenta ticks along the top of the timeline mark every day on an assumed or reported (not published) rate.</li>
+      <li>Milwaukee is No. 2 spring until November 1897 and No. 1 Northern after, so its grade gap to Chicago changes at that date.</li>
       <li>From 20 July 1886 the tariff table prints no wheat rate, so the rest of 1886 uses the 4½¢/bu the Minneapolis report says "ruled". That switch drops sea level by 6¢ overnight; the legend says which rate is in use.</li>
       <li>Chicago is the midpoint of the printed daily low and high; Minneapolis is the close or single quote. OCR error is about 1 cell in 150 at most.</li>
     </ul>
@@ -146,6 +148,8 @@ function start(D) {
   const wx = lon => ((lon - lon0) / (lon1 - lon0) - .5) * WD;
   const wz = lat => -((lat - lat0) / (lat1 - lat0) - .5) * DD;
   const live = D.hubs.filter(h => h.has_data);
+  const HUBC = ['--brown', '--h2', '--h3', '--ink'];
+  live.forEach((h, i) => { h.col = HUBC[i % HUBC.length]; });
   const N = D.dates.length;
   const tms = D.dates.map(s => Date.parse(s));
 
@@ -168,17 +172,20 @@ function start(D) {
     const m = D.series[lead.code].mean.filter(v => v != null), fr = D.series[lead.code].front;
     const pos = m.filter(v => v > 0).length / m.length;
     let lo = 0; fr.forEach((v, i) => { if (v != null && (fr[lo] == null || v < fr[lo])) lo = i; });
-    $('headline').textContent = `${lead.name} wheat stood above Chicago less freight on ${Math.round(pos * 100)}% of trading days`;
-    $('lede').textContent = `Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the rail tariff for shipping the wheat there. ${lead.name} ground rises above it in nearly every year extracted so far; the one deep basin is spring 1893, when Chicago's May contract ran away from every other market.`;
-    const avg = m.reduce((a, b) => a + b, 0) / m.length;
+    const h2 = live[1], m2 = h2 ? D.series[h2.code].mean.filter(v => v != null) : [];
+    const med = a => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
+    const near2 = h2 ? med(m2.map(Math.abs)) : 0;
+    $('headline').textContent = `${lead.name} wheat stood above Chicago less freight on ${Math.round(pos * 100)}% of trading days` + (h2 ? `; ${h2.name} sat almost at sea level` : '');
+    $('lede').textContent = `Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the cost of shipping the wheat there. ${lead.name} ground rises above it in nearly every year extracted so far, with its highest peaks in early 1889 and the May 1898 Leiter squeeze` + (h2 ? `, while ${h2.name}, a short lake trip from Chicago, stays within about ${near2.toFixed(1)}¢ of it on a typical day. The deepest basin is spring 1893, when Chicago's May contract ran away from every other market.` : '.');
+    const avg = m.reduce((a, b) => a + b, 0) / m.length, avg2 = h2 ? m2.reduce((a, b) => a + b, 0) / m2.length : null;
     $('figs').innerHTML = [
       [sgn(avg), `mean ${lead.name} elevation, all matched months`],
-      [Math.round(pos * 100) + '%', 'of days above Chicago less freight'],
-      [sgn(fr[lo]), `deepest point, ${fmtDate(D.dates[lo])}, nearest delivery`],
-      [String(N), `trading days in ${lead.years.length} years with both exchanges`]
+      [Math.round(pos * 100) + '%', `of ${lead.name} days above Chicago less freight`],
+      ...(h2 ? [[sgn(avg2), `mean ${h2.name} elevation, ${h2.years.length} years`]] : []),
+      [sgn(fr[lo]), `deepest point, ${lead.name}, ${fmtDate(D.dates[lo])}`]
     ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
   }
-  $('srcline').textContent = `Source: annual reports of the Chicago Board of Trade (${D.chicago_years[0]}–${D.chicago_years.at(-1)}) and the Minneapolis Chamber of Commerce; ICC, Railways in the United States in 1902, Table LVI. State lines: ${bm.source}. Built by scripts/terrain/build_terrain.py.`;
+  $('srcline').textContent = `Source: annual reports of the Chicago Board of Trade (${D.chicago_years[0]}–${D.chicago_years.at(-1)}) the Minneapolis Chamber of Commerce and the Milwaukee Chamber of Commerce; ICC, Railways in the United States in 1902, Table LVI (St. Paul rail tariff); Milwaukee and Chicago Buffalo lake rates from the same annual reports. State lines: ${bm.source}. Built by scripts/terrain/build_terrain.py.`;
 
   // hub table
   $('hubtable').querySelector('tbody').innerHTML = [{ ...D.datum, datum: true }, ...D.hubs].map(h => {
@@ -287,21 +294,16 @@ function start(D) {
     return { p, line, n, el };
   });
 
-  // RBF interpolation through hubs (Chicago pinned to 0), Gaussian kernel
-  const SIG = 10.5;
-  const kern = d2 => Math.exp(-d2 / (2 * SIG * SIG));
-  const solve = (A, b) => { const n = b.length; A = A.map((r, i) => [...r, b[i]]);
-    for (let c = 0; c < n; c++) { let p = c; for (let r = c + 1; r < n; r++) if (Math.abs(A[r][c]) > Math.abs(A[p][c])) p = r; [A[c], A[p]] = [A[p], A[c]];
-      for (let r = 0; r < n; r++) if (r !== c) { const f = A[r][c] / A[c][c]; for (let k = c; k <= n; k++) A[r][k] -= f * A[c][k]; } }
-    return A.map((r, i) => r[n] / r[i]); };
+  // Surface: inverse-distance weighting through the hub values, with Chicago as a fixed 0 node and a
+  // constant background weight that pulls the ground back to sea level away from every hub. No overshoot.
+  const DELTA = 6, BG = 1 / 15 ** 4;
   let cur = {}; // displayed values, eased toward target
-  const heightAt = (ctr, w, x, z) => { let s = 0; ctr.forEach((c, k) => { s += w[k] * kern((x - c.x) ** 2 + (z - c.z) ** 2); }); return s; };
+  const heightAt = (ctr, vals, x, z) => { let s = 0, w = BG; ctr.forEach((c, k) => { const q = 1 / ((x - c.x) ** 2 + (z - c.z) ** 2 + DELTA) ** 2; s += q * vals[k]; w += q; }); return s / w; };
   let ctr = [], wts = [];
   const rebuild = () => {
     ctr = [datum, ...points.filter(p => p.has_data && cur[p.code] != null)];
     const vals = ctr.map(c => c.datum ? 0 : cur[c.code]);
-    const A = ctr.map(a => ctr.map(b => kern((a.x - b.x) ** 2 + (a.z - b.z) ** 2)));
-    wts = solve(A, vals);
+    wts = vals;
     const ys = st.exag * 2.2;
     for (let k = 0; k < NX * NZ; k++) { const h = heightAt(ctr, wts, pos[k * 3], pos[k * 3 + 2]); hraw[k] = h; pos[k * 3 + 1] = h * ys; }
     geo.attributes.position.needsUpdate = true; geo.attributes.h.needsUpdate = true; geo.computeVertexNormals();
@@ -315,6 +317,8 @@ function start(D) {
   // ---------- state -> view ----------
   const target = () => { const o = {}; live.forEach(h => { o[h.code] = series(h.code, st.mode, st.sm)[st.i]; }); return o; };
   const yscale = () => { let m = 4; live.forEach(h => series(h.code, st.mode, st.sm).forEach(v => { if (v != null) m = Math.max(m, Math.abs(v)); })); return m; };
+  let p98v = null;
+  const p98 = () => { if (p98v != null) return p98v; const a = []; live.forEach(h => D.series[h.code].mean.forEach(v => { if (v != null) a.push(Math.abs(v)); })); a.sort((x, y) => x - y); return p98v = a.length ? a[Math.floor(a.length * .98)] : 6; };
   const readout = () => {
     const i = st.i, d = D.dates[i];
     $('date').textContent = fmtDate(d);
@@ -324,11 +328,11 @@ function start(D) {
     live.forEach(h => {
       const S = D.series[h.code], v = series(h.code, st.mode, st.sm)[i];
       const row = document.createElement('div'); row.className = 'hubrow';
-      const name = document.createElement('div'); name.textContent = h.name; name.style.fontWeight = 600;
+      const name = document.createElement('div'); name.textContent = h.name; name.style.fontWeight = 600; name.style.color = `var(${h.col})`;
       const val = document.createElement('div'); val.className = 'v'; val.textContent = v == null ? 'no quote' : sgn(v);
       const sum = document.createElement('div'); sum.className = 'sum';
       const fb = S.fbasis[i] == null ? '' : D.freight_bases[S.fbasis[i]];
-      const items = [[`${h.name}${st.mode === 'front' && S.front_month[i] ? ' ' + S.front_month[i] : ''}`, c2(S.local[i])], ['Chicago, same months', c2(S.chicago[i])], [`Freight${fb === 'published tariff' ? ', tariff' : fb ? ', reported rate' : ''}`, S.freight[i] == null ? '–' : (h.freight_sign < 0 ? '−' : '+') + S.freight[i].toFixed(2) + '¢'], ['Months matched', String(S.n[i])]];
+      const items = [[`${h.name}${st.mode === 'front' && S.front_month[i] ? ' ' + S.front_month[i] : ''}`, c2(S.local[i])], ['Chicago, same months', c2(S.chicago[i])], [`Freight${fb === 'published tariff' ? ', tariff' : /weekly/.test(fb) ? ', weekly lake' : /median/.test(fb) ? ', season median (assumed)' : fb ? ', reported rate' : ''}`, S.freight[i] == null ? '–' : (h.freight_sign * S.freight[i] < 0 ? '−' : '+') + Math.abs(S.freight[i]).toFixed(2) + '¢'], ['Months matched', String(S.n[i])]];
       if (st.mode === 'mean' && st.sm === 1) items.splice(3, 0, ['Implied level', S.chicago[i] == null ? '–' : c2(S.chicago[i] + h.freight_sign * S.freight[i])]);
       items.forEach(([a, b]) => { const x = document.createElement('span'); x.textContent = a; const y = document.createElement('span'); y.textContent = b; sum.append(x, y); });
       if (st.mode === 'front' || st.sm > 1) { const x = document.createElement('span'); x.textContent = 'Prices shown are the all-months daily means'; x.style.gridColumn = '1/-1'; sum.append(x); }
@@ -360,15 +364,16 @@ function start(D) {
     if (best.length >= 2) { const a = x(Date.UTC(best[0], 0, 1)), b = x(Date.UTC(best.at(-1) + 1, 0, 1)); s += `<text x="${(a + b) / 2}" y="${y(0) - 8}" text-anchor="middle">${W < 560 ? 'not extracted' : 'hub data not extracted yet'}</text>`; }
     // tariff-basis shading
     live.forEach(h => { const S = D.series[h.code]; let a = null;
-      S.fbasis.forEach((b, i) => { const rep = b != null && D.freight_bases[b] !== 'published tariff';
+      S.fbasis.forEach((b, i) => { const rep = b != null && /reported|median/.test(D.freight_bases[b]);
         if (rep && a == null) a = i; if ((!rep || i === N - 1) && a != null) { s += `<rect x="${x(tms[a])}" y="${T}" width="${Math.max(2, x(tms[i - 1]) - x(tms[a]))}" height="4" fill="var(--mag)" opacity=".6"/>`; a = null; } }); });
     s += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink)" stroke-width="1"/>`;
     const tick = M > 10 ? 10 : 5;
     for (let v = -Math.floor(M / tick) * tick; v <= M; v += tick) s += `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' : ''}${v}</text>`;
     live.forEach(h => { const v = series(h.code, st.mode, st.sm); let d = '';
       v.forEach((q, i) => { if (q == null) return; const brk = i === 0 || v[i - 1] == null || tms[i] - tms[i - 1] > 20 * 864e5; d += (brk ? 'M' : 'L') + x(tms[i]).toFixed(1) + ',' + y(q).toFixed(1); });
-      s += `<path d="${d}" fill="none" stroke="var(--brown)" stroke-width="1.4"/>`; });
+      s += `<path d="${d}" fill="none" stroke="var(${h.col})" stroke-width="1.4"/>`; });
     s += `<text x="${L + 4}" y="${T + 12}" text-anchor="start">¢/bu above Chicago less freight</text>`;
+    live.forEach((h, i) => { s += `<text x="${W - R - 4}" y="${T + 12 + i * 16}" text-anchor="end" style="fill:var(${h.col});font-weight:600">${h.name}</text>`; });
     s += `<line id="cur" y1="${T}" y2="${H - B}" stroke="var(--mag)" stroke-width="2"/>`;
     tl.innerHTML = `<svg>${s}</svg>`; cursorEl = tl.querySelector('#cur'); drawCursor();
   };
@@ -389,7 +394,7 @@ function start(D) {
   document.querySelectorAll('[data-sm]').forEach(b => b.onclick = () => { st.sm = +b.dataset.sm; document.querySelectorAll('[data-sm]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
   $('speed').oninput = e => { st.speed = +e.target.value; };
   $('exag').oninput = e => { st.exag = +e.target.value; dirty = true; };
-  const jumps = [['Chicago May 1893 run-up', '1893-04-12'], ['Spring 1891', '1891-05-20'], ['Early 1886', '1886-02-04'], ['Panic summer 1893', '1893-07-26'], ['Late 1894', '1894-11-15']]
+  const jumps = [['Chicago May 1893 run-up', '1893-04-12'], ['Leiter squeeze, May 1898', '1898-05-09'], ['Early 1889', '1889-03-08'], ['Spring 1891', '1891-05-20'], ['Early 1886', '1886-02-04'], ['Panic summer 1893', '1893-07-26'], ['Late 1894', '1894-11-15']]
     .filter(([, d]) => D.dates.includes(d));
   $('jumps').innerHTML = jumps.map(([t, d]) => `<button class="jump" type="button" data-d="${d}">${t}</button>`).join('');
   $('jumps').onclick = e => { const d = e.target.dataset?.d; if (d) { stop(); setI(D.dates.indexOf(d)); } };
@@ -408,7 +413,7 @@ function start(D) {
       if (t == null) { if (cur[h.code] != null) { cur[h.code] = null; moved = true; } return; }
       const c = cur[h.code] == null ? 0 : cur[h.code], n = reduce ? t : c + (t - c) * Math.min(1, dt * 9);
       if (Math.abs(n - (cur[h.code] ?? NaN)) > 1e-3 || cur[h.code] == null) { cur[h.code] = Math.abs(n - t) < 1e-3 ? t : n; moved = true; } });
-    if (moved || dirty) { uni.uScale.value = Math.max(6, yscale() * .55); rebuild(); dirty = false; }
+    if (moved || dirty) { uni.uScale.value = Math.max(6, p98() * .8); rebuild(); dirty = false; }
     controls.update();
     renderer.render(scene, camera);
     const w = stage.clientWidth, h = stage.clientHeight;
@@ -422,7 +427,7 @@ function start(D) {
     routes.forEach(r => { const S = D.series[r.p.code], f = S.freight[st.i];
       const mid = r.line.geometry.attributes.position; const k = Math.floor(r.n * .45);
       v3.set(mid.getX(k), mid.getY(k) + 1, mid.getZ(k)).project(camera);
-      r.el.hidden = f == null || v3.z > 1; if (r.el.hidden) return;
+      r.el.hidden = f == null || v3.z > 1 || Math.hypot(r.p.x - datum.x, r.p.z - datum.z) < 14; if (r.el.hidden) return;
       r.el.style.transform = `translate(${(v3.x + 1) / 2 * w}px,${(1 - v3.y) / 2 * h}px) translate(-50%,-100%)`;
       r.el.textContent = `freight ${f.toFixed(1)}¢/bu`; });
     requestAnimationFrame(frame);
