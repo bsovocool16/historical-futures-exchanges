@@ -22,7 +22,7 @@
  "dot_is_dash": true,
  "merge_fractions_with_model": true,
  "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
- "glyph_model": "scripts/ocr/models/mpls1890_glyphs.npz",
+ "glyph_model": "scripts/ocr/models/mpls1889_glyphs.npz",
  "glyph_overrides": "scripts/ocr/models/coo_31924096326123_overrides.csv",
  "cell_overrides": "scripts/ocr/models/coo_31924096326123_cell_overrides.csv",
  "checks_reviewed": "scripts/ocr/models/coo_31924096326123_checks_reviewed.csv",
@@ -283,6 +283,30 @@
     2369,
     2483,
     2768
+   ],
+   "columns_from": [
+    {
+     "day": 24,
+     "columns": [
+      "date",
+      "receipts",
+      "shipments",
+      "blank",
+      "blank",
+      "future|No. 1 Hard|June.",
+      "future|No. 1 Hard|July.",
+      "blank",
+      "future|No. 1 Northern|June.",
+      "future|No. 1 Northern|July.",
+      "future|No. 1 Northern|Sept.",
+      "future|No. 1 Northern|Aug.",
+      "future|No. 2 Northern|June.",
+      "future|No. 2 Northern|July.",
+      "blank",
+      "blank",
+      "track|No. 1 Hard"
+     ]
+    }
    ]
   },
   {
