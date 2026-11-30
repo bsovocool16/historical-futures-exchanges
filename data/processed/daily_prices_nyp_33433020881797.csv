@@ -1,0 +1,427 @@
+date,exchange,commodity,grade,market,contract_month,contract_label,price_type,price,source_id,page,pdf_page,ocr_confidence,note
+1893-01-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.875,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.625,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,70.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,70.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,71.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,71.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,70.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,70.625,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.625,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,69.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.875,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.5,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.5,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-01-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.5,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.875,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,69.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.125,nyp_33433020881797,151,166,0.5,"fraction glyph blurred, 1/8 or 1/2; read by eye from page image"
+1893-02-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.625,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,69.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,69.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,67.5,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.75,nyp_33433020881797,151,166,1.0,printed nominal; read by eye from page image
+1893-02-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.625,nyp_33433020881797,151,166,1.0,printed nominal; read by eye from page image
+1893-02-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-02-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.0,nyp_33433020881797,151,166,1.0,larger price printed first; printed nominal; read by eye from page image
+1893-02-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,67.25,nyp_33433020881797,151,166,1.0,larger price printed first; printed nominal; read by eye from page image
+1893-02-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,66.875,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.25,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.375,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.125,nyp_33433020881797,151,166,1.0,printed nominal; read by eye from page image
+1893-03-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.75,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,67.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,66.625,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,67.0,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,65.25,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.375,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,65.0,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.125,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,64.5,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.75,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.875,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.5,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,65.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.875,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.125,nyp_33433020881797,151,166,1.0,printed nominal; read by eye from page image
+1893-03-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.625,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.75,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.125,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.5,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.75,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.125,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.0,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.5,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,64.25,nyp_33433020881797,151,166,1.0,"printed day 26 (a Sunday), taken as Monday 27; read by eye from page image"
+1893-03-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.5,nyp_33433020881797,151,166,1.0,"printed day 26 (a Sunday), taken as Monday 27; read by eye from page image"
+1893-03-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.0,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-03-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.625,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.0,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-03-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.25,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-04-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.375,nyp_33433020881797,151,166,1.0,read by eye from page image
+1893-04-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,64.0,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-04-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.25,nyp_33433020881797,151,166,1.0,larger price printed first; read by eye from page image
+1893-04-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,66.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,67.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.125,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-04-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.25,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-04-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.125,nyp_33433020881797,152,167,1.0,"printed 38 1/8, read 68 1/8; printed 38 1/8; read by eye from page image"
+1893-04-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.625,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.0,nyp_33433020881797,152,167,1.0,printed nominal; read by eye from page image
+1893-04-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,65.5,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-04-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.75,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-04-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,64.0,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-04-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.625,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-04-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.375,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.875,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,64.875,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,65.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,65.625,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,65.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,65.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,64.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,65.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,65.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-04-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,65.375,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,66.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,66.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,66.625,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,66.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,69.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,71.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,71.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,71.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,71.375,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,70.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,70.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,70.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,70.0,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-05-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,70.375,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-05-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,70.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,69.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,68.0,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-05-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,68.25,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-05-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,66.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,68.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,67.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,67.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,67.375,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,66.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-05-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,66.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,65.0,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-06-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.625,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-06-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,65.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,65.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,65.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,64.125,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-06-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.375,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-06-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.625,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.875,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.125,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,62.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.875,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.375,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.375,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,62.875,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.875,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.625,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.125,nyp_33433020881797,152,167,0.5,fraction glyph broken; read by eye from page image
+1893-06-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,61.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,61.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,60.625,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-06-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.75,nyp_33433020881797,152,167,1.0,larger price printed first; read by eye from page image
+1893-06-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.625,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.625,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.75,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-06-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.25,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-07-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,61.375,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-07-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,61.5,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-07-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.0,nyp_33433020881797,152,167,1.0,read by eye from page image
+1893-07-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,62.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,62.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.25,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,62.625,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.375,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.5,nyp_33433020881797,153,168,0.5,"bold fraction, 1/2 or 1/8; read by eye from page image"
+1893-07-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,60.25,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.75,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.0,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.75,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.375,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.5,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.5,nyp_33433020881797,153,168,0.5,"bold fraction, 1/2 or 1/8; read by eye from page image"
+1893-07-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,60.0,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,59.5,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.0,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.0,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,54.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,55.625,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-07-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,52.5,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-07-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,52.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,54.5,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,54.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,55.375,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,55.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,56.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,56.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,56.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,56.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.25,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,56.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.0,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,55.5,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,55.875,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.5,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.75,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.0,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.0,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.625,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.25,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.375,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.875,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.25,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-08-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.25,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.25,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-08-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-09-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.625,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-09-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.25,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,61.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,61.375,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,61.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,61.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,64.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.375,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,63.125,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-09-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.25,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-09-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,63.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,62.25,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-09-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,62.625,nyp_33433020881797,153,168,1.0,larger price printed first; read by eye from page image
+1893-09-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.625,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.125,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,61.25,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,61.375,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,61.875,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,62.0,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-09-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,63.0,nyp_33433020881797,153,168,0.5,possibly 62; read by eye from page image
+1893-10-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.375,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-10-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.75,nyp_33433020881797,153,168,1.0,read by eye from page image
+1893-10-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,62.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.75,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,61.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,60.75,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,61.125,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.125,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.75,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.375,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.5,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.75,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.75,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,59.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.625,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.75,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.0,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.375,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.875,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.75,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,59.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.0,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,60.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,60.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,60.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-10-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.5,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-10-31,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.75,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-11-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-03,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,59.0,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-10,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,57.25,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-11-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,57.5,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-11-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.0,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,56.625,nyp_33433020881797,154,169,1.0,"fraction printed 5/6, read 5/8; read by eye from page image"
+1893-11-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,56.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,56.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-17,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,56.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,55.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,54.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,55.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,56.0,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,56.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-23,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-24,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-25,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.0,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-11-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.25,nyp_33433020881797,154,169,1.0,larger price printed first; read by eye from page image
+1893-11-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-11-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-01,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,59.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-02,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-04,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.0,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-05,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,59.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,59.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-06,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,59.75,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-07,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-08,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-09,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,59.75,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-11,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,60.0,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-12,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-13,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-14,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-15,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.375,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_low,58.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-16,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",range_high,58.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-18,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-19,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.625,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-20,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.0,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-21,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,58.125,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-22,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-26,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.25,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-27,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,56.875,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-28,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,56.5,nyp_33433020881797,154,169,1.0,read by eye from page image
+1893-12-29,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.125,nyp_33433020881797,154,169,1.0,printed nominal; read by eye from page image
+1893-12-30,STL,wheat,No. 2 red winter,cash,,"No. 2 red winter, cash (Daily cash prices of No. 2 grain)",quote,57.5,nyp_33433020881797,154,169,1.0,read by eye from page image
