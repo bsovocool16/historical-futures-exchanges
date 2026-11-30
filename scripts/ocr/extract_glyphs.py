@@ -55,6 +55,7 @@ def main(cfg_path):
                 if col == "date":
                     b = (max(b[1] - cfg.get("date_tail", DATE_TAIL), 0), b[1])
                 win, wcy = page.cell_window(u, b, cy + drift[ci], *p.get("cell_pad", cfg.get("cell_pad", (4, 3))))  # a page may override
+                glyphs.CELL_COLUMN = col  # used only by the opt-in INT_RUNS
                 gs, lab, line = glyphs.segment(win, wcy)
                 for gi, g in enumerate(gs):
                     recs.append((p["month"], p["page"], ri, ci, gi, g["x0"] + b[0], g["x1"] + b[0]))
