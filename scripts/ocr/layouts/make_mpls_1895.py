@@ -99,11 +99,13 @@ BASE = {
     "dot_is_dash": True,
     "glyph_params": {"FRAC_MAX_W": 32, "FRAC_GAP": 10, "SPLIT_W": 28, "DASH_NOMERGE": True, "ARC_MAX_W": 9,
                      "ARC_GAP": 7, "THIN_RULE_H": 12, "MIN_GLYPH_W": 3, "MAX_GLYPH_W": 17, "SPLIT_FLAT_W": 24,
-                     "INT_PITCH": 14.5, "LINE_H": 23, "LINE_AT_CY": 1, "FRAC_DESC": 2},
+                     "INT_PITCH": 14.5, "LINE_H": 23, "FRAC_DESC": 2},
     "merge_fractions_with_model": True,
     "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
-    "glyph_model": "scripts/ocr/models/mpls1894_glyphs.npz",
 }
+# where the text line is placed from the row centre (glyph_params LINE_AT_CY, LINE_TALL): 1895's type is broken
+# (digits fall apart into short pieces); in 1896 heavy fractions run into the rows above and below
+LINE_PARAMS = {1895: {"LINE_AT_CY": 1}, 1896: {"LINE_AT_CY": 0, "LINE_TALL": 4}}
 
 
 def main():
@@ -112,7 +114,8 @@ def main():
         pages = [dict({"month": m, "leaf": leaf, "page": leaf - off, "columns": cols}, **EXTRA.get(m, {}))
                  for m, leaf, cols in spec]
         cfg = {"source_id": src, "source_url": f"https://hdl.handle.net/2027/{hid}"}
-        cfg.update(BASE)
+        cfg.update(json.loads(json.dumps(BASE)))
+        cfg["glyph_params"].update(LINE_PARAMS[year])
         cfg.update({
             "image_pattern": f"data/raw/hathi/{src}/{src}_{{leaf:04d}}.png",
             "notes": (f"{nth} annual report (year {year}), HathiTrust {hid} (Cornell copy), PDF supplied by Ben; "

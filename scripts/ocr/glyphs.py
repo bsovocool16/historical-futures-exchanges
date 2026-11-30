@@ -41,6 +41,8 @@ PITCH_SLACK = 3
 LINE_AT_CY = None  # LINE_H set: when fewer than two full-height pieces are found (broken type, where digits
 #                    fall apart into short pieces and the tall pieces are fraction halves), the text line is
 #                    centred on the row centre plus this offset instead of on the tall pieces
+LINE_TALL = 99  # LINE_AT_CY: pieces more than this many px taller than LINE_H (ink run together with the
+#                 neighbouring rows) do not place the line
 FRAC_DESC = None  # INT_PITCH: a number after a dash whose ink reaches this many px below the line and that is no
 #                   wider than FRAC_MAX_W is a fraction on its own (its denominator descends), not two digits
 
@@ -186,7 +188,7 @@ def segment(win, cy, half_pitch=14.5):
     else:
         line = None
     if LINE_AT_CY is not None and LINE_H and any(c["y1"] - c["y0"] >= 8 and abs(c["cy"] - cy0) < half_pitch for c in comps):
-        full = [c for c in comps if c["y1"] - c["y0"] >= LINE_H - 4 and abs(c["cy"] - cy0) < half_pitch]
+        full = [c for c in comps if LINE_H - 4 <= c["y1"] - c["y0"] <= LINE_H + LINE_TALL and abs(c["cy"] - cy0) < half_pitch]
         if len(full) >= 2:
             bot = int(np.median([c["y1"] for c in full]))
         else:

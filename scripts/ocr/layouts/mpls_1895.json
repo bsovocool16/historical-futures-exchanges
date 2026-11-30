@@ -22,14 +22,14 @@
   "SPLIT_FLAT_W": 24,
   "INT_PITCH": 14.5,
   "LINE_H": 23,
-  "LINE_AT_CY": 1,
-  "FRAC_DESC": 2
+  "FRAC_DESC": 2,
+  "LINE_AT_CY": 1
  },
  "merge_fractions_with_model": true,
  "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
- "glyph_model": "scripts/ocr/models/mpls1895_glyphs.npz",
  "image_pattern": "data/raw/hathi/coo_31924096326164/coo_31924096326164_{leaf:04d}.png",
  "notes": "Thirteenth annual report (year 1895), HathiTrust coo.31924096326164 (Cornell copy), PDF supplied by Ben; the 12 table pages were extracted losslessly to branch raw/mpls-table-pages. 'leaf' is the PDF page. Monthly tables 'giving the opening, highest, lowest and closing price of Minneapolis wheat market', sideways. August (and in 1896 September-October) quote old-crop and new-crop track prices.",
+ "glyph_model": "scripts/ocr/models/mpls1895_glyphs.npz",
  "glyph_overrides": "scripts/ocr/models/coo_31924096326164_overrides.csv",
  "cell_overrides": "scripts/ocr/models/coo_31924096326164_cell_overrides.csv",
  "checks_reviewed": "scripts/ocr/models/coo_31924096326164_checks_reviewed.csv",
