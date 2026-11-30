@@ -147,6 +147,7 @@ def main():
     for h in cfg["hubs"]:
         e = {k: h[k] for k in ("code", "name", "lat", "lon")}
         e["has_data"] = h["code"] in series
+        e["band"] = h.get("band", True)  # draw the Chicago-plus-freight ceiling only where freight is a direct rate
         if e["has_data"]:
             e.update(grade=" / ".join(h["futures_grade"]), route=h["freight"]["route"], freight_sign=h["freight_sign"],
                      first=t[t.hub == h["code"]].date.min(), last=t[t.hub == h["code"]].date.max(),

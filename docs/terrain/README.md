@@ -26,3 +26,12 @@ State outlines: `scripts/terrain/basemap_midwest.json`, cut from us-atlas 3.0.1 
 A hub entry in `hubs.json` can carry `"mask": [{"date", "contract_month", "why"}]`. Those hub quotes are dropped
 before the deviation is computed. Minneapolis masks the two misprints listed in `docs/comparison.md`
 (1890-11-21 May, 1899-08-28 September).
+
+## At-par layers (same grade, cash, weekly)
+
+`scripts/terrain/build_par.py` writes `docs/terrain/par_<layer>.json` for each entry of `par_layers` in
+`hubs.json`. Chicago is the weekly "Prices of wheat in store" table, transcribed by hand into
+`data/interim/transcriptions/cbot_weekly/` and built into `data/processed/weekly_cash_cbot.csv` by
+`scripts/transcribe/cbot_weekly_cash.py` (No. 2 red winter 1886–1900; No. 1 and No. 2 northern spring 1898–1900).
+A hub joins a layer when it has cash rows of the listed grade and a freight entry. The page switches layers with
+`#layer=winter` / `#layer=spring`. Rebuild order: `cbot_weekly_cash.py`, then `cd scripts/terrain && python3 build_par.py`.

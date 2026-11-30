@@ -1,0 +1,8 @@
+1900-01-05
+1900-02-02 67 # high position only
+1900-04-06 66.625 # high position only
+1900-05-25 67.5 # high position only
+1900-08-10 75 # high position only
+1900-09-07 72.75 # high position only
+1900-11-09 73.625 # high position only
+1900-11-16 74.5 # high position only

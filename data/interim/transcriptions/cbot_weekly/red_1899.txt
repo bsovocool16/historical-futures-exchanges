@@ -1,0 +1,53 @@
+1899-01-06
+-
+-
+-
+-
+72.5 # high position only
+-
+-
+-
+73 73.125
+71 73
+-
+-
+-
+73.125 74.25
+72 # high position only
+-
+-
+74.5 # high position only
+-
+74.25 # high position only
+77.25 # high position only
+77.375 # high position only
+77.5 # high position only
+73.5 78.75
+74.25 79.25
+73 74.5
+75.375 # high position only
+-
+71 73
+70.5 72
+70.25 71.625
+-
+70.5 73.25
+72.5 # high position only
+-
+-
+-
+70.5 71.625
+73.5 # high position only
+72.75 73
+72 73.125
+71.875 # high position only
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
