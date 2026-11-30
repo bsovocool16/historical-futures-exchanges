@@ -1,0 +1,9 @@
+month,date,column,check,detail,row,col,resolution
+1896-06,1896-06-24,date,day_number,row aligned to 1896-06-24 but its date cell reads '21..',20,0,checked against page image: date cell prints 24; day number misread
+1896-10,1896-10-26,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,74.0 -> 68.0 -> 72.0,20,1,checked against page image: printed as read (cash .... 68 on Oct 26 and 67 @ 72 on Oct 27)
+1896-10,1896-10-27,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,68.0 -> 72.0 -> 68.5,21,1,checked against page image: printed as read (cash .... 68 on Oct 26 and 67 @ 72 on Oct 27)
+1896-01,1896-01-25,Cash No. 2 spring No. 2 spring vs February Regular No. 2,spread,"64.0 vs 60.875: difference +3.125, usually +1.125",20,1/2,checked against page image: printed as read (cash .... 64 on Jan 25)
+1896-06,1896-06-30,Cash No. 2 spring No. 2 spring vs Sept. Regular No. 2,spread,"55.25 vs 55.25: difference +0.000, usually -1.000",25,1/4,checked against page image: printed as read (cash .... 55¼ on Jun 30)
+1896-08,1896-08-12,Cash No. 2 spring No. 2 spring vs Sept. Regular No. 2,spread,"56.0 vs 54.375: difference +1.625, usually +0.000",9,1/2,checked against page image: printed as read (cash .... 56 on Aug 12)
+1896-08,1896-08-20,Oct. Regular No. 2 vs May Regular No. 2,spread,"57.625 vs 63.375: difference -5.750, usually -6.750",16,3/4,checked against page image: printed as read (Oct. ... 57⅝ on Aug 20)
+1896-12,1896-12-04,Jan. Regular No. 2 vs May Regular No. 2,spread,"79.5 vs 80.875: difference -1.375, usually -2.500",3,2/4,checked against page image: printed as read (Jan. 79½ @ 80½ on Dec 4)

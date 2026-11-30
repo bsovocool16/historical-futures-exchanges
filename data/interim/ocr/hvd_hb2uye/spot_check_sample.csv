@@ -1,0 +1,151 @@
+n,month,row,col,date,column,pipeline,read_by_eye,match
+0,1890-06,30,16,1890-06-27,track|No. 1 Hard,87,87,yes
+1,1890-09,27,14,1890-09-23,cash_flax,150,150,yes
+2,1890-03,22,12,1890-03-18,future|No. 2 Northern|Mar.,75,75,yes
+3,1890-05,26,5,1890-05-22,future|No. 1 Hard|June.,921/2,921/2,yes
+4,1890-04,22,15,1890-04-18,future|No. 2 Northern|July.,83,83,yes
+5,1890-04,28,7,1890-04-24,future|No. 1 Hard|July.,88,88,yes
+6,1890-02,18,16,1890-02-14,track|No. 1 Hard,771/2,771/2,yes
+7,1890-08,8,6,1890-08-04,future|No. 1 Northern|Aug.,921/2,921/2,yes
+8,1890-07,24,16,1890-07-21,track|No. 1 Hard,921/2-93,921/2-93,yes
+9,1890-03,24,14,1890-03-20,future|No. 2 Northern|May.,771/4,771/4,yes
+10,1890-07,33,16,1890-07-30,track|No. 1 Hard,97,97,yes
+11,1890-04,26,12,1890-04-22,future|No. 2 Northern|April.,82,82,yes
+12,1890-01,35,8,1890-01-31,future|No. 1 Northern|Jan.,751/2,751/2,yes
+13,1890-03,26,8,1890-03-22,future|No. 1 Northern|Mar.,781/4,781/4,yes
+14,1890-12,6,8,1890-12-02,future|No. 1 Northern|Dec.,89,89,yes
+15,1890-01,19,10,1890-01-15,future|No. 1 Northern|May.,805/8,805/8,yes
+16,1890-09,30,10,1890-09-26,future|No. 2 Northern|Sept.,891/4,891/4,yes
+17,1890-09,31,14,1890-09-27,cash_flax,144,144,yes
+18,1890-06,29,9,1890-06-26,future|No. 1 Northern|July.,833/8,833/8,yes
+19,1890-06,27,11,1890-06-24,future|No. 1 Northern|Sept.,821/8,821/8,yes
+20,1890-03,15,10,1890-03-11,future|No. 1 Northern|May.,771/8,771/8,yes
+21,1890-04,11,12,1890-04-07,future|No. 2 Northern|April.,75,75,yes
+22,1890-04,9,4,1890-04-05,future|No. 1 Hard|April.,79,79,yes
+23,1890-07,31,17,1890-07-28,cash_flax,124,124,yes
+24,1890-10,34,11,1890-10-30,future|No. 1 Northern|May.,1031/4,1031/4,yes
+25,1890-10,17,8,1890-10-13,future|No. 1 Northern|Oct.,941/2,941/2,yes
+26,1890-09,31,4,1890-09-27,future|No. 1 Hard|Sept.,98,98,yes
+27,1890-10,26,8,1890-10-22,future|No. 1 Northern|Oct.,963/4,963/4,yes
+28,1890-07,33,8,1890-07-30,future|No. 1 Northern|July.,901/4,901/4,yes
+29,1890-12,32,5,1890-12-29,future|No. 1 Hard|Jan.,88,88,yes
+30,1890-02,7,9,1890-02-03,future|No. 1 Northern|Mar.,761/4,761/4,yes
+31,1890-08,24,7,1890-08-20,future|No. 1 Northern|Sept.,1003/4,1003/4,yes
+32,1890-02,28,12,1890-02-24,future|No. 2 Northern|Feb.,73,73,yes
+33,1890-02,28,8,1890-02-24,future|No. 1 Northern|Feb.,751/4,751/4,yes
+34,1890-03,29,12,1890-03-25,future|No. 2 Northern|Mar.,76,76,yes
+35,1890-11,16,4,1890-11-12,future|No. 1 Hard|Nov.,95,95,yes
+36,1890-01,12,9,1890-01-08,future|No. 1 Northern|Feb.,78,78,yes
+37,1890-12,30,11,1890-12-27,future|No. 1 Northern|May.,931/4,931/4,yes
+38,1890-07,31,11,1890-07-28,future|No. 1 Northern|Dec.,921/2,921/2,yes
+39,1890-04,28,15,1890-04-24,future|No. 2 Northern|July.,821/4,821/4,yes
+40,1890-11,32,13,1890-11-29,future|No. 2 Northern|Dec.,87,87,yes
+41,1890-06,30,11,1890-06-27,future|No. 1 Northern|Sept.,83,83,yes
+42,1890-04,28,12,1890-04-24,future|No. 2 Northern|April.,81,81,yes
+43,1890-06,31,5,1890-06-28,future|No. 1 Hard|July.,85,85,yes
+44,1890-04,7,7,1890-04-03,future|No. 1 Hard|July.,811/2,811/2,yes
+45,1890-09,17,13,1890-09-13,track|New No. 1 Hard,103,103,yes
+46,1890-03,16,10,1890-03-12,future|No. 1 Northern|May.,777/8,773/8,no (fixed by cell override)
+47,1890-02,22,12,1890-02-18,future|No. 2 Northern|Feb.,721/2,721/2,yes
+48,1890-04,34,5,1890-04-30,future|No. 1 Hard|May.,861/8,861/8,yes
+49,1890-12,8,16,1890-12-04,track|No. 1 Hard,91,91,yes
+50,1890-02,21,4,1890-02-17,future|No. 1 Hard|Feb.,751/2,751/2,yes
+51,1890-07,12,5,1890-07-09,future|No. 1 Hard|Aug.,883/4,883/4,yes
+52,1890-01,12,13,1890-01-08,future|No. 2 Northern|Feb.,751/2,751/2,yes
+53,1890-12,5,9,1890-12-01,future|No. 1 Northern|Jan.,911/2,911/2,yes
+54,1890-07,7,4,1890-07-03,future|No. 1 Hard|July.,851/2,851/2,yes
+55,1890-06,33,5,1890-06-30,future|No. 1 Hard|July.,843/4,843/4,yes
+56,1890-01,8,14,1890-01-04,future|No. 2 Northern|May.,79,79,yes
+57,1890-09,26,8,1890-09-22,future|No. 1 Northern|Dec.,971/4,971/4,yes
+58,1890-06,16,16,1890-06-13,track|No. 1 Hard,89-891/2,89-891/2,yes
+59,1890-03,32,14,1890-03-28,future|No. 2 Northern|May.,761/2,761/2,yes
+60,1890-03,33,12,1890-03-29,future|No. 2 Northern|Mar.,751/2,751/2,yes
+61,1890-10,33,8,1890-10-29,future|No. 1 Northern|Oct.,951/4,951/4,yes
+62,1890-03,21,6,1890-03-17,future|No. 1 Hard|May.,801/2,801/2,yes
+63,1890-12,29,8,1890-12-26,future|No. 1 Northern|Dec.,86,86,yes
+64,1890-04,11,7,1890-04-07,future|No. 1 Hard|July.,831/4,831/4,yes
+65,1890-05,31,16,1890-05-27,track|No. 1 Hard,91-92,91-92,yes
+66,1890-08,27,4,1890-08-23,future|No. 1 Hard|Aug.,111,111,yes
+67,1890-12,9,5,1890-12-05,future|No. 1 Hard|Jan.,90,90,yes
+68,1890-12,9,16,1890-12-05,track|No. 1 Hard,90,90,yes
+69,1890-06,20,11,1890-06-17,future|No. 1 Northern|Sept.,831/8,831/8,yes
+70,1890-08,33,5,1890-08-29,future|No. 1 Hard|Sept.,1033/4,1033/4,yes
+71,1890-05,11,9,1890-05-07,future|No. 1 Northern|June.,90,90,yes
+72,1890-05,13,4,1890-05-09,future|No. 1 Hard|May.,92,92,yes
+73,1890-03,24,4,1890-03-20,future|No. 1 Hard|Mar.,79,79,yes
+74,1890-10,5,12,1890-10-01,future|No. 2 Northern|Oct.,88,88,yes
+75,1890-05,12,4,1890-05-08,future|No. 1 Hard|May.,911/4,911/4,yes
+76,1890-12,34,4,1890-12-31,future|No. 1 Hard|Dec.,901/2,901/2,yes
+77,1890-12,33,11,1890-12-30,future|No. 1 Northern|May.,941/2,941/2,yes
+78,1890-06,33,10,1890-06-30,future|No. 1 Northern|Aug.,841/4,841/4,yes
+79,1890-03,24,6,1890-03-20,future|No. 1 Hard|May.,81,81,yes
+80,1890-12,10,5,1890-12-06,future|No. 1 Hard|Jan.,89,89,yes
+81,1890-10,11,12,1890-10-07,future|No. 2 Northern|Oct.,92,92,yes
+82,1890-07,10,4,1890-07-07,future|No. 1 Hard|July.,88,88,yes
+83,1890-09,8,10,1890-09-04,future|No. 2 Northern|Sept.,90,90,yes
+84,1890-09,14,6,1890-09-10,future|No. 1 Northern|Sept.,931/4,931/4,yes
+85,1890-09,33,8,1890-09-29,future|No. 1 Northern|Dec.,931/4,931/4,yes
+86,1890-12,19,8,1890-12-15,future|No. 1 Northern|Dec.,89,89,yes
+87,1890-04,23,12,1890-04-19,future|No. 2 Northern|April.,83,83,yes
+88,1890-02,12,16,1890-02-08,track|No. 1 Hard,78,78,yes
+89,1890-03,19,4,1890-03-15,future|No. 1 Hard|Mar.,78,78,yes
+90,1890-04,33,15,1890-04-29,future|No. 2 Northern|July.,82,82,yes
+91,1890-07,6,16,1890-07-02,track|No. 1 Hard,881/2,881/2,yes
+92,1890-08,30,7,1890-08-26,future|No. 1 Northern|Sept.,1025/8,1025/8,yes
+93,1890-03,12,6,1890-03-08,future|No. 1 Hard|May.,791/4,791/4,yes
+94,1890-12,15,5,1890-12-11,future|No. 1 Hard|Jan.,91,91,yes
+95,1890-01,24,17,1890-01-20,cash_flax,129,129,yes
+96,1890-02,5,13,1890-02-01,future|No. 2 Northern|Mar.,73,73,yes
+97,1890-06,26,11,1890-06-23,future|No. 1 Northern|Sept.,825/8,825/8,yes
+98,1890-02,14,16,1890-02-10,track|No. 1 Hard,771/2,771/2,yes
+99,1890-03,19,17,1890-03-15,cash_flax,142,142,yes
+100,1890-12,6,17,1890-12-02,cash_flax,116,116,yes
+101,1890-08,30,8,1890-08-26,future|No. 1 Northern|Dec.,1061/4,1061/4,yes
+102,1890-05,18,8,1890-05-14,future|No. 1 Northern|May.,891/4,891/4,yes
+103,1890-06,16,5,1890-06-13,future|No. 1 Hard|July.,87,87,yes
+104,1890-06,28,16,1890-06-25,track|No. 1 Hard,86,86,yes
+105,1890-03,35,16,1890-03-31,track|No. 1 Hard,79-791/2,79-791/2,yes
+106,1890-04,11,16,1890-04-07,track|No. 1 Hard,801/2,801/2,yes
+107,1890-05,9,6,1890-05-05,future|No. 1 Hard|July.,931/2,931/2,yes
+108,1890-03,24,17,1890-03-20,cash_flax,142,142,yes
+109,1890-12,7,16,1890-12-03,track|No. 1 Hard,91,91,yes
+110,1890-08,5,8,1890-08-01,future|No. 1 Northern|Dec.,891/4,891/4,yes
+111,1890-01,24,8,1890-01-20,future|No. 1 Northern|Jan.,763/4,763/4,yes
+112,1890-12,10,12,1890-12-06,future|No. 2 Northern|Dec.,81,81,yes
+113,1890-04,7,5,1890-04-03,future|No. 1 Hard|May.,791/2,791/2,yes
+114,1890-05,14,14,1890-05-10,future|No. 2 Northern|July.,90,90,yes
+115,1890-05,25,12,1890-05-21,future|No. 2 Northern|May.,88,88,yes
+116,1890-10,31,17,1890-10-27,cash_flax,143,143,yes
+117,1890-01,11,10,1890-01-07,future|No. 1 Northern|May.,811/4,811/4,yes
+118,1890-08,22,12,1890-08-18,track|Old No. 1 Hard,110-1111/2,110-1111/2,yes
+119,1890-07,11,13,1890-07-08,future|No. 2 Northern|Aug.,83,83,yes
+120,1890-07,34,8,1890-07-31,future|No. 1 Northern|July.,891/8,891/8,yes
+121,1890-01,11,17,1890-01-07,cash_flax,128,128,yes
+122,1890-07,15,17,1890-07-12,cash_flax,126,126,yes
+123,1890-02,31,17,1890-02-27,cash_flax,135,135,yes
+124,1890-10,25,11,1890-10-21,future|No. 1 Northern|May.,1051/4,1051/4,yes
+125,1890-03,25,4,1890-03-21,future|No. 1 Hard|Mar.,80,80,yes
+126,1890-01,33,4,1890-01-29,future|No. 1 Hard|Jan.,781/2,781/2,yes
+127,1890-10,32,8,1890-10-28,future|No. 1 Northern|Oct.,951/2,951/2,yes
+128,1890-04,33,9,1890-04-29,future|No. 1 Northern|May.,853/8,853/8,yes
+129,1890-02,14,14,1890-02-10,future|No. 2 Northern|May.,755/8,755/8,yes
+130,1890-09,20,4,1890-09-16,future|No. 1 Hard|Sept.,100,100,yes
+131,1890-02,12,13,1890-02-08,future|No. 2 Northern|Mar.,73,73,yes
+132,1890-07,10,13,1890-07-07,future|No. 2 Northern|Aug.,83,83,yes
+133,1890-07,12,4,1890-07-09,future|No. 1 Hard|July.,88,88,yes
+134,1890-01,26,17,1890-01-22,cash_flax,129,129,yes
+135,1890-10,35,4,1890-10-31,future|No. 1 Hard|Oct.,99,99,yes
+136,1890-01,6,14,1890-01-02,future|No. 2 Northern|May.,791/2,791/2,yes
+137,1890-07,5,16,1890-07-01,track|No. 1 Hard,89,89,yes
+138,1890-04,22,5,1890-04-18,future|No. 1 Hard|May.,87,87,yes
+139,1890-12,9,17,1890-12-05,cash_flax,115,115,yes
+140,1890-02,17,9,1890-02-13,future|No. 1 Northern|Mar.,75,75,yes
+141,1890-01,29,12,1890-01-25,future|No. 2 Northern|Jan.,731/2,731/2,yes
+142,1890-01,6,16,1890-01-02,track|No. 1 Hard,81,81,yes
+143,1890-11,5,12,1890-11-01,future|No. 2 Northern|Nov.,92,92,yes
+144,1890-05,27,14,1890-05-23,future|No. 2 Northern|July.,91,91,yes
+145,1890-11,32,16,1890-11-29,track|No. 1 Hard,95,95,yes
+146,1890-10,7,10,1890-10-03,future|No. 1 Northern|Dec.,941/2,941/2,yes
+147,1890-03,17,4,1890-03-13,future|No. 1 Hard|Mar.,77,77,yes
+148,1890-10,19,11,1890-10-15,future|No. 1 Northern|May.,1031/4,1031/4,yes
+149,1890-04,14,11,1890-04-10,future|No. 1 Northern|July.,823/4,823/4,yes

@@ -1,0 +1,99 @@
+month,date,column,check,detail,row,col,resolution
+1890-02,1890-02-22,,no_quotes,dated row with receipts/shipments but no prices (market closed?),26,,"checked against page image: Feb 22 (Washington's Birthday) has receipts and shipments, leader dots for every price"
+1890-02,,shipments,weekly_total,printed total '98.820' vs sum of days 98620,14-20,2,"checked against page image: days print 28,060+12,200+7,730+16,470+12,810+21,350 = 98,620 but the total prints 98,820; kept as printed"
+1890-02,1890-02-17,date,day_number,"row aligned to 1890-02-17 but its date cell reads '?0,0???77?7'",21,0,"date cell garbled (the month name runs into it); row is Feb 17, weekly totals match"
+1890-04,1890-04-04,,no_quotes,dated row with receipts/shipments but no prices (market closed?),8,,"checked against page image: Apr 4 (Good Friday) has receipts and shipments, leader dots for every price"
+1890-04,1890-04-11,date,day_number,row aligned to 1890-04-11 but its date cell reads '117',15,0,date cell is '11' with a speck; row is Apr 11
+1890-05,1890-05-09,date,day_number,row aligned to 1890-05-09 but its date cell reads '8.',13,0,"date cell '9' read as 8; row is May 9, weekly totals match"
+1890-06,,shipments,weekly_total,printed total '94.405' vs sum of days 97405,26-32,2,"checked against page image: days print 16,335+17,545+18,150+19,360+4,235+21,780 = 97,405 but the total prints 94,405; kept as printed"
+1890-07,1890-07-05,,no_quotes,dated row with receipts/shipments but no prices (market closed?),8,,"checked against page image: Jul 5 has receipts and shipments, leader dots for every price"
+1890-09,1890-09-19,flax||cash||Flax,price_jump,146.0 -> 150.0 -> 144.0,23,14,"checked against page image: flax printed 146, 150, 147-8, 144, 150 on Sept 18-23"
+1890-09,1890-09-22,flax||cash||Flax,price_jump,150.0 -> 144.0 -> 150.0,26,14,"checked against page image: flax printed 146, 150, 147-8, 144, 150 on Sept 18-23"
+1890-11,1890-11-20,flax||cash||Flax,price_jump,116.0 -> 120.0 -> 113.0,24,17,checked against page image: flax printed as read (120 on Nov 20)
+1890-03,1890-03-07,Track No. 1 Hard No. 1 Hard vs Mar. No. 1 Hard,spread,"78.375 vs 78.5: difference -0.125, usually +1.000",11,16/4,checked against page image: both cells printed as read
+1890-03,1890-03-07,Track No. 1 Hard No. 1 Hard vs April. No. 1 Hard,spread,"78.375 vs 79.0: difference -0.625, usually +0.750",11,16/5,checked against page image: both cells printed as read
+1890-03,1890-03-10,Track No. 1 Hard No. 1 Hard vs April. No. 1 Hard,spread,"78.0 vs 74.75: difference +3.250, usually +0.750",14,16/5,checked against page image: both cells printed as read
+1890-05,1890-05-08,Track No. 1 Hard No. 1 Hard vs June. No. 1 Hard,spread,"92.0 vs 93.25: difference -1.250, usually +0.500",12,16/5,checked against page image: both cells printed as read
+1890-05,1890-05-17,Track No. 1 Hard No. 1 Hard vs June. No. 1 Hard,spread,"93.0 vs 93.5: difference -0.500, usually +0.500",21,16/5,checked against page image: both cells printed as read
+1890-10,1890-10-11,Track No. 1 Hard No. 1 Hard vs Oct. No. 1 Hard,spread,"98.0 vs 98.0: difference +0.000, usually +1.000",15,16/4,checked against page image: both cells printed as read
+1890-10,1890-10-13,Track No. 1 Hard No. 1 Hard vs Oct. No. 1 Hard,spread,"98.5 vs 98.5: difference +0.000, usually +1.000",17,16/4,checked against page image: both cells printed as read
+1890-10,1890-10-27,Track No. 1 Hard No. 1 Hard vs Oct. No. 1 Hard,spread,"99.0 vs 99.0: difference +0.000, usually +1.000",31,16/4,checked against page image: both cells printed as read
+1890-11,1890-11-21,Track No. 1 Hard No. 1 Hard vs Nov. No. 1 Hard,spread,"91.0 vs 87.0: difference +4.000, usually +0.000",25,16/4,checked against page image: both cells printed as read
+1890-11,1890-11-21,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Hard,spread,"91.0 vs 87.0: difference +4.000, usually +0.000",25,16/5,checked against page image: both cells printed as read
+1890-12,1890-12-01,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Hard,spread,"96.0 vs 95.0: difference +1.000, usually +0.000",5,16/4,checked against page image: both cells printed as read
+1890-12,1890-12-08,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Hard,spread,"86.0 vs 85.0: difference +1.000, usually +0.000",12,16/4,checked against page image: both cells printed as read
+1890-12,1890-12-22,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Hard,spread,"90.0 vs 91.0: difference -1.000, usually +0.750",26,16/4,checked against page image: both cells printed as read
+1890-12,1890-12-15,Track No. 1 Hard No. 1 Hard vs Jan. No. 1 Hard,spread,"92.5 vs 92.5: difference +0.000, usually -1.000",19,16/5,checked against page image: both cells printed as read
+1890-02,1890-02-20,Track No. 1 Hard No. 1 Hard vs Feb. No. 1 Northern,spread,"77.5 vs 76.0: difference +1.500, usually +2.500",24,16/8,checked against page image: both cells printed as read
+1890-02,1890-02-06,Track No. 1 Hard No. 1 Hard vs Mar. No. 1 Northern,spread,"78.0 vs 77.875: difference +0.125, usually +1.750",10,16/9,checked against page image: both cells printed as read
+1890-03,1890-03-01,Track No. 1 Hard No. 1 Hard vs Mar. No. 1 Northern,spread,"79.0 vs 79.5: difference -0.500, usually +2.250",5,16/8,checked against page image: both cells printed as read
+1890-03,1890-03-15,Track No. 1 Hard No. 1 Hard vs April. No. 1 Northern,spread,"79.0 vs 76.0: difference +3.000, usually +2.000",19,16/9,checked against page image: both cells printed as read
+1890-11,1890-11-14,Track No. 1 Hard No. 1 Hard vs Nov. No. 2 Northern,spread,"92.0 vs 81.0: difference +11.000, usually +10.000",18,16/12,checked against page image: both cells printed as read
+1890-01,1890-01-09,Jan. No. 1 Hard vs Feb. No. 1 Northern,spread,"78.5 vs 78.0: difference +0.500, usually +1.500",13,4/9,checked against page image: both cells printed as read
+1890-01,1890-01-10,Jan. No. 1 Hard vs Jan. No. 2 Northern,spread,"80.0 vs 74.0: difference +6.000, usually +4.750",14,4/12,checked against page image: both cells printed as read
+1890-01,1890-01-09,Jan. No. 1 Hard vs May. No. 2 Northern,spread,"78.5 vs 79.0: difference -0.500, usually +1.000",13,4/14,checked against page image: both cells printed as read
+1890-01,1890-01-10,Jan. No. 1 Hard vs May. No. 2 Northern,spread,"80.0 vs 78.0: difference +2.000, usually +1.000",14,4/14,checked against page image: both cells printed as read
+1890-02,1890-02-07,Feb. No. 1 Hard vs May. No. 1 Hard,spread,"76.5 vs 80.0: difference -3.500, usually -2.500",11,4/6,checked against page image: both cells printed as read
+1890-01,1890-01-09,Feb. No. 1 Hard vs Feb. No. 2 Northern,spread,"79.5 vs 76.0: difference +3.500, usually +4.750",13,5/13,checked against page image: both cells printed as read
+1890-02,1890-02-03,Feb. No. 1 Hard vs Feb. No. 2 Northern,spread,"78.0 vs 72.0: difference +6.000, usually +5.000",7,4/12,checked against page image: both cells printed as read
+1890-03,1890-03-10,Mar. No. 1 Hard vs April. No. 1 Hard,spread,"77.5 vs 74.75: difference +2.750, usually -0.250",14,4/5,checked against page image: both cells printed as read
+1890-02,1890-02-11,Mar. No. 1 Hard vs Mar. No. 2 Northern,spread,"76.5 vs 73.5: difference +3.000, usually +4.250",15,5/13,checked against page image: both cells printed as read
+1890-03,1890-03-01,Mar. No. 1 Hard vs Mar. No. 2 Northern,spread,"78.75 vs 74.5: difference +4.250, usually +3.250",5,4/12,checked against page image: both cells printed as read
+1890-03,1890-03-07,April. No. 1 Hard vs Mar. No. 1 Northern,spread,"79.0 vs 76.5: difference +2.500, usually +1.500",11,5/8,checked against page image: both cells printed as read
+1890-03,1890-03-10,April. No. 1 Hard vs Mar. No. 1 Northern,spread,"74.75 vs 75.75: difference -1.000, usually +1.500",14,5/8,checked against page image: both cells printed as read
+1890-03,1890-03-07,April. No. 1 Hard vs April. No. 1 Northern,spread,"79.0 vs 76.75: difference +2.250, usually +1.250",11,5/9,checked against page image: both cells printed as read
+1890-03,1890-03-10,April. No. 1 Hard vs April. No. 1 Northern,spread,"74.75 vs 76.0: difference -1.250, usually +1.250",14,5/9,checked against page image: both cells printed as read
+1890-04,1890-04-09,April. No. 1 Hard vs May. No. 1 Northern,spread,"81.0 vs 81.0: difference +0.000, usually +1.000",13,4/9,checked against page image: both cells printed as read
+1890-03,1890-03-07,April. No. 1 Hard vs Mar. No. 2 Northern,spread,"79.0 vs 74.5: difference +4.500, usually +3.500",11,5/12,checked against page image: both cells printed as read
+1890-03,1890-03-10,April. No. 1 Hard vs Mar. No. 2 Northern,spread,"74.75 vs 73.75: difference +1.000, usually +3.500",14,5/12,checked against page image: both cells printed as read
+1890-03,1890-03-07,April. No. 1 Hard vs April. No. 2 Northern,spread,"79.0 vs 74.75: difference +4.250, usually +3.250",11,5/13,checked against page image: both cells printed as read
+1890-03,1890-03-10,April. No. 1 Hard vs April. No. 2 Northern,spread,"74.75 vs 74.0: difference +0.750, usually +3.250",14,5/13,checked against page image: both cells printed as read
+1890-05,1890-05-08,May. No. 1 Hard vs June. No. 1 Hard,spread,"91.25 vs 93.25: difference -2.000, usually -1.000",12,4/5,checked against page image: both cells printed as read
+1890-05,1890-05-17,May. No. 1 Hard vs June. No. 1 Hard,spread,"90.75 vs 93.5: difference -2.750, usually -1.000",21,4/5,checked against page image: both cells printed as read
+1890-02,1890-02-06,May. No. 1 Hard vs Mar. No. 1 Northern,spread,"80.25 vs 77.875: difference +2.375, usually +4.125",10,6/9,checked against page image: both cells printed as read
+1890-02,1890-02-06,May. No. 1 Hard vs May. No. 1 Northern,spread,"80.25 vs 79.0: difference +1.250, usually +2.250",10,6/10,checked against page image: both cells printed as read
+1890-01,1890-01-20,May. No. 1 Hard vs Jan. No. 2 Northern,spread,"82.0 vs 74.0: difference +8.000, usually +9.062",24,6/12,checked against page image: both cells printed as read
+1890-01,1890-01-20,May. No. 1 Hard vs May. No. 2 Northern,spread,"82.0 vs 78.0: difference +4.000, usually +5.000",24,6/14,checked against page image: both cells printed as read
+1890-02,1890-02-26,May. No. 1 Hard vs May. No. 2 Northern,spread,"78.75 vs 76.5: difference +2.250, usually +3.750",30,6/14,checked against page image: both cells printed as read
+1890-05,1890-05-26,May. No. 1 Hard vs May. No. 2 Northern,spread,"91.0 vs 86.5: difference +4.500, usually +3.500",30,4/12,checked against page image: both cells printed as read
+1890-05,1890-05-26,May. No. 1 Hard vs June. No. 2 Northern,spread,"91.0 vs 87.0: difference +4.000, usually +2.500",30,4/13,checked against page image: both cells printed as read
+1890-05,1890-05-17,June. No. 1 Hard vs July. No. 1 Hard,spread,"93.5 vs 93.5: difference +0.000, usually -1.438",21,5/6,checked against page image: both cells printed as read
+1890-05,1890-05-17,June. No. 1 Hard vs May. No. 1 Northern,spread,"93.5 vs 90.5: difference +3.000, usually +1.250",21,5/8,checked against page image: both cells printed as read
+1890-05,1890-05-17,June. No. 1 Hard vs June. No. 1 Northern,spread,"93.5 vs 91.5: difference +2.000, usually +0.250",21,5/9,checked against page image: both cells printed as read
+1890-05,1890-05-17,June. No. 1 Hard vs May. No. 2 Northern,spread,"93.5 vs 88.0: difference +5.500, usually +4.500",21,5/12,checked against page image: both cells printed as read
+1890-05,1890-05-19,July. No. 1 Hard vs June. No. 1 Northern,spread,"93.0 vs 92.0: difference +1.000, usually +2.000",23,6/9,checked against page image: both cells printed as read
+1890-04,1890-04-24,July. No. 1 Hard vs May. No. 2 Northern,spread,"88.0 vs 81.0: difference +7.000, usually +5.875",28,7/13,checked against page image: both cells printed as read
+1890-04,1890-04-26,July. No. 1 Hard vs May. No. 2 Northern,spread,"88.0 vs 81.0: difference +7.000, usually +6.000",30,7/13,checked against page image: both cells printed as read
+1890-10,1890-10-23,Oct. No. 1 Hard vs Dec. No. 1 Northern,spread,"101.0 vs 97.625: difference +3.375, usually +2.250",27,4/10,checked against page image: both cells printed as read
+1890-12,1890-12-24,Dec. No. 1 Hard vs Jan. No. 1 Hard,spread,"89.0 vs 90.0: difference -1.000, usually +0.000",28,4/5,checked against page image: both cells printed as read
+1890-02,1890-02-06,Feb. No. 1 Northern vs Mar. No. 1 Northern,spread,"75.5 vs 77.875: difference -2.375, usually -0.375",10,8/9,checked against page image: both cells printed as read
+1890-02,1890-02-08,Feb. No. 1 Northern vs Feb. No. 2 Northern,spread,"75.75 vs 72.0: difference +3.750, usually +2.500",12,8/12,checked against page image: both cells printed as read
+1890-02,1890-02-25,Feb. No. 1 Northern vs Feb. No. 2 Northern,spread,"75.5 vs 72.5: difference +3.000, usually +2.000",29,8/12,checked against page image: both cells printed as read
+1890-02,1890-02-25,Feb. No. 1 Northern vs Mar. No. 2 Northern,spread,"75.5 vs 72.75: difference +2.750, usually +1.750",29,8/13,checked against page image: both cells printed as read
+1890-03,1890-03-15,Mar. No. 1 Northern vs April. No. 1 Northern,spread,"76.75 vs 76.0: difference +0.750, usually -0.250",19,8/9,checked against page image: both cells printed as read
+1890-03,1890-03-01,Mar. No. 1 Northern vs May. No. 1 Northern,spread,"79.5 vs 77.625: difference +1.875, usually -1.062",5,8/10,checked against page image: both cells printed as read
+1890-02,1890-02-25,Mar. No. 1 Northern vs Feb. No. 2 Northern,spread,"75.75 vs 72.5: difference +3.250, usually +2.250",29,9/12,checked against page image: both cells printed as read
+1890-02,1890-02-25,Mar. No. 1 Northern vs Mar. No. 2 Northern,spread,"75.75 vs 72.75: difference +3.000, usually +2.000",29,9/13,checked against page image: both cells printed as read
+1890-03,1890-03-01,Mar. No. 1 Northern vs Mar. No. 2 Northern,spread,"79.5 vs 74.5: difference +5.000, usually +2.000",5,8/12,checked against page image: both cells printed as read
+1890-03,1890-03-19,Mar. No. 1 Northern vs Mar. No. 2 Northern,spread,"77.75 vs 74.625: difference +3.125, usually +2.000",23,8/12,checked against page image: both cells printed as read
+1890-03,1890-03-01,Mar. No. 1 Northern vs May. No. 2 Northern,spread,"79.5 vs 75.75: difference +3.750, usually +1.000",5,8/14,checked against page image: both cells printed as read
+1890-03,1890-03-15,April. No. 1 Northern vs Mar. No. 2 Northern,spread,"76.0 vs 74.75: difference +1.250, usually +2.250",19,9/12,checked against page image: both cells printed as read
+1890-02,1890-02-26,May. No. 1 Northern vs May. No. 2 Northern,spread,"76.625 vs 76.5: difference +0.125, usually +2.000",30,10/14,checked against page image: both cells printed as read
+1890-04,1890-04-26,May. No. 1 Northern vs May. No. 2 Northern,spread,"86.25 vs 81.0: difference +5.250, usually +4.125",30,9/13,checked against page image: both cells printed as read
+1890-05,1890-05-19,May. No. 1 Northern vs May. No. 2 Northern,spread,"91.0 vs 87.0: difference +4.000, usually +3.000",23,8/12,checked against page image: both cells printed as read
+1890-05,1890-05-26,May. No. 1 Northern vs May. No. 2 Northern,spread,"90.5 vs 86.5: difference +4.000, usually +3.000",30,8/12,checked against page image: both cells printed as read
+1890-05,1890-05-19,May. No. 1 Northern vs June. No. 2 Northern,spread,"91.0 vs 88.0: difference +3.000, usually +2.000",23,8/13,checked against page image: both cells printed as read
+1890-05,1890-05-26,May. No. 1 Northern vs June. No. 2 Northern,spread,"90.5 vs 87.0: difference +3.500, usually +2.000",30,8/13,checked against page image: both cells printed as read
+1890-10,1890-10-09,Oct. No. 1 Northern vs Dec. No. 1 Northern,spread,"92.5 vs 96.875: difference -4.375, usually -2.500",13,8/10,checked against page image: both cells printed as read
+1890-10,1890-10-09,Oct. No. 1 Northern vs May. No. 1 Northern,spread,"92.5 vs 103.25: difference -10.750, usually -8.750",13,8/11,checked against page image: both cells printed as read
+1890-09,1890-09-08,Oct. No. 1 Northern vs Sept. No. 2 Northern,spread,"93.0 vs 89.0: difference +4.000, usually +5.000",12,7/10,checked against page image: both cells printed as read
+1890-10,1890-10-09,Oct. No. 1 Northern vs Dec. No. 2 Northern,spread,"92.5 vs 92.5: difference +0.000, usually +1.500",13,8/14,checked against page image: both cells printed as read
+1890-10,1890-10-09,Nov. No. 1 Northern vs Dec. No. 1 Northern,spread,"93.5 vs 96.875: difference -3.375, usually -1.500",13,9/10,checked against page image: both cells printed as read
+1890-11,1890-11-21,Nov. No. 1 Northern vs Dec. No. 1 Northern,spread,"88.0 vs 87.0: difference +1.000, usually +0.000",25,8/9,checked against page image: both cells printed as read
+1890-12,1890-12-23,Dec. No. 1 Northern vs Jan. No. 1 Northern,spread,"86.0 vs 87.0: difference -1.000, usually +0.000",27,8/9,checked against page image: both cells printed as read
+1890-10,1890-10-22,Dec. No. 1 Northern vs Oct. No. 2 Northern,spread,"98.75 vs 92.0: difference +6.750, usually +5.750",26,10/12,checked against page image: both cells printed as read
+1890-05,1890-05-10,May. No. 2 Northern vs June. No. 2 Northern,spread,"89.0 vs 89.0: difference +0.000, usually -1.000",14,12/13,checked against page image: both cells printed as read
+1890-05,1890-05-07,May. No. 2 Northern vs July. No. 2 Northern,spread,"86.0 vs 89.0: difference -3.000, usually -1.750",11,12/14,checked against page image: both cells printed as read
+1890-05,1890-05-10,May. No. 2 Northern vs July. No. 2 Northern,spread,"89.0 vs 90.0: difference -1.000, usually -2.000",14,12/14,checked against page image: both cells printed as read
+1890-10,1890-10-20,Oct. No. 2 Northern vs Dec. No. 2 Northern,spread,"93.5 vs 94.25: difference -0.750, usually -1.750",24,12/14,checked against page image: both cells printed as read
+1890-12,1890-12-13,Dec. No. 2 Northern vs Jan. No. 2 Northern,spread,"84.0 vs 86.0: difference -2.000, usually -1.000",17,12/13,checked against page image: both cells printed as read

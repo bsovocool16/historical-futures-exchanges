@@ -34,7 +34,7 @@ def main(cfg_path, out_dir):
             imgs[m] = page.load_page(cfg, pages[m])[0]
         u, g = imgs[m], geom[m]
         lines = g["column_lines"]
-        c = int(ch["col"])
+        c = int(str(ch["col"]).split("/")[0])
         x0 = max((lines[c - 1] if c else lines[0] - 700) - 130, 0)
         x1 = min(lines[c] + 130, u.shape[1])
         r = ch["row"].split("-")

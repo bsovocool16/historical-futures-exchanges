@@ -1,0 +1,15 @@
+month,row,col,check,resolution
+1900-01,17,0,day_number,checked against page image: date printed 22; date cell misread
+1900-01,19,0,day_number,checked against page image: date printed 24; date cell misread
+1900-02,18,0,day_number,checked against page image: date printed 24; date cell misread
+1900-03,1,0,day_number,checked against page image: date printed 2; date cell misread
+1900-03,17,0,day_number,checked against page image: date printed 21; date cell misread
+1900-03,18,0,day_number,checked against page image: date printed 22; date cell misread
+1900-04,14,0,day_number,checked against page image: date printed 20; date cell misread
+1900-07,15,0,day_number,checked against page image: date printed 20; date cell misread
+1900-07,16,0,day_number,checked against page image: date printed 21; date cell misread
+1900-08,17,0,day_number,checked against page image: date printed 21; date cell misread
+1900-12,16,0,day_number,checked against page image: date printed 20; date cell misread
+1900-06,20,3,range,checked against page image: printed as read (843/8@891/2)
+1900-04,16,1/3,spread,checked against page image: printed as read (cash 66@67)
+1900-04,16,1/4,spread,checked against page image: printed as read (cash 66@67)

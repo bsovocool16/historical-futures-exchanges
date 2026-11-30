@@ -27,8 +27,10 @@ ROOT = Path(__file__).resolve().parents[2]
 MONTHS = {"jan": 1, "feb": 2, "mar": 3, "april": 4, "apr": 4, "may": 5, "june": 6, "july": 7,
           "aug": 8, "sept": 9, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
 FRAC = {"1/8": 0.125, "1/4": 0.25, "3/8": 0.375, "1/2": 0.5, "5/8": 0.625, "3/4": 0.75, "7/8": 0.875}
-PRICE = re.compile(r"^(?P<i>\d{2,3})(?P<f>[1357]/[248])?$")
-RANGE = re.compile(r"^(?P<i>\d{2,3})(?P<f>[1357]/[248])?-(?P<j>\d{1,3})(?P<g>[1357]/[248])?$")
+FR = r"(?:1/2|1/4|3/4|[1357]/8)"
+PRICE = re.compile(r"^(?P<i>\d{2,3})(?P<f>" + FR + r")?$")
+RANGE = re.compile(r"^(?P<i>\d{2,3})(?P<f>" + FR + r")?[-@](?P<j>\d{1,3})?(?P<g>" + FR + r")?$")
+PRICE_TYPES = {"open", "high", "low", "close"}  # optional last part of a column spec
 INT = re.compile(r"^\d{1,3}(,\d{3})*$")
 
 
@@ -39,6 +41,8 @@ def cell_text(glyphs):
         lab = {"C": ",", "x": "?"}.get(lab, lab)
         s += lab.replace(" ", "")
     s = s.replace("()", "0")
+    # halves of a fraction cut apart (labels '1^' numerator, '^2' denominator; MPLS 1891)
+    s = s.replace("^^", "/").replace("^", "/")
     return s
 
 
@@ -50,8 +54,40 @@ def clean_price(s):
     return s.strip("?()")
 
 
-def clean_int(s):
+def paren_int(s):
+    """A '(' or ')' in a bushel figure is half of a broken 0 or a comma (MPLS
+    1886): try 0, comma and nothing for each, keep the readings that group as
+    a figure, preferring printed commas, then the most zeros."""
+    s = s.replace(".", ",").strip("?,-")
+    ps = [i for i, ch in enumerate(s) if ch in "()"]
+    if not ps or len(ps) > 4:
+        return s
+    best = None
+    for k in range(3 ** len(ps)):
+        t, zeros = list(s), 0
+        for j, i in enumerate(ps):
+            t[i] = "0,"[k // 3 ** j % 3] if k // 3 ** j % 3 < 2 else ""
+            zeros += t[i] == "0"
+        t = "".join(t).strip(",")
+        if t[:1] == "0" or not t:
+            continue
+        if INT.match(t) and "," in t:
+            score = (1, zeros)
+        elif re.fullmatch(r"\d{4,7}", t):
+            score = (0, zeros)
+        elif re.fullmatch(r"\d{1,3}", t):
+            score = (0, zeros)
+        else:
+            continue
+        if best is None or score > best[0]:
+            best = (score, t)
+    return best[1] if best else s
+
+
+def clean_int(s, parens=False):
     """Bushel figures: a comma read as '.' or lost, and specks at either end."""
+    if parens:
+        s = paren_int(s)
     s = s.replace(".", ",").strip("?(),-")
     if re.fullmatch(r"\d{4,7}", s):
         s = f"{int(s):,}"
@@ -68,34 +104,49 @@ def parse_price(s):
 
 
 def parse_range(s):
-    """'80-84' -> (80, 84); abbreviated high '76-7' -> (76, 77); '64-5' -> (64, 65)."""
+    """'80-84' -> (80, 84); abbreviated high '76-7' -> (76, 77); '64-5' -> (64, 65);
+    fraction-only high '715/8-3/4' -> (71.625, 71.75)."""
     m = RANGE.match(s)
-    if not m:
+    if not m or not (m["j"] or m["g"]):
         return None
     lo = float(m["i"]) + (FRAC[m["f"]] if m["f"] else 0.0)
-    j = m["j"]
+    j = m["j"] or m["i"]
     hi_int = int(m["i"][: len(m["i"]) - len(j)] + j) if len(j) < len(m["i"]) else int(j)
     hi = hi_int + (FRAC[m["g"]] if m["g"] else 0.0)
-    return lo, hi, len(j) < len(m["i"])
+    return lo, hi, len(j) < len(m["i"]) or not m["j"]
+
+
+def row_columns(pcfg, day):
+    """Column spec for one row: a page may switch contracts part way through the
+    month ("columns_from": [{"day": 16, "columns": [...]}])."""
+    cols = pcfg["columns"]
+    for seg in pcfg.get("columns_from", []):
+        if day is not None and day.day >= seg["day"]:
+            cols = seg["columns"]
+    return cols
 
 
 def contract_month(label, year, month):
-    key = label.lower().replace("old ", "").replace(".", "").strip()
-    cm = MONTHS[key]
+    key = label.lower().replace("old ", "").replace(" option", "").replace(".", "").replace(",", "").strip()
+    if key == "year":
+        # Chicago 'year' contract (1889-1891 reports): delivery at seller's option in any month
+        # up to the end of the calendar year, so it has no single contract month.
+        return ""
+    cm = MONTHS.get(key) or MONTHS[key[:3]]
     cy = year if cm >= month else year + 1
     return f"{cy}-{cm:02d}"
 
 
-def expected_rows(year, month):
+def expected_rows(year, month, totals=True):
     seq = []
     for d in range(1, calendar.monthrange(year, month)[1] + 1):
         day = dt.date(year, month, d)
         if day.weekday() == 6:
             continue
         seq.append(("day", day))
-        if day.weekday() == 5:
+        if totals and day.weekday() == 5:
             seq.append(("total", None))
-    if seq[-1][0] != "total":
+    if totals and seq[-1][0] != "total":
         seq.append(("total", None))
     return seq
 
@@ -114,15 +165,16 @@ def digits(s):
     return re.sub(r"\D", "", s)
 
 
-def row_kind(vals, cols):
+def row_kind(vals, cols, min_prices=1):
     """'day' (a dated row, quoted or holiday), 'total' (weekly total of
     receipts/shipments, no date) or 'other' (header text)."""
     prices = [v for v, c in zip(vals, cols) if c.startswith(("future", "track", "cash"))
-              and (PRICE.match(clean_price(v)) or RANGE.match(clean_price(v)))]
+              and (PRICE.match(clean_price(v)) or parse_range(clean_price(v)))
+              and (min_prices == 1 or "?" not in v)]  # strict mode: header text read as specks + digits
     dn = day_number(vals[0])
-    if prices:
+    if len(prices) >= min_prices:
         return "day"
-    if len(digits(vals[cols.index("receipts")])) >= 5:
+    if "receipts" in cols and len(digits(vals[cols.index("receipts")])) >= 5:
         return "total"
     if dn is not None and not any(digits(v) for v in vals[1:]):
         return "holiday"
@@ -157,7 +209,7 @@ def main(cfg_path):
         cells[key[:3]].append((key[3], L))
         conf[key[:3]].append(1.0 if key in overrides else vote[i])
 
-    prices, moves, cell_rows, checks = [], [], [], []
+    prices, moves, cell_rows, checks, low_conf = [], [], [], [], []
     for p in cfg["pages"]:
         cols, month = p["columns"], p["month"]
         year, mon = map(int, month.split("-"))
@@ -165,19 +217,25 @@ def main(cfg_path):
         table = []
         for r in range(nrows):
             vals = [cell_text([l for _, l in sorted(cells.get((month, r, c), []))]) for c in range(len(cols))]
+            if cfg.get("dot_is_dash"):  # a short range dash read as '.' between two figures (MPLS 1891)
+                vals = [v if cols[c] in ("date", "receipts", "shipments") else re.sub(r"(?<=[\d/])\.+(?=\d)", "-", v)
+                        for c, v in enumerate(vals)]
             for c in range(len(cols)):
                 if (month, r, c) in cell_ov:
                     vals[c] = cell_ov[(month, r, c)][0]
             table.append(vals)
-        kinds = [row_kind(v, cols) for v in table]
+        kinds = [row_kind(v, cols, cfg.get("min_row_prices", 1)) for v in table]
         # data start at the first row with a well-formed receipts figure; a
         # holiday row (date, no figures) directly above it belongs to the data
-        first = next(i for i, v in enumerate(table) if kinds[i] in ("day", "total")
-                     and INT.match(v[cols.index("receipts")].replace(".", ",")))
+        if "receipts" in cols:
+            first = next(i for i, v in enumerate(table) if kinds[i] in ("day", "total")
+                         and INT.match(v[cols.index("receipts")].replace(".", ",")))
+        else:
+            first = next(i for i in range(nrows) if kinds[i] in ("day", "holiday"))
         while first > 0 and kinds[first - 1] == "holiday":
             first -= 1
         data = [i for i in range(first, nrows) if kinds[i] in ("day", "total", "holiday")]
-        exp = expected_rows(year, mon)
+        exp = expected_rows(year, mon, cfg.get("weekly_totals", True))
         feats = []
         for i in data:
             priced = kinds[i] == "day"
@@ -208,10 +266,12 @@ def main(cfg_path):
             for c in range(len(cols)):
                 if (month, i, c) in cell_ov:
                     row_conf[c] = 1.0
+                elif row_conf[c] < 1.0 and kind == "day":
+                    low_conf.append({"month": month, "row": i, "col": c, "conf": round(row_conf[c], 2)})
             cell_rows.append({"month": month, "row": i, "kind": kind, "date": day.isoformat() if day else "",
                               **{f"c{c:02d}": v for c, v in enumerate(vals)}})
-            rv = clean_int(vals[cols.index("receipts")])
-            sv = clean_int(vals[cols.index("shipments")])
+            rv = clean_int(vals[cols.index("receipts")], cfg.get("count_parens")) if "receipts" in cols else ""
+            sv = clean_int(vals[cols.index("shipments")], cfg.get("count_parens")) if "shipments" in cols else ""
             r_int = int(rv.replace(",", "")) if INT.match(rv) else None
             s_int = int(sv.replace(",", "")) if INT.match(sv) else None
             if kind == "total":
@@ -228,45 +288,72 @@ def main(cfg_path):
                 moves.append({"date": day.isoformat(), "exchange": cfg["exchange"], "commodity": cfg["commodity"],
                               "received_bu": r_int if r_int is not None else "", "shipped_bu": s_int if s_int is not None else "",
                               "source_id": src, "page": p["page"]})
-            for c, col in enumerate(cols):
+            for c, col in enumerate(row_columns(p, day)):
                 if not col.startswith(("future", "track", "cash")):
                     continue
                 raw = clean_price(vals[c])
                 if not re.search(r"\d", raw):
                     continue  # no digit at all: leader dots, a rule fragment or half of a broken glyph
                 parts = col.split("|")
+                commodity = cfg["commodity"]
+                if parts[-1].startswith("commodity="):
+                    commodity = parts.pop()[len("commodity="):]
+                unclear = None  # 'unclear=<note>': a heading that does not name the contract (MPLS 1899-07)
+                if parts[-1].startswith("unclear="):
+                    unclear = parts.pop()[len("unclear="):]
+                ptype = parts.pop() if parts[-1] in PRICE_TYPES else None
                 if col == "cash_flax":
                     commodity, grade, market, cmonth, label = "flax", "", "cash", "", "Flax"
                 elif parts[0] == "future":
-                    commodity, grade, market, label = cfg["commodity"], parts[1], "future", parts[2]
+                    grade, market, label = parts[1], "future", parts[2]
                     cmonth = contract_month(label, year, mon)
+                    if unclear is not None:
+                        cmonth, label = "", label + " (second column)"
+                elif parts[0] == "cash":
+                    market, cmonth, label, grade = "cash", "", "Cash " + parts[1], parts[1]
                 else:
-                    commodity, market, cmonth, label = cfg["commodity"], "cash", "", "Track " + parts[1]
+                    market, cmonth, label = "cash", "", "Track " + parts[1]
                     grade = parts[1]
-                note = []
+                note = [unclear] if unclear else []
                 if (month, i, c) in cell_ov:
                     note.append("read by hand from page image" + (": " + cell_ov[(month, i, c)][1] if cell_ov[(month, i, c)][1] else ""))
                 if label.lower().startswith("old"):
                     note.append("old-crop contract")
+                if market == "future" and label.lower() == "year":
+                    note.append("'year' contract: delivery any month to end of calendar year at seller's option")
                 if grade.startswith("New "):
                     grade = grade[4:]
                     note.append("new-crop wheat")
+                elif grade.startswith("Old "):
+                    grade = grade[4:]
+                    note.append("old-crop wheat")
                 base = {"date": day.isoformat(), "exchange": cfg["exchange"], "commodity": commodity, "grade": grade,
                         "market": market, "contract_month": cmonth, "contract_label": label,
                         "source_id": src, "page": p["page"], "ocr_confidence": round(row_conf[c], 2)}
+                if cfg.get("scan_page_field"):
+                    base[cfg["scan_page_field"]] = p["leaf"]
                 v = parse_price(raw)
                 if v is not None:
-                    prices.append({**base, "price_type": "quote", "price": v, "note": "; ".join(note), "_rc": (i, c)})
+                    prices.append({**base, "price_type": ptype or "quote", "price": v, "note": "; ".join(note), "_rc": (i, c)})
                     continue
                 rg = parse_range(raw)
                 if rg is not None:
                     n = note + (["high printed abbreviated"] if rg[2] else [])
-                    prices.append({**base, "price_type": "range_low", "price": rg[0], "note": "; ".join(n), "_rc": (i, c)})
-                    prices.append({**base, "price_type": "range_high", "price": rg[1], "note": "; ".join(n), "_rc": (i, c)})
+                    if parts[0] in cfg.get("falling_range_kinds", ()) and not rg[2] and rg[0] > rg[1]:
+                        # MPLS 1899-1900 track quotes print both figures in full, high first ("69⅞—68⅞")
+                        rg = (rg[1], rg[0], rg[2])
+                        n = n + ["range printed high first"]
+                    if not 0 <= rg[1] - rg[0] <= cfg.get("max_daily_range", 5):
+                        checks.append({"month": month, "date": day.isoformat(), "column": col, "check": "range",
+                                       "detail": f"low {rg[0]} / high {rg[1]} read from {vals[c]!r}", "row": i, "col": c})
+                    lo_t, hi_t = (f"{ptype}_low", f"{ptype}_high") if ptype else ("range_low", "range_high")
+                    prices.append({**base, "price_type": lo_t, "price": rg[0], "note": "; ".join(n), "_rc": (i, c)})
+                    prices.append({**base, "price_type": hi_t, "price": rg[1], "note": "; ".join(n), "_rc": (i, c)})
                     continue
                 checks.append({"month": month, "date": day.isoformat(), "column": col, "check": "unreadable",
                                "detail": f"cell read as {vals[c]!r}", "row": i, "col": c})
     checks += continuity(prices)
+    checks += ohlc(prices)
     checks += spreads(prices)
     rv_path = ROOT / cfg["checks_reviewed"]
     reviewed = {}
@@ -276,13 +363,15 @@ def main(cfg_path):
     for ch in checks:
         ch["resolution"] = reviewed.get((ch["month"], str(ch.get("row", "")), str(ch.get("col", "")), ch["check"]), "")
     write(idir / "cells.csv", cell_rows, ["month", "row", "kind", "date"] + [f"c{c:02d}" for c in range(max(len(p["columns"]) for p in cfg["pages"]))])
+    write(idir / "low_confidence.csv", low_conf, ["month", "row", "col", "conf"])
     write(idir / "checks.csv", checks, ["month", "date", "column", "check", "detail", "row", "col", "resolution"])
     for r in prices:
         r.pop("_rc", None)
     pcols = ["date", "exchange", "commodity", "grade", "market", "contract_month", "contract_label", "price_type",
-             "price", "source_id", "page", "ocr_confidence", "note"]
+             "price", "source_id", "page"] + ([cfg["scan_page_field"]] if cfg.get("scan_page_field") else []) + ["ocr_confidence", "note"]
     write(ROOT / f"data/processed/daily_prices_{src}.csv", sorted(prices, key=lambda r: (r["date"], r["market"], r["grade"], r["contract_month"], r["contract_label"], r["price_type"])), pcols)
-    write(ROOT / f"data/processed/daily_movements_{src}.csv", moves)
+    if moves:  # Chicago's price pages carry no receipts/shipments
+        write(ROOT / f"data/processed/daily_movements_{src}.csv", moves)
     open_ = [c for c in checks if not c["resolution"] and c["check"] != "day_number"]
     print(f"{len(prices)} prices, {len(moves)} movement rows, {len(checks)} checks, {len(open_)} unresolved")
     for c in open_:
@@ -358,6 +447,32 @@ def continuity(prices, max_jump=3.0):
     return out
 
 
+def ohlc(prices):
+    """Where a contract has opening, highest, lowest and closing prices for a
+    day, the high must be the largest and the low the smallest of them."""
+    day = defaultdict(dict)
+    for r in prices:
+        t = r["price_type"]
+        base = t.split("_")[0]
+        if base in ("open", "high", "low", "close"):
+            k = (r["date"], r["commodity"], r["grade"], r["contract_month"], r["contract_label"])
+            d = day[k].setdefault(base, [])
+            d.append(r)
+    out = []
+    for k, d in day.items():
+        if "high" not in d or "low" not in d:
+            continue
+        hi = max(r["price"] for r in d["high"])
+        lo = min(r["price"] for r in d["low"])
+        bad = [r for t in ("open", "close", "high", "low") for r in d.get(t, []) if not lo <= r["price"] <= hi]
+        if bad:
+            r = bad[0]
+            out.append({"month": k[0][:7], "date": k[0], "column": f"{k[4]} {k[2]}", "check": "ohlc",
+                        "detail": f"{r['price_type']} {r['price']} outside low {lo} / high {hi}",
+                        "row": r["_rc"][0], "col": r["_rc"][1]})
+    return out
+
+
 def spreads(prices, min_days=8, tol=0.99):
     """Units-digit misreads (65 for 66) are too small for the jump check, but
     most series here move in lockstep with another (No. 1 Hard is usually
@@ -366,7 +481,7 @@ def spreads(prices, min_days=8, tol=0.99):
     the median of the 8 surrounding days while most of those days agree."""
     S = defaultdict(dict)
     for r in prices:
-        if r["price_type"] in ("quote", "range_low"):
+        if r["price_type"] in ("quote", "range_low", "close", "close_low"):
             S[(r["commodity"], r["grade"], r["market"], r["contract_month"], r["contract_label"])][r["date"]] = r
     keys = sorted(S)
     out = []

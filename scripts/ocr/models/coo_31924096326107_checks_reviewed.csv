@@ -1,0 +1,141 @@
+month,row,col,check,resolution
+1886-01,22-28,2,weekly_total,source error: the six daily shipments (checked by eye) add to 31926 (Jan. 18 printed 5046); the printed total is 31920
+1886-04,9-15,2,weekly_total,source error: the six daily shipments (checked by eye) add to 51750; the printed total is 51700
+1886-06,5-10,2,weekly_total,source error: the five daily shipments (checked by eye) add to 68650; the printed total is 68750
+1886-07,23-29,2,weekly_total,source error: the six daily shipments (checked by eye) add to 82050; the printed total is 72050
+1886-10,29-35,2,weekly_total,source error: the six daily shipments (checked by eye) add to 154450; the printed total is 164450
+1886-12,31-36,1,weekly_total,source discrepancy: the five daily receipts as printed (checked by eye; Dec. 28 broken type) add to 946000; the printed total reads 926000
+1886-02,26,,no_quotes,holiday: Feb. 22 (Washington's Birthday); receipts and shipments printed and leader dots in every price column
+1886-03,29,0,day_number,date cell checked against page image: printed Friday 26 (broken type)
+1886-04,27,,no_quotes,holiday: Apr. 23 (Good Friday); receipts and shipments printed and leader dots in every price column
+1886-05,33,,no_quotes,holiday: May 31 (Decoration Day observed); receipts and shipments printed and no prices
+1886-06,23,,no_quotes,"June 19: receipts and shipments printed, leader dots in every price column (no market)"
+1886-07,7,,no_quotes,"July 3: receipts and shipments printed, leader dots in every price column (Independence Day closing)"
+1886-04,34,0,day_number,date cell checked against page image: printed Friday 30
+1886-10,9,0,day_number,date cell checked against page image: printed Tuesday 5
+1886-10,27,0,day_number,date cell checked against page image: printed Saturday 23
+1886-10,34,0,day_number,date cell checked against page image: printed Saturday 30
+1886-11,5,,no_quotes,"Nov. 2 (election day): receipts and shipments printed, leader dots in every price column"
+1886-12,35,,no_quotes,"Dec. 31: receipts and shipments printed, leader dots in every price column"
+1886-06,5,6,price_jump,"checked by eye: printed 71 1/2 (June 1, Aug. No. 1 Hard), probably a misprint for 77 1/2; kept as printed"
+1886-08,8,11,price_jump,"checked by eye: printed 87 1/2 (Aug. 6, Nov. No. 1 Northern), probably a misprint for 77 1/2; kept as printed"
+1886-05,3,8,price_jump,"checked by eye: printed 73 1/4 (May 1, cash No. 1 Northern), below cash No. 2 Northern 73 1/2; probably a misprint for 78 1/4; kept as printed"
+1886-05,10,4/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,15,4/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,15,4/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,33,4/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,6/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,6/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,6/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,7/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,7/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,7/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,10,6/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,18,6/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,10,6/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,18,6/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,5/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,6/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,7/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-05,3,8/9,spread,"row checked by eye against the page image: all twelve prices read as printed; cash No. 1 Northern printed 73 1/4, probably a misprint for 78 1/4"
+1886-05,3,8/10,spread,"row checked by eye against the page image: all twelve prices read as printed; cash No. 1 Northern printed 73 1/4, probably a misprint for 78 1/4"
+1886-11,27,9/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,10/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,11/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,12/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,13/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,34,4/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,4/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,4/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-12,12,4/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,18,5/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,34,6/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,18,6/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-03,5,5/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-03,23,6/10,spread,"row checked by eye against the page image: all twelve prices read as printed; May No. 1 Northern printed 85 1/2 above June 83 3/4, probably a misprint"
+1886-03,23,7/10,spread,"row checked by eye against the page image: all twelve prices read as printed; May No. 1 Northern printed 85 1/2 above June 83 3/4, probably a misprint"
+1886-12,12,5/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,7/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,7/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,7/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,34,10/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-03,23,10/11,spread,"row checked by eye against the page image: all twelve prices read as printed; May No. 1 Northern printed 85 1/2 above June 83 3/4, probably a misprint"
+1886-03,23,10/12,spread,"row checked by eye against the page image: all twelve prices read as printed; May No. 1 Northern printed 85 1/2 above June 83 3/4, probably a misprint"
+1886-10,17,10/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-12,12,9/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,12/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,13/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-10,17,14/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,17,7/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,25,7/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,17,7/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,25,7/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,17,7/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,17,7/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,5/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,13,5/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,5/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,5/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,5/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,6/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,13,6/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,19,6/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,6/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,6/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,5/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,6/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,5/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,5/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,7/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,13,7/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,19,7/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,7/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,7/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,6/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,11,7/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,6/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,6/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,7/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,7/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,13,7/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,17,9/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,17,10/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,16,5/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,16,5/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-09,16,5/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,16,5/6,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,6,5/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,15,5/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,15,5/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,16,5/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,8,6/7,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,16,6/7,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,21,6/7,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,15,6/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,16,6/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,21,6/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,15,6/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,16,6/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,6,7/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,15,10/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,15,10/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,22,6/12,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,22,6/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-12,15,5/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-12,13,7/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-12,11,7/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-05,15,8/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,32,8/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-05,15,9/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-12,15,9/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-12,15,12/13,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,15,9/12,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-01,15,10/12,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-02,17,11/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-03,12,11/14,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-05,16,9/15,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-08,14,9/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,5/9,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,5/10,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-07,14,5/11,spread,row checked by eye against the page image: all twelve prices read as printed
+1886-11,27,8/14,spread,row checked by eye against the page image: all twelve prices read as printed

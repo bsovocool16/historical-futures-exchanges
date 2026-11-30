@@ -29,7 +29,7 @@ Every processed value carries the source volume identifier and page number, so a
 ## Status
 
 - Inventory of report volumes per exchange and year: `sources/inventory.csv`, `docs/inventory_matrix.md`.
-- OCR pilot: Minneapolis 1892 daily wheat prices and receipts/shipments are extracted and validated (`data/processed/`, method in `docs/ocr_pipeline.md`). Chicago 1892 is next.
+- OCR pilot: Minneapolis 1892 daily wheat prices and receipts/shipments are extracted and validated (`data/processed/`, method in `docs/ocr_pipeline.md`). Chicago 1892 daily wheat prices are done too, with a first comparison of the two exchanges in `docs/comparison_1892.md`.
 
 ## License
 

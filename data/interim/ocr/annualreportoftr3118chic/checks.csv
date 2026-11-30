@@ -1,0 +1,39 @@
+month,date,column,check,detail,row,col,resolution
+1888-01,1888-01-18,future|Regular No. 2|February,range,low 77.625 / high 77.125 read from '775/8@771/8',13,2,checked against page image: printed 77 5/8@77 1/8 (high below low as printed)
+1888-03,1888-03-24,date,day_number,row aligned to 1888-03-24 but its date cell reads '?1/2....',20,0,checked against page image: date cell printed 24
+1888-04,1888-04-02,future|Regular No. 2|July,range,low 78.5 / high 78.125 read from '781/2@781/8',0,4,checked against page image: printed 78 1/2@78 1/8 (high below low as printed)
+1888-05,1888-05-16,cash|No. 2 spring,range,low 88.875 / high 88.0 read from '887/8@88',13,1,checked against page image: printed 88 7/8@88 (high below low as printed)
+1888-07,1888-07-30,date,day_number,row aligned to 1888-07-30 but its date cell reads '31....',23,0,checked against page image: date cell printed 30
+1888-09,1888-09-27,cash|No. 2 spring,range,low 104.0 / high 126.0 read from '104@126',22,1,checked against page image: printed 104@126 (Hutchinson's September 1888 corner)
+1888-09,1888-09-28,cash|No. 2 spring,range,low 125.0 / high 150.0 read from '125@150',23,1,checked against page image: printed 125@150 (September 1888 corner)
+1888-09,1888-09-29,future|Regular No. 2|October,range,low 97.875 / high 103.75 read from '977/8@1033/4',24,2,checked against page image: printed 97 7/8@103 3/4 (September 1888 corner)
+1888-09,1888-09-29,future|Regular No. 2|November,range,low 98.5 / high 105.0 read from '981/2@105',24,3,checked against page image: printed 98 1/2@105 (September 1888 corner)
+1888-09,1888-09-29,future|Regular No. 2|December,range,low 98.75 / high 105.0 read from '983/4@105',24,4,checked against page image: printed 98 3/4@105 (September 1888 corner)
+1888-10,1888-10-03,future|Regular No. 2|November,range,low 110.5 / high 115.75 read from '1101/2@1153/4',2,2,checked against page image: printed 110 1/2@115 3/4 (wide ranges after the September corner)
+1888-10,1888-10-03,future|Regular No. 2|December,range,low 111.0 / high 118.0 read from '111@118',2,3,checked against page image: printed 111@118 (wide ranges after the September corner)
+1888-10,1888-10-03,future|Regular No. 2|May,range,low 112.0 / high 118.0 read from '112@118',2,4,checked against page image: printed 112@118 (wide ranges after the September corner)
+1888-10,1888-10-05,future|Regular No. 2|December,range,low 112.25 / high 118.0 read from '1121/4@118',4,3,checked against page image: printed 112 1/4@118 (wide ranges after the September corner)
+1888-10,1888-10-05,future|Regular No. 2|May,range,low 114.0 / high 119.25 read from '114@1191/4',4,4,checked against page image: printed 114@119 1/4 (wide ranges after the September corner)
+1888-10,1888-10-08,future|Regular No. 2|May,range,low 118.0 / high 123.5 read from '118@1231/2',6,4,checked against page image: printed 118@123 1/2 (wide ranges after the September corner)
+1888-10,1888-10-09,future|Regular No. 2|December,range,low 111.5 / high 117.75 read from '1111/2@1173/4',7,3,checked against page image: printed 111 1/2@117 3/4 (wide ranges after the September corner)
+1888-10,1888-10-09,future|Regular No. 2|May,range,low 112.75 / high 118.0 read from '1123/4@118',7,4,checked against page image: printed 112 3/4@118 (wide ranges after the September corner)
+1888-11,1888-11-20,future|Regular No. 2|December,range,low 104.0 / high 109.75 read from '104@1093/4',15,2,checked against page image: printed 104@109 3/4
+1888-12,1888-12-26,future|Regular No. 2|May,range,low 102.375 / high 107.5 read from '1023/8@1071/2',19,3,checked against page image: printed 102 3/8@107 1/2
+1888-10,1888-10-12,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,110.5 -> 114.0 -> 109.0,10,1,checked against page image: printed 114@114 1/2
+1888-10,1888-10-19,wheat|No. 2 spring|cash||Cash No. 2 spring,price_jump,114.25 -> 110.0 -> 114.0,16,1,checked against page image: printed 110 (single price)
+1888-10,1888-10-04,wheat|Regular No. 2|future|1888-12|December,price_jump,118.0 -> 114.0 -> 118.0,3,3,checked against page image: printed 110 1/2@114
+1888-10,1888-10-10,wheat|Regular No. 2|future|1888-12|December,price_jump,117.75 -> 113.5 -> 116.75,8,3,checked against page image: printed 109@113 1/2
+1888-10,1888-10-04,wheat|Regular No. 2|future|1889-05|May,price_jump,118.0 -> 114.0 -> 119.25,3,4,checked against page image: printed 112@114
+1888-11,1888-11-08,wheat|Regular No. 2|future|1889-01|January,price_jump,113.375 -> 118.0 -> 113.75,5,3,checked against page image: printed 115 1/2@118
+1888-01,1888-01-18,Cash No. 2 spring No. 2 spring vs February Regular No. 2,spread,"76.375 vs 77.625: difference -1.250, usually -0.125",13,1/2,"checked against page image: printed as read (February 77 5/8@77 1/8, low and high apparently transposed in print)"
+1888-11,1888-11-13,Cash No. 2 spring No. 2 spring vs January Regular No. 2,spread,"112.5 vs 110.5: difference +2.000, usually +1.000",9,1/3,checked against page image: printed 112 1/2 (single price)
+1888-12,1888-12-10,Cash No. 2 spring No. 2 spring vs January Regular No. 2,spread,"104.25 vs 104.0: difference +0.250, usually -1.125",7,1/2,checked against page image: printed 104 1/4 (single price)
+1888-01,1888-01-18,February Regular No. 2 vs March Regular No. 2,spread,"77.625 vs 77.375: difference +0.250, usually -0.750",13,2/3,"checked against page image: printed as read (February 77 5/8@77 1/8, low and high apparently transposed in print)"
+1888-01,1888-01-18,February Regular No. 2 vs May Regular No. 2,spread,"77.625 vs 82.375: difference -4.750, usually -6.250",13,2/4,"checked against page image: printed as read (February 77 5/8@77 1/8, low and high apparently transposed in print)"
+1888-04,1888-04-19,May Regular No. 2 vs June Regular No. 2,spread,"79.5 vs 83.25: difference -3.750, usually -1.062",14,2/3,"checked against page image: printed as read (May 79 1/2@82 5/8, June 83 1/4@86, July 81 1/2@84 5/8)"
+1888-04,1888-04-02,May Regular No. 2 vs July Regular No. 2,spread,"76.75 vs 78.5: difference -1.750, usually -0.750",0,2/4,checked against page image: printed 76 3/4@77 3/8
+1888-04,1888-04-02,June Regular No. 2 vs July Regular No. 2,spread,"77.25 vs 78.5: difference -1.250, usually -0.125",0,3/4,checked against page image: printed 77 1/4@78
+1888-04,1888-04-19,June Regular No. 2 vs July Regular No. 2,spread,"83.25 vs 81.5: difference +1.750, usually -0.938",14,3/4,checked against page image: printed 83 1/4@86
+1888-05,1888-05-14,June Regular No. 2 vs July Regular No. 2,spread,"87.375 vs 89.625: difference -2.250, usually -1.062",11,2/3,checked against page image: printed 87 3/8@88 5/8
+1888-10,1888-10-20,November Regular No. 2 vs December Regular No. 2,spread,"111.75 vs 112.0: difference -0.250, usually -1.250",17,2/3,checked against page image: printed 111 3/4@115
+1888-11,1888-11-08,January Regular No. 2 vs May Regular No. 2,spread,"115.5 vs 116.875: difference -1.375, usually -3.000",5,3/4,checked against page image: printed 115 1/2@118

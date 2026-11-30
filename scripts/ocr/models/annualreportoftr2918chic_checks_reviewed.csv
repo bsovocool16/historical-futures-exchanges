@@ -1,0 +1,7 @@
+month,row,col,check,resolution
+1886-02,3,2,price_jump,checked against page image: March printed 75 1/2@79 5/8 (wide range as printed)
+1886-10,9,1,price_jump,"checked against page image: cash printed 70 (Oct 11 69 3/4@70 1/2, Oct 13 71 3/8@72)"
+1886-02,3,1/2,spread,checked against page image: March printed 75 1/2@79 5/8 as read
+1886-02,3,2/3,spread,checked against page image: March printed 75 1/2@79 5/8 as read
+1886-02,3,2/4,spread,checked against page image: March printed 75 1/2@79 5/8 as read
+1886-04,4,3/4,spread,checked against page image: June 78 3/8@80 5/8 and July 81 1/4@82 1/8 printed as read (wide ranges that day)

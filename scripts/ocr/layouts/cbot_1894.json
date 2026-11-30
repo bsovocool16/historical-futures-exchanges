@@ -1,0 +1,227 @@
+{
+ "source_id": "5222970_37",
+ "exchange": "CBOT",
+ "commodity": "wheat",
+ "image_pattern": "data/raw/ia/5222970_37/jp2/5222970_37_{leaf:04d}.jp2",
+ "notes": "Chicago Board of Trade annual report for 1894 (Internet Archive microform scan 5222970_37), same table as 1892: 'Daily current prices ... Cash, and deliverable in succeeding months'. Left-hand page of each month, top table, wheat only; corn columns blank as in cbot_1892.json (the last corn column has no right-hand rule, so it is left out of the grid). Rules are faint and broken on some pages and the sharp figures stack into rule-like ridges, so any rule starting in the header counts (rule_min_frac 0.15) and of two rules closer than rule_min_gap the longer is kept. Column headers copied as printed from each month's page.",
+ "rotation": "none",
+ "scale": 0.86,
+ "normalize": true,
+ "grid": "strong_rules",
+ "table_index": 0,
+ "date_tail": 250,
+ "weekly_totals": false,
+ "glyph_model": "scripts/ocr/models/cbot_microform_glyphs.npz",
+ "glyph_overrides": "scripts/ocr/models/5222970_37_overrides.csv",
+ "cell_overrides": "scripts/ocr/models/5222970_37_cell_overrides.csv",
+ "checks_reviewed": "scripts/ocr/models/5222970_37_checks_reviewed.csv",
+ "glyph_params": {
+  "MAX_GLYPH_W": 18,
+  "SPLIT_W": 36,
+  "FRAC_MAX_W": 27,
+  "RULE_H": 40,
+  "LINE_H": 23
+ },
+ "split_model": "scripts/ocr/models/cbot1892_split.npz",
+ "merge_fractions_with_model": true,
+ "cell_pad": [
+  7,
+  8
+ ],
+ "rule_min_frac": 0.15,
+ "rule_min_gap": 120,
+ "pages": [
+  {
+   "month": "1894-01",
+   "leaf": 133,
+   "page": 60,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|February",
+    "future|Regular No. 2|May",
+    "future|Regular No. 2|July",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-02",
+   "leaf": 135,
+   "page": 62,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|March",
+    "future|Regular No. 2|May",
+    "future|Regular No. 2|July",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-03",
+   "leaf": 137,
+   "page": 64,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|May",
+    "future|Regular No. 2|July",
+    "future|Regular No. 2|Sept.",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-04",
+   "leaf": 139,
+   "page": 66,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|May",
+    "future|Regular No. 2|July",
+    "future|Regular No. 2|Sept.",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-05",
+   "leaf": 141,
+   "page": 68,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|July",
+    "future|Regular No. 2|Sept.",
+    "future|Regular No. 2|Dec.",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-06",
+   "leaf": 143,
+   "page": 70,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|July",
+    "future|Regular No. 2|Sept.",
+    "future|Regular No. 2|Dec.",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-07",
+   "leaf": 145,
+   "page": 72,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|Aug.",
+    "future|Regular No. 2|Sept.",
+    "future|Regular No. 2|Dec.",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-08",
+   "leaf": 147,
+   "page": 74,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|Sept.",
+    "future|Regular No. 2|Dec.",
+    "future|Regular No. 2|May",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-09",
+   "leaf": 149,
+   "page": 76,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|Oct.",
+    "future|Regular No. 2|Dec.",
+    "future|Regular No. 2|May",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-10",
+   "leaf": 151,
+   "page": 78,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|Dec.",
+    "future|Regular No. 2|Jan.",
+    "future|Regular No. 2|May",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-11",
+   "leaf": 153,
+   "page": 80,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|Dec.",
+    "future|Regular No. 2|Jan.",
+    "future|Regular No. 2|May",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  },
+  {
+   "month": "1894-12",
+   "leaf": 155,
+   "page": 82,
+   "columns": [
+    "date",
+    "cash|No. 2 spring",
+    "future|Regular No. 2|Jan.",
+    "future|Regular No. 2|May",
+    "future|Regular No. 2|July",
+    "blank",
+    "blank",
+    "blank"
+   ],
+   "corn_columns_not_yet_read": true
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+month,row,col,check,resolution
+1894-01,9,0,day_number,checked against page image: date printed 12; date cell misread
+1894-01,17,0,day_number,checked against page image: date printed 22; date cell misread
+1894-01,18,0,day_number,checked against page image: date printed 23; date cell misread
+1894-03,24,0,day_number,checked against page image: date printed 30; date cell misread
+1894-08,19,0,day_number,checked against page image: date printed 23; date cell misread
+1894-10,18,0,day_number,checked against page image: date printed 22; date cell misread
+1894-12,17,0,day_number,checked against page image: date printed 21; date cell misread
+1894-06,20,3/4,spread,checked against page image: printed as read (Sept. 59@60 and Dec. 647/8@65)
+1894-12,4,3/4,spread,checked against page image: printed as read (May 603/8@61 above July 595/8@60...)
+1894-04,9,2/3,spread,checked against page image: printed as read (May 591/2@615/8; July 631/4@635/8)
+1894-04,9,3/4,spread,checked against page image: printed as read (July 631/4@635/8; Sept. 631/4@65)
+1894-06,20,2/3,spread,checked against page image: printed as read (July 593/4@603/4; Sept. 59@60 looks low against both neighbours but is clearly printed so)
