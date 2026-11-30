@@ -64,7 +64,7 @@ Rules:
 | 1889 | 258 | Indianapolis Journal |
 | 1890 | 271 | Indianapolis Journal |
 | 1891 | 257 | Indianapolis Journal |
-| 1892 | 0 | In progress (Indianapolis Journal). |
+| 1892 | 242 | Indianapolis Journal |
 | 1893 | 227 | Indianapolis Journal |
 | 1894 | 266 | Indianapolis Journal |
 | 1895 | 246 | Indianapolis Journal |
@@ -74,7 +74,7 @@ Rules:
 | 1899 | 251 | Indianapolis Journal |
 | 1900 | 250 | Indianapolis Journal |
 
-There are 3,529 days and 3,933 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
+There are 3,771 days and 4,175 rows, covering every year 1886–1900. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
 only futures were quoted), the page search missed the issue, or the crop cut off the price line.
 1889–1900 is next. It goes slowly because Chronicling America rate-limits automated access.
 
@@ -94,7 +94,7 @@ Special cases:
   same No. 2 red cash price, and the label is kept in `contract_label`.
 - **"No. 2 soft".** Quotes for No. 2 soft were read only where no regular cash price was printed (5 Sep 1888), and the
   note says so. On 22–23 Oct 1891 the telegram's only cash quote is labelled "No. 2 soft" (in line with the days
-  either side); those two days are kept with that note.
+  either side); those two days are kept with that note, as is 30 Dec 1892 ("No. 2 soft red").
 
 ## Checks
 
