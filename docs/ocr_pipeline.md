@@ -337,6 +337,23 @@ PDFs); they are gitignored at `data/raw/hathi/coo_31924096326164/`. Layout: `lay
   low of 66⅞; Sep 30 high printed 55⅜ under an open of 57⅞); price jumps that are clear in print (May 25 July
   open 76¼, Jul 29 December close 69¾–⅞, Jul 30 September low 67–67⅛); spreads where both cells read as printed.
 
+## Minneapolis 1896 (`coo_31924096326172`) — review incomplete
+
+Fourteenth annual report (https://hdl.handle.net/2027/coo.31924096326172), same table, printed pp. 53–64
+(PDF pp. 58–69); images from branch `raw/mpls-table-pages`, as for 1895. Layout from `make_mpls_1895.py` with
+`grid_x` for every page.
+
+- Status: NOT finished. 3740 prices, 161 checks, 151 unresolved. Do not use the output yet.
+- Segmentation: as 1895 but `LINE_AT_CY` 0 and `LINE_TALL` 4 (opt-in): pieces more than 4 px taller than
+  `LINE_H` (bold fractions run into the next row) do not place the text line.
+- Model: `models/mpls1896_glyphs.npz`, the 1895 model augmented with 1896 clusters (k=140) and 64 outlier labels
+  (`models/labels/mpls1896/`). The type is bold and heavy: fractions touch the rows above and below, a dash
+  touching the next digit reads "-6" or "-(", and ⅜ again reads as ⅛.
+- Review so far: 600 of 1500 review cells (every ⅛/⅜ cell, low-confidence cell and check cell, January to
+  May 29) read by eye; 111 overrides in `coo_31924096326172_cell_overrides.csv`. The list and the raw readings
+  are `models/labels/mpls1896/review_list.csv` and `review_wip.txt` (sheet number, value). Left: review cells
+  600–1499 (June–December), the remaining checks, `checks_reviewed`, and the spot check.
+
 ## Minneapolis 1891 (`coo_31924096326131`)
 
 Ninth annual report, HathiTrust coo.31924096326131, read from the supplied PDF. Printed pp. 61–72 (PDF pp. 68–79),
