@@ -37,6 +37,15 @@ INT_PITCH = None  # fixed digit advance (px): a cell that starts with a full-hei
 #                   where a 0 prints as '()' and digits touch); the cut is moved to the emptiest column
 #                   within +/- PITCH_SLACK px of the nominal one
 INT_DIGITS = 2
+SPLIT_LEFT_RUN = None  # (min_w, run): also cut a glyph at least min_w px wide whose left 5 columns hold
+#                        an unbroken ink run `run` px tall: a full digit touching a fraction or a digit
+#                        (a fraction's left side is a numerator over a slash end, no tall run)
+SLIVER_W = None  # a full-height piece at most this wide joins the full-height piece right after it
+SLIVER_DIGIT_W = 18  # (within 2 px, together no wider than this): a digit's left edge broken off
+NUM_DEN_MERGE = None  # if set (px), after splitting: a piece ending at least this far above the baseline
+#                       (a numerator, with or without its slash) joins the next piece if that one reaches
+#                       the baseline (the denominator), within FRAC_MAX_W and FRAC_GAP (MPLS 1899-1900); any
+#                       other pair of pieces <= 13 px wide joins if MERGER reads the two as one fraction
 PITCH_SLACK = 3
 LINE_AT_CY = None  # LINE_H set: when fewer than two full-height pieces are found (broken type, where digits
 #                    fall apart into short pieces and the tall pieces are fraction halves), the text line is
@@ -335,6 +344,20 @@ def segment(win, cy, half_pitch=14.5):
             else:
                 out.append(g)
         groups = out
+    if SLIVER_W and line:  # the thin left edge of a digit broken off its body (MPLS 1899-1900 6s and 0s)
+        lh, out = line[1] - line[0], []
+        for g in groups:
+            p = out[-1] if out else None
+            if (p and not dash(p) and not dash(g) and p["x1"] - p["x0"] <= SLIVER_W and g["x0"] - p["x1"] <= 2
+                    and g["x1"] - p["x0"] <= SLIVER_DIGIT_W
+                    and min(p["y1"] - p["y0"], g["y1"] - g["y0"]) >= 0.6 * lh
+                    and abs(p["y1"] - line[1]) <= 3 and abs(g["y1"] - line[1]) <= 3
+                    and abs(p["y0"] - line[0]) <= 4 and abs(g["y0"] - line[0]) <= 4):
+                p["x1"] = g["x1"]; p["y0"] = min(p["y0"], g["y0"]); p["y1"] = max(p["y1"], g["y1"])
+                p["ids"] += g["ids"]
+            else:
+                out.append(g)
+        groups = out
     if FRAC_MAX_W and line:  # left / right halves of a fraction split down its bar: both reach below the digits
         out = []
         for g in groups:
@@ -366,17 +389,50 @@ def segment(win, cy, half_pitch=14.5):
             wide = SPLIT_W and w >= SPLIT_W
             if not wide and SPLIT_FLAT_W and w >= SPLIT_FLAT_W and g["y1"] <= line[1] + 1:
                 wide = True
+            if not wide and SPLIT_LEFT_RUN and w >= SPLIT_LEFT_RUN[0]:
+                wide = _left_run(lab, g) >= SPLIT_LEFT_RUN[1]
             if not wide and SPLITTER and w >= SPLITTER[0]:
                 wide = SPLITTER[1](lab, g, line)
             if not wide:
                 out.append(g)
                 continue
             a, b = _split(lab, g)
+            a["sid"] = b["sid"] = (g["x0"], g["x1"])  # halves of one cut: NUM_DEN_MERGE leaves them apart
             todo[:0] = [a, b]
+        groups = out
+    if NUM_DEN_MERGE and line:
+        out = []
+        for g in groups:
+            p = out[-1] if out else None
+            high = p and p["y1"] <= line[1] - NUM_DEN_MERGE and p["y0"] <= line[0] + 4  # a numerator
+            num = high
+            near = (p and not dash(p) and not dash(g) and g["x1"] - p["x0"] <= (FRAC_MAX_W or 32)
+                    and not ("sid" in p and p.get("sid") == g.get("sid"))
+                    # a numerator may stand off its denominator piece by FRAC_GAP, which need only reach the baseline
+                    and g["x0"] - p["x1"] <= ((FRAC_GAP or 4) if high else 4) and g["y1"] >= line[1] - 1)
+            if near and not high:  # any other two narrow pieces (numerator + slash, denominator): ask the fraction model
+                num = (MERGER is not None and max(p["x1"] - p["x0"], g["x1"] - g["x0"]) <= 13
+                       and MERGER(lab, {"x0": p["x0"], "x1": max(p["x1"], g["x1"]), "y0": min(p["y0"], g["y0"]),
+                                        "y1": max(p["y1"], g["y1"]), "ids": p["ids"] + g["ids"]}, line))
+            if near and num:
+                p["x1"] = max(p["x1"], g["x1"]); p["y0"] = min(p["y0"], g["y0"]); p["y1"] = max(p["y1"], g["y1"])
+                p["ids"] += g["ids"]
+            else:
+                out.append(g)
         groups = out
     if line is None:
         line = (int(cy) - 8, int(cy) + 9)
     return groups, lab, line
+
+
+def _left_run(lab, g, cols=5):
+    """Longest run of rows with ink in the glyph's left `cols` columns."""
+    rows = np.isin(lab[:, g["x0"]:g["x0"] + cols], g["ids"]).any(1)
+    best = run = 0
+    for v in rows:
+        run = run + 1 if v else 0
+        best = max(best, run)
+    return best
 
 
 def _split(lab, g, margin=10):
