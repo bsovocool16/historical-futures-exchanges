@@ -2212,7 +2212,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1898-08-01,MPLS,wheat,No. 1 Northern,future,1898-12,Dec.,close,62.25,coo_31924096326198,57,62,1.0,
 1898-08-01,MPLS,wheat,No. 2 Northern,future,1898-08,August.,close,77.0,coo_31924096326198,57,62,1.0,
 1898-08-02,MPLS,wheat,No. 1 Hard,cash,,Track No. 1 Hard,close,81.75,coo_31924096326198,57,62,0.8,
-1898-08-02,MPLS,wheat,No. 1 Northern,cash,,Track No. 1 Northern,close,79.25,coo_31924096326198,57,62,0.4,
+1898-08-02,MPLS,wheat,No. 1 Northern,cash,,Track No. 1 Northern,close,79.75,coo_31924096326198,57,62,1.0,"read by hand from page image: read by eye in the spot check (3/4, model 1/4)"
 1898-08-02,MPLS,wheat,No. 2 Northern,cash,,Track No. 2 Northern,close,73.75,coo_31924096326198,57,62,1.0,
 1898-08-02,MPLS,wheat,No. 1 Hard,future,1898-08,August.,close,80.0,coo_31924096326198,57,62,1.0,
 1898-08-02,MPLS,wheat,No. 1 Northern,future,1898-08,August.,close,79.0,coo_31924096326198,57,62,1.0,
@@ -2252,7 +2252,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1898-08-05,MPLS,wheat,No. 1 Hard,cash,,Track No. 1 Hard,close,86.25,coo_31924096326198,57,62,1.0,
 1898-08-05,MPLS,wheat,No. 1 Northern,cash,,Track No. 1 Northern,close,85.25,coo_31924096326198,57,62,1.0,
 1898-08-05,MPLS,wheat,No. 2 Northern,cash,,Track No. 2 Northern,close,81.75,coo_31924096326198,57,62,1.0,
-1898-08-05,MPLS,wheat,No. 1 Hard,future,1898-08,August.,close,85.25,coo_31924096326198,57,62,0.6,
+1898-08-05,MPLS,wheat,No. 1 Hard,future,1898-08,August.,close,85.5,coo_31924096326198,57,62,1.0,"read by hand from page image: read by eye in the spot check (1/2, model 1/4)"
 1898-08-05,MPLS,wheat,No. 1 Northern,future,1898-08,August.,close,84.5,coo_31924096326198,57,62,1.0,
 1898-08-05,MPLS,wheat,No. 1 Northern,future,1898-09,September.,close_high,65.625,coo_31924096326198,57,62,1.0,read by hand from page image; high printed abbreviated
 1898-08-05,MPLS,wheat,No. 1 Northern,future,1898-09,September.,close_low,65.5,coo_31924096326198,57,62,1.0,read by hand from page image; high printed abbreviated
