@@ -30,6 +30,7 @@ FRAC = {"1/8": 0.125, "1/4": 0.25, "3/8": 0.375, "1/2": 0.5, "5/8": 0.625, "3/4"
 FR = r"(?:1/2|1/4|3/4|[1357]/8)"
 PRICE = re.compile(r"^(?P<i>\d{2,3})(?P<f>" + FR + r")?$")
 RANGE = re.compile(r"^(?P<i>\d{2,3})(?P<f>" + FR + r")?[-@](?P<j>\d{1,3})?(?P<g>" + FR + r")?$")
+PRICE_COLS = ("future", "track", "cash", "arrive")  # column spec prefixes that hold prices
 PRICE_TYPES = {"open", "high", "low", "close"}  # optional last part of a column spec
 INT = re.compile(r"^\d{1,3}(,\d{3})*$")
 
@@ -168,7 +169,7 @@ def digits(s):
 def row_kind(vals, cols, min_prices=1):
     """'day' (a dated row, quoted or holiday), 'total' (weekly total of
     receipts/shipments, no date) or 'other' (header text)."""
-    prices = [v for v, c in zip(vals, cols) if c.startswith(("future", "track", "cash"))
+    prices = [v for v, c in zip(vals, cols) if c.startswith(PRICE_COLS)
               and (PRICE.match(clean_price(v)) or parse_range(clean_price(v)))
               and (min_prices == 1 or "?" not in v)]  # strict mode: header text read as specks + digits
     dn = day_number(vals[0])
@@ -289,7 +290,7 @@ def main(cfg_path):
                               "received_bu": r_int if r_int is not None else "", "shipped_bu": s_int if s_int is not None else "",
                               "source_id": src, "page": p["page"]})
             for c, col in enumerate(row_columns(p, day)):
-                if not col.startswith(("future", "track", "cash")):
+                if not col.startswith(PRICE_COLS):
                     continue
                 raw = clean_price(vals[c])
                 if not re.search(r"\d", raw):
@@ -306,6 +307,8 @@ def main(cfg_path):
                     cmonth = contract_month(label, year, mon)
                 elif parts[0] == "cash":
                     market, cmonth, label, grade = "cash", "", "Cash " + parts[1], parts[1]
+                elif parts[0] == "arrive":  # cash grain sold for arrival within a few days (Duluth "to arrive")
+                    market, cmonth, label, grade = "to arrive", "", "To arrive " + parts[1], parts[1]
                 else:
                     market, cmonth, label = "cash", "", "Track " + parts[1]
                     grade = parts[1]

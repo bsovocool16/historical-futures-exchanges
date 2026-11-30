@@ -651,3 +651,7 @@ agree). Method, coverage, contract grade and the Buffalo-differential freight ar
    typeface but the checks show many misreads, label the old model's outliers and extend it with `augment_model.py`.
 3. Run `build_daily_record.py`, review every check, add overrides, repeat until 0 unresolved.
 4. Run `spot_check.py` and read the sample by eye. Record the result here.
+
+Where the classifier cannot be made to work (the Duluth reports' bold, touching type), read the table by eye
+instead: `scripts/hand/` builds the same daily_prices output and checks from a hand-read file, and
+`spot_check_hand.py` draws the sample. See `docs/duluth.md`.

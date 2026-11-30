@@ -1,0 +1,32 @@
+# chi.52060558 leaf 335 page 120 | Duluth Board of Trade report for 1894, Statement LXXVII "weekly ruling lake freight rates on wheat from Duluth to Buffalo"; April 1-21 not quoted
+04-28 2
+05-05 2.125
+05-12 1.75 2.25
+05-19 2.25
+05-26 2.25
+06-02 2.25 2.5
+06-09 2.25 2.375
+06-16 2.25
+06-23 1.625
+06-30 1.5 1.625
+07-07 1.25
+07-14 1.5
+07-21 1.5 1.375 | printed 1½@1⅜ (high below low as printed)
+07-28 1.375
+08-04 1.5
+08-11 1.5
+08-18 1.5
+08-25 2
+09-01 2.5
+09-08 2.25 2.5
+09-15 2.25
+09-22 2.5
+09-29 2.5
+10-06 2.75
+10-13 2.75 3
+10-20 2.75
+10-27 2.75
+11-03 3
+11-10 2.75
+11-17 2.625
+11-24 1.75 | "24, to close": rate for the rest of the season
