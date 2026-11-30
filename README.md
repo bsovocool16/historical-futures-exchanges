@@ -28,7 +28,7 @@ Every processed value carries the source volume identifier and page number, so a
 
 ## Status
 
-**Interactive map:** [wheat price terrain, 1886–1900](https://claude.ai/artifact/85sEVHFmyPQ4iZNBGyLssy). Each market's price against Chicago less freight is drawn as ground height, with notes on the major corners and panics. Source: `docs/terrain/`.
+**Interactive map:** [wheat price terrain, 1886–1900](https://bsovocool16.github.io/wheat/). Each market's price against Chicago less freight is drawn as ground height, with notes on the major corners and panics. Source: `docs/terrain/`.
 
 Extracted so far (about 110,000 daily price rows in `data/processed/`):
 
