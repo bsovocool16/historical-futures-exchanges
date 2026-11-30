@@ -1,162 +1,58 @@
 month,date,column,check,detail,row,col,resolution
-1896-02,1896-02-24,date,day_number,row aligned to 1896-02-24 but its date cell reads '21',22,0,
-1896-03,1896-03-26,date,day_number,row aligned to 1896-03-26 but its date cell reads '2(4...................',26,0,
-1896-04,,,calendar,1 detected rows could not be placed in the 1896-04 calendar,,,
-1896-06,1896-06-03,future|No. 1 Northern|July.|high,unreadable,cell read as '54)?-3/4',7,4,
-1896-06,1896-06-13,date,day_number,row aligned to 1896-06-13 but its date cell reads ')3..........',16,0,
-1896-06,1896-06-15,date,day_number,row aligned to 1896-06-15 but its date cell reads '45.....1/4...................',17,0,
-1896-06,1896-06-19,future|No. 1 Northern|July.|close,unreadable,cell read as '541/?-3/4',21,6,
-1896-06,1896-06-20,track|No. 1 Northern|close,unreadable,cell read as '541/(',22,10,
-1896-06,1896-06-22,future|No. 1 Northern|July.|low,range,low 53.375 / high 53.25 read from '533/8-1/4',23,5,
-1896-06,1896-06-30,future|No. 1 Northern|Sept.|close,unreadable,cell read as '531/8-(/4',30,7,
-1896-07,1896-07-11,future|No. 1 Northern|September.|close,range,low 53.5 / high 53.25 read from '531/2-1/4',13,6,
-1896-07,1896-07-22,track|No. 2 Northern|close,unreadable,cell read as '669/8',22,11,
-1896-07,1896-07-23,future|No. 1 Northern|September.|low,unreadable,cell read as '531/?3/4',23,5,
-1896-07,1896-07-25,future|No. 1 Northern|Dec.|close,unreadable,cell read as '571/44/8',25,7,
-1896-08,1896-08-04,track|Old No. 2 Northern|close,unreadable,cell read as '8(1/4',7,11,
-1896-08,1896-08-06,future|No. 1 Northern|September.|high,unreadable,cell read as '513/8-?/8',9,4,
-1896-08,1896-08-06,track|Old No. 1 Hard|close,unreadable,cell read as '-83/4',9,9,
-1896-08,1896-08-07,future|No. 1 Northern|September.|low,range,low 52.5 / high 52.25 read from '521/2-1/4',10,5,
-1896-08,1896-08-07,future|No. 1 Northern|Dec.|close,unreadable,cell read as '555/88/4',10,7,
-1896-08,1896-08-08,future|No. 1 Northern|Dec.|close,unreadable,cell read as '561/8-1/',11,7,
-1896-08,1896-08-11,track|Old No. 2 Northern|close,unreadable,cell read as '53/4/4',13,11,
-1896-08,1896-08-14,future|No. 1 Northern|September.|close,unreadable,cell read as '83/4-7/8',16,6,
-1896-08,1896-08-17,track|New No. 2 Northern|close,unreadable,cell read as '491/',18,14,
-1896-08,1896-08-26,future|No. 1 Northern|September.|close,unreadable,cell read as '1/523/4',26,6,
-1896-08,1896-08-27,date,day_number,row aligned to 1896-08-27 but its date cell reads '27............../2',27,0,
-1896-08,1896-08-28,date,day_number,row aligned to 1896-08-28 but its date cell reads '28.............../2',28,0,
-1896-08,1896-08-28,track|New No. 1 Hard|close,unreadable,cell read as '8/8/4/2',28,12,
-1896-08,1896-08-29,date,day_number,row aligned to 1896-08-29 but its date cell reads '29.............../2',29,0,
-1896-08,1896-08-31,track|New No. 2 Northern|close,unreadable,cell read as '52-521/21',30,14,
-1896-09,1896-09-05,future|No. 1 Northern|December.|high,unreadable,cell read as '555/8-?',9,4,
-1896-09,1896-09-05,track|New No. 2 Northern|close,unreadable,cell read as '3)415/4',9,14,
-1896-09,1896-09-08,future|No. 1 Hard|Sept.|close,unreadable,cell read as '662/8',10,1,
-1896-09,1896-09-09,future|No. 1 Northern|December.|high,range,low 55.375 / high 55.25 read from '553/8-1/4',11,4,
-1896-09,1896-09-09,future|No. 2 Northern|Sept.|close,unreadable,cell read as '523/',11,8,
-1896-09,1896-09-09,track|New No. 2 Northern|close,unreadable,cell read as '515/8525/8',11,14,
-1896-09,1896-09-10,future|No. 1 Northern|December.|high,unreadable,cell read as '553/8.?/8',12,4,
-1896-09,1896-09-10,future|No. 1 Northern|December.|close,unreadable,cell read as '55?7/-5/4',12,6,
-1896-09,1896-09-11,track|New No. 2 Northern|close,unreadable,cell read as '531/?541/8',13,14,
-1896-09,1896-09-15,track|Old No. 2 Northern|close,unreadable,cell read as '5(-56?/4',16,11,
-1896-09,1896-09-16,future|No. 1 Northern|December.|low,unreadable,cell read as '22-37/46',17,5,
-1896-09,1896-09-17,future|No. 2 Northern|Sept.|close,unreadable,cell read as '06./2',18,8,
-1896-09,1896-09-19,future|No. 1 Northern|December.|low,unreadable,cell read as '585/?5/4',20,5,
-1896-09,1896-09-19,future|No. 1 Northern|December.|close,unreadable,cell read as '553/1/?-',20,6,
-1896-09,1896-09-22,future|No. 1 Northern|December.|close,range,low 60.375 / high 60.125 read from '603/8-1/8',22,6,
-1896-09,1896-09-22,track|New No. 1 Northern|close,unreadable,cell read as '69/4',22,13,
-1896-09,1896-09-23,future|No. 1 Northern|December.|high,unreadable,cell read as '623/8.?/4',23,4,
-1896-09,1896-09-23,future|No. 1 Northern|December.|close,unreadable,cell read as '62/8/8.?/8',23,6,
-1896-09,1896-09-26,future|No. 1 Hard|Sept.|close,unreadable,cell read as '5/1/-4',26,1,
-1896-09,1896-09-26,future|No. 1 Northern|Sept.|close,unreadable,cell read as '93/',26,2,
-1896-09,1896-09-26,future|No. 1 Northern|December.|open,unreadable,cell read as '91/?4',26,3,
-1896-09,1896-09-26,future|No. 1 Northern|December.|high,unreadable,cell read as '5/1/747-8',26,4,
-1896-09,1896-09-26,future|No. 1 Northern|December.|low,unreadable,cell read as '631/21/4',26,5,
-1896-09,1896-09-26,future|No. 1 Northern|May.|close,unreadable,cell read as '66?/86',26,7,
-1896-09,1896-09-26,track|Old No. 1 Hard|close,unreadable,cell read as '63/-/8',26,9,
-1896-09,1896-09-26,track|Old No. 1 Northern|close,unreadable,cell read as '66-/8',26,10,
-1896-09,1896-09-26,track|New No. 1 Hard|close,unreadable,cell read as '5/1/-9',26,12,
-1896-09,1896-09-26,track|New No. 1 Northern|close,unreadable,cell read as '61/46',26,13,
-1896-09,1896-09-30,future|No. 1 Northern|May.|close,unreadable,cell read as '68681/86',29,7,
-1896-09,1896-09-30,track|New No. 2 Northern|close,unreadable,cell read as '625/8-631/8/2',29,14,
-1896-10,1896-10-01,future|No. 1 Northern|May.|close,range,low 69.875 / high 69.75 read from '697/8-3/4',5,7,
-1896-10,1896-10-01,track|New No. 2 Northern|close,unreadable,cell read as '63(1/2-64',5,14,
-1896-10,1896-10-05,track|New No. 2 Northern|close,unreadable,cell read as '611/282-/4',8,14,
-1896-10,1896-10-06,date,day_number,row aligned to 1896-10-06 but its date cell reads '(1...',9,0,
-1896-10,1896-10-06,future|No. 1 Northern|December.|close,range,low 65.875 / high 65.75 read from '657/8-3/4',9,6,
-1896-10,1896-10-06,track|New No. 2 Northern|close,unreadable,cell read as '628/48131/4',9,14,
-1896-10,1896-10-07,track|New No. 2 Northern|close,unreadable,cell read as '615/8821/8',10,14,
-1896-10,1896-10-08,future|No. 1 Northern|December.|low,range,low 64.5 / high 64.25 read from '641/2-1/4',11,5,
-1896-10,1896-10-08,future|No. 1 Northern|May.|close,range,low 69.25 / high 69.125 read from '691/4-1/8',11,7,
-1896-10,1896-10-09,future|No. 1 Northern|December.|close,unreadable,cell read as '65-/43/?',12,6,
-1896-10,1896-10-09,future|No. 1 Northern|May.|close,range,low 69.25 / high 69.125 read from '691/4-1/8',12,7,
-1896-10,1896-10-13,future|No. 1 Northern|May.|close,range,low 70.875 / high 70.75 read from '707/8-3/4',15,7,
-1896-10,1896-10-14,future|No. 1 Northern|December.|high,range,low 67.625 / high 67.25 read from '675/8-1/4',16,4,
-1896-10,1896-10-15,future|No. 1 Northern|December.|open,range,low 66.875 / high 66.75 read from '667/8-3/4',17,3,
-1896-10,1896-10-16,date,day_number,row aligned to 1896-10-16 but its date cell reads '1(1.......',18,0,
-1896-10,1896-10-17,future|No. 1 Northern|December.|high,range,low 73.875 / high 73.75 read from '737/8-3/4',19,4,
-1896-10,1896-10-22,future|No. 1 Northern|December.|high,range,low 71.875 / high 71.75 read from '717/8-3/4',23,4,
-1896-10,1896-10-23,date,day_number,row aligned to 1896-10-23 but its date cell reads '24...',24,0,
-1896-10,1896-10-28,future|No. 1 Northern|October.|close,unreadable,cell read as '681/8-',28,2,
-1896-10,1896-10-31,future|No. 1 Northern|December.|low,unreadable,cell read as '713/47/8',31,5,
-1896-11,1896-11-10,future|No. 1 Northern|November.|close,unreadable,cell read as '83/1/2',11,2,
-1896-11,1896-11-20,future|No. 1 Northern|December.|high,unreadable,cell read as '?631/?',20,4,
-1896-11,1896-11-24,future|No. 1 Northern|December.|close,unreadable,cell read as '777/83/78',23,6,
-1896-11,1896-11-27,future|No. 2 Northern|November.|close,unreadable,cell read as '1/813/41/8',25,8,
-1896-12,1896-12-04,future|No. 1 Northern|May.|close,unreadable,cell read as '797/880',8,6,
-1896-12,1896-12-05,future|No. 1 Northern|May.|close,range,low 80.75 / high 78.0 read from '803/4-78',9,6,
-1896-12,1896-12-09,future|No. 1 Northern|December.|close,unreadable,cell read as '?6',12,2,
-1896-12,1896-12-15,future|No. 1 Northern|May.|close,range,low 79.5 / high 44.0 read from '791/2-44?',17,6,
-1896-06,1896-06-20,wheat|No. 1 Hard|cash||Track No. 1 Hard,price_jump,56.5 -> 6.25 -> 55.25,22,9,
-1896-12,1896-12-23,wheat|No. 1 Hard|cash||Track No. 1 Hard,price_jump,78.25 -> 779.125 -> 78.75,24,9,
-1896-07,1896-07-21,wheat|No. 2 Northern|cash||Track No. 2 Northern,price_jump,53.375 -> 66.875 -> 54.375,21,11,
-1896-07,1896-07-13,wheat|No. 1 Northern|future|1896-07|July.,price_jump,53.0 -> 68.75 -> 52.375,14,2,
-1896-08,1896-08-05,wheat|No. 1 Northern|future|1896-09|September.,price_jump,54.875 -> 20.25 -> 53.0,8,4,
-1896-08,1896-08-05,wheat|No. 1 Northern|future|1896-09|September.,price_jump,55.0 -> 20.25 -> 53.125,8,4,
-1896-08,1896-08-14,wheat|No. 2 Northern|future|1896-08|August.,price_jump,51.0 -> 56.75 -> 51.25,16,8,
-1896-08,1896-08-12,wheat|No. 1 Hard|cash||Track Old No. 1 Hard,price_jump,54.5 -> 68.75 -> 53.25,14,9,
-1896-09,1896-09-04,wheat|No. 1 Hard|cash||Track New No. 1 Hard,price_jump,54.375 -> 64.125 -> 53.75,8,12,
-1896-08,1896-08-28,wheat|No. 2 Northern|cash||Track New No. 2 Northern,price_jump,52.25 -> 56.75 -> 53.5,28,14,
-1896-09,1896-09-25,wheat|No. 2 Northern|cash||Track New No. 2 Northern,price_jump,61.25 -> 66.75 -> 61.75,25,14,
-1896-09,1896-09-25,wheat|No. 1 Northern|future|1896-12|December.,price_jump,63.5 -> 68.75 -> 62.75,25,3,
-1896-09,1896-09-08,wheat|No. 1 Northern|future|1896-12|December.,price_jump,55.625 -> 64.875 -> 56.5,10,4,
-1896-11,1896-11-04,wheat|No. 1 Northern|future|1896-12|December.,price_jump,74.0 -> 77.75 -> 74.5,6,4,
-1896-11,1896-11-05,wheat|No. 1 Northern|future|1896-12|December.,price_jump,77.75 -> 74.5 -> 79.0,7,4,
-1896-09,1896-09-08,wheat|No. 1 Northern|future|1896-12|December.,price_jump,55.0 -> 64.125 -> 54.875,10,5,
-1896-10,1896-10-20,wheat|No. 1 Northern|future|1896-12|December.,price_jump,73.125 -> 76.5 -> 73.0,21,6,
-1896-11,1896-11-11,wheat|No. 1 Northern|future|1896-12|December.,price_jump,78.0 -> 81.25 -> 78.125,12,4,
-1896-11,1896-11-11,wheat|No. 1 Northern|future|1896-12|December.,price_jump,78.125 -> 81.375 -> 78.25,12,4,
-1896-10,1896-10-19,wheat|No. 1 Northern|future|1896-12|December.,price_jump,66.875 -> 75.875 -> 68.875,20,6,
-1896-10,1896-10-19,wheat|No. 1 Northern|future|1896-12|December.,price_jump,67.0 -> 76.0 -> 69.0,20,6,
-1896-09,1896-09-23,wheat|No. 1 Northern|future|1897-05|May.,price_jump,66.875 -> 62.875 -> 66.5,23,7,
-1896-10,1896-10-09,wheat|No. 1 Hard|future|1896-10|October.,price_jump,66.875 -> 6.5 -> 66.0,12,1,
-1896-12,1896-12-15,wheat|No. 1 Northern|future|1897-05|May.,price_jump,78.0 -> 44.0 -> 78.25,17,6,
-1896-01,1896-01-11,May. No. 1 Northern,ohlc,close 55.5 outside low 55.75 / high 56.0,13,6,
-1896-01,1896-01-22,May. No. 1 Northern,ohlc,close 58.75 outside low 57.25 / high 58.625,22,6,
-1896-01,1896-01-27,May. No. 1 Northern,ohlc,close 59.5 outside low 59.625 / high 61.5,26,6,
-1896-03,1896-03-16,May. No. 1 Northern,ohlc,open 58.375 outside low 57.625 / high 58.125,17,3,
-1896-05,1896-05-07,July. No. 1 Northern,ohlc,close_low 61.375 outside low 60.0 / high 60.75,10,6,
-1896-05,1896-05-12,July. No. 1 Northern,ohlc,close 61.5 outside low 60.25 / high 61.25,14,6,
-1896-06,1896-06-18,July. No. 1 Northern,ohlc,close_low 54.625 outside low 55.25 / high 56.0,20,6,
-1896-07,1896-07-07,September. No. 1 Northern,ohlc,open 52.875 outside low 53.0 / high 53.5,9,3,
-1896-07,1896-07-11,September. No. 1 Northern,ohlc,close_low 53.5 outside low 52.625 / high 53.25,13,6,
-1896-08,1896-08-05,September. No. 1 Northern,ohlc,open 55.125 outside low 54.5 / high 20.25,8,3,
-1896-09,1896-09-03,December. No. 1 Northern,ohlc,close 55.875 outside low 54.875 / high 55.625,7,6,
-1896-09,1896-09-04,December. No. 1 Northern,ohlc,close 50.125 outside low 55.0 / high 55.5,8,6,
-1896-09,1896-09-08,December. No. 1 Northern,ohlc,open 54.625 outside low 64.125 / high 64.875,10,3,
-1896-09,1896-09-17,December. No. 1 Northern,ohlc,close_low 56.125 outside low 57.75 / high 58.625,18,6,
-1896-09,1896-09-18,December. No. 1 Northern,ohlc,close 56.75 outside low 58.125 / high 59.375,19,6,
-1896-09,1896-09-22,December. No. 1 Northern,ohlc,open 60.25 outside low 60.375 / high 61.375,22,3,
-1896-09,1896-09-25,December. No. 1 Northern,ohlc,open 68.75 outside low 61.875 / high 64.375,25,3,
-1896-10,1896-10-07,December. No. 1 Northern,ohlc,open 65.5 outside low 64.5 / high 65.25,10,3,
-1896-10,1896-10-08,December. No. 1 Northern,ohlc,close_low 65.5 outside low 64.25 / high 65.25,11,6,
-1896-10,1896-10-13,December. No. 1 Northern,ohlc,open 67.25 outside low 66.25 / high 67.125,15,3,
-1896-10,1896-10-21,December. No. 1 Northern,ohlc,open 75.25 outside low 75.75 / high 73.0,22,3,
-1896-10,1896-10-28,December. No. 1 Northern,ohlc,open 67.125 outside low 67.875 / high 70.0,28,3,
-1896-11,1896-11-05,December. No. 1 Northern,ohlc,close 73.25 outside low 73.5 / high 74.5,7,6,
-1896-12,1896-12-05,May. No. 1 Northern,ohlc,close_high 78.0 outside low 79.875 / high 81.125,9,6,
-1896-12,1896-12-15,May. No. 1 Northern,ohlc,close_high 44.0 outside low 79.5 / high 81.0,17,6,
-1896-12,1896-12-31,May. No. 1 Northern,ohlc,open 80.375 outside low 80.625 / high 80.75,30,3,
-1896-01,1896-01-11,Track No. 1 Hard No. 1 Hard vs January. No. 1 Hard,spread,"54.25 vs 55.5: difference -1.250, usually -0.188",13,9/1,
-1896-07,1896-07-10,Track No. 1 Hard No. 1 Hard vs July. No. 1 Hard,spread,"54.75 vs 55.0: difference -0.250, usually +0.750",12,9/1,
-1896-03,1896-03-26,Track No. 1 Hard No. 1 Hard vs March. No. 2 Northern,spread,"59.875 vs 57.375: difference +2.500, usually +1.500",26,9/8,
-1896-09,1896-09-15,Track Old No. 1 Hard No. 1 Hard vs Sept. No. 1 Hard,spread,"56.25 vs 56.75: difference -0.500, usually +0.625",16,9/1,
-1896-09,1896-09-15,Track Old No. 1 Hard No. 1 Hard vs Sept. No. 2 Northern,spread,"56.25 vs 54.75: difference +1.500, usually +2.750",16,9/8,
-1896-03,1896-03-26,March. No. 1 Hard vs March. No. 2 Northern,spread,"59.875 vs 57.375: difference +2.500, usually +1.500",26,1/8,
-1896-07,1896-07-10,July. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"55.0 vs 53.75: difference +1.250, usually +0.250",12,1/10,
-1896-07,1896-07-10,July. No. 1 Hard vs September. No. 1 Northern,spread,"55.0 vs 53.125: difference +1.875, usually +0.750",12,1/6,
-1896-07,1896-07-10,July. No. 1 Hard vs Dec. No. 1 Northern,spread,"55.0 vs 55.0: difference +0.000, usually -1.250",12,1/7,
-1896-07,1896-07-10,July. No. 1 Hard vs July. No. 2 Northern,spread,"55.0 vs 52.75: difference +2.250, usually +1.250",12,1/8,
-1896-11,1896-11-17,November. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"78.25 vs 76.875: difference +1.375, usually +2.375",17,1/11,
-1896-07,1896-07-21,Track No. 1 Northern No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"54.25 vs 66.875: difference -12.625, usually +0.750",21,10/11,
-1896-03,1896-03-26,Track No. 1 Northern No. 1 Northern vs March. No. 2 Northern,spread,"58.875 vs 57.375: difference +1.500, usually +0.500",26,10/8,
-1896-03,1896-03-26,March. No. 1 Northern vs March. No. 2 Northern,spread,"58.875 vs 57.375: difference +1.500, usually +0.500",26,2/8,
-1896-03,1896-03-26,May. No. 1 Northern vs March. No. 2 Northern,spread,"58.875 vs 57.375: difference +1.500, usually +0.500",26,6/8,
-1896-03,1896-03-26,July. No. 1 Northern vs March. No. 2 Northern,spread,"60.625 vs 57.375: difference +3.250, usually +1.938",26,7/8,
-1896-09,1896-09-10,Sept. No. 1 Northern vs Sept. No. 2 Northern,spread,"56.75 vs 53.0: difference +3.750, usually +0.500",12,2/8,
-1896-10,1896-10-03,October. No. 1 Northern vs October. No. 2 Northern,spread,"61.0 vs 63.5: difference -2.500, usually +0.500",7,2/8,
-1896-10,1896-10-17,October. No. 1 Northern vs October. No. 2 Northern,spread,"73.875 vs 72.125: difference +1.750, usually +0.500",19,2/8,
-1896-11,1896-11-17,November. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"76.75 vs 76.875: difference -0.125, usually +1.000",17,2/11,
-1896-11,1896-11-17,December. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"76.75 vs 76.875: difference -0.125, usually +1.000",17,6/11,
-1896-03,1896-03-26,Track No. 2 Northern No. 2 Northern vs March. No. 2 Northern,spread,"58.125 vs 57.375: difference +0.750, usually -0.250",26,11/8,
-1896-11,1896-11-17,Track No. 2 Northern No. 2 Northern vs November. No. 2 Northern,spread,"76.875 vs 76.25: difference +0.625, usually -0.500",17,11/8,
-1896-09,1896-09-26,Track Old No. 2 Northern No. 2 Northern vs Sept. No. 2 Northern,spread,"66.0 vs 66.5: difference -0.500, usually +0.500",26,11/8,
+1896-04,,,calendar,1 detected rows could not be placed in the 1896-04 calendar,,,"April prints day numbers ...24, 25, 26, 27, 28, 29 with no 30 (Apr 26 was a Sunday), so the printed dates are off by one somewhere; rows are kept under their printed day numbers and the row printed 26 is not placed"
+1896-06,1896-06-22,future|No. 1 Northern|July.|low,range,low 53.375 / high 53.25 read from '533/8-1/4',23,5,printed as a descending range 53 3/8-1/4; kept as printed
+1896-06,1896-06-03,wheat|No. 1 Northern|future|1896-07|July.,price_jump,58.125 -> 54.625 -> 58.875,7,4,July high printed 54 5/8-3/4 (clear); kept as printed
+1896-06,1896-06-06,wheat|No. 1 Northern|future|1896-07|July.,price_jump,54.625 -> 58.875 -> 55.5,10,4,July high printed 58 7/8-59 (clear); kept as printed
+1896-06,1896-06-03,wheat|No. 1 Northern|future|1896-07|July.,price_jump,58.25 -> 54.75 -> 59.0,7,4,July high printed 54 5/8-3/4 (clear); kept as printed
+1896-06,1896-06-06,wheat|No. 1 Northern|future|1896-07|July.,price_jump,54.75 -> 59.0 -> 55.625,10,4,July high printed 58 7/8-59 (clear); kept as printed
+1896-11,1896-11-04,wheat|No. 1 Northern|future|1896-12|December.,price_jump,74.0 -> 77.75 -> 74.5,6,4,Dec. high printed 77 3/4 (clear); kept as printed
+1896-11,1896-11-05,wheat|No. 1 Northern|future|1896-12|December.,price_jump,77.75 -> 74.5 -> 79.0,7,4,Dec. high printed 74 1/2 (clear); kept as printed
+1896-10,1896-10-20,wheat|No. 1 Northern|future|1896-12|December.,price_jump,73.375 -> 76.5 -> 73.0,21,6,Dec. close printed 76 1/2 (clear); kept as printed
+1896-11,1896-11-11,wheat|No. 1 Northern|future|1896-12|December.,price_jump,78.0 -> 81.25 -> 78.125,12,4,Dec. high printed 81 1/4-3/8 (clear); kept as printed
+1896-11,1896-11-11,wheat|No. 1 Northern|future|1896-12|December.,price_jump,78.125 -> 81.375 -> 78.25,12,4,Dec. high printed 81 1/4-3/8 (clear); kept as printed
+1896-10,1896-10-19,wheat|No. 1 Northern|future|1896-12|December.,price_jump,66.875 -> 75.875 -> 68.875,20,6,Dec. close printed 75 7/8-76 (clear); kept as printed
+1896-10,1896-10-19,wheat|No. 1 Northern|future|1896-12|December.,price_jump,67.0 -> 76.0 -> 69.0,20,6,Dec. close printed 75 7/8-76 (clear); kept as printed
+1896-01,1896-01-11,May. No. 1 Northern,ohlc,close 55.5 outside low 55.75 / high 56.0,13,6,"close 55.5 outside low 55.75 / high 56.0; cells checked by eye, kept as printed"
+1896-01,1896-01-22,May. No. 1 Northern,ohlc,close 58.75 outside low 57.25 / high 58.625,22,6,"close 58.75 outside low 57.25 / high 58.625; cells checked by eye, kept as printed"
+1896-01,1896-01-27,May. No. 1 Northern,ohlc,close 59.5 outside low 59.625 / high 61.5,26,6,"close 59.5 outside low 59.625 / high 61.5; cells checked by eye, kept as printed"
+1896-03,1896-03-16,May. No. 1 Northern,ohlc,open 58.375 outside low 57.625 / high 58.125,17,3,"open 58.375 outside low 57.625 / high 58.125; cells checked by eye, kept as printed"
+1896-05,1896-05-07,July. No. 1 Northern,ohlc,close_low 61.375 outside low 60.0 / high 60.75,10,6,"close_low 61.375 outside low 60.0 / high 60.75; cells checked by eye, kept as printed"
+1896-05,1896-05-12,July. No. 1 Northern,ohlc,close 61.5 outside low 60.25 / high 61.25,14,6,"close 61.5 outside low 60.25 / high 61.25; cells checked by eye, kept as printed"
+1896-06,1896-06-18,July. No. 1 Northern,ohlc,close_low 54.625 outside low 55.25 / high 56.0,20,6,"close_low 54.625 outside low 55.25 / high 56.0; cells checked by eye, kept as printed"
+1896-07,1896-07-07,September. No. 1 Northern,ohlc,open 52.875 outside low 53.0 / high 53.5,9,3,"open 52.875 outside low 53.0 / high 53.5; cells checked by eye, kept as printed"
+1896-09,1896-09-03,December. No. 1 Northern,ohlc,close 55.875 outside low 54.875 / high 55.625,7,6,"close 55.875 outside low 54.875 / high 55.625; cells checked by eye, kept as printed"
+1896-10,1896-10-07,December. No. 1 Northern,ohlc,open 65.5 outside low 64.5 / high 65.25,10,3,"open 65.5 outside low 64.5 / high 65.25; cells checked by eye, kept as printed"
+1896-10,1896-10-08,December. No. 1 Northern,ohlc,close_low 65.5 outside low 64.125 / high 65.25,11,6,"close_low 65.5 outside low 64.125 / high 65.25; cells checked by eye, kept as printed"
+1896-10,1896-10-21,December. No. 1 Northern,ohlc,open 75.75 outside low 75.75 / high 73.0,22,3,"Oct 21 Dec. printed open 75 3/4, high 73, low 75 3/4, close 73 (clear); kept as printed"
+1896-11,1896-11-05,December. No. 1 Northern,ohlc,close 73.25 outside low 73.5 / high 74.5,7,6,"close 73.25 outside low 73.5 / high 74.5; cells checked by eye, kept as printed"
+1896-12,1896-12-31,May. No. 1 Northern,ohlc,open 80.375 outside low 80.625 / high 80.75,30,3,"open 80.375 outside low 80.625 / high 80.75; cells checked by eye, kept as printed"
+1896-01,1896-01-11,Track No. 1 Hard No. 1 Hard vs January. No. 1 Hard,spread,"54.25 vs 55.5: difference -1.250, usually -0.188",13,9/1,both cells read by eye against the page; spread is as printed
+1896-07,1896-07-10,Track No. 1 Hard No. 1 Hard vs July. No. 1 Hard,spread,"54.75 vs 55.0: difference -0.250, usually +0.750",12,9/1,both cells read by eye against the page; spread is as printed
+1896-01,1896-01-11,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"54.25 vs 54.25: difference +0.000, usually +1.000",13,9/10,both cells read by eye against the page; spread is as printed
+1896-06,1896-06-20,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"56.25 vs 54.25: difference +2.000, usually +1.000",22,9/10,both cells read by eye against the page; spread is as printed
+1896-07,1896-07-30,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"56.625 vs 56.625: difference +0.000, usually +1.000",29,9/10,both cells read by eye against the page; spread is as printed
+1896-01,1896-01-11,Track No. 1 Hard No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"54.25 vs 53.25: difference +1.000, usually +2.000",13,9/11,both cells read by eye against the page; spread is as printed
+1896-03,1896-03-26,Track No. 1 Hard No. 1 Hard vs March. No. 2 Northern,spread,"59.875 vs 57.375: difference +2.500, usually +1.500",26,9/8,both cells read by eye against the page; spread is as printed
+1896-03,1896-03-26,March. No. 1 Hard vs March. No. 2 Northern,spread,"59.875 vs 57.375: difference +2.500, usually +1.500",26,1/8,both cells read by eye against the page; spread is as printed
+1896-06,1896-06-20,June. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"56.25 vs 54.25: difference +2.000, usually +1.000",22,1/10,both cells read by eye against the page; spread is as printed
+1896-07,1896-07-10,July. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"55.0 vs 53.75: difference +1.250, usually +0.250",12,1/10,both cells read by eye against the page; spread is as printed
+1896-07,1896-07-10,July. No. 1 Hard vs July. No. 1 Northern,spread,"55.0 vs 53.0: difference +2.000, usually +1.000",12,1/2,both cells read by eye against the page; spread is as printed
+1896-07,1896-07-10,July. No. 1 Hard vs September. No. 1 Northern,spread,"55.0 vs 53.125: difference +1.875, usually +0.812",12,1/6,both cells read by eye against the page; spread is as printed
+1896-07,1896-07-10,July. No. 1 Hard vs Dec. No. 1 Northern,spread,"55.0 vs 55.0: difference +0.000, usually -1.250",12,1/7,both cells read by eye against the page; spread is as printed
+1896-07,1896-07-10,July. No. 1 Hard vs July. No. 2 Northern,spread,"55.0 vs 52.75: difference +2.250, usually +1.250",12,1/8,both cells read by eye against the page; spread is as printed
+1896-10,1896-10-06,October. No. 1 Hard vs October. No. 1 Northern,spread,"65.625 vs 65.125: difference +0.500, usually +1.500",9,1/2,both cells read by eye against the page; spread is as printed
+1896-10,1896-10-06,October. No. 1 Hard vs December. No. 1 Northern,spread,"65.625 vs 65.625: difference +0.000, usually +1.000",9,1/6,both cells read by eye against the page; spread is as printed
+1896-10,1896-10-06,October. No. 1 Hard vs Track New No. 2 Northern No. 2 Northern,spread,"65.625 vs 62.75: difference +2.875, usually +3.875",9,1/14,both cells read by eye against the page; spread is as printed
+1896-10,1896-10-06,October. No. 1 Hard vs October. No. 2 Northern,spread,"65.625 vs 64.625: difference +1.000, usually +2.000",9,1/8,both cells read by eye against the page; spread is as printed
+1896-11,1896-11-17,November. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"78.25 vs 76.875: difference +1.375, usually +2.375",17,1/11,both cells read by eye against the page; spread is as printed
+1896-06,1896-06-20,Track No. 1 Northern No. 1 Northern vs June. No. 1 Northern,spread,"54.25 vs 55.25: difference -1.000, usually +0.000",22,10/2,both cells read by eye against the page; spread is as printed
+1896-06,1896-06-20,Track No. 1 Northern No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"54.25 vs 54.5: difference -0.250, usually +0.750",22,10/11,both cells read by eye against the page; spread is as printed
+1896-03,1896-03-26,Track No. 1 Northern No. 1 Northern vs March. No. 2 Northern,spread,"58.875 vs 57.375: difference +1.500, usually +0.500",26,10/8,both cells read by eye against the page; spread is as printed
+1896-06,1896-06-20,Track No. 1 Northern No. 1 Northern vs June. No. 2 Northern,spread,"54.25 vs 54.75: difference -0.500, usually +0.500",22,10/8,both cells read by eye against the page; spread is as printed
+1896-03,1896-03-26,March. No. 1 Northern vs March. No. 2 Northern,spread,"58.875 vs 57.375: difference +1.500, usually +0.500",26,2/8,both cells read by eye against the page; spread is as printed
+1896-03,1896-03-26,May. No. 1 Northern vs March. No. 2 Northern,spread,"58.875 vs 57.375: difference +1.500, usually +0.500",26,6/8,both cells read by eye against the page; spread is as printed
+1896-03,1896-03-26,July. No. 1 Northern vs March. No. 2 Northern,spread,"60.625 vs 57.375: difference +3.250, usually +1.938",26,7/8,both cells read by eye against the page; spread is as printed
+1896-11,1896-11-17,November. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"76.75 vs 76.875: difference -0.125, usually +1.000",17,2/11,both cells read by eye against the page; spread is as printed
+1896-11,1896-11-17,December. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"76.75 vs 76.875: difference -0.125, usually +1.000",17,6/11,both cells read by eye against the page; spread is as printed
+1896-03,1896-03-26,Track No. 2 Northern No. 2 Northern vs March. No. 2 Northern,spread,"58.125 vs 57.375: difference +0.750, usually -0.250",26,11/8,both cells read by eye against the page; spread is as printed
+1896-11,1896-11-17,Track No. 2 Northern No. 2 Northern vs November. No. 2 Northern,spread,"76.875 vs 76.25: difference +0.625, usually -0.500",17,11/8,both cells read by eye against the page; spread is as printed
