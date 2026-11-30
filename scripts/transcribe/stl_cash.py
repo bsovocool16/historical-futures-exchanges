@@ -28,8 +28,8 @@ so) or one row with price_type 'quote'.
 
 Checks (data/interim/transcriptions/<source_id>_checks.csv):
   calendar  no Sundays, days increase within the volume
-  cash      a future within 3 months of delivery is within 6c of No. 2 red or No. 2 hard cash
-            (12c for later months, which carry storage)
+  cash      the current-month future is within 6c of No. 2 red or No. 2 hard cash
+            (later months are not checked: new-crop months can sit far below old-crop cash)
   range     high - low <= 3 cents (the larger price printed first is common and only noted)
   jump      the day's midpoint moves > 3 cents from both neighbours while they agree
   chicago   St. Louis cash minus Chicago cash No. 2 spring (range midpoints) departs
@@ -209,7 +209,7 @@ def main(paths):
                 continue
             for d, m, ln in ser:
                 ahead = (int(key[:4]) - d.year) * 12 + int(key[5:7]) - d.month
-                if d in cashm and min(abs(m - c) for c in cashm[d]) > (6 if ahead <= 3 else 12):
+                if ahead == 0 and d in cashm and min(abs(m - c) for c in cashm[d]) > 6:
                     checks.append(dict(date=d, check="cash", detail=f"{key} {m} vs cash {cashm[d]}", line=ln))
         diffs = [(d, m - chi[d.isoformat()][1], ln) for d, m, ln in mids.get("cash", []) if d.isoformat() in chi]
         med = statistics.median(x for _, x, _ in diffs) if diffs else None
