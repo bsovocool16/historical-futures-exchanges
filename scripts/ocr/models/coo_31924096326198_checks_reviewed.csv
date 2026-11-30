@@ -1,0 +1,84 @@
+month,row,col,check,resolution
+1898-02,5,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-05,22,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-07,19,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,5,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,23,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,25,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,32,5,range,checked against page image: high printed below the low; kept as printed
+1898-11,17,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-11,21,7,range,checked against page image: high printed below the low; kept as printed
+1898-11,26,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-11,27,9,range,checked against page image: high printed below the low; kept as printed
+1898-11,27,10,range,checked against page image: high printed below the low; kept as printed
+1898-12,21,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-04,25,4,price_jump,"checked against page image: high printed 120 (Leiter corner, April-June 1898); kept as printed"
+1898-05,11,12,price_jump,checked against page image: kept as printed
+1898-05,17,12,price_jump,checked against page image: kept as printed
+1898-05,11,8,price_jump,checked against page image: kept as printed
+1898-05,12,3,price_jump,checked against page image: kept as printed
+1898-06,6,4,price_jump,checked against page image: kept as printed
+1898-05,12,5,price_jump,checked against page image: kept as printed
+1898-05,14,5,price_jump,checked against page image: kept as printed
+1898-06,11,5,price_jump,checked against page image: kept as printed
+1898-06,21,5,price_jump,checked against page image: low printed 75; kept as printed
+1898-06,8,9,price_jump,checked against page image: kept as printed
+1898-08,10,4,price_jump,checked against page image: high printed 67 1/8-1/4 among 63s; kept as printed
+1898-08,10,4,price_jump,checked against page image: high printed 67 1/8-1/4 among 63s; kept as printed
+1898-08,25,1,price_jump,"checked against page image: August future closes (No. 1 Hard, No. 1 Nor., No. 2 Nor.) printed 76, 75 and 70 on Aug 23, against 85, 84, 80 the day before (expiring month); kept as printed"
+1898-08,25,2,price_jump,"checked against page image: August future closes printed 76, 75 and 70 on Aug 23 (expiring month); kept as printed"
+1898-08,25,9,price_jump,"checked against page image: August future closes printed 76, 75 and 70 on Aug 23 (expiring month); kept as printed"
+1898-01,25,3,ohlc,checked against page image: open printed 93 above the high 92 3/8-1/2; kept as printed
+1898-02,5,6,ohlc,"checked against page image: close printed 95 3/8-3/4 (second figure a 5, compare the 93 beside it) above the high 94 1/4; kept as printed"
+1898-02,11,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-03,23,3,ohlc,checked against page image: high printed 96 1/8 below the open 96 1/2 and the low 96 1/4; kept as printed
+1898-04,7,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-04,9,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-04,10,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-04,11,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-06,21,3,ohlc,"checked against page image: July printed open 87, high 83, low 75, close 83; kept as printed"
+1898-07,8,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-07,12,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-08,11,3,ohlc,"checked against page image: Sept. printed open 66 3/4, high 63 3/4-7/8, low 64 3/4; kept as printed"
+1898-08,20,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-10,12,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-11,11,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-12,18,3,ohlc,"checked against page image: open printed 62 1/4 (first figure broken but 6, second 2) against a 65 1/8-66 1/4 range; kept as printed"
+1898-12,19,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1898-11,9,9/1,spread,checked against page image: kept as printed
+1898-05,18,10/11,spread,checked against page image: kept as printed
+1898-06,9,10/11,spread,checked against page image: kept as printed
+1898-06,10,10/11,spread,checked against page image: kept as printed
+1898-06,11,10/11,spread,checked against page image: kept as printed
+1898-07,26,9/10,spread,checked against page image: kept as printed
+1898-08,16,10/11,spread,checked against page image: kept as printed
+1898-01,15,10/9,spread,checked against page image: kept as printed
+1898-04,16,1/12,spread,checked against page image: kept as printed
+1898-04,16,1/2,spread,checked against page image: kept as printed
+1898-04,16,1/6,spread,checked against page image: kept as printed
+1898-04,16,1/10,spread,checked against page image: kept as printed
+1898-06,10,1/2,spread,checked against page image: kept as printed
+1898-06,28,1/2,spread,checked against page image: kept as printed
+1898-06,10,1/6,spread,checked against page image: kept as printed
+1898-06,28,1/6,spread,checked against page image: kept as printed
+1898-09,14,1/2,spread,checked against page image: kept as printed
+1898-10,8,1/8,spread,checked against page image: kept as printed
+1898-11,9,1/10,spread,checked against page image: kept as printed
+1898-11,9,1/2,spread,checked against page image: kept as printed
+1898-11,9,1/8,spread,checked against page image: kept as printed
+1898-11,12,1/8,spread,checked against page image: kept as printed
+1898-12,9,1/2,spread,checked against page image: kept as printed
+1898-12,19,1/8,spread,checked against page image: kept as printed
+1898-01,15,11/9,spread,checked against page image: kept as printed
+1898-03,19,11/9,spread,checked against page image: kept as printed
+1898-11,12,10/8,spread,checked against page image: kept as printed
+1898-01,15,2/9,spread,checked against page image: kept as printed
+1898-01,15,6/9,spread,checked against page image: kept as printed
+1898-06,16,2/6,spread,checked against page image: kept as printed
+1898-06,17,2/6,spread,checked against page image: kept as printed
+1898-01,15,7/9,spread,checked against page image: kept as printed
+1898-10,8,2/8,spread,checked against page image: kept as printed
+1898-11,12,2/8,spread,checked against page image: kept as printed
+1898-12,9,2/6,spread,checked against page image: kept as printed
+1898-12,19,2/8,spread,checked against page image: kept as printed
+1898-11,25,11/8,spread,checked against page image: kept as printed
