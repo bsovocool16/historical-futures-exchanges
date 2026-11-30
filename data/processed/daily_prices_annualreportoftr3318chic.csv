@@ -579,7 +579,7 @@ date,exchange,commodity,grade,market,contract_month,contract_label,price_type,pr
 1890-04-10,CBOT,wheat,Regular No. 2,future,1890-06,June,range_low,82.5,annualreportoftr3318chic,64,0.8,
 1890-04-10,CBOT,wheat,Regular No. 2,future,1890-07,July,range_high,82.125,annualreportoftr3318chic,64,1.0,
 1890-04-10,CBOT,wheat,Regular No. 2,future,1890-07,July,range_low,81.0,annualreportoftr3318chic,64,1.0,
-1890-04-11,CBOT,wheat,No. 2 spring,cash,,Cash No. 2 spring,quote,844.125,annualreportoftr3318chic,64,0.4,
+1890-04-11,CBOT,wheat,No. 2 spring,cash,,Cash No. 2 spring,quote,84.125,annualreportoftr3318chic,64,1.0,cell override (stray mark read as extra 4)
 1890-04-11,CBOT,wheat,Regular No. 2,future,1890-05,May,range_high,85.5,annualreportoftr3318chic,64,1.0,
 1890-04-11,CBOT,wheat,Regular No. 2,future,1890-05,May,range_low,83.625,annualreportoftr3318chic,64,1.0,
 1890-04-11,CBOT,wheat,Regular No. 2,future,1890-06,June,range_high,86.0,annualreportoftr3318chic,64,1.0,

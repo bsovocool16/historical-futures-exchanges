@@ -39,7 +39,26 @@
           "contract_month": "1899-09",
           "why": "September close printed 97 1/8, misprint for 67 1/8; see docs/comparison.md"
         }
-      ]
+      ],
+      "freight_duluth_route": {
+        "route": "Duluth route: lake differential at Buffalo in the navigation season (Duluth and Minneapolis were common points for country wheat), all-rail tariff otherwise",
+        "sources": [
+          {
+            "file": "freight_rates_lake_duluth_chicago_differential.csv",
+            "rate_types": [
+              "lake differential at Buffalo (weekly)"
+            ]
+          },
+          {
+            "file": "freight_rates_stpaul_chicago.csv",
+            "rate_types": [
+              "published tariff",
+              "reported ruling rate"
+            ]
+          }
+        ],
+        "_why": "docs/minneapolis_freight.md (PR #16): 1893 Minneapolis report pp. 19-20, North Dakota points paid the same rate to Duluth as to Minneapolis; ICC 1902 Tables CLVIII-CLX quote one rate to St. Paul or Duluth."
+      }
     },
     {
       "code": "DLTH",

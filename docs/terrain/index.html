@@ -1,102 +1,78 @@
 <title>Wheat Price Terrain</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a research figure for a finance-history paper, shown to colleagues
-   IDEA a survey relief map where Chicago-less-freight is sea level and each hub's price is ground height
-   PICTURE a 3D relief of the upper Midwest, hills and basins rising from the hubs, scrubbed through time
-   COLOUR land #fbfbf2, sea #bfe3ee, contour brown #a8551b, ink #13242e, route magenta #d6127e; night #0d1c24
-   TYPE Overpass 800 + Overpass
-   LAYOUT title and key figures across the top, relief full width with a legend panel in its corner, timeline strip under it; phone stacks title, relief, timeline, legend */
-:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--panel:light-dark(#ffffff,#132a35);--ink:light-dark(#13242e,#e6eef0);--soft:light-dark(#4f6168,#9db2b8);--rule:light-dark(#d9dccd,#26424e);--sea:light-dark(#bfe3ee,#173a4a);--brown:light-dark(#a8551b,#e0965a);--mag:light-dark(#d6127e,#ff5fb0);--off:light-dark(#ebebdf,#10232c);--land:light-dark(#fbfbf2,#1b3340);--deep:light-dark(#1f5f8b,#5fb3e0);--h2:light-dark(#2f6b4f,#79c9a0);--h3:light-dark(#6a4c93,#b9a2e0)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--panel:#ffffff;--ink:#1a1a1a;--soft:#666666;--rule:#dddddd;--off:#f3f3f0;--land:#fafaf7;--brown:#9a5a2a;--mag:#b03a6e;--deep:#2b6a94;--h2:#2f6b4f;--h3:#6a4c93}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding:16px max(24px,16px);}
 .wrap{max-width:1240px;margin:0 auto}
-h1{font-weight:800;font-size:clamp(30px,4.2vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;max-width:20em}
-.lede{color:var(--soft);max-width:62em;margin:0}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px 28px;margin-top:20px}
-.figs div{border-top:1px solid var(--rule);padding-top:8px}
-.figs b{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
-.figs span{color:var(--soft);font-size:14px}
-.stage{position:relative;height:min(68svh,720px);min-height:380px;background:var(--off);border-block:1px solid var(--rule)}
-.view{position:absolute;inset:0}
-.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
-.labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.lab{position:absolute;left:0;top:0;transform:translate(-50%,-100%);white-space:nowrap;font-size:13px;line-height:1.2;text-align:center;padding:3px 7px;border-radius:3px;background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--rule)}
-.lab b{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
-.lab.pending{color:var(--soft);background:none;border:none;font-size:13px;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
-.lab.route{color:var(--mag);background:none;border:none;font-size:13px;font-weight:600;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
-.legend{position:absolute;top:16px;left:max(16px,env(safe-area-inset-left,0px));width:300px;max-height:calc(100% - 32px);overflow:auto;background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--rule);border-radius:4px;padding:14px 16px;font-size:14px}
-.legend .date{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
-.legend .gap{color:var(--soft);font-size:13px;min-height:1.2em}
-.hubrow{border-top:1px solid var(--rule);margin-top:10px;padding-top:8px}
-.hubrow .v{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
-.sum{display:grid;grid-template-columns:auto auto;gap:0 12px;font-variant-numeric:tabular-nums;color:var(--soft);font-size:13px;margin-top:4px}
-.sum span:nth-child(even){text-align:right;color:var(--ink)}
-.ramp{height:10px;border-radius:2px;margin-top:12px;background:linear-gradient(90deg,var(--deep),#8fcbe0,var(--land),#e9d3a0,#c98a4b,#7a3a12)}
-.rampl{display:flex;justify-content:space-between;color:var(--soft);font-size:13px}
-.hint{position:absolute;right:16px;bottom:12px;color:var(--soft);font-size:13px;text-shadow:0 0 3px var(--bg)}
-.ctl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:14px}
-.ctl label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--soft)}
-.seg{display:inline-flex;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
-.seg button{font:inherit;font-size:14px;border:0;background:var(--panel);color:var(--ink);padding:8px 12px;min-height:40px;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.play{font:inherit;font-weight:800;font-size:15px;min-height:44px;min-width:96px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
-.play:focus-visible,.seg button:focus-visible,.jump:focus-visible{outline:2px solid var(--mag);outline-offset:2px}
-input[type=range]{accent-color:var(--brown);width:120px}
-.tl{position:relative;height:150px;margin-top:6px;cursor:crosshair;touch-action:none}
+h1{font-size:20px;font-weight:600;margin:0 0 2px}
+.sub{color:var(--soft);font-size:14px;margin:0}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px}
+.ctl label{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--soft)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:2px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;border:0;border-left:1px solid var(--rule);background:var(--panel);color:var(--ink);padding:6px 10px;min-height:32px;cursor:pointer}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.play{font:inherit;font-size:13px;font-weight:600;min-height:32px;min-width:64px;border-radius:2px;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+.play:focus-visible,.seg button:focus-visible,.jump:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+input[type=range]{accent-color:var(--ink);width:100px}
+.tl{position:relative;height:150px;margin-top:8px;cursor:crosshair;touch-action:none}
 .tl svg{position:absolute;inset:0;width:100%;height:100%}
-.tl text{font:13px Overpass,system-ui,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
-.jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.jump{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:4px;padding:8px 12px;min-height:40px;cursor:pointer}
-.jump:hover,.seg button:hover{border-color:var(--brown)}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px}
-.cols h2{font-size:20px;font-weight:800;letter-spacing:-.01em;margin:0 0 6px;line-height:1.2}
-.cols p,.cols li{margin:0 0 10px;max-width:64ch}
+.tl text{font:12px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.jumps{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.jump{font:inherit;font-size:12px;border:1px solid var(--rule);background:var(--panel);color:var(--soft);border-radius:2px;padding:4px 8px;cursor:pointer}
+.jump:hover,.seg button:hover{border-color:var(--ink);color:var(--ink)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 280px;border-block:1px solid var(--rule);height:min(70svh,720px);min-height:420px}
+.view{position:relative;background:var(--off);overflow:hidden}
+.view canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.labels svg{position:absolute;inset:0;width:100%;height:100%}
+.lab{position:absolute;left:0;top:0;white-space:nowrap;font-size:12px;line-height:1.25;text-align:center;padding:2px 6px;border-radius:2px;background:rgba(255,255,255,.92);border:1px solid var(--rule)}
+.lab b{font-weight:600;font-size:13px;font-variant-numeric:tabular-nums}
+.lab.route{color:var(--soft);background:none;border:none;font-size:11px;text-shadow:0 0 3px #fff,0 0 3px #fff}
+.legend{border-left:1px solid var(--rule);padding:12px 14px;font-size:13px;overflow:auto;background:var(--panel)}
+.legend .date{font-size:18px;font-weight:600;line-height:1.2}
+.legend .gap{color:var(--soft);font-size:12px;min-height:1.2em}
+.hubrow{border-top:1px solid var(--rule);margin-top:8px;padding-top:6px}
+.hubrow .v{font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
+.sum{display:grid;grid-template-columns:auto auto;gap:0 10px;font-variant-numeric:tabular-nums;color:var(--soft);font-size:12px;margin-top:2px}
+.sum .r{text-align:right;color:var(--ink)}
+.ramp{height:8px;margin-top:12px;background:linear-gradient(90deg,var(--deep),#8fcbe0,var(--land),#e9d3a0,#c98a4b,#7a3a12)}
+.rampl{display:flex;justify-content:space-between;color:var(--soft);font-size:11px}
+.evh{font-size:16px;font-weight:600;margin:4px 0 6px}
+.ev{list-style:none;padding:0;margin:0 0 16px;font-size:14px;max-width:900px}
+.ev li{padding:7px 0;border-bottom:1px solid var(--rule)}
+.evb{font:inherit;font-weight:600;border:0;background:none;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.evb:hover{text-decoration-color:var(--ink)}
+.evs{color:var(--soft);font-size:12px;white-space:normal}
+.evs a{color:var(--deep)}
+details{margin-top:4px}
+summary{cursor:pointer;font-size:14px;font-weight:600}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;margin-top:10px;font-size:14px}
+.cols p,.cols li{margin:0 0 8px;max-width:70ch}
 .cols ul{padding-left:1.1em;margin:0}
 .scroll{overflow-x:auto}
-table{border-collapse:collapse;font-size:14px;width:100%}
-th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+table{border-collapse:collapse;font-size:13px;width:100%}
+th,td{text-align:left;padding:5px 10px 5px 0;border-bottom:1px solid var(--rule);vertical-align:top}
 th{color:var(--soft);font-weight:600}
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
-.src{color:var(--soft);font-size:13px}
+.src{color:var(--soft);font-size:12px}
 .err{padding:24px;color:var(--brown)}
-@media(max-width:760px){.legend{position:static;width:auto;margin:0;border-radius:0;border-inline:0;border-bottom:0}.stage{height:auto;min-height:0;display:flex;flex-direction:column}.view{position:relative;inset:auto;height:62svh;min-height:360px;order:-1}.cols{grid-template-columns:minmax(0,1fr)}.hint{display:none}}
-@media(max-width:600px){table{font-size:13px}th,td{padding:6px 6px 6px 0}}
+@media(max-width:760px){.stage{grid-template-columns:minmax(0,1fr);height:auto}.view{height:60svh;min-height:340px}.legend{border-left:0;border-top:1px solid var(--rule)}.cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 
-<header class="band"><div class="wrap">
-  <h1 id="headline">Wheat price terrain: hubs against Chicago less freight</h1>
-  <p class="lede" id="lede">Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the cost of shipping the wheat there. Where a hub traded above that level the ground rises; where it traded below, it sinks.</p>
-  <div class="figs" id="figs"></div>
-</div></header>
-
-<section class="stage" id="stage" aria-label="3D relief map of price dislocations">
-  <div class="view" id="view"><canvas id="gl"></canvas>
-  <div class="labels" id="labels"></div>
-  <div class="hint">Drag to turn, scroll or pinch to zoom</div></div>
-  <div class="legend" id="legend">
-    <div class="date" id="date">Loading</div>
-    <div class="gap" id="gapnote"></div>
-    <div id="hubrows"></div>
-    <div class="ramp" aria-hidden="true"></div>
-    <div class="rampl"><span>below</span><span>Chicago less freight</span><span>above</span></div>
-  </div>
-</section>
-
-<section class="band" style="padding-top:12px"><div class="wrap">
-  <div class="ctl" style="margin-bottom:10px">
-    <span class="seg" role="group" aria-label="Comparison"><button type="button" data-layer="" aria-pressed="true">Futures, Chicago contract grade</button><button type="button" data-layer="winter" aria-pressed="false">At par: winter No. 2 Red</button><button type="button" data-layer="spring" aria-pressed="false">At par: spring Northern</button></span>
+<section class="band"><div class="wrap">
+  <h1>Wheat prices against Chicago less freight, 1886–1900</h1>
+  <p class="sub" id="sub">Elevation = hub price − (Chicago price ± freight), ¢/bu.</p>
+  <div class="ctl">
+    <span class="seg" role="group" aria-label="Comparison"><button type="button" data-layer="" aria-pressed="true">Futures</button><button type="button" data-layer="winter" aria-pressed="false">Cash at par: No. 2 Red</button><button type="button" data-layer="spring" aria-pressed="false">Cash at par: Northern</button></span>
+    <span class="seg" role="group" aria-label="Minneapolis freight" id="routeseg"><button type="button" data-route="" aria-pressed="true">MPLS freight: rail tariff</button><button type="button" data-route="duluth" aria-pressed="false">Duluth route</button></span>
   </div>
   <div class="ctl">
     <button class="play" id="play" type="button">Play</button>
-    <span class="seg" role="group" aria-label="Contracts" id="modeseg"><button type="button" data-mode="mean" aria-pressed="true">All matched months</button><button type="button" data-mode="front" aria-pressed="false">Nearest delivery</button></span>
+    <span class="seg" role="group" aria-label="Contracts" id="modeseg"><button type="button" data-mode="mean" aria-pressed="true">All months</button><button type="button" data-mode="front" aria-pressed="false">Nearest month</button></span>
     <span class="seg" role="group" aria-label="Smoothing"><button type="button" data-sm="1" aria-pressed="true" id="sm1btn">Daily</button><button type="button" data-sm="10" aria-pressed="false" id="smbtn">10-day mean</button></span>
     <span class="seg" role="group" aria-label="Freight band"><button type="button" id="band" aria-pressed="true">Freight band</button></span>
     <label for="speed">Speed <input type="range" id="speed" min="2" max="60" value="12"></label>
@@ -106,29 +82,44 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
   <div class="jumps" id="jumps"></div>
 </div></section>
 
-<section class="band" style="border-top:1px solid var(--rule)"><div class="wrap cols">
+<section class="stage" id="stage" aria-label="3D relief map of price dislocations">
+  <div class="view" id="view"><canvas id="gl"></canvas><div class="labels" id="labels"><svg id="leaders"></svg></div></div>
+  <div class="legend" id="legend">
+    <div class="date" id="date">Loading</div>
+    <div class="gap" id="gapnote"></div>
+    <div id="hubrows"></div>
+    <div class="ramp" aria-hidden="true"></div>
+    <div class="rampl"><span>below</span><span>0</span><span>above</span></div>
+  </div>
+</section>
+
+<section class="band"><div class="wrap">
+ <h2 class="evh">Events</h2>
+ <ol class="ev" id="evlist"></ol>
+ <details><summary>Method, caveats and sources</summary>
+ <div class="cols">
   <div>
-    <h2>How the ground is built</h2>
     <p id="parhow" hidden>At par means the same grade against the same grade, cash against cash. Chicago's only cash series by grade is its weekly table of the lowest and highest price in store, so these layers are weekly: for each Chicago week, a hub's cash quotes of the same grade in those seven days are averaged, and elevation is that average minus Chicago's weekly midpoint less freight. No grade premium is left in the ground.</p>
     <p id="futhow">For every trading day and delivery month quoted at both a hub and Chicago, elevation is the hub's price minus Chicago's price less freight, in cents per bushel. The page shows either the mean over all matched delivery months or only the nearest one.</p>
     <p>Between hubs the surface is a smooth interpolation through the hub values with Chicago pinned at zero, fading back to sea level away from any hub. Only the hub points are data; the slopes between them are drawing.</p>
     <p class="src" id="srcline"></p>
   </div>
   <div>
-    <h2>Read the heights with these in mind</h2>
     <ul id="parnotes" hidden>
       <li>Chicago is the midpoint of the weekly lowest and highest cash price in store, or the single price when only one is printed. Weeks with no Chicago quote of the grade are blank, which leaves gaps: Chicago printed few No. 2 Red quotes in early 1886, 1888, 1896–97 and 1899–1900.</li>
       <li>Northern spring grades appear in Chicago's table only from 1898, so the spring layer starts in 1898. Chicago's No. 2 northern starts in September 1898. Duluth's cash series (1895) has no Chicago match, and Milwaukee has no cash series yet.</li>
+      <li>Same name is not quite same wheat. Illinois (Chicago) grades had no test-weight floor through 1900, while Minnesota's No. 1 Northern needed 57 lb and No. 2 Northern 56 lb, and Cincinnati and Toledo No. 2 Red needed 58 lb. So even at par the hubs' ground probably leans a little high (grading rules: docs/grading_rules.md).</li>
       <li>Chicago's 1899–1900 northern spring quotes are "to go to store", red winter "in store".</li>
-      <li>Cincinnati is the Tuesday cash quote; its freight is a percentage-system differential on the New York rate (about 1–2¢), so it gets no freight band.</li>
+      <li>Cincinnati is the Tuesday cash quote. From mid-1900 Toledo's quote is "spot" rather than "No. 2, cash". The winter hubs' freight is a percentage-system differential on the New York rate (about 1–2¢), so it gets no freight band.</li>
       <li>Corners show up as deep basins: Chicago's No. 2 Red went to $1.45–$2.00 in the week of 29 September 1888, and to $1.46–$1.83 in May 1898, without the other markets following.</li>
       <li>All Chicago weekly prices were read by hand from the page images; two weeks of 1887 print a low above the high and are kept as printed.</li>
     </ul>
     <ul id="futnotes">
       <li>Grades differ: Minneapolis is No. 1 Northern, Chicago is Regular No. 2. The Northern premium lifts the Minneapolis ground, so part of every hill is grade, not dislocation.</li>
-      <li>Minneapolis freight is the published all-rail tariff, which railroads often cut, and the lake route via Duluth is not in yet. A lower actual rate would lower the implied level and raise the hills.</li>
+      <li>Minneapolis freight is the published all-rail tariff by default, which overstates the effective cost: North Dakota and Northern Pacific points paid the same rate to Duluth as to Minneapolis, so Minneapolis wheat could go east by lake. The "Duluth route" button uses the Duluth–Chicago lake differential in the navigation season instead (1890–92, 1894–95, where lake rates are extracted; the tariff otherwise), and most of the Minneapolis hill flattens (docs/minneapolis_freight.md).</li>
       <li>Milwaukee freight is the difference between the Milwaukee and Chicago lake rates to Buffalo, usually a fraction of a cent. In weeks with no lake quote (winter), the season's median difference is used; that fill-in is an assumption: the legend flags it, and magenta ticks along the top of the timeline mark every day on an assumed or reported (not published) rate.</li>
       <li>Duluth freight is the Duluth-to-Buffalo lake rate minus the Chicago-to-Buffalo rate, since Duluth wheat went east, not to Chicago. Winter days use the season median (assumed); 1893 has no weekly rates, so Duluth is absent that year. Duluth is No. 1 Northern, a grade above Chicago, so its ground includes a grade premium.</li>
+      <li>Chicago's futures contract changed on 1 October 1897: before, No. 2 spring or No. 2 red; after, "contract wheat" (No. 1 red, No. 2 red or No. 1 Northern). Sea level in this layer has a break there, and from October 1897 Chicago futures traded at about the cash No. 1 Northern price.</li>
       <li>Milwaukee is No. 2 spring until November 1897 and No. 1 Northern after, so its grade gap to Chicago changes at that date.</li>
       <li>From 20 July 1886 the tariff table prints no wheat rate, so the rest of 1886 uses the 4½¢/bu the Minneapolis report says "ruled". That switch drops sea level by 6¢ overnight; the legend says which rate is in use.</li>
       <li>Freight cuts both ways. Sea level is the floor: below it, buying at the hub and shipping to Chicago paid. The ceiling, twice the freight higher (Chicago plus freight), is where shipping from Chicago to the hub would have paid. Ground between the two breaks no arbitrage; the "Freight band" button draws the ceiling as a magenta contour on the ground, tints whatever rises past it, and adds it to the timeline as a dashed line. Milwaukee and Duluth get no ceiling: their freight is a difference between two lake rates, not the cost of shipping between the hub and Chicago.</li>
@@ -136,9 +127,10 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
     </ul>
   </div>
   <div style="grid-column:1/-1">
-    <h2>Hubs on the map</h2>
     <div class="scroll"><table id="hubtable"><thead><tr><th>Hub</th><th>Status</th><th>Years</th><th>Grade</th><th>Freight to Chicago</th><th>Mean elevation</th></tr></thead><tbody></tbody></table></div>
   </div>
+ </div>
+</details>
 </div></section>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -153,10 +145,13 @@ const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '
 const c2 = v => v == null ? '–' : v.toFixed(2) + '¢';
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const resolve = n => { const p = document.createElement('i'); p.style.color = `var(${n})`; document.body.appendChild(p); const c = getComputedStyle(p).color; p.remove(); return c; };
+const EVENTS = [{"t": "Early 1886", "d": "1886-02-04", "x": "Starting point. Wheat was in a long slide after the big crops of the early 1880s. Even so, Minneapolis futures already traded above Chicago less the rail tariff, the gap that later findings trace to the tariff overstating what Minneapolis wheat really paid to move east.", "l": [["Taylor, History of the Board of Trade of Chicago, vol. 2 (1917)", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Harper collapse, June 1887", "d": "1887-06-18", "x": "A Cincinnati clique led by E. L. Harper, vice-president of the Fidelity National Bank, tried to corner Chicago wheat with the bank's money. The corner broke in mid-June. Fidelity was closed by the examiner on 21 June, and Harper later went to prison. On the winter map, all three hubs fell about 5¢ under Chicago less freight in the week of 11 June and rose 4–6¢ over it two weeks later, as Chicago's price spiked and then broke.", "l": [["Fidelity National Bank failure (finhist.com)", "https://www.finhist.com/bank-runs/episodes/346101050.html"], ["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Hutchinson corner, Sept 1888", "d": "1888-09-29", "x": "Benjamin P. \"Old Hutch\" Hutchinson bought September wheat and cash wheat from July. Helped by frost damage to the Northwest crop, he ran Chicago cash from about 87¢ in August to $1.50 or more on 28 September. That makes it one of the few big Chicago corners that succeeded. Chicago No. 2 Red printed $1.45–$2.00 that week while the other markets stayed far below, the deepest basin on the winter map.", "l": [["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"], ["Hutchinson in the Encyclopedia of Chicago", "http://www.encyclopedia.chicagohistory.org/pages/2605.html"]]}, {"t": "Early 1889", "d": "1889-03-08", "x": "The aftermath of the 1888 frost. The short, damaged Northwest crop kept Minneapolis No. 1 Northern scarce, and Minneapolis futures stood about 13¢ above Chicago less freight, among the highest points of its hill.", "l": [["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Spring 1891", "d": "1891-05-20", "x": "Chicago wheat rose above $1 on reports of poor European crops. Later that year the failure became the Russian famine, and Russia banned grain exports in the autumn. Minneapolis held about 9¢ above Chicago less freight, while Milwaukee stayed at parity.", "l": [["Russian famine of 1891–92 (Wikipedia)", "https://en.wikipedia.org/wiki/Russian_famine_of_1891%E2%80%931892"]]}, {"t": "Chicago May 1893 run-up", "d": "1893-04-12", "x": "A clique held the May contract against the shorts in April 1893, and Chicago May futures ran about 9¢ above Minneapolis while other markets did not follow. This is the deepest basin on the futures map, a Chicago-only squeeze rather than a move in the national price.", "l": [["Omaha Daily Bee commercial column, 13 Apr 1893", "https://nebnewspapers.unl.edu/lccn/sn99021999/1893-04-13/ed-1/seq-6/ocr"], ["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Panic summer 1893", "d": "1893-07-26", "x": "The Panic of 1893 froze credit across the country, with bank runs and railroad failures from May to August. Chicago wheat fell into the 60s. Through the summer Cincinnati sat 5–7¢ under Chicago less freight and Toledo 3–4¢ under, while St. Louis stayed near zero.", "l": [["Panic of 1893 (Wikipedia)", "https://en.wikipedia.org/wiki/Panic_of_1893"]]}, {"t": "Late 1894", "d": "1894-11-15", "x": "Close to the decade's lowest wheat prices, about 50¢, with Chicago in the mid-50s. A quiet market: the spreads show the everyday gaps, including Minneapolis about 8¢ above Chicago less the tariff.", "l": [["Chicago wholesale wheat price series (NBER, via FRED)", "https://fred.stlouisfed.org/data/M04F1BUS16980M260NNBR"]]}, {"t": "Leiter squeeze, May 1898", "d": "1898-05-09", "x": "Joseph Leiter, son of the merchant Levi Leiter, built a huge long position from 1897, helped by war with Spain in April 1898. Chicago cash went to $1.46–$1.83 in May, with St. Louis about 36¢ under Chicago less freight. Philip Armour broke the corner by shipping in grain, and it collapsed in June at a loss of $5–10 million. After the collapse, Minneapolis briefly stood about 50¢ above a crashing Chicago.", "l": [["Grain trade in the Encyclopedia of Chicago", "http://www.encyclopedia.chicagohistory.org/pages/300096.html"], ["Levi Leiter (Wikipedia)", "https://en.wikipedia.org/wiki/Levi_Leiter"]]}];
 const st = { i: 0, mode: 'mean', sm: 1, playing: false, exag: 1, speed: 12, band: true };
 
 const LAYER = (location.hash.match(/layer=(\w+)/) || [])[1] || '';
-fetch(LAYER ? `par_${LAYER}.json` : 'terrain_data.json').then(r => r.json()).then(start).catch(e => { $('stage').innerHTML = '<p class="err">Could not load the data file. Serve this folder over http (python3 -m http.server) and reload.</p>'; console.error(e); });
+addEventListener('hashchange', () => location.reload());
+const ROUTE = /route=duluth/.test(location.hash) && !LAYER ? '_duluthroute' : '';
+fetch(LAYER ? `par_${LAYER}.json` : `terrain_data${ROUTE}.json`).then(r => r.json()).then(start).catch(e => { $('stage').innerHTML = '<p class="err">Could not load the data file. Serve this folder over http (python3 -m http.server) and reload.</p>'; console.error(e); });
 
 function start(D) {
   const bm = D.basemap, [lon0, lat0, lon1, lat1] = bm.bbox;
@@ -182,38 +177,14 @@ function start(D) {
     return cache[k] = out;
   };
 
-  // headline and key figures, from the data
-  const lead = live[0];
   if (D.weekly) {
     ['parhow', 'parnotes'].forEach(k => $(k).hidden = false); ['futhow', 'futnotes'].forEach(k => $(k).hidden = true);
     $('modeseg').style.display = 'none'; $('sm1btn').textContent = 'Weekly'; $('smbtn').textContent = '4-week mean'; $('smbtn').dataset.sm = 4;
-    const med = a => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
-    const stats = live.map(h => { const v = D.series[h.code].mean.filter(q => q != null); return { h, n: v.length, avg: v.reduce((a, b) => a + b, 0) / v.length, near: med(v.map(Math.abs)), pos: v.filter(q => q > 0).length / v.length }; });
-    const say = o => Math.abs(o.avg) > 2 ? `${o.h.name} ${o.h.grade} stood ${sgn(o.avg)} ${o.avg > 0 ? 'above' : 'below'} Chicago less freight on average` : `${o.h.name} ${o.h.grade} stayed within about ${o.near.toFixed(1)}¢ of Chicago less freight in a typical week`;
-    $('headline').textContent = stats.length ? 'At par, ' + stats.map(say).join('; ') : D.title + ': waiting for hub data';
-    $('lede').textContent = `${D.title}. Sea level is Chicago's cash price for the same grade that week, less the cost of shipping the wheat between the two markets. With grade held equal, what is left is dislocation (and freight measured imperfectly).` + (stats.length ? '' : ' St. Louis and Toledo join this layer when their series land.');
-    $('figs').innerHTML = stats.flatMap(o => [[sgn(o.avg), `mean ${o.h.name} elevation, ${o.n} weeks`], [Math.round(o.pos * 100) + '%', `of ${o.h.name} weeks above Chicago less freight`]]).slice(0, 4)
-      .map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
-  } else if (lead) {
-    const m = D.series[lead.code].mean.filter(v => v != null), fr = D.series[lead.code].front;
-    const pos = m.filter(v => v > 0).length / m.length;
-    let lo = 0; fr.forEach((v, i) => { if (v != null && (fr[lo] == null || v < fr[lo])) lo = i; });
-    const med = a => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
-    const others = live.slice(1).map(h => { const v = D.series[h.code].mean.filter(q => q != null); return { h, v, near: med(v.map(Math.abs)) }; }).sort((a, b) => a.near - b.near);
-    const h2 = others[0]?.h, m2 = others[0]?.v || [], near2 = others[0]?.near || 0;
-    $('headline').textContent = `${lead.name} wheat stood above Chicago less freight on ${Math.round(pos * 100)}% of trading days` + (h2 ? `; ${h2.name} sat almost at sea level` : '');
-    $('lede').textContent = `Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the cost of shipping the wheat there. ${lead.name} ground rises above it in nearly every year extracted so far, with its highest peaks in early 1889 and the May 1898 Leiter squeeze` + (h2 ? `, while ${others.map(o => o.h.name).join(' and ')} ${others.length > 1 ? 'stay' : 'stays'} close to it: ${others.map(o => `${o.h.name} within about ${o.near.toFixed(1)}¢`).join(', ')} on a typical day. The deepest basin is spring 1893, when Chicago's May contract ran away from every other market.` : '.');
-    const avg = m.reduce((a, b) => a + b, 0) / m.length, avg2 = h2 ? m2.reduce((a, b) => a + b, 0) / m2.length : null;
-    $('figs').innerHTML = [
-      [sgn(avg), `mean ${lead.name} elevation, all matched months`],
-      [Math.round(pos * 100) + '%', `of ${lead.name} days above Chicago less freight`],
-      ...(h2 ? [[sgn(avg2), `mean ${h2.name} elevation, ${h2.years.length} years`]] : []),
-      [sgn(fr[lo]), `deepest point, ${lead.name}, ${fmtDate(D.dates[lo])}`]
-    ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
-  }
+    $('sub').textContent = `${D.title}. Elevation = hub cash − (Chicago cash, same grade, same week ± freight), ¢/bu.`;
+  } else $('sub').textContent = 'Elevation = hub futures − (Chicago futures, same delivery month ± freight), ¢/bu.';
   function yearRuns(ys) { const n = ys.map(Number), out = []; for (let i = 0; i < n.length; ) { let j = i; while (j + 1 < n.length && n[j + 1] === n[j] + 1) j++; out.push(j - i >= 2 ? `${n[i]}–${n[j]}` : n.slice(i, j + 1).join(', ')); i = j + 1; } return out.join(', '); }
   $('srcline').textContent = `Source: annual reports of the Chicago Board of Trade (${D.chicago_years[0]}–${D.chicago_years.at(-1)}) the Minneapolis and Milwaukee Chambers of Commerce and the Duluth Board of Trade; ICC, Railways in the United States in 1902, Table LVI (St. Paul rail tariff); Milwaukee, Duluth and Chicago lake rates to Buffalo from the same annual reports. State lines: ${bm.source}. Built by scripts/terrain/build_terrain.py.`;
-  if (D.weekly) $('srcline').textContent = `Source: Chicago, "Prices of wheat in store" weekly table in the annual reports of the Chicago Board of Trade (1886–1900), read by hand; Cincinnati, weekly cash No. 2 Red from the Cincinnati Chamber of Commerce reports; Minneapolis, daily cash from the Minneapolis Chamber of Commerce reports. Freight as in the futures layer, Cincinnati from the percentage-system rates. State lines: ${bm.source}. Built by scripts/terrain/build_par.py.`;
+  if (D.weekly) $('srcline').textContent = `Source: Chicago, "Prices of wheat in store" weekly table in the annual reports of the Chicago Board of Trade (1886–1900), read by hand; Cincinnati, weekly cash No. 2 Red from the Cincinnati Chamber of Commerce reports; St. Louis, cash No. 2 Red from the Merchants' Exchange annual reports (weekly 1886–1890, daily 1891–1900); Toledo, cash No. 2 Red from newspaper market reports (1886–1900); Minneapolis, daily cash from the Minneapolis Chamber of Commerce reports. Freight as in the futures layer; Cincinnati, St. Louis and Toledo from the percentage-system rates. State lines: ${bm.source}. Built by scripts/terrain/build_par.py.`;
 
   // hub table
   $('hubtable').querySelector('tbody').innerHTML = [{ ...D.datum, datum: true }, ...D.hubs].map(h => {
@@ -235,8 +206,12 @@ function start(D) {
   camera.position.set(wx((narrow ? -86.4 : -84.6) + sx), narrow ? 92 : 58, wz((narrow ? 27 : 33.6) + sy));
   const controls = new THREE.OrbitControls(camera, canvas);
   controls.target.set(wx(-90.6 + sx), 0, wz(43.4 + sy));
-  controls.enableDamping = true; controls.maxPolarAngle = 1.38; controls.minDistance = 25; controls.maxDistance = 220;
+  controls.enableDamping = true; controls.minDistance = 25; controls.maxDistance = 220; controls.enablePan = false;
   controls.update();
+  // limited turning keeps the hub cards in a stable arrangement
+  const az0 = controls.getAzimuthalAngle(), po0 = controls.getPolarAngle();
+  controls.minAzimuthAngle = az0 - .35; controls.maxAzimuthAngle = az0 + .35;
+  controls.minPolarAngle = Math.max(.25, po0 - .45); controls.maxPolarAngle = Math.min(1.2, po0 + .2);
 
   // basemap texture
   const tex = new THREE.CanvasTexture(document.createElement('canvas'));
@@ -312,7 +287,7 @@ function start(D) {
   scene.add(new THREE.Mesh(geo, mat));
 
   // hub markers and route lines
-  const points = [{ ...D.datum, datum: true }, ...D.hubs].map(h => ({ ...h, x: wx(h.lon), z: wz(h.lat), y: 0, shown: 0 }));
+  const points = [{ ...D.datum, datum: true }, ...D.hubs.filter(h => h.has_data)].map(h => ({ ...h, x: wx(h.lon), z: wz(h.lat), y: 0, shown: 0 }));
   const labels = $('labels');
   points.forEach(p => {
     p.el = document.createElement('div');
@@ -325,7 +300,7 @@ function start(D) {
   const datum = points[0];
   const routes = points.filter(p => p.has_data).map(p => {
     const n = 64, g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
-    const line = new THREE.Line(g, new THREE.LineDashedMaterial({ color: resolve('--mag'), dashSize: 1.2, gapSize: .7 }));
+    const line = new THREE.Line(g, new THREE.LineDashedMaterial({ color: resolve('--soft'), dashSize: 1.2, gapSize: .7 }));
     scene.add(line);
     const el = document.createElement('div'); el.className = 'lab route'; labels.appendChild(el);
     return { p, line, n, el };
@@ -377,6 +352,8 @@ function start(D) {
     const prev = i ? (tms[i] - tms[i - 1]) / 864e5 : 0;
     $('gapnote').textContent = prev > 40 ? `Jumped ${Math.round(prev / 30)} months: no matched data in between` : (st.sm > 1 ? `${st.sm}-${D.weekly ? 'week' : 'trading-day'} centred mean` : (D.weekly ? `Week ended ${fmtDate(d)}; cash, same grade` : st.mode === 'front' ? 'Nearest delivery month only' : 'Mean over all matched delivery months'));
     $('hubrows').innerHTML = '';
+    const warn = D.weekly ? 'Same grade names, different test-weight rules: Chicago had no minimum, the hubs did' : d >= '1897-10-01' ? 'Chicago futures are "contract wheat" from 1 Oct 1897 (No. 1 red, No. 2 red or No. 1 Northern): sea level breaks there' : 'Chicago futures: No. 2 spring or No. 2 red, until 1 Oct 1897';
+    const wn = document.createElement('div'); wn.className = 'gap'; wn.style.color = 'var(--brown)'; wn.textContent = warn; $('hubrows').append(wn);
     live.forEach(h => {
       const S = D.series[h.code], v = series(h.code, st.mode, st.sm)[i];
       const row = document.createElement('div'); row.className = 'hubrow';
@@ -387,7 +364,7 @@ function start(D) {
       const items = [[`${h.name}${st.mode === 'front' && S.front_month[i] ? ' ' + S.front_month[i] : ''}`, c2(S.local[i])], [D.weekly ? 'Chicago, same grade (week)' : 'Chicago, same months', c2(S.chicago[i])], [`Freight${fb === 'published tariff' ? ', tariff' : /weekly/.test(fb) ? ', weekly lake' : /median/.test(fb) ? ', season median (assumed)' : /differential/.test(fb) ? ', differential' : fb ? ', reported rate' : ''}`, S.freight[i] == null ? '–' : (h.freight_sign * S.freight[i] < 0 ? '−' : '+') + Math.abs(S.freight[i]).toFixed(2) + '¢'], [D.weekly ? 'Hub quotes that week' : 'Months matched', String(S.n[i])]];
       if (st.band) { const c = ceilAt(h, i); if (c != null) items.push([`Freight band (floor to ceiling)`, `0 to ${sgn(c)}`]); }
       if (st.mode === 'mean' && st.sm === 1) items.splice(3, 0, ['Implied level', S.chicago[i] == null ? '–' : c2(S.chicago[i] + h.freight_sign * S.freight[i])]);
-      items.forEach(([a, b]) => { const x = document.createElement('span'); x.textContent = a; const y = document.createElement('span'); y.textContent = b; sum.append(x, y); });
+      items.forEach(([a, b]) => { const x = document.createElement('span'); x.textContent = a; const y = document.createElement('span'); y.className = 'r'; y.textContent = b; sum.append(x, y); });
       if (st.mode === 'front' || st.sm > 1) { const x = document.createElement('span'); x.textContent = 'Prices shown are the all-months daily means'; x.style.gridColumn = '1/-1'; sum.append(x); }
       if (v == null) { name.textContent = `${h.name}: no quote this day`; row.append(name); $('hubrows').append(row); return; }
       if (st.band) { const w = bandWhere(v, ceilAt(h, i)); if (w) { const x = document.createElement('span'); x.textContent = w[0].toUpperCase() + w.slice(1); x.style.gridColumn = '1/-1'; x.style.color = w.startsWith('inside') ? 'var(--soft)' : 'var(--mag)'; x.style.fontWeight = w.startsWith('inside') ? 400 : 700; sum.prepend(x); } }
@@ -416,12 +393,13 @@ function start(D) {
     // label the longest run of years without hub data
     let run = [], best = [];
     yrs.forEach(yy => { if (!have.has(yy)) { run.push(yy); if (run.length > best.length) best = [...run]; } else run = []; });
-    if (best.length >= 2) { const a = x(Date.UTC(best[0], 0, 1)), b = x(Date.UTC(best.at(-1) + 1, 0, 1)); s += `<text x="${(a + b) / 2}" y="${H - B - 8}" text-anchor="middle" dy="0">${W < 560 ? 'not extracted' : 'hub data not extracted yet'}</text>`; }
+    if (best.length >= 2) { const a = x(Date.UTC(best[0], 0, 1)), b = x(Date.UTC(best.at(-1) + 1, 0, 1)); s += `<text x="${(a + b) / 2}" y="${H - B - 8}" text-anchor="middle">no data</text>`; }
     // tariff-basis shading
     live.forEach(h => { const S = D.series[h.code]; let a = null;
       S.fbasis.forEach((b, i) => { const rep = b != null && /reported|median/.test(D.freight_bases[b]);
         if (rep && a == null) a = i; if ((!rep || i === N - 1) && a != null) { s += `<rect x="${x(tms[a])}" y="${T}" width="${Math.max(2, x(tms[i - 1]) - x(tms[a]))}" height="4" fill="var(--mag)" opacity=".6"/>`; a = null; } }); });
     s += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink)" stroke-width="1"/>`;
+    if (!D.weekly) { const xb = x(Date.UTC(1897, 9, 1)); s += `<line x1="${xb}" x2="${xb}" y1="${T}" y2="${H - B}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="2 3"/><text x="${xb - 4}" y="${H - B - 6}" text-anchor="end">CBOT contract change</text>`; }
     const tick = M > 40 ? 20 : M > 10 ? 10 : 5;
     for (let v = -Math.floor(M / tick) * tick; v <= M; v += tick) s += `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' : ''}${v}</text>`;
     live.forEach(h => { const v = series(h.code, st.mode, st.sm); let d = '';
@@ -429,9 +407,9 @@ function start(D) {
       s += `<path d="${d}" fill="none" stroke="var(${h.col})" stroke-width="1.4"/>`; });
     if (st.band) live.filter(h => h.band !== false).forEach(h => { let d = ''; D.series[h.code].freight.forEach((f, i) => { if (f == null) return; const brk = i === 0 || D.series[h.code].freight[i - 1] == null || tms[i] - tms[i - 1] > 20 * 864e5; d += (brk ? 'M' : 'L') + x(tms[i]).toFixed(1) + ',' + y(-h.freight_sign * 2 * f).toFixed(1); });
       s += `<path d="${d}" fill="none" stroke="var(${h.col})" stroke-width="1" stroke-dasharray="3 3" opacity=".75"/>`; });
-    s += `<text x="${L + 4}" y="${T + 12}" text-anchor="start">¢/bu above Chicago less freight${st.band ? '; dashed: ceiling (Chicago plus freight)' : ''}</text>`;
+    s += `<text x="${L + 4}" y="${T + 12}" text-anchor="start">¢/bu${st.band ? ' · dashed: freight ceiling' : ''}</text>`;
     live.forEach((h, i) => { s += `<text x="${W - R - 4}" y="${T + 12 + i * 16}" text-anchor="end" style="fill:var(${h.col});font-weight:600">${h.name}</text>`; });
-    s += `<line id="cur" y1="${T}" y2="${H - B}" stroke="var(--mag)" stroke-width="2"/>`;
+    s += `<line id="cur" y1="${T}" y2="${H - B}" stroke="var(--ink)" stroke-width="1.5"/>`;
     tl.innerHTML = `<svg>${s}</svg>`; cursorEl = tl.querySelector('#cur'); drawCursor();
   };
   function drawCursor() { if (!cursorEl) return; const X = tlx(tms[st.i]); cursorEl.setAttribute('x1', X); cursorEl.setAttribute('x2', X); }
@@ -450,14 +428,20 @@ function start(D) {
   document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { st.mode = b.dataset.mode; document.querySelectorAll('[data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
   document.querySelectorAll('[data-sm]').forEach(b => b.onclick = () => { st.sm = +b.dataset.sm; document.querySelectorAll('[data-sm]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
   $('band').onclick = () => { st.band = !st.band; $('band').setAttribute('aria-pressed', st.band); drawTl(); readout(); dirty = true; };
+  if (LAYER) $('routeseg').style.display = 'none';
+  document.querySelectorAll('[data-route]').forEach(b => { b.setAttribute('aria-pressed', ('_' + b.dataset.route + 'route') === ROUTE || (!b.dataset.route && !ROUTE));
+    b.onclick = () => { location.hash = b.dataset.route ? 'route=' + b.dataset.route : ''; }; });
   document.querySelectorAll('[data-layer]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.layer === LAYER);
-    b.onclick = () => { if (b.dataset.layer === LAYER) return; location.hash = b.dataset.layer ? 'layer=' + b.dataset.layer : ''; location.reload(); }; });
+    b.onclick = () => { if (b.dataset.layer === LAYER) return; location.hash = b.dataset.layer ? 'layer=' + b.dataset.layer : ''; }; });
   $('speed').oninput = e => { st.speed = +e.target.value; };
   $('exag').oninput = e => { st.exag = +e.target.value; dirty = true; };
   const near = d => { const t = Date.parse(d); let b = -1, bd = 11 * 864e5; tms.forEach((x, i) => { if (Math.abs(x - t) < bd) { bd = Math.abs(x - t); b = i; } }); return b; };
-  const jumps = [...(D.weekly ? [['Hutchinson corner, Sept 1888', '1888-09-29'], ['Harper collapse, June 1887', '1887-06-18']] : []), ['Chicago May 1893 run-up', '1893-04-12'], ['Leiter squeeze, May 1898', '1898-05-09'], ['Early 1889', '1889-03-08'], ['Spring 1891', '1891-05-20'], ['Early 1886', '1886-02-04'], ['Panic summer 1893', '1893-07-26'], ['Late 1894', '1894-11-15']]
-    .map(([t, d]) => [t, near(d)]).filter(([, i]) => i >= 0);
-  $('jumps').innerHTML = jumps.map(([t, i]) => `<button class="jump" type="button" data-i="${i}" data-d="${D.dates[i]}">${t}</button>`).join('');
+  const jumps = EVENTS.map(e => [e.t, near(e.d)]).filter(([, i]) => i >= 0);
+  $('jumps').innerHTML = jumps.map(([t, i]) => `<button class="jump" type="button" data-i="${i}">${t}</button>`).join('');
+  const esc2 = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+  $('evlist').innerHTML = EVENTS.map(e => { const i = near(e.d);
+    return `<li><b>${i >= 0 ? `<button class="evb" type="button" data-i="${i}">${esc2(e.t)}</button>` : esc2(e.t)}</b> ${esc2(e.x)} <span class="evs">${e.l.map(([n, u]) => `<a href="${esc2(u)}" target="_blank" rel="noopener">${esc2(n)}</a>`).join(' · ')}</span></li>`; }).join('');
+  $('evlist').onclick = e => { const i = e.target.dataset?.i; if (i != null) { stop(); setI(+i); $('stage').scrollIntoView({ behavior: 'smooth', block: 'center' }); } };
   $('jumps').onclick = e => { const i = e.target.dataset?.i; if (i != null) { stop(); setI(+i); } };
 
   // ---------- loop ----------
@@ -466,6 +450,25 @@ function start(D) {
   const v3 = new THREE.Vector3();
   const resize = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
   const ro2 = new ResizeObserver(resize); ro2.observe(stage);
+  // place cards without overlap: each starts just above its marker and moves to the nearest free slot
+  const leaders = $('leaders');
+  const layoutLabels = (w, h) => {
+    const placed = points.filter(p => p.ax != null && !p.offscreen).map(p => ({ x: p.ax - 6, y: p.ay - 6, w: 12, h: 12 })), lines = [];
+    const hit = r => placed.some(q => r.x < q.x + q.w + 3 && q.x < r.x + r.w + 3 && r.y < q.y + q.h + 3 && q.y < r.y + r.h + 3);
+    const tryPlace = (el, ax, ay, lift, opts) => {
+      el.hidden = false; const bw = el.offsetWidth, bh = el.offsetHeight;
+      for (const [dx, dy] of opts) {
+        const r = { x: ax - bw / 2 + dx, y: ay - lift - bh + dy, w: bw, h: bh };
+        if (r.x < 2 || r.x + bw > w - 2 || r.y < 2 || r.y + bh > h - 2 || hit(r)) continue;
+        placed.push(r); el.style.transform = `translate(${r.x}px,${r.y}px)`; el.hidden = false;
+        if (dx || dy) lines.push([ax, ay - 4, Math.max(r.x, Math.min(ax, r.x + bw)), dy > 0 ? r.y : r.y + bh]);
+        return true; }
+      el.hidden = true; return false; };
+    const opts = [[0, 0]]; for (let k = 1; k <= 8; k++) { const d = k * 14; opts.push([0, -d], [d * 2.2, -d * .4], [-d * 2.2, -d * .4], [0, d + 40], [d * 2.6, 0], [-d * 2.6, 0]); }
+    points.filter(p => p.ax != null && !p.offscreen).sort((a, b) => a.ay - b.ay).forEach(p => tryPlace(p.el, p.ax, p.ay, 14, opts));
+    routes.filter(r => r.ax != null && !r.el.dataset.off).forEach(r => tryPlace(r.el, r.ax, r.ay, 2, [[0, 0], [0, -10], [0, 10], [24, 0], [-24, 0]]));
+    leaders.innerHTML = lines.map(([a, b, c, d]) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="#888" stroke-width="1"/>`).join('');
+  };
   const frame = now => {
     const dt = Math.min(.1, (now - last) / 1000); last = now;
     if (st.playing) { acc += dt * st.speed; while (acc >= 1) { acc -= 1; if (st.i < N - 1) setI(st.i + 1); else { stop(); break; } } }
@@ -479,10 +482,9 @@ function start(D) {
     renderer.render(scene, camera);
     const w = stage.clientWidth, h = stage.clientHeight;
     points.forEach(p => { v3.set(p.x, p.y + 1.6, p.z).project(camera);
-      const vis = v3.z < 1 && Math.abs(v3.x) < 1.1 && Math.abs(v3.y) < 1.1; p.el.hidden = !vis;
-      if (!vis) return; p.el.style.transform = `translate(${(v3.x + 1) / 2 * w}px,${(1 - v3.y) / 2 * h}px) translate(-50%,-100%)`;
-      const pc = p.has_data && st.band && cur[p.code] != null ? ceilAt(live.find(h => h.code === p.code), st.i) : null;
-      const txt = p.datum ? [p.name, 'sea level'] : p.has_data ? [p.name, cur[p.code] == null ? 'no quote' : sgn(cur[p.code]), ...(pc != null ? ['ceiling ' + sgn(pc)] : [])] : [p.name + ', no data yet'];
+      const vis = v3.z < 1 && Math.abs(v3.x) < 1.1 && Math.abs(v3.y) < 1.1; p.offscreen = !vis;
+      if (!vis) { p.el.hidden = true; return; } p.ax = (v3.x + 1) / 2 * w; p.ay = (1 - v3.y) / 2 * h;
+      const txt = p.datum ? [p.name, '0'] : [p.name, cur[p.code] == null ? '–' : sgn(cur[p.code])];
       if (p.el.dataset.t !== txt.join('|')) { p.el.dataset.t = txt.join('|'); p.el.textContent = '';
         const a = document.createElement('div'); a.textContent = txt[0]; p.el.append(a);
         if (txt[1]) { const b = document.createElement('b'); b.textContent = txt[1]; p.el.append(b); }
@@ -490,14 +492,13 @@ function start(D) {
     routes.forEach(r => { const S = D.series[r.p.code], f = S.freight[st.i];
       const mid = r.line.geometry.attributes.position; const k = Math.floor(r.n * .45);
       v3.set(mid.getX(k), mid.getY(k) + 1, mid.getZ(k)).project(camera);
-      r.el.hidden = f == null || v3.z > 1 || Math.hypot(r.p.x - datum.x, r.p.z - datum.z) < 14; if (r.el.hidden) return;
-      r.el.style.transform = `translate(${(v3.x + 1) / 2 * w}px,${(1 - v3.y) / 2 * h}px) translate(-50%,-100%)`;
-      r.el.textContent = `freight ${f.toFixed(1)}¢/bu`; });
+      const off = f == null || v3.z > 1 || Math.hypot(r.p.x - datum.x, r.p.z - datum.z) < 14; r.el.dataset.off = off ? '1' : ''; if (off) { r.el.hidden = true; return; }
+      r.ax = (v3.x + 1) / 2 * w; r.ay = (1 - v3.y) / 2 * h;
+      r.el.textContent = `freight ${f.toFixed(1)}¢`; });
+      layoutLabels(w, h);
     requestAnimationFrame(frame);
   };
   const theme = () => { paintMap(); setColours(); points.forEach(p => p.mesh.material.color.set(p.datum || p.has_data ? resolve('--ink') : resolve('--soft'))); routes.forEach(r => r.line.material.color.set(resolve('--mag'))); };
-  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme);
-  new MutationObserver(theme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   document.fonts?.ready.then(paintMap);
   const i0 = D.dates.findIndex(d => d >= '1894-11-15');
   setI(i0 >= 0 ? i0 : 0);
