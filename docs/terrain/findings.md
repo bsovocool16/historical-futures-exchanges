@@ -25,6 +25,14 @@ Over 633 weeks (1886–1900), Cincinnati cash No. 2 Red minus Chicago cash No. 2
 
   Cincinnati did not follow in any of these, which is the signature of a squeeze on Chicago deliverable stocks rather than a general price move.
 
+## 3. St. Louis moves with Cincinnati, so most of the winter wobble is Chicago's
+
+St. Louis cash No. 2 Red (1891–1895, PR #15) shows the same year pattern as Cincinnati against Chicago: +1.5¢ in 1891, 0.0 in 1892, −2.5¢ in 1893, −1.5¢ in 1894 and +2.7¢ in 1895. Over the 260 weeks both hubs have a quote:
+- their deviations from Chicago-implied correlate at **0.85** in levels and 0.49 in weekly changes;
+- Cincinnati minus St. Louis is −1.7¢ on average with a standard deviation of only 2.0¢, against about 5¢ for each hub against Chicago.
+
+Two markets 300 miles apart, with different freight routes, rising and falling together against Chicago point to a factor on Chicago's side. The likely candidate is a varying premium or discount on Chicago No. 2 Red in store, which was thinly traded because Chicago's contract wheat was mostly spring. A hub-specific dislocation would not show up at both. Toledo, the third winter hub, will test this.
+
 ## Next
 
 - St. Louis and Toledo No. 2 Red will join the winter layer. That gives a second and third same-grade test of the 4-week half-life, and shows whether the corners stayed confined to Chicago.
