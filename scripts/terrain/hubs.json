@@ -138,7 +138,22 @@
       "name": "Toledo",
       "lat": 41.65,
       "lon": -83.54,
-      "freight_sign": 1
+      "freight_sign": 1,
+      "cash_grade": [
+        "No. 2 red winter"
+      ],
+      "market": "cash",
+      "frequency": "daily (newspaper telegrams)",
+      "freight": {
+        "file": "freight_rates_toledo_chicago.csv",
+        "route": "Toledo and Chicago to New York, all rail (percentage-system differential)",
+        "rate_types": [
+          "percentage-system differential (derived)"
+        ]
+      },
+      "_note": "No Toledo Produce Exchange reports for 1886-1900 are online. Prices are daily cash No. 2 Red Winter read from Toledo market telegrams in the Indianapolis Journal and New-York Tribune (docs/toledo.md).",
+      "band": false,
+      "band_why": "freight is a percentage-system differential on the New York rate (Toledo 78%), not the cost of shipping between Toledo and Chicago"
     },
     {
       "code": "CIN",
