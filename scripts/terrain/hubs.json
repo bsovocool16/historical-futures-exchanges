@@ -108,7 +108,20 @@
       "name": "Cincinnati",
       "lat": 39.1,
       "lon": -84.51,
-      "freight_sign": 1
+      "freight_sign": 1,
+      "cash_grade": [
+        "No. 2 red winter"
+      ],
+      "market": "cash",
+      "frequency": "weekly (Tuesday)",
+      "freight": {
+        "file": "freight_rates_cincinnati_chicago.csv",
+        "route": "Cincinnati and Chicago to New York, all rail (percentage-system differential)",
+        "rate_types": [
+          "percentage-system differential (derived)"
+        ]
+      },
+      "_note": "No futures were printed at Cincinnati. Prices are weekly cash No. 2 Red Winter (docs/cincinnati.md). No futures_grade, so build_terrain.py skips the hub until it reads cash prices."
     }
   ]
 }
