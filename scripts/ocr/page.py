@@ -179,7 +179,7 @@ def geometry(u, pcfg, cfg=None):
     if len(xs) != ncol:
         raise ValueError(f"{pcfg['month']}: found {len(xs)} column lines, expected {ncol}")
     widths = np.diff(xs)
-    if widths.min() < 85:
+    if widths.min() < (cfg or {}).get("min_col_width_check", 85):  # narrow unread columns (rye, barley) may set lower
         raise ValueError(f"{pcfg['month']}: implausible column width {widths.min()} in {xs}")
     left = max(xs[0] - 700, 0)
     bounds = [(left, xs[0])] + list(zip(xs[:-1], xs[1:]))
