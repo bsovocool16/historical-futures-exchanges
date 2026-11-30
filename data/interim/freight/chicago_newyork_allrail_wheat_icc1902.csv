@@ -1,0 +1,41 @@
+effective_from,rate_cents_per_100lb,applies_to,note
+1885-11-23,25,grain,
+1886-12-20,30,grain,
+1887-03-23,25,grain,
+1888-01-08,27.5,grain,
+1888-03-08,25,grain,
+1888-10-10,20,grain,
+1888-12-15,25,grain,
+1889-07-13,20,grain,
+1889-08-01,25,wheat,"footnote 1: wheat 25, corn 20"
+1890-06-09,22.5,"grain except corn and oats","footnote 4; the 1890-05-12 (22) and 1890-05-26 (20) rows are oats only (footnote 3)"
+1890-11-24,22.5,"grain except corn",footnote 5
+1890-12-29,25,grain,
+1892-05-09,20,grain,
+1892-06-13,22.5,grain,
+1892-10-10,25,grain,
+1893-12-07,20,grain,
+1893-12-17,17.5,grain,
+1893-12-25,15,grain,
+1894-01-01,25,grain,
+1894-02-27,20,grain,
+1894-11-12,25,grain,
+1895-02-04,20,grain,
+1895-06-25,15,grain,
+1895-07-08,20,grain,
+1896-07-15,20,flour and wheat,"footnote 6: flour and wheat 20, corn 15"
+1896-10-31,20,grain,
+1897-01-20,20,wheat,from here the table gives flour / wheat / corn columns; wheat column used
+1897-09-06,20,wheat,
+1897-10-15,22.5,wheat,
+1898-01-01,20,wheat,
+1898-06-27,18,wheat,
+1898-11-10,20,wheat,
+1899-02-01,17.5,wheat,domestic rate; export rows (Feb 1 16; Apr 7 12; Apr 18 12; June 26 12; Aug 1 11; Sept 18 14; Nov 1 20) are not used
+1899-04-18,17,wheat,
+1899-08-01,17,wheat,
+1899-09-18,20,wheat,
+1899-11-01,22,wheat,
+1900-03-05,15,wheat,
+1900-11-01,17.5,wheat,
+1901-06-01,15,wheat,
