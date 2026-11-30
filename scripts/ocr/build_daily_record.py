@@ -334,6 +334,10 @@ def main(cfg_path):
                 rg = parse_range(raw)
                 if rg is not None:
                     n = note + (["high printed abbreviated"] if rg[2] else [])
+                    if parts[0] in cfg.get("falling_range_kinds", ()) and not rg[2] and rg[0] > rg[1]:
+                        # MPLS 1899-1900 track quotes print both figures in full, high first ("69⅞—68⅞")
+                        rg = (rg[1], rg[0], rg[2])
+                        n = n + ["range printed high first"]
                     if not 0 <= rg[1] - rg[0] <= cfg.get("max_daily_range", 5):
                         checks.append({"month": month, "date": day.isoformat(), "column": col, "check": "range",
                                        "detail": f"low {rg[0]} / high {rg[1]} read from {vals[c]!r}", "row": i, "col": c})

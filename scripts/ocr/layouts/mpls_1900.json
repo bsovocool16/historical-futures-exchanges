@@ -14,6 +14,9 @@
  ],
  "weekly_totals": false,
  "min_row_prices": 3,
+ "falling_range_kinds": [
+  "track"
+ ],
  "glyph_params": {
   "INT_PITCH": 15.5,
   "DIGIT_H": [
