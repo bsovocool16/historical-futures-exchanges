@@ -68,9 +68,10 @@ Rules:
 | 1895 | 246 | Indianapolis Journal |
 | 1896 | 224 | Indianapolis Journal |
 | 1897 | 254 | Indianapolis Journal |
-| 1898–1900 | 0 | In progress (Indianapolis Journal). |
+| 1898 | 269 | Indianapolis Journal |
+| 1899–1900 | 0 | In progress (Indianapolis Journal). |
 
-There are 2,231 days and 2,601 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
+There are 2,500 days and 2,871 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
 only futures were quoted), the page search missed the issue, or the crop cut off the price line.
 1889–1900 is next. It goes slowly because Chronicling America rate-limits automated access.
 
@@ -84,6 +85,8 @@ Special cases:
   a single price, it is usually near the top of the range, so the midpoint moves by 3–4c when the quote switches
   between a range and a single price. In July 1889 the range clearly spans new and old crop, as in 1888, and the old
   crop price is used where the two are labelled.
+- **The 1898 Leiter corner.** Cash No. 2 red at Toledo went from 98½c in early April 1898 to $1.57 on 10 May 1898,
+  then fell back to 92c by 13 June. These prices are as printed; the telegram gives them in dollars.
 - **"No. 2 soft".** Quotes for No. 2 soft were read only where no regular cash price was printed (5 Sep 1888), and the
   note says so.
 
@@ -101,7 +104,7 @@ Special cases:
   - Large moves in 1887–88 include the May–June 1887 squeeze (cash 91 bid on 6 June, 84¾ on 14 June) and
     Hutchinson's September 1888 corner (cash 96@100 on 24 Sep up to 115@117 on 8 Oct 1888).
   - Evident misprints are corrected, with the printed value in the note. For example, 16 Sep 1887 printed 63⅜, used
-    73⅜, 20 Jun 1889 printed 74¾, used 84¾, 24 May 1893 printed 76½, used 70½, 13 Mar 1894 printed 67¼, used 57¼, 6 Oct 1894 printed 57¾, used 51¾, 16 Sep 1896 printed 54, used 64, 30 Oct 1896 printed 61½, used 81½, 17 Aug 1897 printed 67½, used 87½, and 15 Nov 1897 printed 83¾, used 93¾. Dubious values kept as printed are flagged in the note (24 Feb 1887, 18 Aug 1887, 31 Aug 1887).
+    73⅜, 20 Jun 1889 printed 74¾, used 84¾, 24 May 1893 printed 76½, used 70½, 13 Mar 1894 printed 67¼, used 57¼, 6 Oct 1894 printed 57¾, used 51¾, 16 Sep 1896 printed 54, used 64, 30 Oct 1896 printed 61½, used 81½, 17 Aug 1897 printed 67½, used 87½, and 15 Nov 1897 printed 83¾, used 93¾, 6 Sep 1898 printed 83½, used 63½, and 17 Dec 1898 printed 60@60½, used 69@69½. Dubious values kept as printed are flagged in the note (24 Feb 1887, 18 Aug 1887, 31 Aug 1887).
 
 ## Freight: `data/processed/freight_rates_toledo_chicago.csv`
 
