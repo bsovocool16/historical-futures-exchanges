@@ -26,7 +26,10 @@ Two papers on Chronicling America (Library of Congress) carry it:
 ## Method
 
 1. **Find the pages.** For each issue, the page's OCR (ALTO XML from `tile.loc.gov`) was searched for a line that
-   starts with a fuzzy match to `TOLEDO` and a date, with "wheat" or "cash" in the next two lines.
+   starts with a fuzzy match to `TOLEDO` and a date, with "wheat" or "cash" in the next two lines. From 1889 on, the
+   candidate pages come from a loc.gov search for "toledo wheat" in the Indianapolis Journal, month by month. The
+   telegram is then located with the page's OCR text and word coordinates (the `tile.loc.gov` word-coordinates
+   service).
 2. **Crop the telegram.** The first four lines of the paragraph were cut from the page image using the IIIF image
    service.
 3. **Read by eye.** The cash price was read from the crop, not from the OCR. Each reading is a row in
@@ -55,25 +58,56 @@ Rules:
 
 | Year | Days | Source |
 |---|---|---|
-| 1886 | 293 | Indianapolis Journal (327 of 346 issues have the telegram), with the NY Tribune filling gaps |
-| 1887 | 46 | NY Tribune only. The Indianapolis Journal is not read yet. |
-| 1888 | 35 | NY Tribune only. The Indianapolis Journal is not read yet. |
-| 1889–1900 | 0 | Not read yet. The Indianapolis Journal is on Chronicling America for these years. |
+| 1886 | 294 | Indianapolis Journal, with the NY Tribune filling gaps |
+| 1887 | 207 | Indianapolis Journal, with the NY Tribune filling gaps |
+| 1888 | 255 | Indianapolis Journal, with the NY Tribune filling gaps |
+| 1889 | 258 | Indianapolis Journal |
+| 1890–1892 | 0 | In progress (Indianapolis Journal). |
+| 1893 | 227 | Indianapolis Journal |
+| 1894 | 266 | Indianapolis Journal |
+| 1895 | 246 | Indianapolis Journal |
+| 1896 | 224 | Indianapolis Journal |
+| 1897 | 254 | Indianapolis Journal |
+| 1898 | 269 | Indianapolis Journal |
+| 1899 | 251 | Indianapolis Journal |
+| 1900 | 250 | Indianapolis Journal |
 
-There are 374 days and 525 rows. The Indianapolis Journal for 1887–1900 is being extracted next. It goes slowly
-because Chronicling America rate-limits automated access.
+There are 3,001 days and 3,376 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
+only futures were quoted), the page search missed the issue, or the crop cut off the price line.
+1889–1900 is next. It goes slowly because Chronicling America rate-limits automated access.
+
+Special cases:
+
+- **Spring 1887: "regular" and "Lake Shore".** Cash was sometimes quoted by elevator, as "No. 2 regular" (Wabash) and
+  "Lake Shore", with Lake Shore ½–1½c higher. The regular price is used, and the other is in the note.
+- **July 1888: old and new crop.** Old and new wheat were quoted separately; old was 3–4c higher. Old is used where both
+  are printed. On days with one unlabelled price that matches July, it is probably new crop, and the note says so.
+- **Wide ranges in 1889.** From January to July 1889, cash is often a wide range (up to 5c, e.g. 90@95). On days with
+  a single price, it is usually near the top of the range, so the midpoint moves by 3–4c when the quote switches
+  between a range and a single price. In July 1889 the range clearly spans new and old crop, as in 1888, and the old
+  crop price is used where the two are labelled.
+- **The 1898 Leiter corner.** Cash No. 2 red at Toledo went from 98½c in early April 1898 to $1.57 on 10 May 1898,
+  then fell back to 92c by 13 June. These prices are as printed; the telegram gives them in dollars.
+- **"Spot" in 1900.** From 25 May 1900 the telegram often says "spot" instead of "No. 2, cash". This is read as the
+  same No. 2 red cash price, and the label is kept in `contract_label`.
+- **"No. 2 soft".** Quotes for No. 2 soft were read only where no regular cash price was printed (5 Sep 1888), and the
+  note says so.
 
 ## Checks
 
 - **Two papers.** On 29 days in 1886, both papers printed the telegram. The cash price agrees exactly on 27.
+  In 1887–88, both papers printed it on 72 days, and the price agrees exactly on 60. Most of the 12 differences are
+  ⅛–1c, a fraction or one end of a range. On 8 Mar 1887 and 28 Oct 1887, the NY Tribune reading equals the IJ's May or
+  December future, so it is probably a misread or misprint in the Tribune. The IJ is preferred.
   - 6 Oct 1886: IJ 76 bid, NYT 76¼.
   - 9 Oct 1886: IJ 75⅝, NYT 76⅝. This is probably an NYT misprint, as it is out of line with the days on either side.
-- **Large moves.** There are 17 day-to-day moves of more than 3 cents. The two on consecutive 1886 trading days were
-  checked against the image and are as printed:
+- **Large moves.** Two large day-to-day moves in 1886 were checked against the image and are as printed:
   - 4 Jan 1886: 93¾ to 90, printed "Wheat lower".
   - 10–12 Jul 1886: 79@81½ to 83¼@83½, at the change from old to new crop.
-  - The rest span gaps between NY Tribune days in 1887–88. They include the May 1887 squeeze (cash 90 bid on
-    25 May 1887) and Hutchinson's September 1888 corner (cash 98@101½ up to 114@117½ in September–October 1888).
+  - Large moves in 1887–88 include the May–June 1887 squeeze (cash 91 bid on 6 June, 84¾ on 14 June) and
+    Hutchinson's September 1888 corner (cash 96@100 on 24 Sep up to 115@117 on 8 Oct 1888).
+  - Evident misprints are corrected, with the printed value in the note. For example, 16 Sep 1887 printed 63⅜, used
+    73⅜, 20 Jun 1889 printed 74¾, used 84¾, 24 May 1893 printed 76½, used 70½, 13 Mar 1894 printed 67¼, used 57¼, 6 Oct 1894 printed 57¾, used 51¾, 16 Sep 1896 printed 54, used 64, 30 Oct 1896 printed 61½, used 81½, 17 Aug 1897 printed 67½, used 87½, and 15 Nov 1897 printed 83¾, used 93¾, 6 Sep 1898 printed 83½, used 63½, 17 Dec 1898 printed 60@60½, used 69@69½, and 24 Mar 1900 printed 77¼, used 71¼. Dubious values kept as printed are flagged in the note (24 Feb 1887, 18 Aug 1887, 31 Aug 1887).
 
 ## Freight: `data/processed/freight_rates_toledo_chicago.csv`
 
