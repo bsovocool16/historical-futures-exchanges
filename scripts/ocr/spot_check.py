@@ -38,7 +38,7 @@ def main(cfg_path, n, out_dir, seed=1892):
             continue
         cols = pages[r["month"]]["columns"]
         for c, name in enumerate(cols):
-            if name.startswith(("future", "track", "cash")) and r[f"c{c:02d}"].replace(".", "").strip("?()") \
+            if name.startswith(("future", "track", "cash", "arrive")) and r[f"c{c:02d}"].replace(".", "").strip("?()") \
                     and any(ch.isdigit() for ch in r[f"c{c:02d}"]) and (r["month"], r["row"], str(c)) not in ov:
                 pool.append((r["month"], int(r["row"]), c, r["date"], name, r[f"c{c:02d}"].replace(".", "").strip("?()")))
     if n == "low":
