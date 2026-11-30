@@ -1,0 +1,125 @@
+month,row,col,check,resolution
+1888-02,10-16,2,weekly_total,source error: the six daily shipments (checked by eye) add to 226782; the printed total is 226812
+1888-05,10-16,1,weekly_total,source error: the six daily receipts (checked by eye) add to 364180; the printed total is 384180
+1888-05,17-23,1,weekly_total,source error: the six daily receipts (checked by eye) add to 504130 (May 14 printed 19630); the printed total is 575130
+1888-05,24-30,2,weekly_total,source error: the six daily shipments (checked by eye) add to 165860; the printed total is 165870
+1888-06,14-20,2,weekly_total,source error: the six daily shipments (checked by eye) add to 232420; the printed total is 231420
+1888-09,28-34,1,weekly_total,source error: the six daily receipts (checked by eye; 212040 printed on two days) add to 1253160; the printed total is 1274160
+1888-11,29-34,1,weekly_total,source error: the four daily receipts (checked by eye; Nov. 29 blank) add to 1185000; the printed total is 1140000
+1888-12,6-12,1,weekly_total,source error: the six daily receipts (checked by eye) add to 1559160; the printed total is 1589160
+1888-12,20-26,2,weekly_total,source error: the six daily shipments (checked by eye) add to 315160; the printed total is 314160
+1888-01,16,0,day_number,"source misprint: the printed day number differs, but the printed weekday name matches the aligned date (checked by eye)"
+1888-01,26,0,day_number,"source misprint: the printed day number differs, but the printed weekday name matches the aligned date (checked by eye)"
+1888-05,31,0,day_number,"source misprint: the printed day number differs, but the printed weekday name matches the aligned date (checked by eye)"
+1888-05,32,0,day_number,"source misprint: the printed day number differs, but the printed weekday name matches the aligned date (checked by eye)"
+1888-07,26,0,day_number,"source misprint: the printed day number differs, but the printed weekday name matches the aligned date (checked by eye)"
+1888-01,28,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-02,33,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-04,24,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-05,19,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-05,26,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-06,16,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-07,25,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-08,27,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-08,33,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-10,9,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-10,23,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-10,27,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-10,33,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-11,23,0,day_number,date cell misread; the printed weekday and day (checked by eye) match the aligned date
+1888-01,4,,no_quotes,"holiday: leader dots in every price column, receipts and shipments printed (checked by eye)"
+1888-02,26,,no_quotes,"holiday: leader dots in every price column, receipts and shipments printed (checked by eye)"
+1888-03,33,,no_quotes,"holiday: leader dots in every price column, receipts and shipments printed (checked by eye)"
+1888-05,33,,no_quotes,"holiday: leader dots in every price column, receipts and shipments printed (checked by eye)"
+1888-11,9,,no_quotes,"holiday: leader dots in every price column, receipts and shipments printed (checked by eye)"
+1888-10,30,16,price_jump,as printed (re-read by eye): 125.0 -> 131.0 -> 124.0
+1888-10,30,16,price_jump,as printed (re-read by eye): 127.0 -> 132.0 -> 125.0
+1888-10,31,15,price_jump,as printed (re-read by eye): 116.0 -> 120.0 -> 116.5
+1888-03,5,16/4,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.0 vs 76.5: difference +0.500, usually +1.500"
+1888-10,28,16/5,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 125.0 vs 126.0: difference -1.000, usually +0.000"
+1888-11,15,16/4,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 124.0 vs 123.0: difference +1.000, usually +0.000"
+1888-12,8,16/4,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 122.0 vs 120.0: difference +2.000, usually +1.000"
+1888-12,9,16/4,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 120.0 vs 120.0: difference +0.000, usually +1.000"
+1888-12,25,16/5,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 117.0 vs 116.5: difference +0.500, usually -0.750"
+1888-01,25,16/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 79.0 vs 77.0: difference +2.000, usually +3.000"
+1888-02,20,16/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.5 vs 75.25: difference +2.250, usually +3.250"
+1888-02,28,16/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.5 vs 73.5: difference +4.000, usually +3.000"
+1888-03,5,16/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.0 vs 75.0: difference +2.000, usually +3.000"
+1888-06,21,16/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 82.0 vs 78.75: difference +3.250, usually +2.000"
+1888-01,19,16/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 79.5 vs 75.75: difference +3.750, usually +4.750"
+1888-01,14,4/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 78.5 vs 76.0: difference +2.500, usually +1.500"
+1888-01,12,4/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 78.0 vs 78.25: difference -0.250, usually +1.000"
+1888-01,19,4/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 78.0 vs 75.25: difference +2.750, usually +3.750"
+1888-01,14,5/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 79.0 vs 76.0: difference +3.000, usually +2.000"
+1888-01,12,5/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 78.75 vs 78.25: difference +0.500, usually +1.500"
+1888-02,28,4/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 76.0 vs 73.5: difference +2.500, usually +1.500"
+1888-01,19,5/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 78.5 vs 75.75: difference +2.750, usually +3.750"
+1888-02,18,4/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 76.875 vs 73.5: difference +3.375, usually +4.500"
+1888-02,18,4/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 76.875 vs 74.0: difference +2.875, usually +4.000"
+1888-02,18,5/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.375 vs 73.5: difference +3.875, usually +5.000"
+1888-02,18,5/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.375 vs 74.0: difference +3.375, usually +4.500"
+1888-04,19,4/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 79.0 vs 75.25: difference +3.750, usually +2.750"
+1888-01,25,7/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.0 vs 77.0: difference +4.000, usually +5.000"
+1888-05,27,4/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 84.75 vs 84.75: difference +0.000, usually +1.000"
+1888-01,21,7/15,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 80.875 vs 76.25: difference +4.625, usually +3.500"
+1888-02,18,7/15,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 79.25 vs 76.25: difference +3.000, usually +4.375"
+1888-06,21,4/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 80.75 vs 78.5: difference +2.250, usually +1.188"
+1888-06,21,4/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 80.75 vs 78.75: difference +2.000, usually +0.875"
+1888-06,21,4/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 80.75 vs 79.25: difference +1.500, usually -0.125"
+1888-04,19,6/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 80.25 vs 75.25: difference +5.000, usually +4.000"
+1888-07,29,4/5,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 82.75 vs 83.75: difference -1.000, usually +0.000"
+1888-06,14,5/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 84.5 vs 81.75: difference +2.750, usually +1.750"
+1888-06,21,5/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.0 vs 78.5: difference +2.500, usually +1.500"
+1888-06,21,5/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.0 vs 78.75: difference +2.250, usually +1.125"
+1888-06,21,5/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.0 vs 79.25: difference +1.750, usually +0.125"
+1888-06,14,6/8,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 85.5 vs 81.75: difference +3.750, usually +2.750"
+1888-06,21,6/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.5 vs 79.25: difference +2.250, usually +1.125"
+1888-08,32,4/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 93.5 vs 90.0: difference +3.500, usually +2.500"
+1888-08,32,5/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 94.0 vs 90.0: difference +4.000, usually +2.875"
+1888-08,13,5/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 85.75 vs 80.0: difference +5.750, usually +4.750"
+1888-10,21,4/5,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 121.0 vs 120.0: difference +1.000, usually +0.000"
+1888-10,14,4/6,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 125.0 vs 124.0: difference +1.000, usually -0.750"
+1888-10,30,5/6,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 131.5 vs 131.0: difference +0.500, usually -0.750"
+1888-10,34,5/6,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 127.5 vs 129.0: difference -1.500, usually -0.250"
+1888-12,23,7/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 124.5 vs 106.5: difference +18.000, usually +16.500"
+1888-01,12,8/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 76.5 vs 78.25: difference -1.750, usually -0.750"
+1888-01,14,8/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 76.0 vs 77.5: difference -1.500, usually -0.500"
+1888-01,25,8/11,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.0 vs 79.5: difference -2.500, usually -3.500"
+1888-01,11,8/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 76.5 vs 73.0: difference +3.500, usually +2.250"
+1888-01,25,8/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.0 vs 74.0: difference +3.000, usually +2.000"
+1888-02,18,8/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 75.0 vs 73.5: difference +1.500, usually +3.000"
+1888-02,18,8/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 75.0 vs 74.0: difference +1.000, usually +2.500"
+1888-02,18,9/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 75.5 vs 73.5: difference +2.000, usually +3.500"
+1888-02,18,9/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 75.5 vs 74.0: difference +1.500, usually +3.000"
+1888-03,4,8/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 74.25 vs 72.5: difference +1.750, usually +2.750"
+1888-03,4,8/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 74.25 vs 74.5: difference -0.250, usually +0.750"
+1888-04,19,8/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.0 vs 75.25: difference +1.750, usually +0.750"
+1888-05,27,8/9,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 83.75 vs 84.75: difference -1.000, usually +0.000"
+1888-01,21,11/15,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 79.25 vs 76.25: difference +3.000, usually +2.000"
+1888-02,18,11/15,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 77.75 vs 76.25: difference +1.500, usually +3.000"
+1888-04,28,9/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 79.0 vs 79.25: difference -0.250, usually +0.750"
+1888-04,29,9/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 80.0 vs 80.25: difference -0.250, usually +0.750"
+1888-04,4,10/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 74.375 vs 70.5: difference +3.875, usually +2.875"
+1888-04,19,10/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 78.25 vs 75.25: difference +3.000, usually +2.000"
+1888-06,4,8/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 82.625 vs 81.75: difference +0.875, usually +2.000"
+1888-05,10,10/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 82.25 vs 80.75: difference +1.500, usually +2.562"
+1888-06,4,9/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 83.0 vs 81.75: difference +1.250, usually +2.750"
+1888-06,9,9/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 83.5 vs 80.0: difference +3.500, usually +2.500"
+1888-05,10,10/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 82.25 vs 81.75: difference +0.500, usually +1.500"
+1888-06,9,10/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 84.5 vs 80.0: difference +4.500, usually +3.500"
+1888-09,17,8/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 95.0 vs 92.5: difference +2.500, usually +3.750"
+1888-09,28,8/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 103.0 vs 97.0: difference +6.000, usually +3.750"
+1888-09,17,8/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 95.0 vs 92.5: difference +2.500, usually +3.750"
+1888-10,16,8/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 118.0 vs 118.0: difference +0.000, usually -1.000"
+1888-09,17,9/12,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 95.0 vs 92.5: difference +2.500, usually +3.750"
+1888-10,16,9/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 118.0 vs 118.0: difference +0.000, usually -1.000"
+1888-10,23,9/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 111.0 vs 111.0: difference +0.000, usually -1.000"
+1888-10,24,9/10,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 113.0 vs 112.75: difference +0.250, usually -1.000"
+1888-04,19,12/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 75.0 vs 75.25: difference -0.250, usually -1.250"
+1888-05,27,12/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.75 vs 82.75: difference -1.000, usually +0.000"
+1888-05,27,12/14,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.75 vs 83.75: difference -2.000, usually -1.000"
+1888-06,4,12/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 81.75 vs 81.0: difference +0.750, usually -0.750"
+1888-11,16,12/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 108.0 vs 109.0: difference -1.000, usually +0.000"
+1888-11,26,12/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 102.0 vs 103.0: difference -1.000, usually +0.000"
+1888-12,25,12/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 95.0 vs 95.0: difference +0.000, usually -1.000"
+1888-12,27,12/13,spread,"as printed: every price in this row was compared by eye with the page (row-by-row review); 95.0 vs 95.0: difference +0.000, usually -1.000"

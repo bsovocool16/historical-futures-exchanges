@@ -1,0 +1,54 @@
+month,row,col,check,resolution
+1896-01,13,6,ohlc,"close 55.5 outside low 55.75 / high 56.0; cells checked by eye, kept as printed"
+1896-01,13,9/1,spread,both cells read by eye against the page; spread is as printed
+1896-01,13,9/10,spread,both cells read by eye against the page; spread is as printed
+1896-01,13,9/11,spread,both cells read by eye against the page; spread is as printed
+1896-01,22,6,ohlc,"close 58.75 outside low 57.25 / high 58.625; cells checked by eye, kept as printed"
+1896-01,26,6,ohlc,"close 59.5 outside low 59.625 / high 61.5; cells checked by eye, kept as printed"
+1896-03,17,3,ohlc,"open 58.375 outside low 57.625 / high 58.125; cells checked by eye, kept as printed"
+1896-03,26,1/8,spread,both cells read by eye against the page; spread is as printed
+1896-03,26,10/8,spread,both cells read by eye against the page; spread is as printed
+1896-03,26,11/8,spread,both cells read by eye against the page; spread is as printed
+1896-03,26,2/8,spread,both cells read by eye against the page; spread is as printed
+1896-03,26,6/8,spread,both cells read by eye against the page; spread is as printed
+1896-03,26,7/8,spread,both cells read by eye against the page; spread is as printed
+1896-03,26,9/8,spread,both cells read by eye against the page; spread is as printed
+1896-04,,,calendar,"April prints day numbers ...24, 25, 26, 27, 28, 29 with no 30 (Apr 26 was a Sunday), so the printed dates are off by one somewhere; rows are kept under their printed day numbers and the row printed 26 is not placed"
+1896-05,10,6,ohlc,"close_low 61.375 outside low 60.0 / high 60.75; cells checked by eye, kept as printed"
+1896-05,14,6,ohlc,"close 61.5 outside low 60.25 / high 61.25; cells checked by eye, kept as printed"
+1896-06,10,4,price_jump,July high printed 58 7/8-59 (clear); kept as printed
+1896-06,20,6,ohlc,"close_low 54.625 outside low 55.25 / high 56.0; cells checked by eye, kept as printed"
+1896-06,22,1/10,spread,both cells read by eye against the page; spread is as printed
+1896-06,22,10/11,spread,both cells read by eye against the page; spread is as printed
+1896-06,22,10/2,spread,both cells read by eye against the page; spread is as printed
+1896-06,22,10/8,spread,both cells read by eye against the page; spread is as printed
+1896-06,22,9/10,spread,both cells read by eye against the page; spread is as printed
+1896-06,23,5,range,printed as a descending range 53 3/8-1/4; kept as printed
+1896-06,7,4,price_jump,July high printed 54 5/8-3/4 (clear); kept as printed
+1896-07,12,1/10,spread,both cells read by eye against the page; spread is as printed
+1896-07,12,1/2,spread,both cells read by eye against the page; spread is as printed
+1896-07,12,1/6,spread,both cells read by eye against the page; spread is as printed
+1896-07,12,1/7,spread,both cells read by eye against the page; spread is as printed
+1896-07,12,1/8,spread,both cells read by eye against the page; spread is as printed
+1896-07,12,9/1,spread,both cells read by eye against the page; spread is as printed
+1896-07,29,9/10,spread,both cells read by eye against the page; spread is as printed
+1896-07,9,3,ohlc,"open 52.875 outside low 53.0 / high 53.5; cells checked by eye, kept as printed"
+1896-09,7,6,ohlc,"close 55.875 outside low 54.875 / high 55.625; cells checked by eye, kept as printed"
+1896-10,10,3,ohlc,"open 65.5 outside low 64.5 / high 65.25; cells checked by eye, kept as printed"
+1896-10,11,6,ohlc,"close_low 65.5 outside low 64.125 / high 65.25; cells checked by eye, kept as printed"
+1896-10,20,6,price_jump,Dec. close printed 75 7/8-76 (clear); kept as printed
+1896-10,21,6,price_jump,Dec. close printed 76 1/2 (clear); kept as printed
+1896-10,22,3,ohlc,"Oct 21 Dec. printed open 75 3/4, high 73, low 75 3/4, close 73 (clear); kept as printed"
+1896-10,9,1/14,spread,both cells read by eye against the page; spread is as printed
+1896-10,9,1/2,spread,both cells read by eye against the page; spread is as printed
+1896-10,9,1/6,spread,both cells read by eye against the page; spread is as printed
+1896-10,9,1/8,spread,both cells read by eye against the page; spread is as printed
+1896-11,12,4,price_jump,Dec. high printed 81 1/4-3/8 (clear); kept as printed
+1896-11,17,1/11,spread,both cells read by eye against the page; spread is as printed
+1896-11,17,11/8,spread,both cells read by eye against the page; spread is as printed
+1896-11,17,2/11,spread,both cells read by eye against the page; spread is as printed
+1896-11,17,6/11,spread,both cells read by eye against the page; spread is as printed
+1896-11,6,4,price_jump,Dec. high printed 77 3/4 (clear); kept as printed
+1896-11,7,4,price_jump,Dec. high printed 74 1/2 (clear); kept as printed
+1896-11,7,6,ohlc,"close 73.25 outside low 73.5 / high 74.5; cells checked by eye, kept as printed"
+1896-12,30,3,ohlc,"open 80.375 outside low 80.625 / high 80.75; cells checked by eye, kept as printed"

@@ -1,0 +1,91 @@
+month,row,col,check,resolution
+1897-01,29,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-02,5,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-03,7,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-03,12,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-03,14,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-03,16,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-03,24,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-04,,,calendar,checked: the unplaced row is a header row; all trading days of the month are placed
+1897-04,5,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-04,18,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-04,25,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-05,21,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-06,25,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-08,5,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-08,10,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-08,14,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-09,24,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-10,14,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-11,12,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-11,23,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-12,24,0,day_number,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1897-04,7,10,price_jump,checked against page image: kept as printed
+1897-04,25,10,price_jump,checked against page image: kept as printed
+1897-11,9,11,price_jump,checked against page image: kept as printed
+1897-04,20,4,price_jump,checked against page image: kept as printed
+1897-08,25,3,price_jump,checked against page image: kept as printed
+1897-08,26,3,price_jump,checked against page image: kept as printed
+1897-08,26,4,price_jump,checked against page image: kept as printed
+1897-08,26,5,price_jump,checked against page image: kept as printed
+1897-08,24,7,price_jump,checked against page image: kept as printed
+1897-08,23,2,price_jump,checked against page image: kept as printed
+1897-08,24,10,price_jump,checked against page image: kept as printed
+1897-08,26,10,price_jump,checked against page image: kept as printed
+1897-08,14,11,price_jump,checked against page image: kept as printed
+1897-08,15,11,price_jump,checked against page image: kept as printed
+1897-08,22,14,price_jump,checked against page image: kept as printed
+1897-08,22,14,price_jump,checked against page image: kept as printed
+1897-08,24,14,price_jump,checked against page image: kept as printed
+1897-08,22,12,price_jump,checked against page image: kept as printed
+1897-08,22,12,price_jump,checked against page image: kept as printed
+1897-08,22,13,price_jump,checked against page image: kept as printed
+1897-08,22,13,price_jump,checked against page image: kept as printed
+1897-09,11,6,price_jump,checked against page image: kept as printed
+1897-09,11,6,price_jump,checked against page image: kept as printed
+1897-01,15,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-02,22,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-03,14,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-03,20,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-05,11,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-06,27,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-07,10,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-08,11,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-08,16,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-08,22,6,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-11,10,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-12,26,3,ohlc,checked against page image: open/close outside the printed high-low; kept as printed
+1897-09,13,12/13,spread,checked against page image: kept as printed
+1897-03,14,10/1,spread,checked against page image: kept as printed
+1897-07,17,9/1,spread,checked against page image: kept as printed
+1897-07,17,9/7,spread,checked against page image: kept as printed
+1897-05,17,9/8,spread,checked against page image: kept as printed
+1897-07,17,9/8,spread,checked against page image: kept as printed
+1897-08,14,9/1,spread,checked against page image: kept as printed
+1897-08,25,9/10,spread,checked against page image: kept as printed
+1897-09,6,9/10,spread,checked against page image: kept as printed
+1897-09,6,9/11,spread,checked against page image: kept as printed
+1897-02,23,1/8,spread,checked against page image: kept as printed
+1897-03,14,1/11,spread,checked against page image: kept as printed
+1897-03,16,1/11,spread,checked against page image: kept as printed
+1897-03,14,1/2,spread,checked against page image: kept as printed
+1897-03,14,1/12,spread,checked against page image: kept as printed
+1897-05,17,1/8,spread,checked against page image: kept as printed
+1897-08,14,1/10,spread,checked against page image: kept as printed
+1897-08,25,1/10,spread,checked against page image: kept as printed
+1897-08,14,1/6,spread,checked against page image: kept as printed
+1897-08,14,1/11,spread,checked against page image: kept as printed
+1897-03,16,11/2,spread,checked against page image: kept as printed
+1897-03,16,11/6,spread,checked against page image: kept as printed
+1897-03,16,11/9,spread,checked against page image: kept as printed
+1897-04,17,11/9,spread,checked against page image: kept as printed
+1897-05,17,10/8,spread,checked against page image: kept as printed
+1897-08,21,10/6,spread,checked against page image: kept as printed
+1897-08,25,10/6,spread,checked against page image: kept as printed
+1897-08,25,10/11,spread,checked against page image: kept as printed
+1897-02,23,2/8,spread,checked against page image: kept as printed
+1897-05,17,2/8,spread,checked against page image: kept as printed
+1897-05,17,6/8,spread,checked against page image: kept as printed
+1897-07,17,2/8,spread,checked against page image: kept as printed
+1897-02,23,8/9,spread,checked against page image: kept as printed
+1897-05,17,11/8,spread,checked against page image: kept as printed
