@@ -41,6 +41,13 @@ input[type=range]{accent-color:var(--ink);width:100px}
 .sum .r{text-align:right;color:var(--ink)}
 .ramp{height:8px;margin-top:12px;background:linear-gradient(90deg,var(--deep),#8fcbe0,var(--land),#e9d3a0,#c98a4b,#7a3a12)}
 .rampl{display:flex;justify-content:space-between;color:var(--soft);font-size:11px}
+.evh{font-size:16px;font-weight:600;margin:4px 0 6px}
+.ev{list-style:none;padding:0;margin:0 0 16px;font-size:14px;max-width:900px}
+.ev li{padding:7px 0;border-bottom:1px solid var(--rule)}
+.evb{font:inherit;font-weight:600;border:0;background:none;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.evb:hover{text-decoration-color:var(--ink)}
+.evs{color:var(--soft);font-size:12px;white-space:normal}
+.evs a{color:var(--deep)}
 details{margin-top:4px}
 summary{cursor:pointer;font-size:14px;font-weight:600}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;margin-top:10px;font-size:14px}
@@ -87,6 +94,8 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 </section>
 
 <section class="band"><div class="wrap">
+ <h2 class="evh">Events</h2>
+ <ol class="ev" id="evlist"></ol>
  <details><summary>Method, caveats and sources</summary>
  <div class="cols">
   <div>
@@ -136,6 +145,7 @@ const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '
 const c2 = v => v == null ? '–' : v.toFixed(2) + '¢';
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const resolve = n => { const p = document.createElement('i'); p.style.color = `var(${n})`; document.body.appendChild(p); const c = getComputedStyle(p).color; p.remove(); return c; };
+const EVENTS = [{"t": "Early 1886", "d": "1886-02-04", "x": "Starting point. Wheat was in a long slide after the big crops of the early 1880s. Even so, Minneapolis futures already traded above Chicago less the rail tariff, the gap that later findings trace to the tariff overstating what Minneapolis wheat really paid to move east.", "l": [["Taylor, History of the Board of Trade of Chicago, vol. 2 (1917)", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Harper collapse, June 1887", "d": "1887-06-18", "x": "A Cincinnati clique led by E. L. Harper, vice-president of the Fidelity National Bank, tried to corner Chicago wheat with the bank's money. The corner broke in mid-June. Fidelity was closed by the examiner on 21 June, and Harper later went to prison. On the winter map, all three hubs fell about 5¢ under Chicago less freight in the week of 11 June and rose 4–6¢ over it two weeks later, as Chicago's price spiked and then broke.", "l": [["Fidelity National Bank failure (finhist.com)", "https://www.finhist.com/bank-runs/episodes/346101050.html"], ["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Hutchinson corner, Sept 1888", "d": "1888-09-29", "x": "Benjamin P. \"Old Hutch\" Hutchinson bought September wheat and cash wheat from July. Helped by frost damage to the Northwest crop, he ran Chicago cash from about 87¢ in August to $1.50 or more on 28 September. That makes it one of the few big Chicago corners that succeeded. Chicago No. 2 Red printed $1.45–$2.00 that week while the other markets stayed far below, the deepest basin on the winter map.", "l": [["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"], ["Hutchinson in the Encyclopedia of Chicago", "http://www.encyclopedia.chicagohistory.org/pages/2605.html"]]}, {"t": "Early 1889", "d": "1889-03-08", "x": "The aftermath of the 1888 frost. The short, damaged Northwest crop kept Minneapolis No. 1 Northern scarce, and Minneapolis futures stood about 13¢ above Chicago less freight, among the highest points of its hill.", "l": [["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Spring 1891", "d": "1891-05-20", "x": "Chicago wheat rose above $1 on reports of poor European crops. Later that year the failure became the Russian famine, and Russia banned grain exports in the autumn. Minneapolis held about 9¢ above Chicago less freight, while Milwaukee stayed at parity.", "l": [["Russian famine of 1891–92 (Wikipedia)", "https://en.wikipedia.org/wiki/Russian_famine_of_1891%E2%80%931892"]]}, {"t": "Chicago May 1893 run-up", "d": "1893-04-12", "x": "A clique held the May contract against the shorts in April 1893, and Chicago May futures ran about 9¢ above Minneapolis while other markets did not follow. This is the deepest basin on the futures map, a Chicago-only squeeze rather than a move in the national price.", "l": [["Omaha Daily Bee commercial column, 13 Apr 1893", "https://nebnewspapers.unl.edu/lccn/sn99021999/1893-04-13/ed-1/seq-6/ocr"], ["Taylor, vol. 2", "https://archive.org/details/historyofboardof02tayl"]]}, {"t": "Panic summer 1893", "d": "1893-07-26", "x": "The Panic of 1893 froze credit across the country, with bank runs and railroad failures from May to August. Chicago wheat fell into the 60s. Through the summer Cincinnati sat 5–7¢ under Chicago less freight and Toledo 3–4¢ under, while St. Louis stayed near zero.", "l": [["Panic of 1893 (Wikipedia)", "https://en.wikipedia.org/wiki/Panic_of_1893"]]}, {"t": "Late 1894", "d": "1894-11-15", "x": "Close to the decade's lowest wheat prices, about 50¢, with Chicago in the mid-50s. A quiet market: the spreads show the everyday gaps, including Minneapolis about 8¢ above Chicago less the tariff.", "l": [["Chicago wholesale wheat price series (NBER, via FRED)", "https://fred.stlouisfed.org/data/M04F1BUS16980M260NNBR"]]}, {"t": "Leiter squeeze, May 1898", "d": "1898-05-09", "x": "Joseph Leiter, son of the merchant Levi Leiter, built a huge long position from 1897, helped by war with Spain in April 1898. Chicago cash went to $1.46–$1.83 in May, with St. Louis about 36¢ under Chicago less freight. Philip Armour broke the corner by shipping in grain, and it collapsed in June at a loss of $5–10 million. After the collapse, Minneapolis briefly stood about 50¢ above a crashing Chicago.", "l": [["Grain trade in the Encyclopedia of Chicago", "http://www.encyclopedia.chicagohistory.org/pages/300096.html"], ["Levi Leiter (Wikipedia)", "https://en.wikipedia.org/wiki/Levi_Leiter"]]}];
 const st = { i: 0, mode: 'mean', sm: 1, playing: false, exag: 1, speed: 12, band: true };
 
 const LAYER = (location.hash.match(/layer=(\w+)/) || [])[1] || '';
@@ -426,9 +436,12 @@ function start(D) {
   $('speed').oninput = e => { st.speed = +e.target.value; };
   $('exag').oninput = e => { st.exag = +e.target.value; dirty = true; };
   const near = d => { const t = Date.parse(d); let b = -1, bd = 11 * 864e5; tms.forEach((x, i) => { if (Math.abs(x - t) < bd) { bd = Math.abs(x - t); b = i; } }); return b; };
-  const jumps = [...(D.weekly ? [['Hutchinson corner, Sept 1888', '1888-09-29'], ['Harper collapse, June 1887', '1887-06-18']] : []), ['Chicago May 1893 run-up', '1893-04-12'], ['Leiter squeeze, May 1898', '1898-05-09'], ['Early 1889', '1889-03-08'], ['Spring 1891', '1891-05-20'], ['Early 1886', '1886-02-04'], ['Panic summer 1893', '1893-07-26'], ['Late 1894', '1894-11-15']]
-    .map(([t, d]) => [t, near(d)]).filter(([, i]) => i >= 0);
-  $('jumps').innerHTML = jumps.map(([t, i]) => `<button class="jump" type="button" data-i="${i}" data-d="${D.dates[i]}">${t}</button>`).join('');
+  const jumps = EVENTS.map(e => [e.t, near(e.d)]).filter(([, i]) => i >= 0);
+  $('jumps').innerHTML = jumps.map(([t, i]) => `<button class="jump" type="button" data-i="${i}">${t}</button>`).join('');
+  const esc2 = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+  $('evlist').innerHTML = EVENTS.map(e => { const i = near(e.d);
+    return `<li><b>${i >= 0 ? `<button class="evb" type="button" data-i="${i}">${esc2(e.t)}</button>` : esc2(e.t)}</b> ${esc2(e.x)} <span class="evs">${e.l.map(([n, u]) => `<a href="${esc2(u)}" target="_blank" rel="noopener">${esc2(n)}</a>`).join(' · ')}</span></li>`; }).join('');
+  $('evlist').onclick = e => { const i = e.target.dataset?.i; if (i != null) { stop(); setI(+i); $('stage').scrollIntoView({ behavior: 'smooth', block: 'center' }); } };
   $('jumps').onclick = e => { const i = e.target.dataset?.i; if (i != null) { stop(); setI(+i); } };
 
   // ---------- loop ----------
