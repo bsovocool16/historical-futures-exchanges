@@ -48,6 +48,12 @@ SPEC = [  # month, PDF page, columns (None = headed with dots)
     ("1889-11", 70, cols(["Nov.", "Dec.", "May.", None])),
     ("1889-12", 71, cols(["Dec.", "Jan.", "May.", None])),
 ]
+# From June 24 the fourth No. 1 Northern column, headed Dec., carries Aug. instead:
+# "Aug." is printed in that column on the 24th, and its one later quote (86 on the
+# 29th, between July 98 and Sept. 84 1/2) is the August contract.
+COLUMNS_FROM = {
+    "1889-06": [{"day": 24, "columns": cols([None, "June.", "July.", None], ["June.", "July.", "Sept.", "Aug."], ["June.", "July.", None, None])}],
+}
 # Column right edges on the upright page after scale and deskew, 3 px right of
 # the printed bar/rule (figures run right up to it). Receipts, shipments and
 # stocks from the bars after the weekly totals, read by eye; the twelve price
@@ -73,6 +79,8 @@ def main():
     pages = []
     for m, leaf, c in SPEC:
         pages.append({"month": m, "leaf": leaf, "page": leaf - 5, "columns": c, "grid_x": GRID_X[leaf]})
+        if m in COLUMNS_FROM:
+            pages[-1]["columns_from"] = COLUMNS_FROM[m]
     cfg = {
         "source_id": "coo_31924096326123",
         "source_url": "https://hdl.handle.net/2027/coo.31924096326123",
@@ -93,7 +101,7 @@ def main():
         "dot_is_dash": True,
         "merge_fractions_with_model": True,
         "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
-        "glyph_model": "scripts/ocr/models/mpls1889_glyphs.npz",  # mpls1890 + 223 labelled 1889 outliers (models/labels/mpls1889/)
+        "glyph_model": "scripts/ocr/models/mpls1889_glyphs.npz",  # mpls1890 + 650 labelled 1889 glyphs (models/labels/mpls1889/)
         "glyph_overrides": "scripts/ocr/models/coo_31924096326123_overrides.csv",
         "cell_overrides": "scripts/ocr/models/coo_31924096326123_cell_overrides.csv",
         "checks_reviewed": "scripts/ocr/models/coo_31924096326123_checks_reviewed.csv",

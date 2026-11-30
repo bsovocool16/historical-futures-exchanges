@@ -460,13 +460,48 @@ No. 1 Hard. From September the prices pass $1 and are printed "1 07", "1 13½"; 
   so the cluster indices refer to that earlier glyph file, as for 1894. No glyph overrides; the residue is fixed by
   cell overrides.
 
-## Minneapolis 1889 (`coo_31924096326123`) — not finished
+## Minneapolis 1889 (`coo_31924096326123`)
 
-Seventh annual report, HathiTrust coo.31924096326123, PDF pp. 60–71 (page images from `raw/mpls-table-pages`).
-`layouts/make_mpls_1889.py` writes `mpls_1889.json` with hand `grid_x` and per-page, per-grade delivery months
-(some months head a grade's columns differently, and August has a "Cash." column). Nothing has been extracted or
-built: the 1889 pages use a different, lighter face from 1888, so they need their own glyph model and segmentation
-tuning, and the 1888 work used the time.
+Seventh annual report (year 1889), HathiTrust coo.31924096326123 (https://hdl.handle.net/2027/coo.31924096326123).
+"Daily record of the Minneapolis wheat market", printed pp. 55–66 (PDF pp. 60–71), sideways, one page per month.
+Page images from branch `raw/mpls-table-pages`, rendered to `data/raw/hathi/coo_31924096326123/` (gitignored).
+Columns as 1888: date, receipts, shipments, wheat in store (not read), four futures columns each for No. 1 Hard,
+No. 1 Northern and No. 2 Northern, then track No. 1 Hard. `layouts/make_mpls_1889.py` writes `mpls_1889.json` with
+hand `grid_x` and per-page, per-grade delivery months (some months head a grade's columns differently, and August
+has a "Cash." column). Prices from $1 up are printed "1 03½" and recorded in cents (103.5).
+
+- Output: 3,056 prices and 307 movement rows, each with printed page and PDF page.
+- 73 checks fired; all reviewed against the page images (`models/coo_31924096326123_checks_reviewed.csv`),
+  0 unresolved. 412 cells read by hand (`models/coo_31924096326123_cell_overrides.csv`): 9 receipts/shipments
+  figures (until every weekly total matched its days or was shown to be a source error), the rest prices. As in
+  1888 the commonest misread keeps the figure plausible (⅛ read as ½ or ¼, ½ as ¼, ⅜ as ¾), so the checks catch few
+  of them: every table row of every month was compared by eye with the page on row strips that print the pipeline
+  reading under each column at 1.3–2× zoom, with doubtful fractions cropped at 3×. Every override was then
+  re-checked on an enlarged grid of override cells against its value; six were wrong (five keyed to a dotted cell
+  next to the one meant, one a misread) and were fixed. The 59 spread checks all turned out to be printed as read.
+- Spot check of 150 random cells (seed 1889) after that review, every cell read by eye (ranges re-read on 3×
+  crops where the sheet's caption covered the high): 150 correct, 0 wrong
+  (`data/interim/ocr/coo_31924096326123/spot_check_sample.csv`). That bounds the residual error at roughly 2% with
+  95% confidence; it is likely well under that, since every row was compared by eye.
+- Type: a lighter face than 1888, closest to 1890/1891. Tried as-is, the 1890 model gave the fewest checks (244,
+  against 253 for 1891, 279 for 1888, 332 for 1893, 507 for 1886), so the model is the 1890 one extended with
+  `augment_model.py`: 223 of the 1890 model's outliers on this volume labelled by eye, plus the fraction glyph of
+  every price override (427 more), which taught it the broken ½ and the eighths
+  (`models/labels/mpls1889/glyph_labels.csv`; rebuild with `augment_model.py <glyphs.npz> <dir>
+  models/mpls1890_glyphs.npz models/mpls1889_glyphs.npz`). Segmentation uses only existing opt-in `glyph_params`
+  keys (`FRAC_MAX_W`, `FRAC_GAP`, `SPLIT_W`, `DASH_NOMERGE`, `ARC_MAX_W`, `ARC_GAP`, `THIN_RULE_H`, `MIN_GLYPH_W`,
+  `MAX_GLYPH_W`); no pipeline code changed for this volume.
+- Source oddities kept as printed (notes in the reviewed checks and overrides): weekly totals that do not equal the
+  printed days (Jan 28–31 receipts 208,052 vs 209,052; Feb 25–28 receipts 384,820 vs 386,820; Mar 1–2 receipts
+  256,720 vs 256,750; Mar 11–16 receipts 451,400 vs 458,140, with 40,280 printed on both the 12th and 13th; Mar 18–23
+  receipts 458,095 vs 457,895; May 1–4 shipments 150,470 vs 151,470; Jun 17–22 receipts 506,765 vs 506,760; Jul 1–6
+  shipments 261,405 vs 311,405; Aug 26–31 receipts 655,485 vs 655,845). Feb 22 (Washington's Birthday), Apr 19
+  (Good Friday) and Apr 30 (centennial of Washington's inauguration) have receipts and shipments but no prices.
+  The first day of a week starts with the month name ("April 8", "November 4"), which the date reader misses.
+  Some cells hold no price: leader dots (Feb 28 July No. 2 Northern, Jun 12 Sept. No. 1 Northern), a column heading
+  printed in a cell (Jun 24 "Aug.": from that day the No. 1 Northern column headed Dec. carries August, set with
+  the layout's existing `columns_from` key; and "New" in the track column on the week-total line after Aug 17, where
+  track quotes switch to new-crop wheat; Aug 17 track 92 carries a dagger mark).
 
 ## Adding a volume
 
