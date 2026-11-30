@@ -28,8 +28,21 @@ Every processed value carries the source volume identifier and page number, so a
 
 ## Status
 
-- Inventory of report volumes per exchange and year: `sources/inventory.csv`, `docs/inventory_matrix.md`.
-- OCR pilot: Minneapolis 1892 daily wheat prices and receipts/shipments are extracted and validated (`data/processed/`, method in `docs/ocr_pipeline.md`). Chicago 1892 daily wheat prices are done too, with a first comparison of the two exchanges in `docs/comparison_1892.md`.
+**Interactive map:** [wheat price terrain, 1886–1900](https://claude.ai/artifact/85sEVHFmyPQ4iZNBGyLssy). Each market's price against Chicago less freight is drawn as ground height, with notes on the major corners and panics. Source: `docs/terrain/`.
+
+Extracted so far (about 110,000 daily price rows in `data/processed/`):
+
+| Exchange | Years | What |
+| --- | --- | --- |
+| Chicago (CBOT) | 1886–1900 | Daily futures and cash; weekly cash by grade (No. 2 Red, Northern) |
+| Minneapolis | 1886–1900 | Daily futures and cash, No. 1 Northern |
+| Duluth | 1892–1895 | Daily futures and cash |
+| Milwaukee | 1886–1897 (4 years) | Daily futures |
+| St. Louis | 1886–1900 | Cash No. 2 Red (weekly to 1890, then daily); futures 1895–1900 |
+| Toledo | 1886–1900 | Daily cash No. 2 Red, from newspapers |
+| Cincinnati | 1885–1900 | Weekly cash No. 2 Red |
+
+Freight rates between each market and Chicago are in `data/processed/freight_rates_*.csv`. Grading rules by exchange are in `docs/grading_rules.md`, and first findings are in `docs/terrain/findings.md`.
 
 ## License
 
