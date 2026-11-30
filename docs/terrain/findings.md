@@ -1,0 +1,31 @@
+# Terrain map: first findings from the at-par layers
+
+Draft notes, 30 Nov 2026. The numbers come from `data/processed/terrain_par_deviation.csv`, which `scripts/terrain/build_par.py` writes. "Deviation" is hub cash minus (Chicago cash of the same grade ± freight), in cents per bushel, measured weekly.
+
+## 1. Same grade, Minneapolis sits only about 2¢ under Chicago, not the 7.5¢ tariff
+
+In 1898–1900 Minneapolis cash No. 1 and No. 2 Northern traded at a median of **1.8¢ (No. 1) and 2.9¢ (No. 2) below Chicago cash of the same grade**. By year the median gap is 2.5¢ in 1898, 2.1¢ in 1899 and 1.2¢ in 1900. The published St. Paul–Chicago all-rail tariff was 7.5¢. Against the tariff, Minneapolis therefore stands about +6¢ above Chicago less freight in almost every week (98%).
+
+The gap mean-reverts within about a week (AR(1) ρ ≈ 0.4 on consecutive weeks). So it is a **persistent level, not a string of shocks**. The candidate explanations can be tested with data we could collect:
+- Effective freight far below the tariff. Possible routes are rate cutting, or the cheaper lake route via Duluth for wheat going east, which would make Chicago the wrong outlet to measure against.
+- Strong local demand from the Minneapolis mills, enough to hold the price above the export-parity level.
+- Grading: Minnesota's No. 1 Northern required 57 lb per bushel, while Illinois grades had no test-weight floor through 1900 (PR #13). Same-name Minneapolis wheat was probably the better wheat.
+
+A test: compare against Duluth cash plus the lake rate, and against "ruling" (actual) rail rates where the Minneapolis reports print them.
+
+## 2. Cincinnati No. 2 Red tracks Chicago closely, with slow year-level drifts
+
+Over 633 weeks (1886–1900), Cincinnati cash No. 2 Red minus Chicago cash No. 2 Red has a **median of 0.1¢**. The median absolute deviation from Chicago less the percentage-system differential is 1.6–5.6¢ by year.
+- Outside the corners (weeks with |deviation| < 15¢), the deviation decays with a **half-life of about 4 weeks** (AR(1) ρ ≈ 0.84).
+- The yearly mean shifts: it is −5.5¢ in 1893 and −3.6¢ in 1894, then +2.5¢ in 1895 and +1.6¢ in 1896. These shifts are larger than the 1–2¢ freight differential. They look like regime changes, either in Cincinnati's outlet (south and east rather than through Chicago) or in how the differential was really applied.
+- Chicago corners appear as one-sided basins:
+  - Hutchinson, week of 29 Sept 1888: Chicago No. 2 Red $1.45–$2.00, Cincinnati 92½¢, deviation −82¢.
+  - Leiter, May–June 1898: deviation down to −34¢.
+  - Harper's collapse, June 1887: Chicago fell from 91½¢ to 74¢ inside a week.
+
+  Cincinnati did not follow in any of these, which is the signature of a squeeze on Chicago deliverable stocks rather than a general price move.
+
+## Next
+
+- St. Louis and Toledo No. 2 Red will join the winter layer. That gives a second and third same-grade test of the 4-week half-life, and shows whether the corners stayed confined to Chicago.
+- Milwaukee against Chicago No. 1 Northern from December 1897 is the cleanest spring pair (PR #13), but it needs a Milwaukee cash series.
