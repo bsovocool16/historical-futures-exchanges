@@ -298,18 +298,23 @@ def main(cfg_path):
                 commodity = cfg["commodity"]
                 if parts[-1].startswith("commodity="):
                     commodity = parts.pop()[len("commodity="):]
+                unclear = None  # 'unclear=<note>': a heading that does not name the contract (MPLS 1899-07)
+                if parts[-1].startswith("unclear="):
+                    unclear = parts.pop()[len("unclear="):]
                 ptype = parts.pop() if parts[-1] in PRICE_TYPES else None
                 if col == "cash_flax":
                     commodity, grade, market, cmonth, label = "flax", "", "cash", "", "Flax"
                 elif parts[0] == "future":
                     grade, market, label = parts[1], "future", parts[2]
                     cmonth = contract_month(label, year, mon)
+                    if unclear is not None:
+                        cmonth, label = "", label + " (second column)"
                 elif parts[0] == "cash":
                     market, cmonth, label, grade = "cash", "", "Cash " + parts[1], parts[1]
                 else:
                     market, cmonth, label = "cash", "", "Track " + parts[1]
                     grade = parts[1]
-                note = []
+                note = [unclear] if unclear else []
                 if (month, i, c) in cell_ov:
                     note.append("read by hand from page image" + (": " + cell_ov[(month, i, c)][1] if cell_ov[(month, i, c)][1] else ""))
                 if label.lower().startswith("old"):

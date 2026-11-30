@@ -24,7 +24,7 @@ def ohlc(label):
 def std(m, ohlc_m, more):
     """Hard current month, No. 1 Nor. current month, O/H/L/C of the active contract,
     one or two more No. 1 Nor. contracts, No. 2 Nor. current month, three track grades."""
-    return ["date", f(m, grade="No. 1 Hard"), f(m)] + ohlc(ohlc_m) + [f(x) for x in more] + [f(m, grade="No. 2 Northern")] + TRACK
+    return ["date", f(m, grade="No. 1 Hard"), f(m)] + ohlc(ohlc_m) + [x if x.startswith("future|") else f(x) for x in more] + [f(m, grade="No. 2 Northern")] + TRACK
 
 
 SPEC = {
@@ -36,7 +36,8 @@ SPEC = {
         ("1899-05", 61, std("May.", "July.", ["Sept."])),
         ("1899-06", 62, std("June.", "July.", ["Sept."])),
         # the column after the September block is headed "July." as printed (dots on July 1)
-        ("1899-07", 63, std("July.", "September.", ["July."])),
+        ("1899-07", 63, std("July.", "September.", [f("July.") + "|unclear=headed 'July.' a second time as printed; "
+                                                       "the contract is not named (it trades about 1-2c over July)"])),
         ("1899-08", 64, std("Aug.", "September.", ["Dec.", "May."])),
         ("1899-09", 65, std("Sept.", "December.", ["May."])),
         ("1899-10", 66, std("Oct.", "December.", ["May."])),
