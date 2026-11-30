@@ -8,8 +8,8 @@ Chicago is Regular No. 2 (midpoint of the printed daily low @ high, or the singl
 Northern (the single quote in 1892, the closing price from 1893). The tariff is the published all-rail wheat rate
 St. Paul to Chicago, 12½¢ per 100 lb = 7½¢/bu throughout (`data/processed/freight_rates_stpaul_chicago.csv`).
 
-Years with both exchanges so far: **1886 and 1888–1898** (Chicago is extracted for 1886–1900; Minneapolis for 1886
-and 1888–1898; no Minneapolis report for 1887 has been found yet, and 1899–1900 are in progress).
+Years with both exchanges: **1886 and 1888–1900** (Chicago is extracted for 1886–1900; Minneapolis for 1886 and
+1888–1900; no Minneapolis report for 1887 has been found yet). 7,093 matched day × contract pairs.
 
 | Year | Matched days × contracts | Mean gap (¢/bu) | Median | Mean net of tariff | Share of days gap > tariff |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -25,6 +25,8 @@ and 1888–1898; no Minneapolis report for 1887 has been found yet, and 1899–1
 | 1896 | 303 | 2.99 | 3.25 | −4.51 | 0% |
 | 1897 | 526 | 1.82 | 2.12 | −5.68 | 2.5% |
 | 1898 | 520 | −2.05 | 1.50 | −9.55 | 5% |
+| 1899 | 369 | 2.51 | 2.94 | −4.99 | 0% |
+| 1900 | 250 | 1.28 | 1.75 | −6.22 | 0% |
 
 \* 1886: the published tariff was 17½¢ per 100 lb (10½¢/bu) only until 20 July, and the ICC table prints no wheat
 rate after that, so the net figure covers January–July only. The 1886 Minneapolis report says 7½¢ per 100 lb
@@ -57,7 +59,9 @@ rate after that, so the net figure covers January–July only. The 1886 Minneapo
 ## Caveats
 
 - **Printed oddities pass through.** E.g. Minneapolis 1890-11-21 prints May No. 1 Northern at 87, the same as
-  December and 10¢ off the days either side, so that day's May gap (11⅜¢) is an artefact of the source.
+  December and 10¢ off the days either side, so that day's May gap (11⅜¢) is an artefact of the source. Likewise
+  Minneapolis 1899-08-28 prints the September close as 97⅛ (a misprint for 67⅛; the day's high is 67¾), giving a
+  spurious −26.7¢ gap that day.
 
 Same as `docs/comparison_1892.md`: grades differ (the No. 1 Northern premium works against the gap), Chicago is a
 range midpoint, the tariff is a published rate that was often cut, and the lake route via Duluth is not yet in.
