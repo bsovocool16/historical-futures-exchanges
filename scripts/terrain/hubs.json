@@ -57,7 +57,9 @@
           "lake differential at Buffalo (weekly)"
         ],
         "fill_season_median": true
-      }
+      },
+      "band": false,
+      "band_why": "freight is a lake-rate difference, not the cost of shipping between the hub and Chicago, so 2x it is no ceiling"
     },
     {
       "code": "MILW",
@@ -76,7 +78,9 @@
           "weekly lake differential via Buffalo",
           "season median lake differential via Buffalo"
         ]
-      }
+      },
+      "band": false,
+      "band_why": "freight is a lake-rate difference, not the cost of shipping between the hub and Chicago, so 2x it is no ceiling"
     },
     {
       "code": "STL",

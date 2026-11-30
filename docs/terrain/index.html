@@ -95,6 +95,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
     <button class="play" id="play" type="button">Play</button>
     <span class="seg" role="group" aria-label="Contracts"><button type="button" data-mode="mean" aria-pressed="true">All matched months</button><button type="button" data-mode="front" aria-pressed="false">Nearest delivery</button></span>
     <span class="seg" role="group" aria-label="Smoothing"><button type="button" data-sm="1" aria-pressed="true">Daily</button><button type="button" data-sm="10" aria-pressed="false">10-day mean</button></span>
+    <span class="seg" role="group" aria-label="Freight band"><button type="button" id="band" aria-pressed="true">Freight band</button></span>
     <label for="speed">Speed <input type="range" id="speed" min="2" max="60" value="12"></label>
     <label for="exag">Relief <input type="range" id="exag" min="0.4" max="3" step="0.1" value="1"></label>
   </div>
@@ -118,6 +119,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
       <li>Duluth freight is the Duluth-to-Buffalo lake rate minus the Chicago-to-Buffalo rate, since Duluth wheat went east, not to Chicago. Winter days use the season median (assumed); 1893 has no weekly rates, so Duluth is absent that year. Duluth is No. 1 Northern, a grade above Chicago, so its ground includes a grade premium.</li>
       <li>Milwaukee is No. 2 spring until November 1897 and No. 1 Northern after, so its grade gap to Chicago changes at that date.</li>
       <li>From 20 July 1886 the tariff table prints no wheat rate, so the rest of 1886 uses the 4½¢/bu the Minneapolis report says "ruled". That switch drops sea level by 6¢ overnight; the legend says which rate is in use.</li>
+      <li>Freight cuts both ways. Sea level is the floor: below it, buying at the hub and shipping to Chicago paid. The ceiling, twice the freight higher (Chicago plus freight), is where shipping from Chicago to the hub would have paid. Ground between the two breaks no arbitrage; the "Freight band" button draws the ceiling as a magenta contour on the ground, tints whatever rises past it, and adds it to the timeline as a dashed line. Milwaukee and Duluth get no ceiling: their freight is a difference between two lake rates, not the cost of shipping between the hub and Chicago.</li>
       <li>Chicago is the midpoint of the printed daily low and high; Minneapolis is the close or single quote. OCR error is about 1 cell in 150 at most.</li>
     </ul>
   </div>
@@ -139,7 +141,7 @@ const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '
 const c2 = v => v == null ? '–' : v.toFixed(2) + '¢';
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const resolve = n => { const p = document.createElement('i'); p.style.color = `var(${n})`; document.body.appendChild(p); const c = getComputedStyle(p).color; p.remove(); return c; };
-const st = { i: 0, mode: 'mean', sm: 1, playing: false, exag: 1, speed: 12 };
+const st = { i: 0, mode: 'mean', sm: 1, playing: false, exag: 1, speed: 12, band: true };
 
 fetch('terrain_data.json').then(r => r.json()).then(start).catch(e => { $('stage').innerHTML = '<p class="err">Could not load terrain_data.json. Serve this folder over http (python3 -m http.server) and reload.</p>'; console.error(e); });
 
@@ -243,15 +245,17 @@ function start(D) {
   geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
   geo.setAttribute('h', new THREE.BufferAttribute(hraw, 1));
-  const uni = { map: { value: tex }, uScale: { value: 10 }, uLight: { value: new THREE.Vector3(-.5, .8, .35).normalize() }, uContour: { value: new THREE.Color() },
+  const craw = new Float32Array(NX * NZ).fill(1e4); // freight-band ceiling under each vertex (1e4 = none)
+  geo.setAttribute('ceil', new THREE.BufferAttribute(craw, 1));
+  const uni = { map: { value: tex }, uScale: { value: 10 }, uLight: { value: new THREE.Vector3(-.5, .8, .35).normalize() }, uContour: { value: new THREE.Color() }, uMag: { value: new THREE.Color() },
     cDeep: { value: new THREE.Color() }, cShal: { value: new THREE.Color('#8fcbe0') }, cTan: { value: new THREE.Color('#e9d3a0') }, cMid: { value: new THREE.Color('#c98a4b') }, cHigh: { value: new THREE.Color('#7a3a12') } };
   const mat = new THREE.ShaderMaterial({
     uniforms: uni, extensions: { derivatives: true },
-    vertexShader: `attribute float h; varying float vH; varying vec2 vUv; varying vec3 vN;
-      void main(){ vH=h; vUv=uv; vN=normal; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
+    vertexShader: `attribute float h; attribute float ceil; varying float vH; varying float vC; varying vec2 vUv; varying vec3 vN;
+      void main(){ vH=h; vC=ceil; vUv=uv; vN=normal; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
     fragmentShader: `uniform sampler2D map; uniform float uScale; uniform vec3 uLight; uniform vec3 uContour;
-      uniform vec3 cDeep, cShal, cTan, cMid, cHigh;
-      varying float vH; varying vec2 vUv; varying vec3 vN;
+      uniform vec3 cDeep, cShal, cTan, cMid, cHigh; uniform vec3 uMag;
+      varying float vC; varying float vH; varying vec2 vUv; varying vec3 vN;
       void main(){
         vec3 base = texture2D(map, vUv).rgb;
         float t = clamp(vH / uScale, -1.0, 1.0);
@@ -267,11 +271,17 @@ function start(D) {
         float f5 = vH / 5.0; float w5 = fwidth(f5); float d5 = abs(fract(f5 + .5) - .5);
         float major = (1.0 - smoothstep(0.0, w5 * 2.2, d5)) * step(2.5, abs(vH));
         col = mix(col, uContour, max(line * .45, major * .85));
+        if (abs(vC) < 1e3) {
+          float beyond = (vC > 0.0 ? step(vC, vH) : step(vH, vC));
+          col = mix(col, uMag, beyond * .22);
+          float dc = abs(vH - vC); float wc = fwidth(vH);
+          col = mix(col, uMag, 1.0 - smoothstep(wc * .6, wc * 2.4, dc));
+        }
         gl_FragColor = vec4(col, 1.0);
       }`
   });
   const setColours = () => {
-    uni.cDeep.value.set(resolve('--deep')); uni.uContour.value.set(resolve('--brown'));
+    uni.cDeep.value.set(resolve('--deep')); uni.uContour.value.set(resolve('--brown')); uni.uMag.value.set(resolve('--mag'));
   };
   setColours();
   scene.add(new THREE.Mesh(geo, mat));
@@ -316,9 +326,24 @@ function start(D) {
       a.needsUpdate = true; r.line.computeLineDistances(); r.line.visible = cur[r.p.code] != null; });
   };
 
+  // ---------- freight band: sea level is the floor, the ceiling sits 2 x freight away ----------
+  const ceilAt = (h, i) => { if (h.band === false) return null; const f = D.series[h.code].freight[i]; return f == null ? null : -h.freight_sign * 2 * f; };
+  const bandWhere = (v, c) => c == null || v == null ? '' : (Math.min(0, c) - 1e-9 <= v && v <= Math.max(0, c) + 1e-9) ? 'inside the freight band' : (Math.sign(v) === Math.sign(c) ? 'beyond the ceiling' : 'below the floor');
+  // ceiling under each vertex: that of the band hub with the most weight there, if it dominates
+  const placeBands = () => {
+    const bh = st.band ? points.filter(p => p.has_data && cur[p.code] != null).map(p => ({ p, c: ceilAt(live.find(h => h.code === p.code), st.i) })).filter(o => o.c != null) : [];
+    for (let k = 0; k < NX * NZ; k++) {
+      let c = 1e4;
+      if (bh.length) { const x = pos[k * 3], z = pos[k * 3 + 2]; let tot = BG, best = 0, bc = 1e4;
+        ctr.forEach(q => { tot += 1 / ((x - q.x) ** 2 + (z - q.z) ** 2 + DELTA) ** 2; });
+        bh.forEach(o => { const q = 1 / ((x - o.p.x) ** 2 + (z - o.p.z) ** 2 + DELTA) ** 2; if (q > best) { best = q; bc = o.c; } });
+        if (best / tot > .35) c = bc; }
+      craw[k] = c; }
+    geo.attributes.ceil.needsUpdate = true; };
+
   // ---------- state -> view ----------
   const target = () => { const o = {}; live.forEach(h => { o[h.code] = series(h.code, st.mode, st.sm)[st.i]; }); return o; };
-  const yscale = () => { let m = 4; live.forEach(h => series(h.code, st.mode, st.sm).forEach(v => { if (v != null) m = Math.max(m, Math.abs(v)); })); return m; };
+  const yscale = () => { let m = 4; live.forEach(h => { series(h.code, st.mode, st.sm).forEach(v => { if (v != null) m = Math.max(m, Math.abs(v)); }); if (st.band && h.band !== false) D.series[h.code].freight.forEach(f => { if (f != null) m = Math.max(m, 2 * f); }); }); return m; };
   let p98v = null;
   const p98 = () => { if (p98v != null) return p98v; const a = []; live.forEach(h => D.series[h.code].mean.forEach(v => { if (v != null) a.push(Math.abs(v)); })); a.sort((x, y) => x - y); return p98v = a.length ? a[Math.floor(a.length * .98)] : 6; };
   const readout = () => {
@@ -335,10 +360,12 @@ function start(D) {
       const sum = document.createElement('div'); sum.className = 'sum';
       const fb = S.fbasis[i] == null ? '' : D.freight_bases[S.fbasis[i]];
       const items = [[`${h.name}${st.mode === 'front' && S.front_month[i] ? ' ' + S.front_month[i] : ''}`, c2(S.local[i])], ['Chicago, same months', c2(S.chicago[i])], [`Freight${fb === 'published tariff' ? ', tariff' : /weekly/.test(fb) ? ', weekly lake' : /median/.test(fb) ? ', season median (assumed)' : fb ? ', reported rate' : ''}`, S.freight[i] == null ? '–' : (h.freight_sign * S.freight[i] < 0 ? '−' : '+') + Math.abs(S.freight[i]).toFixed(2) + '¢'], ['Months matched', String(S.n[i])]];
+      if (st.band) { const c = ceilAt(h, i); if (c != null) items.push([`Freight band (floor to ceiling)`, `0 to ${sgn(c)}`]); }
       if (st.mode === 'mean' && st.sm === 1) items.splice(3, 0, ['Implied level', S.chicago[i] == null ? '–' : c2(S.chicago[i] + h.freight_sign * S.freight[i])]);
       items.forEach(([a, b]) => { const x = document.createElement('span'); x.textContent = a; const y = document.createElement('span'); y.textContent = b; sum.append(x, y); });
       if (st.mode === 'front' || st.sm > 1) { const x = document.createElement('span'); x.textContent = 'Prices shown are the all-months daily means'; x.style.gridColumn = '1/-1'; sum.append(x); }
       if (v == null) { name.textContent = `${h.name}: no quote this day`; row.append(name); $('hubrows').append(row); return; }
+      if (st.band) { const w = bandWhere(v, ceilAt(h, i)); if (w) { const x = document.createElement('span'); x.textContent = w[0].toUpperCase() + w.slice(1); x.style.gridColumn = '1/-1'; x.style.color = w.startsWith('inside') ? 'var(--soft)' : 'var(--mag)'; x.style.fontWeight = w.startsWith('inside') ? 400 : 700; sum.prepend(x); } }
       row.append(name, val, sum); $('hubrows').append(row);
     });
     $('tl').setAttribute('aria-valuemax', N - 1); $('tl').setAttribute('aria-valuenow', i); $('tl').setAttribute('aria-valuetext', fmtDate(d));
@@ -375,7 +402,9 @@ function start(D) {
     live.forEach(h => { const v = series(h.code, st.mode, st.sm); let d = '';
       v.forEach((q, i) => { if (q == null) return; const brk = i === 0 || v[i - 1] == null || tms[i] - tms[i - 1] > 20 * 864e5; d += (brk ? 'M' : 'L') + x(tms[i]).toFixed(1) + ',' + y(q).toFixed(1); });
       s += `<path d="${d}" fill="none" stroke="var(${h.col})" stroke-width="1.4"/>`; });
-    s += `<text x="${L + 4}" y="${T + 12}" text-anchor="start">¢/bu above Chicago less freight</text>`;
+    if (st.band) live.filter(h => h.band !== false).forEach(h => { let d = ''; D.series[h.code].freight.forEach((f, i) => { if (f == null) return; const brk = i === 0 || D.series[h.code].freight[i - 1] == null || tms[i] - tms[i - 1] > 20 * 864e5; d += (brk ? 'M' : 'L') + x(tms[i]).toFixed(1) + ',' + y(-h.freight_sign * 2 * f).toFixed(1); });
+      s += `<path d="${d}" fill="none" stroke="var(${h.col})" stroke-width="1" stroke-dasharray="3 3" opacity=".75"/>`; });
+    s += `<text x="${L + 4}" y="${T + 12}" text-anchor="start">¢/bu above Chicago less freight${st.band ? '; dashed: ceiling (Chicago plus freight)' : ''}</text>`;
     live.forEach((h, i) => { s += `<text x="${W - R - 4}" y="${T + 12 + i * 16}" text-anchor="end" style="fill:var(${h.col});font-weight:600">${h.name}</text>`; });
     s += `<line id="cur" y1="${T}" y2="${H - B}" stroke="var(--mag)" stroke-width="2"/>`;
     tl.innerHTML = `<svg>${s}</svg>`; cursorEl = tl.querySelector('#cur'); drawCursor();
@@ -395,6 +424,7 @@ function start(D) {
   $('play').onclick = () => { st.playing = !st.playing; $('play').textContent = st.playing ? 'Pause' : 'Play'; if (st.playing && st.i >= N - 1) setI(0); };
   document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { st.mode = b.dataset.mode; document.querySelectorAll('[data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
   document.querySelectorAll('[data-sm]').forEach(b => b.onclick = () => { st.sm = +b.dataset.sm; document.querySelectorAll('[data-sm]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
+  $('band').onclick = () => { st.band = !st.band; $('band').setAttribute('aria-pressed', st.band); drawTl(); readout(); dirty = true; };
   $('speed').oninput = e => { st.speed = +e.target.value; };
   $('exag').oninput = e => { st.exag = +e.target.value; dirty = true; };
   const jumps = [['Chicago May 1893 run-up', '1893-04-12'], ['Leiter squeeze, May 1898', '1898-05-09'], ['Early 1889', '1889-03-08'], ['Spring 1891', '1891-05-20'], ['Early 1886', '1886-02-04'], ['Panic summer 1893', '1893-07-26'], ['Late 1894', '1894-11-15']]
@@ -416,17 +446,19 @@ function start(D) {
       if (t == null) { if (cur[h.code] != null) { cur[h.code] = null; moved = true; } return; }
       const c = cur[h.code] == null ? 0 : cur[h.code], n = reduce ? t : c + (t - c) * Math.min(1, dt * 9);
       if (Math.abs(n - (cur[h.code] ?? NaN)) > 1e-3 || cur[h.code] == null) { cur[h.code] = Math.abs(n - t) < 1e-3 ? t : n; moved = true; } });
-    if (moved || dirty) { uni.uScale.value = Math.max(6, p98() * .8); rebuild(); dirty = false; }
+    if (moved || dirty) { uni.uScale.value = Math.max(6, p98() * .8); rebuild(); placeBands(); dirty = false; }
     controls.update();
     renderer.render(scene, camera);
     const w = stage.clientWidth, h = stage.clientHeight;
     points.forEach(p => { v3.set(p.x, p.y + 1.6, p.z).project(camera);
       const vis = v3.z < 1 && Math.abs(v3.x) < 1.1 && Math.abs(v3.y) < 1.1; p.el.hidden = !vis;
       if (!vis) return; p.el.style.transform = `translate(${(v3.x + 1) / 2 * w}px,${(1 - v3.y) / 2 * h}px) translate(-50%,-100%)`;
-      const txt = p.datum ? [p.name, 'sea level'] : p.has_data ? [p.name, cur[p.code] == null ? 'no quote' : sgn(cur[p.code])] : [p.name + ', no data yet'];
+      const pc = p.has_data && st.band && cur[p.code] != null ? ceilAt(live.find(h => h.code === p.code), st.i) : null;
+      const txt = p.datum ? [p.name, 'sea level'] : p.has_data ? [p.name, cur[p.code] == null ? 'no quote' : sgn(cur[p.code]), ...(pc != null ? ['ceiling ' + sgn(pc)] : [])] : [p.name + ', no data yet'];
       if (p.el.dataset.t !== txt.join('|')) { p.el.dataset.t = txt.join('|'); p.el.textContent = '';
         const a = document.createElement('div'); a.textContent = txt[0]; p.el.append(a);
-        if (txt[1]) { const b = document.createElement('b'); b.textContent = txt[1]; p.el.append(b); } } });
+        if (txt[1]) { const b = document.createElement('b'); b.textContent = txt[1]; p.el.append(b); }
+        if (txt[2]) { const c = document.createElement('div'); c.textContent = txt[2]; c.style.color = 'var(--mag)'; c.style.fontSize = '11px'; p.el.append(c); } } });
     routes.forEach(r => { const S = D.series[r.p.code], f = S.freight[st.i];
       const mid = r.line.geometry.attributes.position; const k = Math.floor(r.n * .45);
       v3.set(mid.getX(k), mid.getY(k) + 1, mid.getZ(k)).project(camera);
