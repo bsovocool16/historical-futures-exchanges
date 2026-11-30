@@ -26,7 +26,10 @@ Two papers on Chronicling America (Library of Congress) carry it:
 ## Method
 
 1. **Find the pages.** For each issue, the page's OCR (ALTO XML from `tile.loc.gov`) was searched for a line that
-   starts with a fuzzy match to `TOLEDO` and a date, with "wheat" or "cash" in the next two lines.
+   starts with a fuzzy match to `TOLEDO` and a date, with "wheat" or "cash" in the next two lines. From 1889 on, the
+   candidate pages come from a loc.gov search for "toledo wheat" in the Indianapolis Journal, month by month. The
+   telegram is then located with the page's OCR text and word coordinates (the `tile.loc.gov` word-coordinates
+   service).
 2. **Crop the telegram.** The first four lines of the paragraph were cut from the page image using the IIIF image
    service.
 3. **Read by eye.** The cash price was read from the crop, not from the OCR. Each reading is a row in
@@ -58,9 +61,10 @@ Rules:
 | 1886 | 294 | Indianapolis Journal, with the NY Tribune filling gaps |
 | 1887 | 207 | Indianapolis Journal, with the NY Tribune filling gaps |
 | 1888 | 255 | Indianapolis Journal, with the NY Tribune filling gaps |
-| 1889–1900 | 0 | Not read yet. The Indianapolis Journal is on Chronicling America for these years. |
+| 1889 | 258 | Indianapolis Journal |
+| 1890–1900 | 0 | In progress (Indianapolis Journal). |
 
-There are 756 days and 985 rows. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
+There are 1,014 days and 1,379 rows. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
 only futures were quoted), the page search missed the issue, or the crop cut off the price line.
 1889–1900 is next. It goes slowly because Chronicling America rate-limits automated access.
 
@@ -70,6 +74,10 @@ Special cases:
   "Lake Shore", with Lake Shore ½–1½c higher. The regular price is used, and the other is in the note.
 - **July 1888: old and new crop.** Old and new wheat were quoted separately; old was 3–4c higher. Old is used where both
   are printed. On days with one unlabelled price that matches July, it is probably new crop, and the note says so.
+- **Wide ranges in 1889.** From January to July 1889, cash is often a wide range (up to 5c, e.g. 90@95). On days with
+  a single price, it is usually near the top of the range, so the midpoint moves by 3–4c when the quote switches
+  between a range and a single price. In July 1889 the range clearly spans new and old crop, as in 1888, and the old
+  crop price is used where the two are labelled.
 - **"No. 2 soft".** Quotes for No. 2 soft were read only where no regular cash price was printed (5 Sep 1888), and the
   note says so.
 
@@ -87,7 +95,7 @@ Special cases:
   - Large moves in 1887–88 include the May–June 1887 squeeze (cash 91 bid on 6 June, 84¾ on 14 June) and
     Hutchinson's September 1888 corner (cash 96@100 on 24 Sep up to 115@117 on 8 Oct 1888).
   - Evident misprints are corrected, with the printed value in the note. For example, 16 Sep 1887 printed 63⅜, used
-    73⅜. Dubious values kept as printed are flagged in the note (24 Feb 1887, 18 Aug 1887, 31 Aug 1887).
+    73⅜, and 20 Jun 1889 printed 74¾, used 84¾. Dubious values kept as printed are flagged in the note (24 Feb 1887, 18 Aug 1887, 31 Aug 1887).
 
 ## Freight: `data/processed/freight_rates_toledo_chicago.csv`
 
