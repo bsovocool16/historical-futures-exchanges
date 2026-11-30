@@ -1,0 +1,70 @@
+# St. Louis 1888, "Weekly comparative prices of wheat for two years", No. 2 Red, 1888 column only.
+# HathiTrust nyp.33433020881748 (Google scan of NYPL copy). The 1887 column repeats the 1887 report.
+S nyp_33433020881748 nyp.33433020881748 1888
+L No. 2 Red, cash (Weekly comparative prices of wheat for two years; weekly quotation)
+P 134 123
+M 1888-01
+3 82r-83e
+6 82h-83h
+13 82q-83q
+20 81q-82q
+27 80h-81q
+M 1888-02
+3 80q-81
+10 79r
+17 79s-80h
+24 80q-81e
+M 1888-03
+2 81q-81h
+9 82r-83
+16 82q-82h
+23 80q-81
+31 80f-80r
+M 1888-04
+6 80q-80e ? second fraction 1/8 or 5/8
+13 82s-83r
+20 86
+27 85e-85r
+M 1888-05
+4 85h
+11 89-89h
+18 93
+25 90f-90e
+M 1888-06
+1 89
+8 90
+15 87-87h
+22 83q
+29 83h-84
+M 1888-07
+6 81h-83h
+13 78t-82h
+20 79e-79q
+27 79-79q
+M 1888-08
+3 82r-83
+10 83-83q
+17 86
+24 91q-91h
+31 92h-93
+M 1888-09
+7 95r-96q
+14 90f
+21 91q-92
+28 96h-97
+M 1888-10
+5 112h
+12 108h
+19 106h-107
+26 109q
+M 1888-11
+2 108-108h
+9 109
+16 106q-106t
+23 103s-104
+30 102
+M 1888-12
+7 101h-102
+14 101r-102e
+21 99
+28 97
