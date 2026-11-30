@@ -12,14 +12,14 @@ price. Cells were read by eye from page images and typed into a text file:
     S <source_id> <volume id> <year>    volume header
     P <scan page> <printed page>        page the following rows are on (scan page = PDF page,
                                         or IA leaf for Internet Archive scans)
-    G <grade>                           grade (default 'No. 2 red winter')
+    C cash | hard | 1896-05 May ...     columns: cash No. 2 red, cash No. 2 hard winter, futures months
     M <yyyy-mm>                         month of the rows that follow
     <day> <value> [flags] [? note | # note]
 
 value: 'a-b' (two prices) or a single price. Fractions are letters:
 e=1/8 q=1/4 t=3/8 h=1/2 f=5/8 r=3/4 s=7/8. An evident misprint is written
 'printed>used' (e.g. '68s-96>68s-69'); the note records what was printed.
-flags: n (nominal), b (bid), a (asked), as printed after the cell.
+flags: n (nominal), b (bid), a (asked), f (f.o.b.), as printed after the cell.
 A note starting with '?' marks a doubtful glyph (ocr_confidence 0.5).
 
 Output: two rows per two-price cell (range_low, range_high, taken as min and max
@@ -28,6 +28,8 @@ so) or one row with price_type 'quote'.
 
 Checks (data/interim/transcriptions/<source_id>_checks.csv):
   calendar  no Sundays, days increase within the volume
+  cash      a future within 3 months of delivery is within 6c of No. 2 red or No. 2 hard cash
+            (12c for later months, which carry storage)
   range     high - low <= 3 cents (the larger price printed first is common and only noted)
   jump      the day's midpoint moves > 3 cents from both neighbours while they agree
   chicago   St. Louis cash minus Chicago cash No. 2 spring (range midpoints) departs
@@ -46,7 +48,9 @@ ROOT = Path(__file__).resolve().parents[2]
 FR = {"e": .125, "q": .25, "t": .375, "h": .5, "f": .625, "r": .75, "s": .875}
 PRICE = re.compile(r"^(\d{2,3})([eqthfrs])?$")
 FRAC_TXT = {.125: "1/8", .25: "1/4", .375: "3/8", .5: "1/2", .625: "5/8", .75: "3/4", .875: "7/8"}
-FLAGS = {"n": "nominal", "b": "bid", "a": "asked"}
+HARD = "No. 2 hard winter"
+HARD_LABEL = "No. 2 hard winter, cash (Daily range of cash No. 2 wheat)"
+FLAGS = {"n": "nominal", "b": "bid", "a": "asked", "f": "f.o.b."}
 FIELDS = ["date", "exchange", "commodity", "grade", "market", "contract_month", "contract_label",
           "price_type", "price", "source_id", "page", "pdf_page", "ocr_confidence", "note"]
 
@@ -95,7 +99,10 @@ def parse(path):
             cols = []
             for c in line[2:].split("|"):
                 c = c.strip().split(None, 1)
-                cols.append(("cash", "") if c[0] == "cash" else (c[0], c[1] if len(c) > 1 else c[0]))
+                if c[0] in ("cash", "hard"):
+                    cols.append((c[0], ""))
+                else:
+                    cols.append((c[0], c[1] if len(c) > 1 else c[0]))
         elif f[0] == "M":
             month = dt.date.fromisoformat(f[1] + "-01")
         else:
@@ -123,9 +130,11 @@ def parse(path):
                 rows.append(dict(date=month.replace(day=day), val=val, printed=printed,
                                  flags=[FLAGS[x] for x in fl], note=note.strip() if applies else "",
                                  doubtful=doubtful and applies, page=page, pdf=pdf, line=ln,
-                                 market="cash" if cm == "cash" else "future",
-                                 contract_month="" if cm == "cash" else cm,
-                                 label=label if cm == "cash" else f"No. 2 red winter {clabel}"))
+                                 market="cash" if cm in ("cash", "hard") else "future",
+                                 grade=HARD if cm == "hard" else None,
+                                 contract_month="" if cm in ("cash", "hard") else cm,
+                                 label=(label if cm == "cash" else HARD_LABEL if cm == "hard"
+                                        else f"No. 2 red winter {clabel}")))
     return meta, rows
 
 
@@ -154,7 +163,7 @@ def main(paths):
         mids = {}
         for r in rows:
             d = r["date"]
-            if r["market"] == "cash" or not mids:
+            if r["grade"] is None and (r["market"] == "cash" or not mids):
                 if d.weekday() == 6:
                     checks.append(dict(date=d, check="calendar", detail="Sunday", line=r["line"]))
                 if prev and d < prev:
@@ -175,7 +184,7 @@ def main(paths):
                 notes.append("printed " + ", ".join(r["flags"]))
             notes.append("read by eye from page image")
             note = "; ".join(notes)
-            base = dict(date=d.isoformat(), exchange="STL", commodity="wheat", grade=meta.get("grade", "No. 2 red winter"),
+            base = dict(date=d.isoformat(), exchange="STL", commodity="wheat", grade=r["grade"] or "No. 2 red winter",
                         market=r["market"], contract_month=r["contract_month"], contract_label=r["label"],
                         source_id=sid, page=r["page"], pdf_page=r["pdf"],
                         ocr_confidence=0.5 if r["doubtful"] else 1.0, note=note)
@@ -184,18 +193,23 @@ def main(paths):
                 out.append(dict(base, price_type="range_high", price=max(ps)))
             else:
                 out.append(dict(base, price_type="quote", price=ps[0]))
-            mids.setdefault(r["contract_month"] or "cash", []).append((d, (min(ps) + max(ps)) / 2, r["line"]))
+            mids.setdefault(r["contract_month"] or ("hard" if r["grade"] else "cash"), []).append((d, (min(ps) + max(ps)) / 2, r["line"]))
         for key, ser in mids.items():
             for i in range(1, len(ser) - 1):
                 a, b, c = ser[i - 1][1], ser[i][1], ser[i + 1][1]
                 if abs(b - a) > 3 and abs(b - c) > 3 and abs(a - c) <= 1.5:
                     checks.append(dict(date=ser[i][0], check="jump", detail=f"{key}: {a} {b} {c}", line=ser[i][2]))
-        cashm = {d: m for d, m, _ in mids.get("cash", [])}
+        # futures vs cash: against the nearer of No. 2 red and No. 2 hard (the futures track one or the other)
+        cashm = {}
+        for k in ("cash", "hard"):
+            for d, m, _ in mids.get(k, []):
+                cashm.setdefault(d, []).append(m)
         for key, ser in mids.items():
-            if key == "cash":
+            if key in ("cash", "hard"):
                 continue
             for d, m, ln in ser:
-                if d in cashm and abs(m - cashm[d]) > 6:
+                ahead = (int(key[:4]) - d.year) * 12 + int(key[5:7]) - d.month
+                if d in cashm and min(abs(m - c) for c in cashm[d]) > (6 if ahead <= 3 else 12):
                     checks.append(dict(date=d, check="cash", detail=f"{key} {m} vs cash {cashm[d]}", line=ln))
         diffs = [(d, m - chi[d.isoformat()][1], ln) for d, m, ln in mids.get("cash", []) if d.isoformat() in chi]
         med = statistics.median(x for _, x, _ in diffs) if diffs else None
@@ -216,7 +230,7 @@ def main(paths):
             w = csv.DictWriter(fh, ["date", "check", "detail", "line"])
             w.writeheader()
             w.writerows(sorted(checks, key=lambda c: (c["date"], c["check"])))
-        print(f"{dest.name}: {len(mids.get('cash', []))} cash days, {sum(len(v) for k, v in mids.items() if k != 'cash')} futures cells, {len(out)} prices, {len(checks)} checks"
+        print(f"{dest.name}: {len(mids.get('cash', []))} cash days, {sum(len(v) for k, v in mids.items() if k not in ('cash', 'hard'))} futures cells, {len(mids.get('hard', []))} hard days, {len(out)} prices, {len(checks)} checks"
               + (f", median STL-CHI cash {med:+.2f}" if diffs else ""))
 
 
