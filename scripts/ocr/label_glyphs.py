@@ -20,6 +20,10 @@ written for checking every fraction by eye. Wrong ones go into
 <work_dir>/glyph_fixes.csv (month,row,col,glyph,label) and the step is re-run:
 
     python3 scripts/ocr/label_glyphs.py model <glyphs.npz> <work_dir> <model.npz>
+
+Instead of step 3's numerator / denominator clusters, the fractions can be
+clustered whole (`fracwhole <glyphs.npz> <work_dir> [k]`, then
+<work_dir>/fraction_labels.json: cluster id -> '1/8' ... '7/8' or '?').
 """
 import csv
 import json
@@ -94,6 +98,22 @@ def cmd_fractions(gpath, wdir):
         montage(z, [(c, F[i]) for c, i in groups], wdir / f"{name}.png")
 
 
+def cmd_fracwhole(gpath, wdir, k=60):
+    """Cluster the fraction glyphs on their whole-glyph features instead of
+    numerator / denominator crops (MPLS 1899-1900: bold and light fractions
+    mixed, where the crops cluster badly). Write <work_dir>/fraction_labels.json
+    (cluster id -> '1/8' ... '7/8', '?', or any other glyph label for a cluster
+    that is not a fraction, e.g. 'W' for touching digit pairs); `model` then uses it."""
+    z = dict(np.load(gpath))  # load once: indexing an NpzFile re-reads the array
+    pred = fraction_mask(z, wdir)
+    F = np.where(pred == "F")[0]
+    np.save(wdir / "fraction_index.npy", F)
+    lab, cent = kmeans(z["feat"][F], k, 1)
+    np.save(wdir / "fraction_clusters.npy", lab)
+    montage(z, [(c, F[i]) for c, i in ordered(z["feat"][F], lab, cent, k, np.random.RandomState(0))],
+            wdir / "fraction.png")
+
+
 def cmd_model(gpath, wdir, mpath, cap=150, fcap=400):
     z = dict(np.load(gpath))  # load once: indexing an NpzFile re-reads the array
     rec = z["rec"]
@@ -101,7 +121,8 @@ def cmd_model(gpath, wdir, mpath, cap=150, fcap=400):
     F = np.load(wdir / "fraction_index.npy")
     half = z["parts"].shape[1] // 2
     parts = {}
-    for name, sl in (("numerator", slice(0, half)), ("denominator", slice(half, None))):
+    whole = (wdir / "fraction_labels.json").exists()  # from `fracwhole`
+    for name, sl in () if whole else (("numerator", slice(0, half)), ("denominator", slice(half, None))):
         lab = np.load(wdir / f"{name}_clusters.npy")
         L = {int(a): b for a, b in json.load(open(wdir / f"{name}_labels.json")).items()}
         y = np.array([L[int(c)] for c in lab], dtype=object)
@@ -109,7 +130,13 @@ def cmd_model(gpath, wdir, mpath, cap=150, fcap=400):
         p, _, _ = knn(X[y != "?"], y[y != "?"], X, 7)
         parts[name] = p
     label = pred.astype(object).copy()
-    label[F] = [f"{a}/{b}" for a, b in zip(parts["numerator"], parts["denominator"])]
+    if whole:
+        L = {int(a): b for a, b in json.load(open(wdir / "fraction_labels.json")).items()}
+        y = np.array([L[int(c)] for c in np.load(wdir / "fraction_clusters.npy")], dtype=object)
+        X = z["feat"][F]
+        label[F], _, _ = knn(X[y != "?"], y[y != "?"], X, 7)
+    else:
+        label[F] = [f"{a}/{b}" for a, b in zip(parts["numerator"], parts["denominator"])]
     fixes = wdir / "glyph_fixes.csv"
     if fixes.exists():
         key = {(str(r["month"]), int(r["row"]), int(r["col"]), int(r["gi"])): i for i, r in enumerate(rec)}
@@ -156,6 +183,8 @@ if __name__ == "__main__":
         cmd_cluster(g, w, int(sys.argv[4]) if len(sys.argv) > 4 else 140)
     elif cmd == "fractions":
         cmd_fractions(g, w)
+    elif cmd == "fracwhole":
+        cmd_fracwhole(g, w, int(sys.argv[4]) if len(sys.argv) > 4 else 60)
     elif cmd == "model":
         cmd_model(g, w, sys.argv[4])
     elif cmd == "splitmodel":

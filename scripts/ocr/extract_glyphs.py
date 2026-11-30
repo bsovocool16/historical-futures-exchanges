@@ -55,6 +55,13 @@ def main(cfg_path):
                 if col == "date":
                     b = (max(b[1] - cfg.get("date_tail", DATE_TAIL), 0), b[1])
                 win, wcy = page.cell_window(u, b, cy + drift[ci], *p.get("cell_pad", cfg.get("cell_pad", (4, 3))))  # a page may override
+                if cfg.get("cell_clip"):
+                    # blank the window above cy - a and below cy + b: on tightly set pages a fraction
+                    # can touch the one in the row above or below, joining the two into one component
+                    a, bb = cfg["cell_clip"]
+                    win = win.copy()
+                    win[:max(int(round(wcy - a)), 0)] = 255
+                    win[int(round(wcy + bb)) + 1:] = 255
                 gs, lab, line = glyphs.segment(win, wcy)
                 for gi, g in enumerate(gs):
                     recs.append((p["month"], p["page"], ri, ci, gi, g["x0"] + b[0], g["x1"] + b[0]))
