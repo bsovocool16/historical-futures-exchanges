@@ -158,6 +158,7 @@ const resolve = n => { const p = document.createElement('i'); p.style.color = `v
 const st = { i: 0, mode: 'mean', sm: 1, playing: false, exag: 1, speed: 12, band: true };
 
 const LAYER = (location.hash.match(/layer=(\w+)/) || [])[1] || '';
+addEventListener('hashchange', () => { if (((location.hash.match(/layer=(\w+)/) || [])[1] || '') !== LAYER) location.reload(); });
 fetch(LAYER ? `par_${LAYER}.json` : 'terrain_data.json').then(r => r.json()).then(start).catch(e => { $('stage').innerHTML = '<p class="err">Could not load the data file. Serve this folder over http (python3 -m http.server) and reload.</p>'; console.error(e); });
 
 function start(D) {
@@ -192,7 +193,11 @@ function start(D) {
     const med = a => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
     const stats = live.map(h => { const v = D.series[h.code].mean.filter(q => q != null); return { h, n: v.length, avg: v.reduce((a, b) => a + b, 0) / v.length, near: med(v.map(Math.abs)), pos: v.filter(q => q > 0).length / v.length }; });
     const say = o => Math.abs(o.avg) > 2 ? `${o.h.name} ${o.h.grade} stood ${sgn(o.avg)} ${o.avg > 0 ? 'above' : 'below'} Chicago less freight on average` : `${o.h.name} ${o.h.grade} stayed within about ${o.near.toFixed(1)}¢ of Chicago less freight in a typical week`;
-    $('headline').textContent = stats.length ? 'At par, ' + stats.map(say).join('; ') : D.title + ': waiting for hub data';
+    const close = stats.filter(o => Math.abs(o.avg) <= 2), far = stats.filter(o => Math.abs(o.avg) > 2);
+    const nm = a => a.length > 1 ? a.slice(0, -1).map(o => o.h.name).join(', ') + ' and ' + a.at(-1).h.name : a[0].h.name;
+    const rng = a => { const v = a.map(o => o.near); const lo = Math.min(...v), hi = Math.max(...v); return lo.toFixed(0) === hi.toFixed(0) ? `about ${hi.toFixed(1)}¢` : `about ${Math.round(lo)}–${Math.round(hi)}¢`; };
+    const parts = [...(close.length ? [`${nm(close)} ${close.length > 1 ? 'stayed' : 'stayed'} within ${rng(close)} of Chicago less freight in a typical week`] : []), ...far.map(say)];
+    $('headline').textContent = stats.length ? 'At par, ' + parts.join('; ') : D.title + ': waiting for hub data';
     $('lede').textContent = `${D.title}. Sea level is Chicago's cash price for the same grade that week, less the cost of shipping the wheat between the two markets. With grade held equal, what is left is dislocation (and freight measured imperfectly).` + (stats.length ? '' : ' St. Louis and Toledo join this layer when their series land.');
     $('figs').innerHTML = stats.flatMap(o => [[sgn(o.avg), `mean ${o.h.name} elevation, ${o.n} weeks`], [Math.round(o.pos * 100) + '%', `of ${o.h.name} weeks above Chicago less freight`]]).slice(0, 4)
       .map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
