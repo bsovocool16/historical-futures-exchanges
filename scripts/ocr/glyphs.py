@@ -44,7 +44,8 @@ PITCH_SPECKS = False  # with INT_PITCH: specks (<= 5 px) and thin slivers betwee
 DOLLAR_GAP = None  # with INT_PITCH: a number whose first piece is a narrow full-height '1' (<= DOLLAR_W px)
 DOLLAR_W = 12      # followed by a gap of >= DOLLAR_GAP px (the decimal point, dropped as a speck) is a
 #                    price of $1 or more printed '1.05'; the '1' is its own glyph and the pitch cut starts
-#                    after the point (MPLS 1897-98)
+#                    after the point (MPLS 1897-98); what follows must be at least INT_DIGITS digits
+#                    wide. 1898 prints '100 3/4' with no point, so its layout sets a small gap
 
 
 def _box(lab, ids):
@@ -102,6 +103,7 @@ def _pitch_cell(lab, comps, line):
             continue
         if (DOLLAR_GAP and len(seg) > 1 and seg[0]["x1"] - seg[0]["x0"] <= DOLLAR_W
                 and seg[1]["x0"] - seg[0]["x1"] >= DOLLAR_GAP
+                and max(c["x1"] for c in seg[1:]) - seg[1]["x0"] >= INT_DIGITS * INT_PITCH - 4
                 and starts_full(np.isin(lab, [seg[0]["id"]]), seg[0]["x0"])):
             plan.append(("ids", [seg[0]["id"]]))
             seg = seg[1:]

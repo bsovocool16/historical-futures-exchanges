@@ -23,7 +23,7 @@
   "SPLIT_FLAT_W": 24,
   "INT_PITCH": 14.5,
   "LINE_H": 23,
-  "DOLLAR_GAP": 12,
+  "DOLLAR_GAP": 2,
   "PITCH_SPECKS": true
  },
  "merge_fractions_with_model": true,
