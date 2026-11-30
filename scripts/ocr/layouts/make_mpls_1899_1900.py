@@ -91,7 +91,7 @@ def main():
             "cell_clip": [13, 17],
             "weekly_totals": False,
             "min_row_prices": 3,
-            "glyph_params": {"DIGIT_H": [18, 26], "FRAC_MAX_W": 32, "FRAC_GAP": 10, "SPLIT_W": 32, "SPLIT_LEFT_RUN": [17, 18], "NUM_DEN_MERGE": 4, "SPLIT_RUN_PENALTY": 10, "DASH_NOMERGE": True, "ARC_MAX_W": 9,
+            "glyph_params": {"INT_PITCH": 15.5, "DIGIT_H": [18, 26], "FRAC_MAX_W": 32, "FRAC_GAP": 10, "SPLIT_W": 32, "SPLIT_LEFT_RUN": [20, 18], "NUM_DEN_MERGE": 4, "SLIVER_W": 6, "SPLIT_RUN_PENALTY": 10, "DASH_NOMERGE": True, "ARC_MAX_W": 9,
                              "ARC_GAP": 7, "THIN_RULE_H": 12, "MIN_GLYPH_W": 3, "MAX_GLYPH_W": 24},
             "merge_fractions_with_model": True,
             "merge_model": "scripts/ocr/models/mpls1899_merge.npz",

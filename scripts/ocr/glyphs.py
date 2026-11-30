@@ -40,6 +40,8 @@ INT_DIGITS = 2
 SPLIT_LEFT_RUN = None  # (min_w, run): also cut a glyph at least min_w px wide whose left 5 columns hold
 #                        an unbroken ink run `run` px tall: a full digit touching a fraction or a digit
 #                        (a fraction's left side is a numerator over a slash end, no tall run)
+SLIVER_W = None  # a full-height piece at most this wide joins the full-height piece right after it
+SLIVER_DIGIT_W = 18  # (within 2 px, together no wider than this): a digit's left edge broken off
 NUM_DEN_MERGE = None  # if set (px), after splitting: a piece ending at least this far above the baseline
 #                       (a numerator, with or without its slash) joins the next piece if that one reaches
 #                       the baseline (the denominator), within FRAC_MAX_W and FRAC_GAP (MPLS 1899-1900); any
@@ -224,6 +226,20 @@ def segment(win, cy, half_pitch=14.5):
                     and max(p["y1"] - p["y0"], g["y1"] - g["y0"]) >= 0.8 * lh
                     and min(p["y1"] - p["y0"], g["y1"] - g["y0"]) >= 0.4 * lh
                     and abs(p["y1"] - line[1]) <= 3 and abs(g["y1"] - line[1]) <= 3):
+                p["x1"] = g["x1"]; p["y0"] = min(p["y0"], g["y0"]); p["y1"] = max(p["y1"], g["y1"])
+                p["ids"] += g["ids"]
+            else:
+                out.append(g)
+        groups = out
+    if SLIVER_W and line:  # the thin left edge of a digit broken off its body (MPLS 1899-1900 6s and 0s)
+        lh, out = line[1] - line[0], []
+        for g in groups:
+            p = out[-1] if out else None
+            if (p and not dash(p) and not dash(g) and p["x1"] - p["x0"] <= SLIVER_W and g["x0"] - p["x1"] <= 2
+                    and g["x1"] - p["x0"] <= SLIVER_DIGIT_W
+                    and min(p["y1"] - p["y0"], g["y1"] - g["y0"]) >= 0.6 * lh
+                    and abs(p["y1"] - line[1]) <= 3 and abs(g["y1"] - line[1]) <= 3
+                    and abs(p["y0"] - line[0]) <= 4 and abs(g["y0"] - line[0]) <= 4):
                 p["x1"] = g["x1"]; p["y0"] = min(p["y0"], g["y0"]); p["y1"] = max(p["y1"], g["y1"])
                 p["ids"] += g["ids"]
             else:
