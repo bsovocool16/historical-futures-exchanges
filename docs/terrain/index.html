@@ -32,7 +32,7 @@ h1{font-weight:800;font-size:clamp(30px,4.2vw,46px);line-height:1.05;letter-spac
 .lab b{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
 .lab.pending{color:var(--soft);background:none;border:none;font-size:13px;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
 .lab.route{color:var(--mag);background:none;border:none;font-size:13px;font-weight:600;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
-.legend{position:absolute;top:16px;left:max(16px,env(safe-area-inset-left,0px));width:300px;background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--rule);border-radius:4px;padding:14px 16px;font-size:14px}
+.legend{position:absolute;top:16px;left:max(16px,env(safe-area-inset-left,0px));width:300px;max-height:calc(100% - 32px);overflow:auto;background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--rule);border-radius:4px;padding:14px 16px;font-size:14px}
 .legend .date{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .legend .gap{color:var(--soft);font-size:13px;min-height:1.2em}
 .hubrow{border-top:1px solid var(--rule);margin-top:10px;padding-top:8px}
@@ -115,6 +115,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
       <li>Grades differ: Minneapolis is No. 1 Northern, Chicago is Regular No. 2. The Northern premium lifts the Minneapolis ground, so part of every hill is grade, not dislocation.</li>
       <li>Minneapolis freight is the published all-rail tariff, which railroads often cut, and the lake route via Duluth is not in yet. A lower actual rate would lower the implied level and raise the hills.</li>
       <li>Milwaukee freight is the difference between the Milwaukee and Chicago lake rates to Buffalo, usually a fraction of a cent. In weeks with no lake quote (winter), the season's median difference is used; that fill-in is an assumption: the legend flags it, and magenta ticks along the top of the timeline mark every day on an assumed or reported (not published) rate.</li>
+      <li>Duluth freight is the Duluth-to-Buffalo lake rate minus the Chicago-to-Buffalo rate, since Duluth wheat went east, not to Chicago. Winter days use the season median (assumed); 1893 has no weekly rates, so Duluth is absent that year. Duluth is No. 1 Northern, a grade above Chicago, so its ground includes a grade premium.</li>
       <li>Milwaukee is No. 2 spring until November 1897 and No. 1 Northern after, so its grade gap to Chicago changes at that date.</li>
       <li>From 20 July 1886 the tariff table prints no wheat rate, so the rest of 1886 uses the 4½¢/bu the Minneapolis report says "ruled". That switch drops sea level by 6¢ overnight; the legend says which rate is in use.</li>
       <li>Chicago is the midpoint of the printed daily low and high; Minneapolis is the close or single quote. OCR error is about 1 cell in 150 at most.</li>
@@ -172,11 +173,11 @@ function start(D) {
     const m = D.series[lead.code].mean.filter(v => v != null), fr = D.series[lead.code].front;
     const pos = m.filter(v => v > 0).length / m.length;
     let lo = 0; fr.forEach((v, i) => { if (v != null && (fr[lo] == null || v < fr[lo])) lo = i; });
-    const h2 = live[1], m2 = h2 ? D.series[h2.code].mean.filter(v => v != null) : [];
     const med = a => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
-    const near2 = h2 ? med(m2.map(Math.abs)) : 0;
+    const others = live.slice(1).map(h => { const v = D.series[h.code].mean.filter(q => q != null); return { h, v, near: med(v.map(Math.abs)) }; }).sort((a, b) => a.near - b.near);
+    const h2 = others[0]?.h, m2 = others[0]?.v || [], near2 = others[0]?.near || 0;
     $('headline').textContent = `${lead.name} wheat stood above Chicago less freight on ${Math.round(pos * 100)}% of trading days` + (h2 ? `; ${h2.name} sat almost at sea level` : '');
-    $('lede').textContent = `Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the cost of shipping the wheat there. ${lead.name} ground rises above it in nearly every year extracted so far, with its highest peaks in early 1889 and the May 1898 Leiter squeeze` + (h2 ? `, while ${h2.name}, a short lake trip from Chicago, stays within about ${near2.toFixed(1)}¢ of it on a typical day. The deepest basin is spring 1893, when Chicago's May contract ran away from every other market.` : '.');
+    $('lede').textContent = `Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the cost of shipping the wheat there. ${lead.name} ground rises above it in nearly every year extracted so far, with its highest peaks in early 1889 and the May 1898 Leiter squeeze` + (h2 ? `, while ${others.map(o => o.h.name).join(' and ')} ${others.length > 1 ? 'stay' : 'stays'} close to it: ${others.map(o => `${o.h.name} within about ${o.near.toFixed(1)}¢`).join(', ')} on a typical day. The deepest basin is spring 1893, when Chicago's May contract ran away from every other market.` : '.');
     const avg = m.reduce((a, b) => a + b, 0) / m.length, avg2 = h2 ? m2.reduce((a, b) => a + b, 0) / m2.length : null;
     $('figs').innerHTML = [
       [sgn(avg), `mean ${lead.name} elevation, all matched months`],
@@ -185,7 +186,7 @@ function start(D) {
       [sgn(fr[lo]), `deepest point, ${lead.name}, ${fmtDate(D.dates[lo])}`]
     ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
   }
-  $('srcline').textContent = `Source: annual reports of the Chicago Board of Trade (${D.chicago_years[0]}–${D.chicago_years.at(-1)}) the Minneapolis Chamber of Commerce and the Milwaukee Chamber of Commerce; ICC, Railways in the United States in 1902, Table LVI (St. Paul rail tariff); Milwaukee and Chicago Buffalo lake rates from the same annual reports. State lines: ${bm.source}. Built by scripts/terrain/build_terrain.py.`;
+  $('srcline').textContent = `Source: annual reports of the Chicago Board of Trade (${D.chicago_years[0]}–${D.chicago_years.at(-1)}) the Minneapolis and Milwaukee Chambers of Commerce and the Duluth Board of Trade; ICC, Railways in the United States in 1902, Table LVI (St. Paul rail tariff); Milwaukee, Duluth and Chicago lake rates to Buffalo from the same annual reports. State lines: ${bm.source}. Built by scripts/terrain/build_terrain.py.`;
 
   // hub table
   $('hubtable').querySelector('tbody').innerHTML = [{ ...D.datum, datum: true }, ...D.hubs].map(h => {
@@ -336,6 +337,7 @@ function start(D) {
       if (st.mode === 'mean' && st.sm === 1) items.splice(3, 0, ['Implied level', S.chicago[i] == null ? '–' : c2(S.chicago[i] + h.freight_sign * S.freight[i])]);
       items.forEach(([a, b]) => { const x = document.createElement('span'); x.textContent = a; const y = document.createElement('span'); y.textContent = b; sum.append(x, y); });
       if (st.mode === 'front' || st.sm > 1) { const x = document.createElement('span'); x.textContent = 'Prices shown are the all-months daily means'; x.style.gridColumn = '1/-1'; sum.append(x); }
+      if (v == null) { name.textContent = `${h.name}: no quote this day`; row.append(name); $('hubrows').append(row); return; }
       row.append(name, val, sum); $('hubrows').append(row);
     });
     $('tl').setAttribute('aria-valuemax', N - 1); $('tl').setAttribute('aria-valuenow', i); $('tl').setAttribute('aria-valuetext', fmtDate(d));
@@ -361,7 +363,7 @@ function start(D) {
     // label the longest run of years without hub data
     let run = [], best = [];
     yrs.forEach(yy => { if (!have.has(yy)) { run.push(yy); if (run.length > best.length) best = [...run]; } else run = []; });
-    if (best.length >= 2) { const a = x(Date.UTC(best[0], 0, 1)), b = x(Date.UTC(best.at(-1) + 1, 0, 1)); s += `<text x="${(a + b) / 2}" y="${y(0) - 8}" text-anchor="middle">${W < 560 ? 'not extracted' : 'hub data not extracted yet'}</text>`; }
+    if (best.length >= 2) { const a = x(Date.UTC(best[0], 0, 1)), b = x(Date.UTC(best.at(-1) + 1, 0, 1)); s += `<text x="${(a + b) / 2}" y="${H - B - 8}" text-anchor="middle" dy="0">${W < 560 ? 'not extracted' : 'hub data not extracted yet'}</text>`; }
     // tariff-basis shading
     live.forEach(h => { const S = D.series[h.code]; let a = null;
       S.fbasis.forEach((b, i) => { const rep = b != null && /reported|median/.test(D.freight_bases[b]);

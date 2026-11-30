@@ -34,7 +34,18 @@
       "name": "Duluth",
       "lat": 46.79,
       "lon": -92.1,
-      "freight_sign": -1
+      "freight_sign": -1,
+      "futures_grade": [
+        "No. 1 Northern"
+      ],
+      "freight": {
+        "file": "freight_rates_lake_duluth_chicago_differential.csv",
+        "route": "Duluth and Chicago to Buffalo by lake (difference of the two rates)",
+        "rate_types": [
+          "lake differential at Buffalo (weekly)"
+        ],
+        "fill_season_median": true
+      }
     },
     {
       "code": "MILW",

@@ -14,7 +14,9 @@ Prices: Chicago is the midpoint of the printed low @ high, or the single quote;
 a hub is the close, else the single quote, else the midpoint of a printed
 close range, else of a low @ high range. Freight is the first rate type listed
 for the hub that has a rate in force that day (published tariff first), and the
-type used is kept per row.
+type used is kept per row. With "fill_season_median": true, days with no rate
+in force (e.g. lake closed) get that year's median of the first rate type,
+flagged as assumed.
 
 Writes
   data/processed/terrain_deviation.csv   one row per hub x day x delivery month
@@ -80,6 +82,13 @@ def freight_for(dates, spec):
                 rate[x.strftime("%Y-%m-%d")] = float(hit.rate_cents_per_bushel.max())
                 kind[x.strftime("%Y-%m-%d")] = rt
                 break
+        else:
+            # optional: outside the shipping season, the year's median of the first rate type (an assumption)
+            if spec.get("fill_season_median"):
+                f = fr[(fr.rate_type == spec["rate_types"][0]) & (fr.effective_from.str[:4] == str(x.year))]
+                if len(f):
+                    rate[x.strftime("%Y-%m-%d")] = float(f.rate_cents_per_bushel.median())
+                    kind[x.strftime("%Y-%m-%d")] = "season median of " + spec["rate_types"][0] + " (assumed)"
     return rate, kind
 
 

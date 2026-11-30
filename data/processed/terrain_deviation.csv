@@ -1,4 +1,1612 @@
 hub,date,contract_month,local,price_basis,chicago,freight,freight_basis,implied,deviation
+DLTH,1892-01-02,1892-05,92.5,close,95.25,1.0,season median of lake differential at Buffalo (weekly) (assumed),94.25,-1.75
+DLTH,1892-01-04,1892-05,92.25,close,94.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),93.4375,-1.1875
+DLTH,1892-01-05,1892-05,92.875,close,94.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),93.5,-0.625
+DLTH,1892-01-06,1892-05,93.75,close,95.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),94.3125,-0.5625
+DLTH,1892-01-07,1892-05,91.75,close,94.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),93.0625,-1.3125
+DLTH,1892-01-08,1892-05,91.375,close,92.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.75,-0.375
+DLTH,1892-01-09,1892-05,91.375,close,93.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),92.1875,-0.8125
+DLTH,1892-01-11,1892-05,90.0,close,92.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.0625,-1.0625
+DLTH,1892-01-12,1892-05,89.25,close,90.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.75,-0.5
+DLTH,1892-01-13,1892-05,91.125,close,91.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.1875,0.9375
+DLTH,1892-01-14,1892-05,90.25,close,91.6875,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.6875,-0.4375
+DLTH,1892-01-15,1892-05,88.5,close,90.125,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.125,-0.625
+DLTH,1892-01-16,1892-05,89.5,close,90.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.75,-0.25
+DLTH,1892-01-18,1892-05,89.625,close,91.6875,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.6875,-1.0625
+DLTH,1892-01-19,1892-05,90.5,close,91.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.1875,0.3125
+DLTH,1892-01-20,1892-05,91.0,close,92.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.0,0.0
+DLTH,1892-01-21,1892-05,90.5,close,92.625,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.625,-1.125
+DLTH,1892-01-22,1892-05,90.0,close,92.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.3125,-1.3125
+DLTH,1892-01-23,1892-05,90.375,close,92.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.0625,-0.6875
+DLTH,1892-01-25,1892-05,90.375,close,92.375,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.375,-1.0
+DLTH,1892-01-26,1892-05,90.0,close,91.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.75,-0.75
+DLTH,1892-01-27,1892-05,89.75,close,91.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.4375,-0.6875
+DLTH,1892-01-28,1892-05,90.0,close,91.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.0,0.0
+DLTH,1892-01-29,1892-05,89.5,close,91.25,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.25,-0.75
+DLTH,1892-01-30,1892-05,88.875,close,90.375,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.375,-0.5
+DLTH,1892-02-01,1892-05,88.75,close,90.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.3125,-0.5625
+DLTH,1892-02-02,1892-05,87.5,close,89.625,1.0,season median of lake differential at Buffalo (weekly) (assumed),88.625,-1.125
+DLTH,1892-02-03,1892-05,86.5,close,88.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),87.5,-1.0
+DLTH,1892-02-04,1892-05,87.25,close,88.8125,1.0,season median of lake differential at Buffalo (weekly) (assumed),87.8125,-0.5625
+DLTH,1892-02-05,1892-05,89.5,close,90.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.5,0.0
+DLTH,1892-02-06,1892-05,89.5,close,92.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.3125,-1.8125
+DLTH,1892-02-08,1892-05,89.5,close,91.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.0,-0.5
+DLTH,1892-02-09,1892-05,87.875,close,90.625,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.625,-1.75
+DLTH,1892-02-10,1892-05,88.0,close,89.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),88.1875,-0.1875
+DLTH,1892-02-11,1892-05,88.0,close,89.875,1.0,season median of lake differential at Buffalo (weekly) (assumed),88.875,-0.875
+DLTH,1892-02-13,1892-05,89.25,close,90.875,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.875,-0.625
+DLTH,1892-02-15,1892-05,90.5,close,91.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.75,-0.25
+DLTH,1892-02-16,1892-05,89.5,close,92.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.4375,-1.9375
+DLTH,1892-02-17,1892-05,90.625,close,92.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.0625,-0.4375
+DLTH,1892-02-18,1892-05,92.75,close,94.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),93.0,-0.25
+DLTH,1892-02-19,1892-05,92.0,close,94.125,1.0,season median of lake differential at Buffalo (weekly) (assumed),93.125,-1.125
+DLTH,1892-02-20,1892-05,91.5,close,93.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),92.75,-1.25
+DLTH,1892-02-23,1892-05,90.375,close,92.625,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.625,-1.25
+DLTH,1892-02-24,1892-05,91.0,close,92.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),91.75,-0.75
+DLTH,1892-02-25,1892-05,90.5,close,93.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),92.0,-1.5
+DLTH,1892-02-26,1892-05,90.0,close,91.875,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.875,-0.875
+DLTH,1892-02-27,1892-05,88.5,close,91.25,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.25,-1.75
+DLTH,1892-02-29,1892-05,88.0,close,90.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.4375,-1.4375
+DLTH,1892-03-01,1892-05,88.125,close,90.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.1875,-1.0625
+DLTH,1892-03-02,1892-05,89.875,close,91.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.1875,-0.3125
+DLTH,1892-03-03,1892-05,88.625,close,91.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),90.0,-1.375
+DLTH,1892-03-04,1892-05,88.625,close,90.8125,1.0,season median of lake differential at Buffalo (weekly) (assumed),89.8125,-1.1875
+DLTH,1892-03-05,1892-05,87.625,close,89.8125,1.0,season median of lake differential at Buffalo (weekly) (assumed),88.8125,-1.1875
+DLTH,1892-03-07,1892-05,86.625,close,88.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),87.4375,-0.8125
+DLTH,1892-03-08,1892-05,86.875,close,88.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),87.0625,-0.1875
+DLTH,1892-03-09,1892-05,87.5,close,89.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),88.1875,-0.6875
+DLTH,1892-03-10,1892-05,87.25,close,88.8125,1.0,season median of lake differential at Buffalo (weekly) (assumed),87.8125,-0.5625
+DLTH,1892-03-11,1892-05,86.0,close,88.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),87.0,-1.0
+DLTH,1892-03-12,1892-05,85.75,close,87.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),86.1875,-0.4375
+DLTH,1892-03-14,1892-05,85.0,close,87.125,1.0,season median of lake differential at Buffalo (weekly) (assumed),86.125,-1.125
+DLTH,1892-03-15,1892-05,83.75,close,85.5625,1.0,season median of lake differential at Buffalo (weekly) (assumed),84.5625,-0.8125
+DLTH,1892-03-16,1892-05,84.625,close,85.9375,1.0,season median of lake differential at Buffalo (weekly) (assumed),84.9375,-0.3125
+DLTH,1892-03-17,1892-05,83.25,close,85.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),84.4375,-1.1875
+DLTH,1892-03-18,1892-05,83.625,close,84.25,1.0,season median of lake differential at Buffalo (weekly) (assumed),83.25,0.375
+DLTH,1892-03-19,1892-05,83.875,close,84.625,1.0,season median of lake differential at Buffalo (weekly) (assumed),83.625,0.25
+DLTH,1892-03-21,1892-05,82.5,close,84.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),83.0625,-0.5625
+DLTH,1892-03-22,1892-05,82.25,close,83.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),82.0625,0.1875
+DLTH,1892-03-23,1892-05,80.75,close,82.5625,1.0,season median of lake differential at Buffalo (weekly) (assumed),81.5625,-0.8125
+DLTH,1892-03-24,1892-05,80.0,close,80.875,1.0,season median of lake differential at Buffalo (weekly) (assumed),79.875,0.125
+DLTH,1892-03-25,1892-05,81.5,close,81.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),80.5,1.0
+DLTH,1892-03-26,1892-05,80.0,close,81.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),80.0,0.0
+DLTH,1892-03-28,1892-05,78.5,close,79.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.5,0.0
+DLTH,1892-03-29,1892-05,79.25,close,79.625,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.625,0.625
+DLTH,1892-03-30,1892-05,78.5,close,79.9375,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.9375,-0.4375
+DLTH,1892-03-31,1892-05,78.0,close,78.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.3125,0.6875
+DLTH,1892-04-01,1892-05,79.375,close,78.8125,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.8125,1.5625
+DLTH,1892-04-01,1892-07,81.5,close,79.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.3125,3.1875
+DLTH,1892-04-02,1892-05,78.5,close,78.8125,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.8125,0.6875
+DLTH,1892-04-02,1892-07,80.5,close,79.375,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.375,2.125
+DLTH,1892-04-04,1892-05,79.0,close,78.5625,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.5625,1.4375
+DLTH,1892-04-04,1892-07,81.0,close,79.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.1875,2.8125
+DLTH,1892-04-06,1892-05,79.5,close,79.375,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.375,1.125
+DLTH,1892-04-06,1892-07,81.5,close,79.9375,1.0,season median of lake differential at Buffalo (weekly) (assumed),78.9375,2.5625
+DLTH,1892-04-07,1892-05,80.5,close,80.375,1.0,season median of lake differential at Buffalo (weekly) (assumed),79.375,1.125
+DLTH,1892-04-07,1892-07,82.625,close,80.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),79.4375,3.1875
+DLTH,1892-04-08,1892-05,83.625,close,83.125,1.0,season median of lake differential at Buffalo (weekly) (assumed),82.125,1.5
+DLTH,1892-04-08,1892-07,85.875,close,83.0,1.0,season median of lake differential at Buffalo (weekly) (assumed),82.0,3.875
+DLTH,1892-04-09,1892-05,82.0,close,84.375,1.0,season median of lake differential at Buffalo (weekly) (assumed),83.375,-1.375
+DLTH,1892-04-09,1892-07,84.0,close,84.5625,1.0,season median of lake differential at Buffalo (weekly) (assumed),83.5625,0.4375
+DLTH,1892-04-11,1892-05,80.25,close,82.9375,1.0,season median of lake differential at Buffalo (weekly) (assumed),81.9375,-1.6875
+DLTH,1892-04-11,1892-07,82.25,close,83.125,1.0,season median of lake differential at Buffalo (weekly) (assumed),82.125,0.125
+DLTH,1892-04-12,1892-05,79.5,close,80.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),79.1875,0.3125
+DLTH,1892-04-12,1892-07,81.5,close,80.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),79.5,2.0
+DLTH,1892-04-13,1892-05,81.625,close,81.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),80.3125,1.3125
+DLTH,1892-04-13,1892-07,83.625,close,81.5625,1.0,season median of lake differential at Buffalo (weekly) (assumed),80.5625,3.0625
+DLTH,1892-04-14,1892-05,80.25,close,81.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),80.0625,0.1875
+DLTH,1892-04-14,1892-07,82.25,close,81.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),80.1875,2.0625
+DLTH,1892-04-16,1892-05,80.25,close,80.25,-0.75,lake differential at Buffalo (weekly),81.0,-0.75
+DLTH,1892-04-16,1892-07,82.25,close,80.25,-0.75,lake differential at Buffalo (weekly),81.0,1.25
+DLTH,1892-04-18,1892-05,81.25,close,80.6875,-0.75,lake differential at Buffalo (weekly),81.4375,-0.1875
+DLTH,1892-04-18,1892-07,83.25,close,80.8125,-0.75,lake differential at Buffalo (weekly),81.5625,1.6875
+DLTH,1892-04-19,1892-05,80.0,close,80.8125,-0.75,lake differential at Buffalo (weekly),81.5625,-1.5625
+DLTH,1892-04-19,1892-07,82.0,close,80.5625,-0.75,lake differential at Buffalo (weekly),81.3125,0.6875
+DLTH,1892-04-20,1892-05,80.625,close,80.4375,-0.75,lake differential at Buffalo (weekly),81.1875,-0.5625
+DLTH,1892-04-20,1892-07,82.625,close,80.25,-0.75,lake differential at Buffalo (weekly),81.0,1.625
+DLTH,1892-04-21,1892-05,80.5,close,80.9375,-0.75,lake differential at Buffalo (weekly),81.6875,-1.1875
+DLTH,1892-04-21,1892-07,81.75,close,80.9375,-0.75,lake differential at Buffalo (weekly),81.6875,0.0625
+DLTH,1892-04-22,1892-05,80.75,close,81.0,-0.75,lake differential at Buffalo (weekly),81.75,-1.0
+DLTH,1892-04-22,1892-07,83.25,close,80.9375,-0.75,lake differential at Buffalo (weekly),81.6875,1.5625
+DLTH,1892-04-23,1892-05,80.75,close,80.75,0.75,lake differential at Buffalo (weekly),80.0,0.75
+DLTH,1892-04-23,1892-07,83.25,close,80.625,0.75,lake differential at Buffalo (weekly),79.875,3.375
+DLTH,1892-04-25,1892-05,81.0,close,81.1875,0.75,lake differential at Buffalo (weekly),80.4375,0.5625
+DLTH,1892-04-25,1892-07,83.5,close,81.1875,0.75,lake differential at Buffalo (weekly),80.4375,3.0625
+DLTH,1892-04-26,1892-05,80.75,close,81.4375,0.75,lake differential at Buffalo (weekly),80.6875,0.0625
+DLTH,1892-04-26,1892-07,83.75,close,81.375,0.75,lake differential at Buffalo (weekly),80.625,3.125
+DLTH,1892-04-27,1892-05,80.5,close,81.4375,0.75,lake differential at Buffalo (weekly),80.6875,-0.1875
+DLTH,1892-04-27,1892-07,82.5,close,81.6875,0.75,lake differential at Buffalo (weekly),80.9375,1.5625
+DLTH,1892-04-28,1892-05,80.25,close,80.625,0.75,lake differential at Buffalo (weekly),79.875,0.375
+DLTH,1892-04-28,1892-07,82.75,close,80.9375,0.75,lake differential at Buffalo (weekly),80.1875,2.5625
+DLTH,1892-04-29,1892-05,80.5,close,80.5625,0.75,lake differential at Buffalo (weekly),79.8125,0.6875
+DLTH,1892-04-29,1892-07,83.0,close,81.0625,0.75,lake differential at Buffalo (weekly),80.3125,2.6875
+DLTH,1892-04-30,1892-05,80.5,close,80.75,0.75,lake differential at Buffalo (weekly),80.0,0.5
+DLTH,1892-04-30,1892-07,83.0,close,81.25,0.75,lake differential at Buffalo (weekly),80.5,2.5
+DLTH,1892-05-02,1892-07,82.0,close,81.1875,0.75,lake differential at Buffalo (weekly),80.4375,1.5625
+DLTH,1892-05-03,1892-07,82.5,close,81.0625,0.75,lake differential at Buffalo (weekly),80.3125,2.1875
+DLTH,1892-05-04,1892-07,83.0,close,81.5,0.75,lake differential at Buffalo (weekly),80.75,2.25
+DLTH,1892-05-05,1892-07,85.25,close,83.0,0.75,lake differential at Buffalo (weekly),82.25,3.0
+DLTH,1892-05-06,1892-07,83.25,close,82.75,0.75,lake differential at Buffalo (weekly),82.0,1.25
+DLTH,1892-05-07,1892-07,84.0,close,82.5625,1.5,lake differential at Buffalo (weekly),81.0625,2.9375
+DLTH,1892-05-09,1892-07,84.5,close,83.5625,1.5,lake differential at Buffalo (weekly),82.0625,2.4375
+DLTH,1892-05-10,1892-07,83.5,close,82.4375,1.5,lake differential at Buffalo (weekly),80.9375,2.5625
+DLTH,1892-05-11,1892-07,83.0,close,82.0625,1.5,lake differential at Buffalo (weekly),80.5625,2.4375
+DLTH,1892-05-12,1892-07,83.5,close,81.625,1.5,lake differential at Buffalo (weekly),80.125,3.375
+DLTH,1892-05-13,1892-07,84.0,close,82.125,1.5,lake differential at Buffalo (weekly),80.625,3.375
+DLTH,1892-05-14,1892-07,83.0,close,81.875,1.5,lake differential at Buffalo (weekly),80.375,2.625
+DLTH,1892-05-16,1892-07,82.25,close,80.8125,1.5,lake differential at Buffalo (weekly),79.3125,2.9375
+DLTH,1892-05-17,1892-07,82.625,close,80.8125,1.5,lake differential at Buffalo (weekly),79.3125,3.3125
+DLTH,1892-05-18,1892-07,82.5,close,80.75,1.5,lake differential at Buffalo (weekly),79.25,3.25
+DLTH,1892-05-19,1892-07,84.0,close,82.0625,1.5,lake differential at Buffalo (weekly),80.5625,3.4375
+DLTH,1892-05-20,1892-07,86.75,close,83.5625,1.5,lake differential at Buffalo (weekly),82.0625,4.6875
+DLTH,1892-05-21,1892-07,85.0,close,83.375,1.25,lake differential at Buffalo (weekly),82.125,2.875
+DLTH,1892-05-23,1892-07,84.25,close,82.375,1.25,lake differential at Buffalo (weekly),81.125,3.125
+DLTH,1892-05-24,1892-07,84.5,close,82.8125,1.25,lake differential at Buffalo (weekly),81.5625,2.9375
+DLTH,1892-05-25,1892-07,84.25,close,83.1875,1.25,lake differential at Buffalo (weekly),81.9375,2.3125
+DLTH,1892-05-26,1892-07,84.25,close,82.6875,1.25,lake differential at Buffalo (weekly),81.4375,2.8125
+DLTH,1892-05-27,1892-07,84.5,close,82.625,1.25,lake differential at Buffalo (weekly),81.375,3.125
+DLTH,1892-05-31,1892-07,84.25,close,82.875,1.25,lake differential at Buffalo (weekly),81.625,2.625
+DLTH,1892-06-01,1892-07,84.25,close,83.3125,1.25,lake differential at Buffalo (weekly),82.0625,2.1875
+DLTH,1892-06-01,1892-09,81.0,close,82.5,1.25,lake differential at Buffalo (weekly),81.25,-0.25
+DLTH,1892-06-02,1892-07,84.5,close,83.3125,1.25,lake differential at Buffalo (weekly),82.0625,2.4375
+DLTH,1892-06-02,1892-09,81.0,close,82.5,1.25,lake differential at Buffalo (weekly),81.25,-0.25
+DLTH,1892-06-03,1892-07,85.75,close,84.75,1.25,lake differential at Buffalo (weekly),83.5,2.25
+DLTH,1892-06-03,1892-09,82.0,close,84.1875,1.25,lake differential at Buffalo (weekly),82.9375,-0.9375
+DLTH,1892-06-04,1892-07,86.0,close,86.125,1.0,lake differential at Buffalo (weekly),85.125,0.875
+DLTH,1892-06-04,1892-09,82.25,close,85.3125,1.0,lake differential at Buffalo (weekly),84.3125,-2.0625
+DLTH,1892-06-06,1892-07,85.0,close,85.375,1.0,lake differential at Buffalo (weekly),84.375,0.625
+DLTH,1892-06-06,1892-09,81.25,close,84.8125,1.0,lake differential at Buffalo (weekly),83.8125,-2.5625
+DLTH,1892-06-07,1892-07,87.5,close,85.875,1.0,lake differential at Buffalo (weekly),84.875,2.625
+DLTH,1892-06-07,1892-09,83.0,close,85.75,1.0,lake differential at Buffalo (weekly),84.75,-1.75
+DLTH,1892-06-08,1892-07,86.0,close,86.5625,1.0,lake differential at Buffalo (weekly),85.5625,0.4375
+DLTH,1892-06-08,1892-09,82.0,close,86.125,1.0,lake differential at Buffalo (weekly),85.125,-3.125
+DLTH,1892-06-09,1892-07,85.5,close,85.5,1.0,lake differential at Buffalo (weekly),84.5,1.0
+DLTH,1892-06-09,1892-09,82.0,close,85.5,1.0,lake differential at Buffalo (weekly),84.5,-2.5
+DLTH,1892-06-11,1892-07,80.5,close,80.4375,1.0,lake differential at Buffalo (weekly),79.4375,1.0625
+DLTH,1892-06-11,1892-09,78.5,close,80.5625,1.0,lake differential at Buffalo (weekly),79.5625,-1.0625
+DLTH,1892-06-13,1892-07,80.75,close,78.875,1.0,lake differential at Buffalo (weekly),77.875,2.875
+DLTH,1892-06-13,1892-09,78.75,close,79.1875,1.0,lake differential at Buffalo (weekly),78.1875,0.5625
+DLTH,1892-06-14,1892-07,79.5,close,78.75,1.0,lake differential at Buffalo (weekly),77.75,1.75
+DLTH,1892-06-14,1892-09,77.5,close,79.125,1.0,lake differential at Buffalo (weekly),78.125,-0.625
+DLTH,1892-06-15,1892-07,79.5,close,78.0,1.0,lake differential at Buffalo (weekly),77.0,2.5
+DLTH,1892-06-15,1892-09,77.0,close,78.625,1.0,lake differential at Buffalo (weekly),77.625,-0.625
+DLTH,1892-06-16,1892-07,79.875,close,78.4375,1.0,lake differential at Buffalo (weekly),77.4375,2.4375
+DLTH,1892-06-16,1892-09,77.375,close,78.5625,1.0,lake differential at Buffalo (weekly),77.5625,-0.1875
+DLTH,1892-06-17,1892-07,79.25,close,78.5625,1.0,lake differential at Buffalo (weekly),77.5625,1.6875
+DLTH,1892-06-17,1892-09,77.0,close,78.75,1.0,lake differential at Buffalo (weekly),77.75,-0.75
+DLTH,1892-06-18,1892-07,79.75,close,78.3125,0.75,lake differential at Buffalo (weekly),77.5625,2.1875
+DLTH,1892-06-18,1892-09,77.5,close,78.25,0.75,lake differential at Buffalo (weekly),77.5,0.0
+DLTH,1892-06-20,1892-07,79.25,close,79.0,0.75,lake differential at Buffalo (weekly),78.25,1.0
+DLTH,1892-06-20,1892-09,77.0,close,78.6875,0.75,lake differential at Buffalo (weekly),77.9375,-0.9375
+DLTH,1892-06-21,1892-07,79.25,close,78.25,0.75,lake differential at Buffalo (weekly),77.5,1.75
+DLTH,1892-06-21,1892-09,77.0,close,78.0625,0.75,lake differential at Buffalo (weekly),77.3125,-0.3125
+DLTH,1892-06-22,1892-07,80.0,close,78.625,0.75,lake differential at Buffalo (weekly),77.875,2.125
+DLTH,1892-06-22,1892-09,78.0,close,78.375,0.75,lake differential at Buffalo (weekly),77.625,0.375
+DLTH,1892-06-23,1892-07,79.5,close,78.9375,0.75,lake differential at Buffalo (weekly),78.1875,1.3125
+DLTH,1892-06-23,1892-09,78.5,close,78.625,0.75,lake differential at Buffalo (weekly),77.875,0.625
+DLTH,1892-06-24,1892-07,79.5,close,78.6875,0.75,lake differential at Buffalo (weekly),77.9375,1.5625
+DLTH,1892-06-24,1892-09,78.5,close,78.375,0.75,lake differential at Buffalo (weekly),77.625,0.875
+DLTH,1892-06-25,1892-07,79.25,close,78.4375,1.0,lake differential at Buffalo (weekly),77.4375,1.8125
+DLTH,1892-06-25,1892-09,78.5,close,78.1875,1.0,lake differential at Buffalo (weekly),77.1875,1.3125
+DLTH,1892-06-27,1892-07,79.75,close,78.75,1.0,lake differential at Buffalo (weekly),77.75,2.0
+DLTH,1892-06-27,1892-09,79.75,close,78.5,1.0,lake differential at Buffalo (weekly),77.5,2.25
+DLTH,1892-06-28,1892-07,79.75,close,79.25,1.0,lake differential at Buffalo (weekly),78.25,1.5
+DLTH,1892-06-28,1892-09,79.0,close,79.1875,1.0,lake differential at Buffalo (weekly),78.1875,0.8125
+DLTH,1892-06-29,1892-07,79.75,close,79.125,1.0,lake differential at Buffalo (weekly),78.125,1.625
+DLTH,1892-06-29,1892-09,79.5,close,79.125,1.0,lake differential at Buffalo (weekly),78.125,1.375
+DLTH,1892-06-30,1892-07,79.0,close,78.5625,1.0,lake differential at Buffalo (weekly),77.5625,1.4375
+DLTH,1892-06-30,1892-09,79.0,close,78.75,1.0,lake differential at Buffalo (weekly),77.75,1.25
+DLTH,1892-07-01,1892-09,78.75,close,78.1875,1.0,lake differential at Buffalo (weekly),77.1875,1.5625
+DLTH,1892-07-02,1892-09,79.0,close,78.625,1.0,lake differential at Buffalo (weekly),77.625,1.375
+DLTH,1892-07-05,1892-09,78.75,close,78.25,1.0,lake differential at Buffalo (weekly),77.25,1.5
+DLTH,1892-07-06,1892-09,78.0,close,77.875,1.0,lake differential at Buffalo (weekly),76.875,1.125
+DLTH,1892-07-07,1892-09,77.0,close,76.9375,1.0,lake differential at Buffalo (weekly),75.9375,1.0625
+DLTH,1892-07-08,1892-09,77.0,close,76.5,1.0,lake differential at Buffalo (weekly),75.5,1.5
+DLTH,1892-07-09,1892-09,76.5,close,76.4375,1.0,lake differential at Buffalo (weekly),75.4375,1.0625
+DLTH,1892-07-11,1892-09,76.0,close,75.6875,1.0,lake differential at Buffalo (weekly),74.6875,1.3125
+DLTH,1892-07-12,1892-09,76.25,close,75.875,1.0,lake differential at Buffalo (weekly),74.875,1.375
+DLTH,1892-07-13,1892-09,76.75,close,76.0,1.0,lake differential at Buffalo (weekly),75.0,1.75
+DLTH,1892-07-14,1892-09,77.25,close,76.8125,1.0,lake differential at Buffalo (weekly),75.8125,1.4375
+DLTH,1892-07-15,1892-09,77.75,close,77.4375,1.0,lake differential at Buffalo (weekly),76.4375,1.3125
+DLTH,1892-07-16,1892-09,77.5,close,77.0625,1.125,lake differential at Buffalo (weekly),75.9375,1.5625
+DLTH,1892-07-18,1892-09,78.0,close,77.375,1.125,lake differential at Buffalo (weekly),76.25,1.75
+DLTH,1892-07-19,1892-09,78.25,close,78.0,1.125,lake differential at Buffalo (weekly),76.875,1.375
+DLTH,1892-07-20,1892-09,79.25,close,78.3125,1.125,lake differential at Buffalo (weekly),77.1875,2.0625
+DLTH,1892-07-21,1892-09,79.25,close,78.75,1.125,lake differential at Buffalo (weekly),77.625,1.625
+DLTH,1892-07-21,1892-12,81.25,close,81.5625,1.125,lake differential at Buffalo (weekly),80.4375,0.8125
+DLTH,1892-07-22,1892-09,79.0,close,78.25,1.125,lake differential at Buffalo (weekly),77.125,1.875
+DLTH,1892-07-22,1892-12,81.25,close,80.875,1.125,lake differential at Buffalo (weekly),79.75,1.5
+DLTH,1892-07-23,1892-09,78.75,close,78.0,1.0,lake differential at Buffalo (weekly),77.0,1.75
+DLTH,1892-07-23,1892-12,80.25,close,80.625,1.0,lake differential at Buffalo (weekly),79.625,0.625
+DLTH,1892-07-25,1892-09,79.0,close,77.9375,1.0,lake differential at Buffalo (weekly),76.9375,2.0625
+DLTH,1892-07-25,1892-12,80.0,close,80.625,1.0,lake differential at Buffalo (weekly),79.625,0.375
+DLTH,1892-07-26,1892-09,79.0,close,78.5,1.0,lake differential at Buffalo (weekly),77.5,1.5
+DLTH,1892-07-26,1892-12,80.0,close,81.1875,1.0,lake differential at Buffalo (weekly),80.1875,-0.1875
+DLTH,1892-07-27,1892-09,78.25,close,77.75,1.0,lake differential at Buffalo (weekly),76.75,1.5
+DLTH,1892-07-27,1892-12,79.5,close,80.4375,1.0,lake differential at Buffalo (weekly),79.4375,0.0625
+DLTH,1892-07-28,1892-09,78.5,close,77.3125,1.0,lake differential at Buffalo (weekly),76.3125,2.1875
+DLTH,1892-07-28,1892-12,79.75,close,80.125,1.0,lake differential at Buffalo (weekly),79.125,0.625
+DLTH,1892-07-29,1892-09,78.0,close,77.3125,1.0,lake differential at Buffalo (weekly),76.3125,1.6875
+DLTH,1892-07-29,1892-12,79.0,close,80.125,1.0,lake differential at Buffalo (weekly),79.125,-0.125
+DLTH,1892-07-30,1892-09,78.25,close,77.25,1.0,lake differential at Buffalo (weekly),76.25,2.0
+DLTH,1892-07-30,1892-12,79.25,close,79.9375,1.0,lake differential at Buffalo (weekly),78.9375,0.3125
+DLTH,1892-08-01,1892-09,78.25,close,77.4375,1.0,lake differential at Buffalo (weekly),76.4375,1.8125
+DLTH,1892-08-01,1892-12,79.25,close,79.6875,1.0,lake differential at Buffalo (weekly),78.6875,0.5625
+DLTH,1892-08-02,1892-09,78.5,close,77.875,1.0,lake differential at Buffalo (weekly),76.875,1.625
+DLTH,1892-08-02,1892-12,79.75,close,80.625,1.0,lake differential at Buffalo (weekly),79.625,0.125
+DLTH,1892-08-03,1892-09,78.25,close,78.1875,1.0,lake differential at Buffalo (weekly),77.1875,1.0625
+DLTH,1892-08-03,1892-12,79.5,close,80.8125,1.0,lake differential at Buffalo (weekly),79.8125,-0.3125
+DLTH,1892-08-04,1892-09,79.0,close,78.125,1.0,lake differential at Buffalo (weekly),77.125,1.875
+DLTH,1892-08-04,1892-12,80.0,close,80.625,1.0,lake differential at Buffalo (weekly),79.625,0.375
+DLTH,1892-08-05,1892-09,78.5,close,78.3125,1.0,lake differential at Buffalo (weekly),77.3125,1.1875
+DLTH,1892-08-05,1892-12,80.0,close,80.8125,1.0,lake differential at Buffalo (weekly),79.8125,0.1875
+DLTH,1892-08-06,1892-09,78.75,close,78.1875,1.125,lake differential at Buffalo (weekly),77.0625,1.6875
+DLTH,1892-08-06,1892-12,80.25,close,80.625,1.125,lake differential at Buffalo (weekly),79.5,0.75
+DLTH,1892-08-08,1892-09,80.5,close,79.25,1.125,lake differential at Buffalo (weekly),78.125,2.375
+DLTH,1892-08-08,1892-12,82.0,close,81.875,1.125,lake differential at Buffalo (weekly),80.75,1.25
+DLTH,1892-08-09,1892-09,79.25,close,78.6875,1.125,lake differential at Buffalo (weekly),77.5625,1.6875
+DLTH,1892-08-09,1892-12,80.5,close,81.375,1.125,lake differential at Buffalo (weekly),80.25,0.25
+DLTH,1892-08-10,1892-09,79.25,close,78.3125,1.125,lake differential at Buffalo (weekly),77.1875,2.0625
+DLTH,1892-08-10,1892-12,80.5,close,81.0,1.125,lake differential at Buffalo (weekly),79.875,0.625
+DLTH,1892-08-11,1892-09,79.0,close,78.5625,1.125,lake differential at Buffalo (weekly),77.4375,1.5625
+DLTH,1892-08-11,1892-12,80.25,close,81.125,1.125,lake differential at Buffalo (weekly),80.0,0.25
+DLTH,1892-08-12,1892-09,78.5,close,77.75,1.125,lake differential at Buffalo (weekly),76.625,1.875
+DLTH,1892-08-12,1892-12,79.5,close,80.125,1.125,lake differential at Buffalo (weekly),79.0,0.5
+DLTH,1892-08-13,1892-09,79.0,close,78.0,0.75,lake differential at Buffalo (weekly),77.25,1.75
+DLTH,1892-08-13,1892-12,80.0,close,80.25,0.75,lake differential at Buffalo (weekly),79.5,0.5
+DLTH,1892-08-15,1892-09,78.5,close,77.8125,0.75,lake differential at Buffalo (weekly),77.0625,1.4375
+DLTH,1892-08-15,1892-12,79.5,close,80.125,0.75,lake differential at Buffalo (weekly),79.375,0.125
+DLTH,1892-08-16,1892-09,78.125,close,77.3125,0.75,lake differential at Buffalo (weekly),76.5625,1.5625
+DLTH,1892-08-16,1892-12,79.0,close,79.875,0.75,lake differential at Buffalo (weekly),79.125,-0.125
+DLTH,1892-08-17,1892-09,77.875,close,76.75,0.75,lake differential at Buffalo (weekly),76.0,1.875
+DLTH,1892-08-17,1892-12,78.5,close,79.3125,0.75,lake differential at Buffalo (weekly),78.5625,-0.0625
+DLTH,1892-08-18,1892-09,78.125,close,76.9375,0.75,lake differential at Buffalo (weekly),76.1875,1.9375
+DLTH,1892-08-18,1892-12,79.0,close,79.6875,0.75,lake differential at Buffalo (weekly),78.9375,0.0625
+DLTH,1892-08-19,1892-09,77.0,close,76.3125,0.75,lake differential at Buffalo (weekly),75.5625,1.4375
+DLTH,1892-08-19,1892-12,78.0,close,79.0,0.75,lake differential at Buffalo (weekly),78.25,-0.25
+DLTH,1892-08-20,1892-09,76.375,close,75.5,0.25,lake differential at Buffalo (weekly),75.25,1.125
+DLTH,1892-08-20,1892-12,77.5,close,78.3125,0.25,lake differential at Buffalo (weekly),78.0625,-0.5625
+DLTH,1892-08-22,1892-09,76.5,close,76.0,0.25,lake differential at Buffalo (weekly),75.75,0.75
+DLTH,1892-08-22,1892-12,77.75,close,78.8125,0.25,lake differential at Buffalo (weekly),78.5625,-0.8125
+DLTH,1892-08-23,1892-09,77.0,close,75.9375,0.25,lake differential at Buffalo (weekly),75.6875,1.3125
+DLTH,1892-08-23,1892-12,78.0,close,78.6875,0.25,lake differential at Buffalo (weekly),78.4375,-0.4375
+DLTH,1892-08-24,1892-09,76.25,close,75.5625,0.25,lake differential at Buffalo (weekly),75.3125,0.9375
+DLTH,1892-08-24,1892-12,77.75,close,78.4375,0.25,lake differential at Buffalo (weekly),78.1875,-0.4375
+DLTH,1892-08-25,1892-09,76.5,close,75.1875,0.25,lake differential at Buffalo (weekly),74.9375,1.5625
+DLTH,1892-08-25,1892-12,78.0,close,78.0,0.25,lake differential at Buffalo (weekly),77.75,0.25
+DLTH,1892-08-26,1892-09,76.25,close,75.375,0.25,lake differential at Buffalo (weekly),75.125,1.125
+DLTH,1892-08-26,1892-12,77.25,close,78.125,0.25,lake differential at Buffalo (weekly),77.875,-0.625
+DLTH,1892-08-27,1892-09,76.5,close,75.5625,0.75,lake differential at Buffalo (weekly),74.8125,1.6875
+DLTH,1892-08-27,1892-12,77.75,close,78.125,0.75,lake differential at Buffalo (weekly),77.375,0.375
+DLTH,1892-08-29,1892-09,77.25,close,76.375,0.75,lake differential at Buffalo (weekly),75.625,1.625
+DLTH,1892-08-29,1892-12,78.5,close,79.1875,0.75,lake differential at Buffalo (weekly),78.4375,0.0625
+DLTH,1892-08-30,1892-09,76.75,close,75.75,0.75,lake differential at Buffalo (weekly),75.0,1.75
+DLTH,1892-08-30,1892-12,77.75,close,78.6875,0.75,lake differential at Buffalo (weekly),77.9375,-0.1875
+DLTH,1892-08-31,1892-09,76.0,close,74.6875,0.75,lake differential at Buffalo (weekly),73.9375,2.0625
+DLTH,1892-08-31,1892-12,77.25,close,77.6875,0.75,lake differential at Buffalo (weekly),76.9375,0.3125
+DLTH,1892-09-01,1892-12,76.0,close,76.625,0.75,lake differential at Buffalo (weekly),75.875,0.125
+DLTH,1892-09-02,1892-12,76.0,close,76.9375,0.75,lake differential at Buffalo (weekly),76.1875,-0.1875
+DLTH,1892-09-03,1892-12,75.0,close,76.375,0.375,lake differential at Buffalo (weekly),76.0,-1.0
+DLTH,1892-09-06,1892-12,75.5,close,76.125,0.375,lake differential at Buffalo (weekly),75.75,-0.25
+DLTH,1892-09-07,1892-12,75.875,close,76.5625,0.375,lake differential at Buffalo (weekly),76.1875,-0.3125
+DLTH,1892-09-08,1892-12,75.5,close,76.6875,0.375,lake differential at Buffalo (weekly),76.3125,-0.8125
+DLTH,1892-09-09,1892-12,75.25,close,76.5,0.375,lake differential at Buffalo (weekly),76.125,-0.875
+DLTH,1892-09-10,1892-12,76.0,close,76.625,0.5,lake differential at Buffalo (weekly),76.125,-0.125
+DLTH,1892-09-12,1892-12,74.875,close,76.1875,0.5,lake differential at Buffalo (weekly),75.6875,-0.8125
+DLTH,1892-09-13,1892-12,75.25,close,76.5625,0.5,lake differential at Buffalo (weekly),76.0625,-0.8125
+DLTH,1892-09-14,1892-12,74.5,close,76.4375,0.5,lake differential at Buffalo (weekly),75.9375,-1.4375
+DLTH,1892-09-15,1892-12,73.0,close,75.5,0.5,lake differential at Buffalo (weekly),75.0,-2.0
+DLTH,1892-09-16,1892-12,73.75,close,75.5625,0.5,lake differential at Buffalo (weekly),75.0625,-1.3125
+DLTH,1892-09-17,1892-12,73.25,close,75.375,0.5,lake differential at Buffalo (weekly),74.875,-1.625
+DLTH,1892-09-19,1892-12,73.0,close,75.25,0.5,lake differential at Buffalo (weekly),74.75,-1.75
+DLTH,1892-09-20,1892-12,73.625,close,75.375,0.5,lake differential at Buffalo (weekly),74.875,-1.25
+DLTH,1892-09-21,1892-12,73.875,close,75.75,0.5,lake differential at Buffalo (weekly),75.25,-1.375
+DLTH,1892-09-22,1892-12,74.75,close,76.5,0.5,lake differential at Buffalo (weekly),76.0,-1.25
+DLTH,1892-09-23,1892-12,74.25,close,76.75,0.5,lake differential at Buffalo (weekly),76.25,-2.0
+DLTH,1892-09-24,1892-12,74.25,close,76.4375,0.8125,lake differential at Buffalo (weekly),75.625,-1.375
+DLTH,1892-09-26,1892-12,74.75,close,77.125,0.8125,lake differential at Buffalo (weekly),76.3125,-1.5625
+DLTH,1892-09-27,1892-12,74.875,close,77.0,0.8125,lake differential at Buffalo (weekly),76.1875,-1.3125
+DLTH,1892-09-28,1892-12,74.0,close,76.9375,0.8125,lake differential at Buffalo (weekly),76.125,-2.125
+DLTH,1892-09-29,1892-12,73.5,close,76.1875,0.8125,lake differential at Buffalo (weekly),75.375,-1.875
+DLTH,1892-09-30,1892-12,73.0,close,76.1875,0.8125,lake differential at Buffalo (weekly),75.375,-2.375
+DLTH,1892-10-01,1892-12,72.75,close,75.875,1.0,lake differential at Buffalo (weekly),74.875,-2.125
+DLTH,1892-10-03,1892-12,72.625,close,75.9375,1.0,lake differential at Buffalo (weekly),74.9375,-2.3125
+DLTH,1892-10-04,1892-12,73.5,close,76.375,1.0,lake differential at Buffalo (weekly),75.375,-1.875
+DLTH,1892-10-05,1892-12,73.25,close,76.5625,1.0,lake differential at Buffalo (weekly),75.5625,-2.3125
+DLTH,1892-10-06,1892-12,73.5,close,76.625,1.0,lake differential at Buffalo (weekly),75.625,-2.125
+DLTH,1892-10-07,1892-12,75.0,close,77.125,1.0,lake differential at Buffalo (weekly),76.125,-1.125
+DLTH,1892-10-07,1893-05,81.5,close,82.8125,1.0,lake differential at Buffalo (weekly),81.8125,-0.3125
+DLTH,1892-10-08,1892-12,74.25,close,77.1875,1.0,lake differential at Buffalo (weekly),76.1875,-1.9375
+DLTH,1892-10-08,1893-05,80.75,close,82.8125,1.0,lake differential at Buffalo (weekly),81.8125,-1.0625
+DLTH,1892-10-10,1892-12,74.25,close,77.0625,1.0,lake differential at Buffalo (weekly),76.0625,-1.8125
+DLTH,1892-10-10,1893-05,80.875,close,82.5625,1.0,lake differential at Buffalo (weekly),81.5625,-0.6875
+DLTH,1892-10-11,1892-12,72.5,close,75.6875,1.0,lake differential at Buffalo (weekly),74.6875,-2.1875
+DLTH,1892-10-11,1893-05,79.0,close,81.125,1.0,lake differential at Buffalo (weekly),80.125,-1.125
+DLTH,1892-10-12,1892-12,72.875,close,75.6875,1.0,lake differential at Buffalo (weekly),74.6875,-1.8125
+DLTH,1892-10-12,1893-05,79.5,close,81.0625,1.0,lake differential at Buffalo (weekly),80.0625,-0.5625
+DLTH,1892-10-13,1892-12,72.75,close,75.875,1.0,lake differential at Buffalo (weekly),74.875,-2.125
+DLTH,1892-10-13,1893-05,79.5,close,81.25,1.0,lake differential at Buffalo (weekly),80.25,-0.75
+DLTH,1892-10-14,1892-12,72.625,close,76.0625,1.0,lake differential at Buffalo (weekly),75.0625,-2.4375
+DLTH,1892-10-14,1893-05,81.75,close,81.375,1.0,lake differential at Buffalo (weekly),80.375,1.375
+DLTH,1892-10-15,1892-12,72.0,close,75.5625,1.25,lake differential at Buffalo (weekly),74.3125,-2.3125
+DLTH,1892-10-15,1893-05,78.75,close,80.75,1.25,lake differential at Buffalo (weekly),79.5,-0.75
+DLTH,1892-10-17,1892-12,72.0,close,75.625,1.25,lake differential at Buffalo (weekly),74.375,-2.375
+DLTH,1892-10-17,1893-05,78.75,close,80.6875,1.25,lake differential at Buffalo (weekly),79.4375,-0.6875
+DLTH,1892-10-18,1892-12,71.5,close,75.625,1.25,lake differential at Buffalo (weekly),74.375,-2.875
+DLTH,1892-10-18,1893-05,78.25,close,80.625,1.25,lake differential at Buffalo (weekly),79.375,-1.125
+DLTH,1892-10-19,1892-12,70.5,close,74.9375,1.25,lake differential at Buffalo (weekly),73.6875,-3.1875
+DLTH,1892-10-19,1893-05,77.25,close,79.75,1.25,lake differential at Buffalo (weekly),78.5,-1.25
+DLTH,1892-10-22,1892-12,69.25,close,74.0625,1.5,lake differential at Buffalo (weekly),72.5625,-3.3125
+DLTH,1892-10-22,1893-05,76.25,close,79.0,1.5,lake differential at Buffalo (weekly),77.5,-1.25
+DLTH,1892-10-24,1892-12,69.75,close,74.125,1.5,lake differential at Buffalo (weekly),72.625,-2.875
+DLTH,1892-10-24,1893-05,76.75,close,79.1875,1.5,lake differential at Buffalo (weekly),77.6875,-0.9375
+DLTH,1892-10-25,1892-12,69.5,close,73.6875,1.5,lake differential at Buffalo (weekly),72.1875,-2.6875
+DLTH,1892-10-25,1893-05,76.25,close,78.875,1.5,lake differential at Buffalo (weekly),77.375,-1.125
+DLTH,1892-10-26,1892-12,70.0,close,73.625,1.5,lake differential at Buffalo (weekly),72.125,-2.125
+DLTH,1892-10-26,1893-05,76.5,close,79.3125,1.5,lake differential at Buffalo (weekly),77.8125,-1.3125
+DLTH,1892-10-27,1892-12,69.75,close,73.1875,1.5,lake differential at Buffalo (weekly),71.6875,-1.9375
+DLTH,1892-10-27,1893-05,76.0,close,78.9375,1.5,lake differential at Buffalo (weekly),77.4375,-1.4375
+DLTH,1892-10-28,1892-12,68.5,close,72.0625,1.5,lake differential at Buffalo (weekly),70.5625,-2.0625
+DLTH,1892-10-28,1893-05,74.625,close,78.0,1.5,lake differential at Buffalo (weekly),76.5,-1.875
+DLTH,1892-10-29,1892-12,68.75,close,71.5,1.5,lake differential at Buffalo (weekly),70.0,-1.25
+DLTH,1892-10-29,1893-05,75.0,close,77.625,1.5,lake differential at Buffalo (weekly),76.125,-1.125
+DLTH,1892-10-31,1892-12,69.25,close,72.1875,1.5,lake differential at Buffalo (weekly),70.6875,-1.4375
+DLTH,1892-10-31,1893-05,75.5,close,78.0625,1.5,lake differential at Buffalo (weekly),76.5625,-1.0625
+DLTH,1892-11-01,1892-12,69.0,close,72.125,1.5,lake differential at Buffalo (weekly),70.625,-1.625
+DLTH,1892-11-01,1893-05,75.125,close,77.8125,1.5,lake differential at Buffalo (weekly),76.3125,-1.1875
+DLTH,1892-11-02,1892-12,68.75,close,71.4375,1.5,lake differential at Buffalo (weekly),69.9375,-1.1875
+DLTH,1892-11-02,1893-05,75.0,close,77.3125,1.5,lake differential at Buffalo (weekly),75.8125,-0.8125
+DLTH,1892-11-03,1892-12,69.25,close,71.5625,1.5,lake differential at Buffalo (weekly),70.0625,-0.8125
+DLTH,1892-11-03,1893-05,75.5,close,77.625,1.5,lake differential at Buffalo (weekly),76.125,-0.625
+DLTH,1892-11-04,1892-12,69.25,close,72.0,1.5,lake differential at Buffalo (weekly),70.5,-1.25
+DLTH,1892-11-04,1893-05,75.375,close,77.875,1.5,lake differential at Buffalo (weekly),76.375,-1.0
+DLTH,1892-11-05,1892-12,69.5,close,71.6875,1.25,lake differential at Buffalo (weekly),70.4375,-0.9375
+DLTH,1892-11-05,1893-05,75.75,close,77.6875,1.25,lake differential at Buffalo (weekly),76.4375,-0.6875
+DLTH,1892-11-07,1892-12,69.75,close,72.0,1.25,lake differential at Buffalo (weekly),70.75,-1.0
+DLTH,1892-11-07,1893-05,76.0,close,77.9375,1.25,lake differential at Buffalo (weekly),76.6875,-0.6875
+DLTH,1892-11-09,1892-12,70.5,close,72.875,1.25,lake differential at Buffalo (weekly),71.625,-1.125
+DLTH,1892-11-09,1893-05,76.625,close,78.8125,1.25,lake differential at Buffalo (weekly),77.5625,-0.9375
+DLTH,1892-11-10,1892-12,70.0,close,72.875,1.25,lake differential at Buffalo (weekly),71.625,-1.625
+DLTH,1892-11-10,1893-05,76.0,close,79.0625,1.25,lake differential at Buffalo (weekly),77.8125,-1.8125
+DLTH,1892-11-11,1892-12,70.75,close,73.875,1.25,lake differential at Buffalo (weekly),72.625,-1.875
+DLTH,1892-11-11,1893-05,77.0,close,79.5625,1.25,lake differential at Buffalo (weekly),78.3125,-1.3125
+DLTH,1892-11-12,1892-12,70.75,close,73.625,1.25,lake differential at Buffalo (weekly),72.375,-1.625
+DLTH,1892-11-12,1893-05,76.625,close,79.25,1.25,lake differential at Buffalo (weekly),78.0,-1.375
+DLTH,1892-11-14,1892-12,70.0,close,73.5625,1.25,lake differential at Buffalo (weekly),72.3125,-2.3125
+DLTH,1892-11-14,1893-05,76.125,close,79.375,1.25,lake differential at Buffalo (weekly),78.125,-2.0
+DLTH,1892-11-15,1892-12,69.5,close,72.375,1.25,lake differential at Buffalo (weekly),71.125,-1.625
+DLTH,1892-11-15,1893-05,75.5,close,78.375,1.25,lake differential at Buffalo (weekly),77.125,-1.625
+DLTH,1892-11-16,1892-12,69.75,close,72.375,1.25,lake differential at Buffalo (weekly),71.125,-1.375
+DLTH,1892-11-16,1893-05,76.0,close,78.5,1.25,lake differential at Buffalo (weekly),77.25,-1.25
+DLTH,1892-11-17,1892-12,69.75,close,72.6875,1.25,lake differential at Buffalo (weekly),71.4375,-1.6875
+DLTH,1892-11-17,1893-05,76.0,close,78.875,1.25,lake differential at Buffalo (weekly),77.625,-1.625
+DLTH,1892-11-18,1892-12,69.25,close,73.125,1.25,lake differential at Buffalo (weekly),71.875,-2.625
+DLTH,1892-11-18,1893-05,75.5,close,79.375,1.25,lake differential at Buffalo (weekly),78.125,-2.625
+DLTH,1892-11-19,1892-12,69.5,close,73.1875,1.0,lake differential at Buffalo (weekly),72.1875,-2.6875
+DLTH,1892-11-19,1893-05,76.0,close,79.375,1.0,lake differential at Buffalo (weekly),78.375,-2.375
+DLTH,1892-11-21,1892-12,69.5,close,72.75,1.0,lake differential at Buffalo (weekly),71.75,-2.25
+DLTH,1892-11-21,1893-05,75.75,close,79.125,1.0,lake differential at Buffalo (weekly),78.125,-2.375
+DLTH,1892-11-22,1892-12,69.5,close,72.4375,1.0,lake differential at Buffalo (weekly),71.4375,-1.9375
+DLTH,1892-11-22,1893-05,75.75,close,78.875,1.0,lake differential at Buffalo (weekly),77.875,-2.125
+DLTH,1892-11-23,1892-12,68.75,close,71.875,1.0,lake differential at Buffalo (weekly),70.875,-2.125
+DLTH,1892-11-23,1893-05,75.0,close,78.25,1.0,lake differential at Buffalo (weekly),77.25,-2.25
+DLTH,1892-11-25,1892-12,69.5,close,72.0,1.0,lake differential at Buffalo (weekly),71.0,-1.5
+DLTH,1892-11-25,1893-05,76.0,close,78.5625,1.0,lake differential at Buffalo (weekly),77.5625,-1.5625
+DLTH,1892-11-26,1892-12,69.25,close,72.125,0.875,lake differential at Buffalo (weekly),71.25,-2.0
+DLTH,1892-11-26,1893-05,75.75,close,78.875,0.875,lake differential at Buffalo (weekly),78.0,-2.25
+DLTH,1892-11-28,1892-12,69.75,close,72.25,0.875,lake differential at Buffalo (weekly),71.375,-1.625
+DLTH,1892-11-28,1893-05,76.25,close,79.125,0.875,lake differential at Buffalo (weekly),78.25,-2.0
+DLTH,1892-11-29,1892-12,69.5,close,71.9375,0.875,lake differential at Buffalo (weekly),71.0625,-1.5625
+DLTH,1892-11-29,1893-05,75.75,close,78.9375,0.875,lake differential at Buffalo (weekly),78.0625,-2.3125
+DLTH,1892-11-30,1892-12,69.0,close,71.4375,0.875,lake differential at Buffalo (weekly),70.5625,-1.5625
+DLTH,1892-11-30,1893-05,75.625,close,78.5625,0.875,lake differential at Buffalo (weekly),77.6875,-2.0625
+DLTH,1892-12-01,1893-05,75.625,close,78.9375,0.875,lake differential at Buffalo (weekly),78.0625,-2.4375
+DLTH,1892-12-02,1893-05,75.5,close,78.5625,0.875,lake differential at Buffalo (weekly),77.6875,-2.1875
+DLTH,1892-12-03,1893-05,75.0,close,78.4375,1.125,lake differential at Buffalo (weekly),77.3125,-2.3125
+DLTH,1892-12-05,1893-05,75.0,close,78.4375,1.125,lake differential at Buffalo (weekly),77.3125,-2.3125
+DLTH,1892-12-06,1893-05,74.375,close,78.5,1.125,lake differential at Buffalo (weekly),77.375,-3.0
+DLTH,1892-12-07,1893-05,74.0,close,78.3125,1.125,lake differential at Buffalo (weekly),77.1875,-3.1875
+DLTH,1892-12-08,1893-05,74.5,close,78.8125,1.125,lake differential at Buffalo (weekly),77.6875,-3.1875
+DLTH,1892-12-09,1893-05,74.5,close,78.75,1.125,lake differential at Buffalo (weekly),77.625,-3.125
+DLTH,1892-12-10,1893-05,74.125,close,78.9375,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.9375,-3.8125
+DLTH,1892-12-12,1893-05,73.75,close,78.875,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.875,-4.125
+DLTH,1892-12-13,1893-05,73.25,close,78.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.5,-4.25
+DLTH,1892-12-14,1893-05,72.25,close,77.875,1.0,season median of lake differential at Buffalo (weekly) (assumed),76.875,-4.625
+DLTH,1892-12-15,1893-05,72.625,close,77.6875,1.0,season median of lake differential at Buffalo (weekly) (assumed),76.6875,-4.0625
+DLTH,1892-12-16,1893-05,71.375,close,76.9375,1.0,season median of lake differential at Buffalo (weekly) (assumed),75.9375,-4.5625
+DLTH,1892-12-17,1893-05,71.25,close,76.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),75.4375,-4.1875
+DLTH,1892-12-19,1893-05,71.25,close,76.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),75.3125,-4.0625
+DLTH,1892-12-20,1893-05,71.0,close,76.4375,1.0,season median of lake differential at Buffalo (weekly) (assumed),75.4375,-4.4375
+DLTH,1892-12-21,1893-05,70.5,close,76.3125,1.0,season median of lake differential at Buffalo (weekly) (assumed),75.3125,-4.8125
+DLTH,1892-12-22,1893-05,71.25,close,77.375,1.0,season median of lake differential at Buffalo (weekly) (assumed),76.375,-5.125
+DLTH,1892-12-23,1893-05,71.0,close,78.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.0625,-6.0625
+DLTH,1892-12-27,1893-05,71.875,close,78.75,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.75,-5.875
+DLTH,1892-12-28,1893-05,71.5,close,78.1875,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.1875,-5.6875
+DLTH,1892-12-29,1893-05,72.0,close,78.0625,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.0625,-5.0625
+DLTH,1892-12-30,1893-05,72.375,close,78.5,1.0,season median of lake differential at Buffalo (weekly) (assumed),77.5,-5.125
+DLTH,1894-01-02,1894-05,63.125,close,65.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.5625,-1.4375
+DLTH,1894-01-02,1894-07,65.375,close,66.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.75,-0.375
+DLTH,1894-01-03,1894-05,63.625,close,65.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.4375,-0.8125
+DLTH,1894-01-03,1894-07,65.25,close,66.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.6875,-0.4375
+DLTH,1894-01-04,1894-05,64.625,close,66.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.375,-0.75
+DLTH,1894-01-04,1894-07,66.25,close,67.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),66.625,-0.375
+DLTH,1894-01-05,1894-05,64.25,close,66.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),66.0,-1.75
+DLTH,1894-01-05,1894-07,66.0,close,67.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),67.125,-1.125
+DLTH,1894-01-06,1894-05,64.75,close,66.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),66.0625,-1.3125
+DLTH,1894-01-06,1894-07,66.5,close,68.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),67.375,-0.875
+DLTH,1894-01-08,1894-05,64.5,close,67.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),66.25,-1.75
+DLTH,1894-01-08,1894-07,66.5,close,68.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),67.5625,-1.0625
+DLTH,1894-01-09,1894-05,65.375,close,67.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),67.125,-1.75
+DLTH,1894-01-09,1894-07,67.125,close,69.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),68.4375,-1.3125
+DLTH,1894-01-10,1894-05,64.375,close,67.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),66.1875,-1.8125
+DLTH,1894-01-10,1894-07,66.0,close,68.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),67.5,-1.5
+DLTH,1894-01-11,1894-05,63.875,close,66.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.5,-1.625
+DLTH,1894-01-11,1894-07,65.375,close,67.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),66.8125,-1.4375
+DLTH,1894-01-12,1894-05,64.0,close,66.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.1875,-1.1875
+DLTH,1894-01-12,1894-07,65.5,close,67.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),66.5,-1.0
+DLTH,1894-01-13,1894-05,63.5,close,65.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.625,-1.125
+DLTH,1894-01-13,1894-07,65.0,close,66.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.9375,-0.9375
+DLTH,1894-01-15,1894-05,63.5,close,65.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.1875,-0.6875
+DLTH,1894-01-15,1894-07,65.0,close,66.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.375,-0.375
+DLTH,1894-01-16,1894-05,63.125,close,64.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.875,-0.75
+DLTH,1894-01-16,1894-07,64.75,close,65.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.125,-0.375
+DLTH,1894-01-17,1894-05,63.0,close,64.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.75,-0.75
+DLTH,1894-01-17,1894-07,64.5,close,65.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.0,-0.5
+DLTH,1894-01-18,1894-05,63.375,close,64.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.0625,-0.6875
+DLTH,1894-01-18,1894-07,65.0,close,66.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.3125,-0.3125
+DLTH,1894-01-19,1894-05,63.375,close,64.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.5625,-0.1875
+DLTH,1894-01-19,1894-07,65.0,close,65.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.875,0.125
+DLTH,1894-01-20,1894-05,63.625,close,64.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.8125,-0.1875
+DLTH,1894-01-20,1894-07,65.25,close,66.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.1875,0.0625
+DLTH,1894-01-22,1894-05,63.125,close,64.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.9375,-0.8125
+DLTH,1894-01-22,1894-07,64.75,close,66.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.25,-0.5
+DLTH,1894-01-23,1894-05,62.625,close,63.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.9375,-0.3125
+DLTH,1894-01-23,1894-07,64.25,close,65.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.4375,-0.1875
+DLTH,1894-01-24,1894-05,63.0,close,63.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.0625,-0.0625
+DLTH,1894-01-24,1894-07,64.625,close,65.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.3125,0.3125
+DLTH,1894-01-25,1894-05,62.75,close,63.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.875,-0.125
+DLTH,1894-01-25,1894-07,64.25,close,65.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.1875,0.0625
+DLTH,1894-01-26,1894-05,62.75,close,63.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.75,0.0
+DLTH,1894-01-26,1894-07,64.25,close,64.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.0,0.25
+DLTH,1894-01-27,1894-05,62.75,close,63.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.9375,-0.1875
+DLTH,1894-01-27,1894-07,64.25,close,64.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.0625,0.1875
+DLTH,1894-01-29,1894-05,63.75,close,64.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.375,0.375
+DLTH,1894-01-29,1894-07,65.25,close,65.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.5625,0.6875
+DLTH,1894-01-30,1894-05,63.25,close,64.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.375,-0.125
+DLTH,1894-01-30,1894-07,64.75,close,65.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.5625,0.1875
+DLTH,1894-01-31,1894-05,63.25,close,63.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.875,0.375
+DLTH,1894-01-31,1894-07,64.75,close,64.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.125,0.625
+DLTH,1894-02-01,1894-05,63.75,close,64.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.3125,0.4375
+DLTH,1894-02-01,1894-07,65.25,close,65.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.5,0.75
+DLTH,1894-02-02,1894-05,64.0,close,64.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.25,0.75
+DLTH,1894-02-02,1894-07,65.5,close,65.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.4375,1.0625
+DLTH,1894-02-03,1894-05,64.125,close,64.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.5,0.625
+DLTH,1894-02-03,1894-07,65.625,close,65.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.625,1.0
+DLTH,1894-02-05,1894-05,63.5,close,64.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.25,0.25
+DLTH,1894-02-05,1894-07,65.0,close,65.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.3125,0.6875
+DLTH,1894-02-06,1894-05,62.375,close,63.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.1875,0.1875
+DLTH,1894-02-06,1894-07,63.75,close,64.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.25,0.5
+DLTH,1894-02-07,1894-05,61.875,close,62.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.5,0.375
+DLTH,1894-02-07,1894-07,63.25,close,63.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.5625,0.6875
+DLTH,1894-02-08,1894-05,62.0,close,62.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.25,0.75
+DLTH,1894-02-08,1894-07,63.25,close,63.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.25,1.0
+DLTH,1894-02-09,1894-05,60.25,close,61.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.5625,-0.3125
+DLTH,1894-02-09,1894-07,61.75,close,62.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.9375,-0.1875
+DLTH,1894-02-10,1894-05,60.0,close,60.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.6875,0.3125
+DLTH,1894-02-10,1894-07,61.5,close,61.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.125,0.375
+DLTH,1894-02-13,1894-05,59.125,close,59.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.5625,0.5625
+DLTH,1894-02-13,1894-07,60.625,close,60.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.0625,0.5625
+DLTH,1894-02-14,1894-05,60.0,close,60.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5,0.5
+DLTH,1894-02-14,1894-07,61.5,close,61.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.125,0.375
+DLTH,1894-02-15,1894-05,58.5,close,59.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.4375,0.0625
+DLTH,1894-02-15,1894-07,60.125,close,61.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.1875,-0.0625
+DLTH,1894-02-16,1894-05,58.5,close,58.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.3125,1.1875
+DLTH,1894-02-16,1894-07,60.125,close,60.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.25,0.875
+DLTH,1894-02-17,1894-05,59.125,close,58.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.0,1.125
+DLTH,1894-02-17,1894-07,60.75,close,60.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.875,0.875
+DLTH,1894-02-19,1894-05,58.25,close,58.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.8125,0.4375
+DLTH,1894-02-19,1894-07,59.875,close,60.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.6875,0.1875
+DLTH,1894-02-20,1894-05,60.625,close,59.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.375,2.25
+DLTH,1894-02-20,1894-07,62.0,close,61.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.25,1.75
+DLTH,1894-02-21,1894-05,60.625,close,60.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.25,1.375
+DLTH,1894-02-21,1894-07,62.0,close,61.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.0625,0.9375
+DLTH,1894-02-23,1894-05,61.375,close,60.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.8125,1.5625
+DLTH,1894-02-23,1894-07,62.75,close,62.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.625,1.125
+DLTH,1894-02-24,1894-05,60.375,close,60.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5,0.875
+DLTH,1894-02-24,1894-07,61.75,close,62.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.25,0.5
+DLTH,1894-02-26,1894-05,59.875,close,59.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.125,0.75
+DLTH,1894-02-26,1894-07,61.375,close,61.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.375,1.0
+DLTH,1894-02-27,1894-05,60.875,close,59.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.9375,1.9375
+DLTH,1894-02-27,1894-07,62.25,close,61.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.8125,1.4375
+DLTH,1894-02-28,1894-05,60.625,close,59.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.125,1.5
+DLTH,1894-02-28,1894-07,62.125,close,61.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.9375,1.1875
+DLTH,1894-03-01,1894-05,61.25,close,60.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.375,1.875
+DLTH,1894-03-01,1894-07,62.625,close,62.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.1875,1.4375
+DLTH,1894-03-02,1894-05,61.0,close,60.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.625,1.375
+DLTH,1894-03-02,1894-07,62.375,close,62.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.375,1.0
+DLTH,1894-03-03,1894-05,60.625,close,59.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.0,1.625
+DLTH,1894-03-03,1894-07,62.0,close,61.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.8125,1.1875
+DLTH,1894-03-05,1894-05,60.875,close,59.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.6875,2.1875
+DLTH,1894-03-05,1894-07,62.125,close,61.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.5,1.625
+DLTH,1894-03-06,1894-05,61.5,close,60.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.1875,2.3125
+DLTH,1894-03-06,1894-07,62.75,close,61.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.875,1.875
+DLTH,1894-03-07,1894-05,62.25,close,60.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.3125,2.9375
+DLTH,1894-03-07,1894-07,63.5,close,61.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.125,2.375
+DLTH,1894-03-08,1894-05,62.0,close,60.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5,2.5
+DLTH,1894-03-08,1894-07,63.25,close,62.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.25,2.0
+DLTH,1894-03-09,1894-05,61.5,close,59.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.9375,2.5625
+DLTH,1894-03-09,1894-07,62.75,close,61.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.6875,2.0625
+DLTH,1894-03-10,1894-05,61.5,close,59.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.875,2.625
+DLTH,1894-03-10,1894-07,62.75,close,61.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.5,2.25
+DLTH,1894-03-12,1894-05,60.25,close,59.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.375,1.875
+DLTH,1894-03-12,1894-07,61.5,close,60.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.6875,1.8125
+DLTH,1894-03-13,1894-05,60.375,close,58.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.6875,2.6875
+DLTH,1894-03-13,1894-07,61.625,close,60.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.375,2.25
+DLTH,1894-03-14,1894-05,60.75,close,58.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.8125,2.9375
+DLTH,1894-03-14,1894-07,61.875,close,60.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5625,2.3125
+DLTH,1894-03-15,1894-05,60.75,close,58.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.1875,3.5625
+DLTH,1894-03-15,1894-07,62.0,close,59.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.875,3.125
+DLTH,1894-03-16,1894-05,61.0,close,58.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.5,3.5
+DLTH,1894-03-16,1894-07,62.25,close,59.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.9375,3.3125
+DLTH,1894-03-17,1894-05,60.75,close,58.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.6875,3.0625
+DLTH,1894-03-17,1894-07,61.75,close,60.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.375,2.375
+DLTH,1894-03-19,1894-05,60.125,close,57.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.0625,3.0625
+DLTH,1894-03-19,1894-07,61.125,close,59.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.9375,2.1875
+DLTH,1894-03-20,1894-05,60.25,close,57.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.0625,3.1875
+DLTH,1894-03-20,1894-07,61.375,close,59.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.8125,2.5625
+DLTH,1894-03-21,1894-05,60.25,close,58.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.4375,2.8125
+DLTH,1894-03-21,1894-07,61.375,close,59.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.125,2.25
+DLTH,1894-03-22,1894-05,59.875,close,58.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.1875,2.6875
+DLTH,1894-03-22,1894-07,61.0,close,59.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.9375,2.0625
+DLTH,1894-03-24,1894-05,59.875,close,57.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),56.875,3.0
+DLTH,1894-03-24,1894-07,61.0,close,59.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.75,2.25
+DLTH,1894-03-26,1894-05,60.5,close,59.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.1875,2.3125
+DLTH,1894-03-26,1894-07,61.75,close,60.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.9375,1.8125
+DLTH,1894-03-27,1894-05,60.375,close,58.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.8125,2.5625
+DLTH,1894-03-27,1894-07,61.625,close,60.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.625,2.0
+DLTH,1894-03-28,1894-05,62.0,close,60.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.25,2.75
+DLTH,1894-03-28,1894-07,63.5,close,61.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.0,2.5
+DLTH,1894-03-29,1894-05,61.0,close,60.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5625,1.4375
+DLTH,1894-03-29,1894-07,62.5,close,62.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.3125,1.1875
+DLTH,1894-03-30,1894-05,61.625,close,60.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5625,2.0625
+DLTH,1894-03-30,1894-07,63.0,close,62.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.3125,1.6875
+DLTH,1894-03-31,1894-05,61.5,close,60.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.75,1.75
+DLTH,1894-03-31,1894-07,62.75,close,62.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.4375,1.3125
+DLTH,1894-04-02,1894-05,61.625,close,60.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.3125,2.3125
+DLTH,1894-04-02,1894-07,63.0,close,61.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.9375,2.0625
+DLTH,1894-04-04,1894-05,63.375,close,62.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.4375,1.9375
+DLTH,1894-04-04,1894-07,64.75,close,64.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.1875,1.5625
+DLTH,1894-04-05,1894-05,64.25,close,63.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.625,1.625
+DLTH,1894-04-05,1894-07,65.75,close,65.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.3125,1.4375
+DLTH,1894-04-06,1894-05,64.0,close,64.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.0,0.0
+DLTH,1894-04-06,1894-07,65.625,close,65.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),65.0625,0.5625
+DLTH,1894-04-07,1894-05,63.0,close,63.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.0,0.0
+DLTH,1894-04-07,1894-07,64.75,close,64.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),64.125,0.625
+DLTH,1894-04-09,1894-05,63.5,close,63.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.5625,0.9375
+DLTH,1894-04-09,1894-07,65.125,close,64.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.6875,1.4375
+DLTH,1894-04-10,1894-05,63.125,close,62.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.125,1.0
+DLTH,1894-04-10,1894-07,64.6875,close range midpoint,64.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),63.3125,1.375
+DLTH,1894-04-11,1894-05,61.5,close,61.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.4375,1.0625
+DLTH,1894-04-11,1894-07,63.0,close,62.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.9375,1.0625
+DLTH,1894-04-12,1894-05,61.25,close,59.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.6875,2.5625
+DLTH,1894-04-12,1894-07,63.0,close,61.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.5625,2.4375
+DLTH,1894-04-13,1894-05,61.875,close,60.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.75,2.125
+DLTH,1894-04-13,1894-07,63.625,close,63.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),62.625,1.0
+DLTH,1894-04-14,1894-05,61.5,close,60.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.375,2.125
+DLTH,1894-04-14,1894-07,63.25,close,62.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.1875,2.0625
+DLTH,1894-04-16,1894-05,62.0,close,59.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.0625,2.9375
+DLTH,1894-04-16,1894-07,63.5,close,61.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.9375,2.5625
+DLTH,1894-04-17,1894-05,62.0,close,60.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.6875,2.3125
+DLTH,1894-04-17,1894-07,63.625,close,62.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.5625,2.0625
+DLTH,1894-04-18,1894-05,62.0,close,60.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.3125,2.6875
+DLTH,1894-04-18,1894-07,63.5,close,62.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),61.25,2.25
+DLTH,1894-04-19,1894-05,62.0,close,59.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.0625,2.9375
+DLTH,1894-04-19,1894-07,63.375,close,61.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.9375,2.4375
+DLTH,1894-04-20,1894-05,62.0,close,59.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.8125,3.1875
+DLTH,1894-04-20,1894-07,62.4375,close range midpoint,61.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.6875,1.75
+DLTH,1894-04-21,1894-05,62.0,close,59.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.9375,3.0625
+DLTH,1894-04-21,1894-07,62.75,close,61.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.875,1.875
+DLTH,1894-04-23,1894-05,60.625,close,58.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.625,3.0
+DLTH,1894-04-23,1894-07,62.125,close,60.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.875,2.25
+DLTH,1894-04-24,1894-05,61.125,close,57.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.125,4.0
+DLTH,1894-04-24,1894-07,62.5,close,60.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.4375,3.0625
+DLTH,1894-04-25,1894-05,61.25,close,58.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.875,3.375
+DLTH,1894-04-25,1894-07,62.5,close,60.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.875,2.625
+DLTH,1894-04-26,1894-05,61.25,close,58.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.0,3.25
+DLTH,1894-04-26,1894-07,62.375,close,60.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.6875,2.6875
+DLTH,1894-04-27,1894-05,61.125,close,58.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.625,3.5
+DLTH,1894-04-27,1894-07,62.25,close,60.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.375,2.875
+DLTH,1894-04-28,1894-05,60.75,close,58.0,0.875,lake differential at Buffalo (weekly),57.125,3.625
+DLTH,1894-04-28,1894-07,62.0,close,60.0,0.875,lake differential at Buffalo (weekly),59.125,2.875
+DLTH,1894-04-30,1894-05,61.0,close,57.9375,0.875,lake differential at Buffalo (weekly),57.0625,3.9375
+DLTH,1894-04-30,1894-07,62.25,close,60.125,0.875,lake differential at Buffalo (weekly),59.25,3.0
+DLTH,1894-05-01,1894-07,61.875,close,60.125,0.875,lake differential at Buffalo (weekly),59.25,2.625
+DLTH,1894-05-02,1894-07,61.0,close,59.25,0.875,lake differential at Buffalo (weekly),58.375,2.625
+DLTH,1894-05-03,1894-07,61.5,close,59.25,0.875,lake differential at Buffalo (weekly),58.375,3.125
+DLTH,1894-05-04,1894-07,62.25,close,59.9375,0.875,lake differential at Buffalo (weekly),59.0625,3.1875
+DLTH,1894-05-05,1894-07,62.0,close,60.125,0.625,lake differential at Buffalo (weekly),59.5,2.5
+DLTH,1894-05-07,1894-07,60.625,close,59.1875,0.625,lake differential at Buffalo (weekly),58.5625,2.0625
+DLTH,1894-05-07,1894-09,60.0,close,60.4375,0.625,lake differential at Buffalo (weekly),59.8125,0.1875
+DLTH,1894-05-08,1894-07,60.375,close,58.5,0.625,lake differential at Buffalo (weekly),57.875,2.5
+DLTH,1894-05-08,1894-09,59.375,close,59.6875,0.625,lake differential at Buffalo (weekly),59.0625,0.3125
+DLTH,1894-05-09,1894-07,60.625,close,58.8125,0.625,lake differential at Buffalo (weekly),58.1875,2.4375
+DLTH,1894-05-09,1894-09,59.375,close,60.0625,0.625,lake differential at Buffalo (weekly),59.4375,-0.0625
+DLTH,1894-05-10,1894-07,60.875,close,58.8125,0.625,lake differential at Buffalo (weekly),58.1875,2.6875
+DLTH,1894-05-10,1894-09,59.5,close,60.0,0.625,lake differential at Buffalo (weekly),59.375,0.125
+DLTH,1894-05-11,1894-07,60.125,close,58.75,0.625,lake differential at Buffalo (weekly),58.125,2.0
+DLTH,1894-05-11,1894-09,58.625,close,59.875,0.625,lake differential at Buffalo (weekly),59.25,-0.625
+DLTH,1894-05-12,1894-07,60.0,close,57.8125,0.75,lake differential at Buffalo (weekly),57.0625,2.9375
+DLTH,1894-05-12,1894-09,58.75,close,59.0625,0.75,lake differential at Buffalo (weekly),58.3125,0.4375
+DLTH,1894-05-14,1894-07,60.5,close,57.625,0.75,lake differential at Buffalo (weekly),56.875,3.625
+DLTH,1894-05-14,1894-09,59.0,close,58.9375,0.75,lake differential at Buffalo (weekly),58.1875,0.8125
+DLTH,1894-05-15,1894-07,59.5,close,57.1875,0.75,lake differential at Buffalo (weekly),56.4375,3.0625
+DLTH,1894-05-15,1894-09,58.0,close,58.5625,0.75,lake differential at Buffalo (weekly),57.8125,0.1875
+DLTH,1894-05-16,1894-07,59.875,close,56.625,0.75,lake differential at Buffalo (weekly),55.875,4.0
+DLTH,1894-05-16,1894-09,58.375,close,58.0625,0.75,lake differential at Buffalo (weekly),57.3125,1.0625
+DLTH,1894-05-17,1894-07,59.5,close,56.1875,0.75,lake differential at Buffalo (weekly),55.4375,4.0625
+DLTH,1894-05-17,1894-09,57.125,close,57.75,0.75,lake differential at Buffalo (weekly),57.0,0.125
+DLTH,1894-05-18,1894-07,58.5,close,55.375,0.75,lake differential at Buffalo (weekly),54.625,3.875
+DLTH,1894-05-18,1894-09,57.125,close,57.0625,0.75,lake differential at Buffalo (weekly),56.3125,0.8125
+DLTH,1894-05-19,1894-07,59.0,close,56.9375,1.0,lake differential at Buffalo (weekly),55.9375,3.0625
+DLTH,1894-05-19,1894-09,58.0,close,58.4375,1.0,lake differential at Buffalo (weekly),57.4375,0.5625
+DLTH,1894-05-21,1894-07,59.5,close,57.5,1.0,lake differential at Buffalo (weekly),56.5,3.0
+DLTH,1894-05-21,1894-09,58.25,close,58.875,1.0,lake differential at Buffalo (weekly),57.875,0.375
+DLTH,1894-05-22,1894-07,58.0,close,57.0,1.0,lake differential at Buffalo (weekly),56.0,2.0
+DLTH,1894-05-22,1894-09,57.625,close,58.25,1.0,lake differential at Buffalo (weekly),57.25,0.375
+DLTH,1894-05-23,1894-07,58.5,close,56.5,1.0,lake differential at Buffalo (weekly),55.5,3.0
+DLTH,1894-05-23,1894-09,57.375,close,57.75,1.0,lake differential at Buffalo (weekly),56.75,0.625
+DLTH,1894-05-24,1894-07,58.75,close,56.75,1.0,lake differential at Buffalo (weekly),55.75,3.0
+DLTH,1894-05-24,1894-09,57.625,close,58.0,1.0,lake differential at Buffalo (weekly),57.0,0.625
+DLTH,1894-05-25,1894-07,58.375,close,56.5,1.0,lake differential at Buffalo (weekly),55.5,2.875
+DLTH,1894-05-25,1894-09,57.25,close,57.6875,1.0,lake differential at Buffalo (weekly),56.6875,0.5625
+DLTH,1894-05-26,1894-07,57.5,close,55.625,1.0,lake differential at Buffalo (weekly),54.625,2.875
+DLTH,1894-05-26,1894-09,56.5,close,56.8125,1.0,lake differential at Buffalo (weekly),55.8125,0.6875
+DLTH,1894-05-28,1894-07,58.25,close,55.6875,1.0,lake differential at Buffalo (weekly),54.6875,3.5625
+DLTH,1894-05-28,1894-09,57.375,close,57.25,1.0,lake differential at Buffalo (weekly),56.25,1.125
+DLTH,1894-05-29,1894-07,57.75,close,55.5625,1.0,lake differential at Buffalo (weekly),54.5625,3.1875
+DLTH,1894-05-29,1894-09,57.125,close,57.0625,1.0,lake differential at Buffalo (weekly),56.0625,1.0625
+DLTH,1894-05-31,1894-07,58.125,close,55.9375,1.0,lake differential at Buffalo (weekly),54.9375,3.1875
+DLTH,1894-05-31,1894-09,57.625,close,57.6875,1.0,lake differential at Buffalo (weekly),56.6875,0.9375
+DLTH,1894-06-01,1894-07,57.125,close,55.1875,1.0,lake differential at Buffalo (weekly),54.1875,2.9375
+DLTH,1894-06-01,1894-09,56.5,close,56.875,1.0,lake differential at Buffalo (weekly),55.875,0.625
+DLTH,1894-06-02,1894-07,57.25,close,55.1875,0.875,lake differential at Buffalo (weekly),54.3125,2.9375
+DLTH,1894-06-02,1894-09,56.5,close,56.9375,0.875,lake differential at Buffalo (weekly),56.0625,0.4375
+DLTH,1894-06-04,1894-07,57.375,close,55.875,0.875,lake differential at Buffalo (weekly),55.0,2.375
+DLTH,1894-06-04,1894-09,57.0,close,57.6875,0.875,lake differential at Buffalo (weekly),56.8125,0.1875
+DLTH,1894-06-05,1894-07,57.75,close,56.3125,0.875,lake differential at Buffalo (weekly),55.4375,2.3125
+DLTH,1894-06-05,1894-09,57.25,close,58.1875,0.875,lake differential at Buffalo (weekly),57.3125,-0.0625
+DLTH,1894-06-06,1894-07,60.625,close,58.25,0.875,lake differential at Buffalo (weekly),57.375,3.25
+DLTH,1894-06-06,1894-09,60.125,close,60.125,0.875,lake differential at Buffalo (weekly),59.25,0.875
+DLTH,1894-06-07,1894-07,60.125,close,59.3125,0.875,lake differential at Buffalo (weekly),58.4375,1.6875
+DLTH,1894-06-07,1894-09,59.625,close,61.0,0.875,lake differential at Buffalo (weekly),60.125,-0.5
+DLTH,1894-06-08,1894-07,61.75,close,60.0,0.875,lake differential at Buffalo (weekly),59.125,2.625
+DLTH,1894-06-08,1894-09,61.375,close,61.9375,0.875,lake differential at Buffalo (weekly),61.0625,0.3125
+DLTH,1894-06-09,1894-07,60.5,close,59.375,0.8125,lake differential at Buffalo (weekly),58.5625,1.9375
+DLTH,1894-06-09,1894-09,60.0,close,61.3125,0.8125,lake differential at Buffalo (weekly),60.5,-0.5
+DLTH,1894-06-11,1894-07,60.875,close,58.8125,0.8125,lake differential at Buffalo (weekly),58.0,2.875
+DLTH,1894-06-11,1894-09,60.25,close,60.75,0.8125,lake differential at Buffalo (weekly),59.9375,0.3125
+DLTH,1894-06-12,1894-07,62.625,close,61.1875,0.8125,lake differential at Buffalo (weekly),60.375,2.25
+DLTH,1894-06-12,1894-09,61.875,close,63.0625,0.8125,lake differential at Buffalo (weekly),62.25,-0.375
+DLTH,1894-06-13,1894-07,61.625,close,60.6875,0.8125,lake differential at Buffalo (weekly),59.875,1.75
+DLTH,1894-06-13,1894-09,60.875,close,62.5625,0.8125,lake differential at Buffalo (weekly),61.75,-0.875
+DLTH,1894-06-14,1894-07,61.125,close,59.5625,0.8125,lake differential at Buffalo (weekly),58.75,2.375
+DLTH,1894-06-14,1894-09,60.25,close,61.625,0.8125,lake differential at Buffalo (weekly),60.8125,-0.5625
+DLTH,1894-06-15,1894-07,60.75,close,58.3125,0.8125,lake differential at Buffalo (weekly),57.5,3.25
+DLTH,1894-06-15,1894-09,59.75,close,60.4375,0.8125,lake differential at Buffalo (weekly),59.625,0.125
+DLTH,1894-06-16,1894-07,60.25,close,57.75,0.75,lake differential at Buffalo (weekly),57.0,3.25
+DLTH,1894-06-16,1894-09,59.25,close,60.0,0.75,lake differential at Buffalo (weekly),59.25,0.0
+DLTH,1894-06-18,1894-07,62.75,close,59.5625,0.75,lake differential at Buffalo (weekly),58.8125,3.9375
+DLTH,1894-06-18,1894-09,61.75,close,61.75,0.75,lake differential at Buffalo (weekly),61.0,0.75
+DLTH,1894-06-19,1894-07,61.75,close,59.625,0.75,lake differential at Buffalo (weekly),58.875,2.875
+DLTH,1894-06-19,1894-09,60.75,close,61.75,0.75,lake differential at Buffalo (weekly),61.0,-0.25
+DLTH,1894-06-20,1894-07,62.25,close,60.25,0.75,lake differential at Buffalo (weekly),59.5,2.75
+DLTH,1894-06-20,1894-09,61.5,close,62.125,0.75,lake differential at Buffalo (weekly),61.375,0.125
+DLTH,1894-06-21,1894-07,63.125,close,60.3125,0.75,lake differential at Buffalo (weekly),59.5625,3.5625
+DLTH,1894-06-21,1894-09,62.0,close,62.375,0.75,lake differential at Buffalo (weekly),61.625,0.375
+DLTH,1894-06-22,1894-07,62.625,close,59.375,0.75,lake differential at Buffalo (weekly),58.625,4.0
+DLTH,1894-06-22,1894-09,61.375,close,61.5,0.75,lake differential at Buffalo (weekly),60.75,0.625
+DLTH,1894-06-23,1894-07,63.0,close,59.375,0.5,lake differential at Buffalo (weekly),58.875,4.125
+DLTH,1894-06-23,1894-09,61.75,close,61.5,0.5,lake differential at Buffalo (weekly),61.0,0.75
+DLTH,1894-06-25,1894-07,63.625,close,60.25,0.5,lake differential at Buffalo (weekly),59.75,3.875
+DLTH,1894-06-25,1894-09,62.0,close,59.5,0.5,lake differential at Buffalo (weekly),59.0,3.0
+DLTH,1894-06-26,1894-07,63.5,close,60.0,0.5,lake differential at Buffalo (weekly),59.5,4.0
+DLTH,1894-06-26,1894-09,61.875,close,62.1875,0.5,lake differential at Buffalo (weekly),61.6875,0.1875
+DLTH,1894-06-27,1894-07,63.25,close,58.875,0.5,lake differential at Buffalo (weekly),58.375,4.875
+DLTH,1894-06-27,1894-09,61.125,close,61.0625,0.5,lake differential at Buffalo (weekly),60.5625,0.5625
+DLTH,1894-06-28,1894-07,62.125,close,58.375,0.5,lake differential at Buffalo (weekly),57.875,4.25
+DLTH,1894-06-28,1894-09,60.125,close,60.5,0.5,lake differential at Buffalo (weekly),60.0,0.125
+DLTH,1894-06-29,1894-07,62.25,close,57.75,0.5,lake differential at Buffalo (weekly),57.25,5.0
+DLTH,1894-06-29,1894-09,60.125,close,59.9375,0.5,lake differential at Buffalo (weekly),59.4375,0.6875
+DLTH,1894-06-30,1894-07,62.0,close,57.5625,0.3125,lake differential at Buffalo (weekly),57.25,4.75
+DLTH,1894-06-30,1894-09,60.0,close,59.9375,0.3125,lake differential at Buffalo (weekly),59.625,0.375
+DLTH,1894-07-02,1894-09,60.5,close,60.25,0.3125,lake differential at Buffalo (weekly),59.9375,0.5625
+DLTH,1894-07-05,1894-09,59.0,close,59.125,0.3125,lake differential at Buffalo (weekly),58.8125,0.1875
+DLTH,1894-07-06,1894-09,58.25,close,58.0625,0.3125,lake differential at Buffalo (weekly),57.75,0.5
+DLTH,1894-07-07,1894-09,58.75,close,57.875,0.25,lake differential at Buffalo (weekly),57.625,1.125
+DLTH,1894-07-09,1894-09,59.125,close,58.8125,0.25,lake differential at Buffalo (weekly),58.5625,0.5625
+DLTH,1894-07-10,1894-09,59.0,close,58.5,0.25,lake differential at Buffalo (weekly),58.25,0.75
+DLTH,1894-07-10,1894-12,60.5,close,61.5,0.25,lake differential at Buffalo (weekly),61.25,-0.75
+DLTH,1894-07-11,1894-09,59.0,close,59.0625,0.25,lake differential at Buffalo (weekly),58.8125,0.1875
+DLTH,1894-07-11,1894-12,60.5,close,62.0,0.25,lake differential at Buffalo (weekly),61.75,-1.25
+DLTH,1894-07-12,1894-09,58.875,close,58.625,0.25,lake differential at Buffalo (weekly),58.375,0.5
+DLTH,1894-07-12,1894-12,60.375,close,61.625,0.25,lake differential at Buffalo (weekly),61.375,-1.0
+DLTH,1894-07-13,1894-09,59.0,close,58.25,0.25,lake differential at Buffalo (weekly),58.0,1.0
+DLTH,1894-07-13,1894-12,60.25,close,61.1875,0.25,lake differential at Buffalo (weekly),60.9375,-0.6875
+DLTH,1894-07-14,1894-09,59.0,close,57.875,0.5,lake differential at Buffalo (weekly),57.375,1.625
+DLTH,1894-07-14,1894-12,60.25,close,60.8125,0.5,lake differential at Buffalo (weekly),60.3125,-0.0625
+DLTH,1894-07-16,1894-09,59.25,close,58.0625,0.5,lake differential at Buffalo (weekly),57.5625,1.6875
+DLTH,1894-07-16,1894-12,60.375,close,61.0,0.5,lake differential at Buffalo (weekly),60.5,-0.125
+DLTH,1894-07-17,1894-09,58.75,close,57.4375,0.5,lake differential at Buffalo (weekly),56.9375,1.8125
+DLTH,1894-07-17,1894-12,59.75,close,60.375,0.5,lake differential at Buffalo (weekly),59.875,-0.125
+DLTH,1894-07-18,1894-09,57.75,close,56.6875,0.5,lake differential at Buffalo (weekly),56.1875,1.5625
+DLTH,1894-07-18,1894-12,59.75,close,59.625,0.5,lake differential at Buffalo (weekly),59.125,0.625
+DLTH,1894-07-19,1894-09,57.5,close,55.6875,0.5,lake differential at Buffalo (weekly),55.1875,2.3125
+DLTH,1894-07-19,1894-12,58.75,close,58.8125,0.5,lake differential at Buffalo (weekly),58.3125,0.4375
+DLTH,1894-07-20,1894-09,57.0,close,55.4375,0.5,lake differential at Buffalo (weekly),54.9375,2.0625
+DLTH,1894-07-20,1894-12,58.25,close,58.625,0.5,lake differential at Buffalo (weekly),58.125,0.125
+DLTH,1894-07-21,1894-09,55.25,close,54.5625,0.4375,lake differential at Buffalo (weekly),54.125,1.125
+DLTH,1894-07-21,1894-12,56.75,close,57.6875,0.4375,lake differential at Buffalo (weekly),57.25,-0.5
+DLTH,1894-07-23,1894-09,53.5,close,53.8125,0.4375,lake differential at Buffalo (weekly),53.375,0.125
+DLTH,1894-07-23,1894-12,55.5,close,57.1875,0.4375,lake differential at Buffalo (weekly),56.75,-1.25
+DLTH,1894-07-24,1894-09,53.75,close,53.125,0.4375,lake differential at Buffalo (weekly),52.6875,1.0625
+DLTH,1894-07-24,1894-12,55.375,close,56.4375,0.4375,lake differential at Buffalo (weekly),56.0,-0.625
+DLTH,1894-07-25,1894-09,54.0,close,53.375,0.4375,lake differential at Buffalo (weekly),52.9375,1.0625
+DLTH,1894-07-25,1894-12,55.625,close,56.6875,0.4375,lake differential at Buffalo (weekly),56.25,-0.625
+DLTH,1894-07-26,1894-09,53.5,close,52.5625,0.4375,lake differential at Buffalo (weekly),52.125,1.375
+DLTH,1894-07-26,1894-12,55.0,close,55.8125,0.4375,lake differential at Buffalo (weekly),55.375,-0.375
+DLTH,1894-07-27,1894-09,53.75,close,53.0625,0.4375,lake differential at Buffalo (weekly),52.625,1.125
+DLTH,1894-07-27,1894-12,55.25,close,56.375,0.4375,lake differential at Buffalo (weekly),55.9375,-0.6875
+DLTH,1894-07-28,1894-09,53.625,close,52.625,0.375,lake differential at Buffalo (weekly),52.25,1.375
+DLTH,1894-07-28,1894-12,55.125,close,55.875,0.375,lake differential at Buffalo (weekly),55.5,-0.375
+DLTH,1894-07-30,1894-09,54.75,close,53.4375,0.375,lake differential at Buffalo (weekly),53.0625,1.6875
+DLTH,1894-07-30,1894-12,56.125,close,56.4375,0.375,lake differential at Buffalo (weekly),56.0625,0.0625
+DLTH,1894-07-31,1894-09,54.0,close,53.4375,0.375,lake differential at Buffalo (weekly),53.0625,0.9375
+DLTH,1894-07-31,1894-12,55.25,close,56.4375,0.375,lake differential at Buffalo (weekly),56.0625,-0.8125
+DLTH,1894-08-01,1894-09,54.5,close,53.5,0.375,lake differential at Buffalo (weekly),53.125,1.375
+DLTH,1894-08-01,1894-12,55.75,close,56.5,0.375,lake differential at Buffalo (weekly),56.125,-0.375
+DLTH,1894-08-02,1894-09,55.0,close,54.375,0.375,lake differential at Buffalo (weekly),54.0,1.0
+DLTH,1894-08-02,1894-12,56.375,close,57.375,0.375,lake differential at Buffalo (weekly),57.0,-0.625
+DLTH,1894-08-03,1894-09,54.25,close,54.125,0.375,lake differential at Buffalo (weekly),53.75,0.5
+DLTH,1894-08-03,1894-12,56.0,close,57.0,0.375,lake differential at Buffalo (weekly),56.625,-0.625
+DLTH,1894-08-04,1894-09,54.25,close,53.625,0.5,lake differential at Buffalo (weekly),53.125,1.125
+DLTH,1894-08-04,1894-12,56.0,close,56.5625,0.5,lake differential at Buffalo (weekly),56.0625,-0.0625
+DLTH,1894-08-06,1894-09,55.0,close,54.5,0.5,lake differential at Buffalo (weekly),54.0,1.0
+DLTH,1894-08-06,1894-12,56.75,close,57.375,0.5,lake differential at Buffalo (weekly),56.875,-0.125
+DLTH,1894-08-07,1894-09,57.25,close,56.5625,0.5,lake differential at Buffalo (weekly),56.0625,1.1875
+DLTH,1894-08-07,1894-12,59.0,close,59.6875,0.5,lake differential at Buffalo (weekly),59.1875,-0.1875
+DLTH,1894-08-08,1894-09,56.375,close,56.9375,0.5,lake differential at Buffalo (weekly),56.4375,-0.0625
+DLTH,1894-08-08,1894-12,58.125,close,60.125,0.5,lake differential at Buffalo (weekly),59.625,-1.5
+DLTH,1894-08-09,1894-09,57.0,close,56.4375,0.5,lake differential at Buffalo (weekly),55.9375,1.0625
+DLTH,1894-08-09,1894-12,58.875,close,59.6875,0.5,lake differential at Buffalo (weekly),59.1875,-0.3125
+DLTH,1894-08-10,1894-09,56.875,close,56.5,0.5,lake differential at Buffalo (weekly),56.0,0.875
+DLTH,1894-08-10,1894-12,58.5,close,59.5625,0.5,lake differential at Buffalo (weekly),59.0625,-0.5625
+DLTH,1894-08-11,1894-09,56.375,close,55.875,0.5,lake differential at Buffalo (weekly),55.375,1.0
+DLTH,1894-08-11,1894-12,58.0,close,58.9375,0.5,lake differential at Buffalo (weekly),58.4375,-0.4375
+DLTH,1894-08-13,1894-09,55.75,close,54.4375,0.5,lake differential at Buffalo (weekly),53.9375,1.8125
+DLTH,1894-08-13,1894-12,57.5,close,57.5,0.5,lake differential at Buffalo (weekly),57.0,0.5
+DLTH,1894-08-14,1894-09,56.75,close,55.125,0.5,lake differential at Buffalo (weekly),54.625,2.125
+DLTH,1894-08-14,1894-12,58.5,close,58.125,0.5,lake differential at Buffalo (weekly),57.625,0.875
+DLTH,1894-08-15,1894-09,56.5,close,55.9375,0.5,lake differential at Buffalo (weekly),55.4375,1.0625
+DLTH,1894-08-15,1894-12,58.25,close,58.875,0.5,lake differential at Buffalo (weekly),58.375,-0.125
+DLTH,1894-08-16,1894-09,55.625,close,54.8125,0.5,lake differential at Buffalo (weekly),54.3125,1.3125
+DLTH,1894-08-16,1894-12,57.25,close,57.8125,0.5,lake differential at Buffalo (weekly),57.3125,-0.0625
+DLTH,1894-08-17,1894-09,55.25,close,54.3125,0.5,lake differential at Buffalo (weekly),53.8125,1.4375
+DLTH,1894-08-17,1894-12,56.75,close,57.375,0.5,lake differential at Buffalo (weekly),56.875,-0.125
+DLTH,1894-08-18,1894-09,54.875,close,54.0,0.5,lake differential at Buffalo (weekly),53.5,1.375
+DLTH,1894-08-18,1894-12,56.75,close,57.0,0.5,lake differential at Buffalo (weekly),56.5,0.25
+DLTH,1894-08-20,1894-09,55.75,close,54.4375,0.5,lake differential at Buffalo (weekly),53.9375,1.8125
+DLTH,1894-08-20,1894-12,57.25,close,57.5,0.5,lake differential at Buffalo (weekly),57.0,0.25
+DLTH,1894-08-21,1894-09,56.875,close,55.125,0.5,lake differential at Buffalo (weekly),54.625,2.25
+DLTH,1894-08-21,1894-12,58.125,close,58.125,0.5,lake differential at Buffalo (weekly),57.625,0.5
+DLTH,1894-08-22,1894-09,56.25,close,55.125,0.5,lake differential at Buffalo (weekly),54.625,1.625
+DLTH,1894-08-22,1894-12,57.5,close,58.25,0.5,lake differential at Buffalo (weekly),57.75,-0.25
+DLTH,1894-08-23,1894-09,56.0,close,54.9375,0.5,lake differential at Buffalo (weekly),54.4375,1.5625
+DLTH,1894-08-23,1894-12,57.25,close,58.0625,0.5,lake differential at Buffalo (weekly),57.5625,-0.3125
+DLTH,1894-08-24,1894-09,55.375,close,54.25,0.5,lake differential at Buffalo (weekly),53.75,1.625
+DLTH,1894-08-24,1894-12,56.75,close,57.3125,0.5,lake differential at Buffalo (weekly),56.8125,-0.0625
+DLTH,1894-08-25,1894-09,56.0,close,54.4375,0.75,lake differential at Buffalo (weekly),53.6875,2.3125
+DLTH,1894-08-25,1894-12,57.0,close,57.625,0.75,lake differential at Buffalo (weekly),56.875,0.125
+DLTH,1894-08-27,1894-09,55.375,close,54.5,0.75,lake differential at Buffalo (weekly),53.75,1.625
+DLTH,1894-08-27,1894-12,56.625,close,57.6875,0.75,lake differential at Buffalo (weekly),56.9375,-0.3125
+DLTH,1894-08-28,1894-09,54.5,close,53.9375,0.75,lake differential at Buffalo (weekly),53.1875,1.3125
+DLTH,1894-08-28,1894-12,56.0,close,57.0625,0.75,lake differential at Buffalo (weekly),56.3125,-0.3125
+DLTH,1894-08-29,1894-09,54.0,close,53.125,0.75,lake differential at Buffalo (weekly),52.375,1.625
+DLTH,1894-08-29,1894-12,55.5,close,56.4375,0.75,lake differential at Buffalo (weekly),55.6875,-0.1875
+DLTH,1894-08-30,1894-09,54.25,close,53.4375,0.75,lake differential at Buffalo (weekly),52.6875,1.5625
+DLTH,1894-08-30,1894-12,55.75,close,56.75,0.75,lake differential at Buffalo (weekly),56.0,-0.25
+DLTH,1894-08-31,1894-09,54.875,close,53.75,0.75,lake differential at Buffalo (weekly),53.0,1.875
+DLTH,1894-08-31,1894-12,56.125,close,57.125,0.75,lake differential at Buffalo (weekly),56.375,-0.25
+DLTH,1894-09-01,1894-12,55.625,close,56.9375,1.125,lake differential at Buffalo (weekly),55.8125,-0.1875
+DLTH,1894-09-04,1894-12,56.0,close,56.8125,1.125,lake differential at Buffalo (weekly),55.6875,0.3125
+DLTH,1894-09-05,1894-12,56.0,close,56.9375,1.125,lake differential at Buffalo (weekly),55.8125,0.1875
+DLTH,1894-09-05,1895-05,60.5,close,62.0,1.125,lake differential at Buffalo (weekly),60.875,-0.375
+DLTH,1894-09-06,1894-12,57.0,close,57.3125,1.125,lake differential at Buffalo (weekly),56.1875,0.8125
+DLTH,1894-09-06,1895-05,61.5,close,62.3125,1.125,lake differential at Buffalo (weekly),61.1875,0.3125
+DLTH,1894-09-07,1894-12,56.5,close,57.6875,1.125,lake differential at Buffalo (weekly),56.5625,-0.0625
+DLTH,1894-09-07,1895-05,61.0,close,62.6875,1.125,lake differential at Buffalo (weekly),61.5625,-0.5625
+DLTH,1894-09-08,1894-12,56.625,close,57.1875,0.875,lake differential at Buffalo (weekly),56.3125,0.3125
+DLTH,1894-09-08,1895-05,61.0,close,62.3125,0.875,lake differential at Buffalo (weekly),61.4375,-0.4375
+DLTH,1894-09-10,1894-12,55.875,close,57.5,0.875,lake differential at Buffalo (weekly),56.625,-0.75
+DLTH,1894-09-10,1895-05,61.0,close,62.4375,0.875,lake differential at Buffalo (weekly),61.5625,-0.5625
+DLTH,1894-09-11,1894-12,57.0,close,57.125,0.875,lake differential at Buffalo (weekly),56.25,0.75
+DLTH,1894-09-11,1895-05,61.0,close,62.125,0.875,lake differential at Buffalo (weekly),61.25,-0.25
+DLTH,1894-09-12,1894-12,57.25,close,57.375,0.875,lake differential at Buffalo (weekly),56.5,0.75
+DLTH,1894-09-12,1895-05,61.25,close,62.375,0.875,lake differential at Buffalo (weekly),61.5,-0.25
+DLTH,1894-09-13,1894-12,57.0,close,57.0625,0.875,lake differential at Buffalo (weekly),56.1875,0.8125
+DLTH,1894-09-13,1895-05,61.0,close,62.125,0.875,lake differential at Buffalo (weekly),61.25,-0.25
+DLTH,1894-09-14,1894-12,56.375,close,56.5625,0.875,lake differential at Buffalo (weekly),55.6875,0.6875
+DLTH,1894-09-14,1895-05,60.5,close,61.5625,0.875,lake differential at Buffalo (weekly),60.6875,-0.1875
+DLTH,1894-09-15,1894-12,56.0,close,56.125,0.75,lake differential at Buffalo (weekly),55.375,0.625
+DLTH,1894-09-15,1895-05,60.125,close,61.1875,0.75,lake differential at Buffalo (weekly),60.4375,-0.3125
+DLTH,1894-09-17,1894-12,56.25,close,56.0625,0.75,lake differential at Buffalo (weekly),55.3125,0.9375
+DLTH,1894-09-17,1895-05,60.375,close,61.0,0.75,lake differential at Buffalo (weekly),60.25,0.125
+DLTH,1894-09-18,1894-12,56.5,close,56.25,0.75,lake differential at Buffalo (weekly),55.5,1.0
+DLTH,1894-09-18,1895-05,60.75,close,61.1875,0.75,lake differential at Buffalo (weekly),60.4375,0.3125
+DLTH,1894-09-19,1894-12,55.875,close,55.9375,0.75,lake differential at Buffalo (weekly),55.1875,0.6875
+DLTH,1894-09-19,1895-05,60.125,close,60.875,0.75,lake differential at Buffalo (weekly),60.125,0.0
+DLTH,1894-09-20,1894-12,55.75,close,55.125,0.75,lake differential at Buffalo (weekly),54.375,1.375
+DLTH,1894-09-20,1895-05,60.0,close,60.0625,0.75,lake differential at Buffalo (weekly),59.3125,0.6875
+DLTH,1894-09-21,1894-12,56.0,close,54.875,0.75,lake differential at Buffalo (weekly),54.125,1.875
+DLTH,1894-09-21,1895-05,60.125,close,59.875,0.75,lake differential at Buffalo (weekly),59.125,1.0
+DLTH,1894-09-22,1894-12,55.75,close,54.875,1.0,lake differential at Buffalo (weekly),53.875,1.875
+DLTH,1894-09-22,1895-05,59.875,close,59.875,1.0,lake differential at Buffalo (weekly),58.875,1.0
+DLTH,1894-09-24,1894-12,56.25,close,54.5625,1.0,lake differential at Buffalo (weekly),53.5625,2.6875
+DLTH,1894-09-24,1895-05,60.5,close,59.5,1.0,lake differential at Buffalo (weekly),58.5,2.0
+DLTH,1894-09-25,1894-12,56.0,close,54.4375,1.0,lake differential at Buffalo (weekly),53.4375,2.5625
+DLTH,1894-09-25,1895-05,60.25,close,59.4375,1.0,lake differential at Buffalo (weekly),58.4375,1.8125
+DLTH,1894-09-26,1894-12,55.625,close,53.875,1.0,lake differential at Buffalo (weekly),52.875,2.75
+DLTH,1894-09-26,1895-05,59.625,close,58.75,1.0,lake differential at Buffalo (weekly),57.75,1.875
+DLTH,1894-09-27,1894-12,55.625,close,53.5,1.0,lake differential at Buffalo (weekly),52.5,3.125
+DLTH,1894-09-27,1895-05,59.625,close,58.4375,1.0,lake differential at Buffalo (weekly),57.4375,2.1875
+DLTH,1894-09-28,1894-12,55.125,close,53.1875,1.0,lake differential at Buffalo (weekly),52.1875,2.9375
+DLTH,1894-09-28,1895-05,59.125,close,58.25,1.0,lake differential at Buffalo (weekly),57.25,1.875
+DLTH,1894-09-29,1894-12,55.625,close,53.625,1.0,lake differential at Buffalo (weekly),52.625,3.0
+DLTH,1894-09-29,1895-05,59.625,close,58.6875,1.0,lake differential at Buffalo (weekly),57.6875,1.9375
+DLTH,1894-10-01,1894-12,55.875,close,54.0,1.0,lake differential at Buffalo (weekly),53.0,2.875
+DLTH,1894-10-01,1895-05,59.75,close,59.125,1.0,lake differential at Buffalo (weekly),58.125,1.625
+DLTH,1894-10-02,1894-12,55.5,close,53.25,1.0,lake differential at Buffalo (weekly),52.25,3.25
+DLTH,1894-10-02,1895-05,59.125,close,58.4375,1.0,lake differential at Buffalo (weekly),57.4375,1.6875
+DLTH,1894-10-03,1894-12,56.125,close,53.25,1.0,lake differential at Buffalo (weekly),52.25,3.875
+DLTH,1894-10-03,1895-05,59.625,close,58.4375,1.0,lake differential at Buffalo (weekly),57.4375,2.1875
+DLTH,1894-10-04,1894-12,56.875,close,53.6875,1.0,lake differential at Buffalo (weekly),52.6875,4.1875
+DLTH,1894-10-04,1895-05,60.375,close,58.875,1.0,lake differential at Buffalo (weekly),57.875,2.5
+DLTH,1894-10-05,1894-12,56.5,close,54.0,1.0,lake differential at Buffalo (weekly),53.0,3.5
+DLTH,1894-10-05,1895-05,60.0,close,59.25,1.0,lake differential at Buffalo (weekly),58.25,1.75
+DLTH,1894-10-06,1894-12,57.125,close,53.875,1.375,lake differential at Buffalo (weekly),52.5,4.625
+DLTH,1894-10-06,1895-05,60.75,close,59.1875,1.375,lake differential at Buffalo (weekly),57.8125,2.9375
+DLTH,1894-10-08,1894-12,57.0,close,54.125,1.375,lake differential at Buffalo (weekly),52.75,4.25
+DLTH,1894-10-08,1895-05,60.5,close,59.4375,1.375,lake differential at Buffalo (weekly),58.0625,2.4375
+DLTH,1894-10-09,1894-12,56.75,close,53.5625,1.375,lake differential at Buffalo (weekly),52.1875,4.5625
+DLTH,1894-10-09,1895-05,60.5,close,58.6875,1.375,lake differential at Buffalo (weekly),57.3125,3.1875
+DLTH,1894-10-10,1894-12,56.5,close,53.375,1.375,lake differential at Buffalo (weekly),52.0,4.5
+DLTH,1894-10-10,1895-05,60.25,close,58.5,1.375,lake differential at Buffalo (weekly),57.125,3.125
+DLTH,1894-10-11,1894-12,56.25,close,53.1875,1.375,lake differential at Buffalo (weekly),51.8125,4.4375
+DLTH,1894-10-11,1895-05,59.75,close,58.25,1.375,lake differential at Buffalo (weekly),56.875,2.875
+DLTH,1894-10-12,1894-12,56.0,close,52.8125,1.375,lake differential at Buffalo (weekly),51.4375,4.5625
+DLTH,1894-10-12,1895-05,59.625,close,57.8125,1.375,lake differential at Buffalo (weekly),56.4375,3.1875
+DLTH,1894-10-13,1894-12,56.0,close,53.0625,1.375,lake differential at Buffalo (weekly),51.6875,4.3125
+DLTH,1894-10-13,1895-05,59.625,close,58.125,1.375,lake differential at Buffalo (weekly),56.75,2.875
+DLTH,1894-10-15,1894-12,55.25,close,52.625,1.375,lake differential at Buffalo (weekly),51.25,4.0
+DLTH,1894-10-15,1895-05,58.75,close,57.625,1.375,lake differential at Buffalo (weekly),56.25,2.5
+DLTH,1894-10-16,1894-12,55.25,close,52.0,1.375,lake differential at Buffalo (weekly),50.625,4.625
+DLTH,1894-10-16,1895-05,58.75,close,57.0,1.375,lake differential at Buffalo (weekly),55.625,3.125
+DLTH,1894-10-17,1894-12,55.5,close,51.9375,1.375,lake differential at Buffalo (weekly),50.5625,4.9375
+DLTH,1894-10-17,1895-05,58.75,close,56.875,1.375,lake differential at Buffalo (weekly),55.5,3.25
+DLTH,1894-10-18,1894-12,55.875,close,52.6875,1.375,lake differential at Buffalo (weekly),51.3125,4.5625
+DLTH,1894-10-18,1895-05,59.0,close,57.625,1.375,lake differential at Buffalo (weekly),56.25,2.75
+DLTH,1894-10-19,1894-12,55.75,close,52.5,1.375,lake differential at Buffalo (weekly),51.125,4.625
+DLTH,1894-10-19,1895-05,59.125,close,57.3125,1.375,lake differential at Buffalo (weekly),55.9375,3.1875
+DLTH,1894-10-20,1894-12,56.5,close,53.125,1.75,lake differential at Buffalo (weekly),51.375,5.125
+DLTH,1894-10-20,1895-05,59.75,close,58.0,1.75,lake differential at Buffalo (weekly),56.25,3.5
+DLTH,1894-10-22,1894-12,56.125,close,52.9375,1.75,lake differential at Buffalo (weekly),51.1875,4.9375
+DLTH,1894-10-22,1895-05,59.375,close,57.875,1.75,lake differential at Buffalo (weekly),56.125,3.25
+DLTH,1894-10-23,1894-12,56.125,close,52.75,1.75,lake differential at Buffalo (weekly),51.0,5.125
+DLTH,1894-10-23,1895-05,59.375,close,57.625,1.75,lake differential at Buffalo (weekly),55.875,3.5
+DLTH,1894-10-24,1894-12,55.875,close,52.9375,1.75,lake differential at Buffalo (weekly),51.1875,4.6875
+DLTH,1894-10-24,1895-05,59.0,close,57.875,1.75,lake differential at Buffalo (weekly),56.125,2.875
+DLTH,1894-10-25,1894-12,55.5,close,52.4375,1.75,lake differential at Buffalo (weekly),50.6875,4.8125
+DLTH,1894-10-25,1895-05,58.75,close,57.25,1.75,lake differential at Buffalo (weekly),55.5,3.25
+DLTH,1894-10-26,1894-12,55.5,close,52.5625,1.75,lake differential at Buffalo (weekly),50.8125,4.6875
+DLTH,1894-10-26,1895-05,58.875,close,57.3125,1.75,lake differential at Buffalo (weekly),55.5625,3.3125
+DLTH,1894-10-27,1894-12,55.0,close,52.3125,1.75,lake differential at Buffalo (weekly),50.5625,4.4375
+DLTH,1894-10-27,1895-05,58.375,close,57.0625,1.75,lake differential at Buffalo (weekly),55.3125,3.0625
+DLTH,1894-10-29,1894-12,55.0,close,52.0625,1.75,lake differential at Buffalo (weekly),50.3125,4.6875
+DLTH,1894-10-29,1895-05,58.375,close,56.875,1.75,lake differential at Buffalo (weekly),55.125,3.25
+DLTH,1894-10-30,1894-12,56.0,close,52.5,1.75,lake differential at Buffalo (weekly),50.75,5.25
+DLTH,1894-10-30,1895-05,59.375,close,57.375,1.75,lake differential at Buffalo (weekly),55.625,3.75
+DLTH,1894-10-31,1894-12,55.5,close,52.625,1.75,lake differential at Buffalo (weekly),50.875,4.625
+DLTH,1894-10-31,1895-05,58.875,close,57.5,1.75,lake differential at Buffalo (weekly),55.75,3.125
+DLTH,1894-11-01,1894-12,56.25,close,52.6875,1.75,lake differential at Buffalo (weekly),50.9375,5.3125
+DLTH,1894-11-01,1895-05,59.5,close,57.625,1.75,lake differential at Buffalo (weekly),55.875,3.625
+DLTH,1894-11-02,1894-12,56.5,close,53.125,1.75,lake differential at Buffalo (weekly),51.375,5.125
+DLTH,1894-11-02,1895-05,59.75,close,57.9375,1.75,lake differential at Buffalo (weekly),56.1875,3.5625
+DLTH,1894-11-03,1894-12,56.5,close,53.25,2.125,lake differential at Buffalo (weekly),51.125,5.375
+DLTH,1894-11-03,1895-05,59.875,close,58.25,2.125,lake differential at Buffalo (weekly),56.125,3.75
+DLTH,1894-11-05,1894-12,57.25,close,53.8125,2.125,lake differential at Buffalo (weekly),51.6875,5.5625
+DLTH,1894-11-05,1895-05,60.625,close,58.8125,2.125,lake differential at Buffalo (weekly),56.6875,3.9375
+DLTH,1894-11-07,1894-12,56.625,close,54.0625,2.125,lake differential at Buffalo (weekly),51.9375,4.6875
+DLTH,1894-11-07,1895-05,60.0,close,59.1875,2.125,lake differential at Buffalo (weekly),57.0625,2.9375
+DLTH,1894-11-08,1894-12,56.875,close,54.0,2.125,lake differential at Buffalo (weekly),51.875,5.0
+DLTH,1894-11-08,1895-05,60.125,close,59.0,2.125,lake differential at Buffalo (weekly),56.875,3.25
+DLTH,1894-11-09,1894-12,58.125,close,54.75,2.125,lake differential at Buffalo (weekly),52.625,5.5
+DLTH,1894-11-09,1895-05,61.25,close,59.6875,2.125,lake differential at Buffalo (weekly),57.5625,3.6875
+DLTH,1894-11-10,1894-12,57.75,close,54.75,1.75,lake differential at Buffalo (weekly),53.0,4.75
+DLTH,1894-11-10,1895-05,60.75,close,59.75,1.75,lake differential at Buffalo (weekly),58.0,2.75
+DLTH,1894-11-12,1894-12,58.5,close,55.375,1.75,lake differential at Buffalo (weekly),53.625,4.875
+DLTH,1894-11-12,1895-05,61.5,close,60.3125,1.75,lake differential at Buffalo (weekly),58.5625,2.9375
+DLTH,1894-11-13,1894-12,58.375,close,54.9375,1.75,lake differential at Buffalo (weekly),53.1875,5.1875
+DLTH,1894-11-13,1895-05,61.25,close,59.875,1.75,lake differential at Buffalo (weekly),58.125,3.125
+DLTH,1894-11-14,1894-12,59.5,close,55.6875,1.75,lake differential at Buffalo (weekly),53.9375,5.5625
+DLTH,1894-11-14,1895-05,62.5,close,60.6875,1.75,lake differential at Buffalo (weekly),58.9375,3.5625
+DLTH,1894-11-15,1894-12,59.25,close,56.0625,1.75,lake differential at Buffalo (weekly),54.3125,4.9375
+DLTH,1894-11-15,1895-05,62.25,close,61.125,1.75,lake differential at Buffalo (weekly),59.375,2.875
+DLTH,1894-11-16,1894-12,59.25,close,55.625,1.75,lake differential at Buffalo (weekly),53.875,5.375
+DLTH,1894-11-16,1895-05,62.25,close,60.625,1.75,lake differential at Buffalo (weekly),58.875,3.375
+DLTH,1894-11-17,1894-12,60.125,close,55.875,1.625,lake differential at Buffalo (weekly),54.25,5.875
+DLTH,1894-11-17,1895-05,63.0,close,60.9375,1.625,lake differential at Buffalo (weekly),59.3125,3.6875
+DLTH,1894-11-19,1894-12,59.75,close,56.125,1.625,lake differential at Buffalo (weekly),54.5,5.25
+DLTH,1894-11-19,1895-05,62.625,close,61.25,1.625,lake differential at Buffalo (weekly),59.625,3.0
+DLTH,1894-11-20,1894-12,59.5,close,55.125,1.625,lake differential at Buffalo (weekly),53.5,6.0
+DLTH,1894-11-20,1895-05,62.375,close,60.25,1.625,lake differential at Buffalo (weekly),58.625,3.75
+DLTH,1894-11-21,1894-12,58.25,close,54.6875,1.625,lake differential at Buffalo (weekly),53.0625,5.1875
+DLTH,1894-11-21,1895-05,61.25,close,59.8125,1.625,lake differential at Buffalo (weekly),58.1875,3.0625
+DLTH,1894-11-22,1894-12,57.75,close,53.875,1.625,lake differential at Buffalo (weekly),52.25,5.5
+DLTH,1894-11-22,1895-05,60.875,close,59.1875,1.625,lake differential at Buffalo (weekly),57.5625,3.3125
+DLTH,1894-11-23,1894-12,57.5,close,53.375,1.625,lake differential at Buffalo (weekly),51.75,5.75
+DLTH,1894-11-23,1895-05,60.75,close,58.5,1.625,lake differential at Buffalo (weekly),56.875,3.875
+DLTH,1894-11-24,1894-12,57.375,close,53.5625,0.125,lake differential at Buffalo (weekly),53.4375,3.9375
+DLTH,1894-11-24,1895-05,60.75,close,58.8125,0.125,lake differential at Buffalo (weekly),58.6875,2.0625
+DLTH,1894-11-26,1894-12,58.25,close,54.3125,0.125,lake differential at Buffalo (weekly),54.1875,4.0625
+DLTH,1894-11-26,1895-05,61.75,close,59.5,0.125,lake differential at Buffalo (weekly),59.375,2.375
+DLTH,1894-11-27,1894-12,57.375,close,54.5625,0.125,lake differential at Buffalo (weekly),54.4375,2.9375
+DLTH,1894-11-27,1895-05,60.75,close,59.6875,0.125,lake differential at Buffalo (weekly),59.5625,1.1875
+DLTH,1894-11-28,1894-12,58.125,close,54.5625,0.125,lake differential at Buffalo (weekly),54.4375,3.6875
+DLTH,1894-11-28,1895-05,61.5,close,59.6875,0.125,lake differential at Buffalo (weekly),59.5625,1.9375
+DLTH,1894-11-30,1894-12,58.75,close,55.3125,0.125,lake differential at Buffalo (weekly),55.1875,3.5625
+DLTH,1894-11-30,1895-05,62.0,close,60.25,0.125,lake differential at Buffalo (weekly),60.125,1.875
+DLTH,1894-12-01,1895-05,62.25,close,60.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.6875,2.5625
+DLTH,1894-12-03,1895-05,62.5,close,60.8125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.0,2.5
+DLTH,1894-12-04,1895-05,62.125,close,60.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),60.125,2.0
+DLTH,1894-12-05,1895-05,61.75,close,60.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5625,2.1875
+DLTH,1894-12-06,1895-05,61.625,close,60.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.875,1.75
+DLTH,1894-12-06,1895-07,62.75,close,60.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.25,3.5
+DLTH,1894-12-07,1895-05,61.625,close,59.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.0625,2.5625
+DLTH,1894-12-07,1895-07,62.75,close,60.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.6875,3.0625
+DLTH,1894-12-08,1895-05,61.375,close,59.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.6875,2.6875
+DLTH,1894-12-08,1895-07,62.5,close,60.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.3125,3.1875
+DLTH,1894-12-10,1895-05,61.125,close,59.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.4375,2.6875
+DLTH,1894-12-10,1895-07,62.375,close,60.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.5625,2.8125
+DLTH,1894-12-11,1895-05,61.625,close,59.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.5625,3.0625
+DLTH,1894-12-11,1895-07,62.875,close,60.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.4375,3.4375
+DLTH,1894-12-12,1895-05,61.75,close,59.5,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.6875,3.0625
+DLTH,1894-12-12,1895-07,63.0,close,59.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),59.125,3.875
+DLTH,1894-12-13,1895-05,61.0,close,59.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.625,2.375
+DLTH,1894-12-14,1895-05,60.75,close,58.4375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.625,3.125
+DLTH,1894-12-14,1895-07,62.0,close,59.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.4375,3.5625
+DLTH,1894-12-15,1895-05,61.125,close,58.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.8125,3.3125
+DLTH,1894-12-15,1895-07,62.375,close,59.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.4375,3.9375
+DLTH,1894-12-17,1895-05,61.125,close,58.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.75,3.375
+DLTH,1894-12-18,1895-05,61.25,close,58.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.375,3.875
+DLTH,1894-12-18,1895-07,62.5,close,58.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.9375,4.5625
+DLTH,1894-12-19,1895-05,62.0,close,58.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.5,4.5
+DLTH,1894-12-19,1895-07,63.25,close,58.9375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.125,5.125
+DLTH,1894-12-20,1895-05,62.0,close,58.5625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.75,4.25
+DLTH,1894-12-20,1895-07,63.25,close,59.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.375,4.875
+DLTH,1894-12-21,1895-05,61.5,close,58.25,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.4375,4.0625
+DLTH,1894-12-21,1895-07,62.75,close,58.875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),58.0625,4.6875
+DLTH,1894-12-22,1895-05,61.75,close,58.125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.3125,4.4375
+DLTH,1894-12-22,1895-07,63.0,close,58.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.875,5.125
+DLTH,1894-12-26,1895-05,62.25,close,58.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.375,4.875
+DLTH,1894-12-26,1895-07,63.25,close,58.75,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.9375,5.3125
+DLTH,1894-12-27,1895-05,61.75,close,58.0625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.25,4.5
+DLTH,1894-12-27,1895-07,62.75,close,58.625,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.8125,4.9375
+DLTH,1894-12-28,1895-05,61.625,close,57.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),56.5625,5.0625
+DLTH,1894-12-28,1895-07,62.625,close,58.1875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.375,5.25
+DLTH,1894-12-29,1895-05,62.0,close,57.3125,0.8125,season median of lake differential at Buffalo (weekly) (assumed),56.5,5.5
+DLTH,1894-12-29,1895-07,63.0,close,58.0,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.1875,5.8125
+DLTH,1894-12-31,1895-05,62.375,close,57.6875,0.8125,season median of lake differential at Buffalo (weekly) (assumed),56.875,5.5
+DLTH,1894-12-31,1895-07,63.375,close,58.375,0.8125,season median of lake differential at Buffalo (weekly) (assumed),57.5625,5.8125
+DLTH,1895-01-02,1895-05,61.875,close,57.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.4375,5.4375
+DLTH,1895-01-02,1895-07,62.625,close,58.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.0,5.625
+DLTH,1895-01-03,1895-05,62.0,close,57.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.4375,5.5625
+DLTH,1895-01-03,1895-07,62.75,close,58.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.0625,5.6875
+DLTH,1895-01-04,1895-05,61.875,close,57.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.4375,5.4375
+DLTH,1895-01-04,1895-07,62.75,close,58.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.125,5.625
+DLTH,1895-01-05,1895-05,62.625,close,58.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.9375,5.6875
+DLTH,1895-01-05,1895-07,63.5,close,58.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.5625,5.9375
+DLTH,1895-01-07,1895-05,62.0,close,58.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.0625,4.9375
+DLTH,1895-01-07,1895-07,62.75,close,58.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.75,5.0
+DLTH,1895-01-08,1895-05,62.25,close,58.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.0625,5.1875
+DLTH,1895-01-08,1895-07,63.25,close,58.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.6875,5.5625
+DLTH,1895-01-09,1895-05,62.25,close,57.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.8125,5.4375
+DLTH,1895-01-09,1895-07,63.25,close,58.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.5625,5.6875
+DLTH,1895-01-10,1895-05,62.625,close,58.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.25,5.375
+DLTH,1895-01-10,1895-07,63.625,close,59.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.9375,5.6875
+DLTH,1895-01-11,1895-05,62.375,close,58.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.25,5.125
+DLTH,1895-01-11,1895-07,63.375,close,59.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.9375,5.4375
+DLTH,1895-01-12,1895-05,63.0,close,58.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.3125,5.6875
+DLTH,1895-01-12,1895-07,64.0,close,59.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.0,6.0
+DLTH,1895-01-14,1895-05,62.75,close,58.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.25,5.5
+DLTH,1895-01-14,1895-07,63.625,close,59.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.875,5.75
+DLTH,1895-01-15,1895-05,62.5,close,58.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.9375,5.5625
+DLTH,1895-01-15,1895-07,63.375,close,58.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.4375,5.9375
+DLTH,1895-01-16,1895-05,62.5,close,57.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.75,5.75
+DLTH,1895-01-16,1895-07,63.375,close,58.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.25,6.125
+DLTH,1895-01-17,1895-05,62.125,close,57.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.75,5.375
+DLTH,1895-01-17,1895-07,62.875,close,58.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.375,5.5
+DLTH,1895-01-18,1895-05,62.125,close,57.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.5,5.625
+DLTH,1895-01-18,1895-07,62.875,close,58.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.0625,5.8125
+DLTH,1895-01-19,1895-05,62.0,close,57.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.4375,5.5625
+DLTH,1895-01-19,1895-07,62.0,close,58.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.0,5.0
+DLTH,1895-01-21,1895-05,60.625,close,56.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.5,5.125
+DLTH,1895-01-21,1895-07,61.125,close,57.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.125,5.0
+DLTH,1895-01-22,1895-05,59.875,close,55.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.25,5.625
+DLTH,1895-01-22,1895-07,60.875,close,56.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.0,5.875
+DLTH,1895-01-23,1895-05,59.25,close,54.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.6875,5.5625
+DLTH,1895-01-23,1895-07,60.125,close,55.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.5,5.625
+DLTH,1895-01-24,1895-05,59.0,close,54.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.5625,5.4375
+DLTH,1895-01-24,1895-07,59.75,close,55.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.4375,5.3125
+DLTH,1895-01-25,1895-05,57.75,close,53.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.6875,5.0625
+DLTH,1895-01-25,1895-07,58.5,close,54.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.5625,4.9375
+DLTH,1895-01-26,1895-05,57.0,close,53.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.5,4.5
+DLTH,1895-01-26,1895-07,57.875,close,54.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.3125,4.5625
+DLTH,1895-01-28,1895-05,57.5,close,53.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.0,5.5
+DLTH,1895-01-28,1895-07,58.375,close,54.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.875,5.5
+DLTH,1895-01-29,1895-05,57.0,close,52.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.375,5.625
+DLTH,1895-01-29,1895-07,57.875,close,53.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.25,5.625
+DLTH,1895-01-30,1895-05,57.375,close,53.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.875,5.5
+DLTH,1895-01-30,1895-07,58.25,close,53.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.75,5.5
+DLTH,1895-01-31,1895-05,57.25,close,53.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.0,5.25
+DLTH,1895-01-31,1895-07,58.0,close,54.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.9375,5.0625
+DLTH,1895-02-01,1895-05,57.375,close,52.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.6875,5.6875
+DLTH,1895-02-01,1895-07,58.25,close,53.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.625,5.625
+DLTH,1895-02-02,1895-05,57.25,close,52.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.6875,5.5625
+DLTH,1895-02-02,1895-07,58.125,close,53.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.625,5.5
+DLTH,1895-02-04,1895-05,57.125,close,52.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.75,5.375
+DLTH,1895-02-04,1895-07,58.0,close,53.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.625,5.375
+DLTH,1895-02-05,1895-05,58.0,close,53.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.1875,5.8125
+DLTH,1895-02-05,1895-07,58.75,close,54.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.125,5.625
+DLTH,1895-02-06,1895-05,58.125,close,53.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.625,5.5
+DLTH,1895-02-06,1895-07,59.0,close,54.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.5,5.5
+DLTH,1895-02-07,1895-05,58.0,close,54.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.875,5.125
+DLTH,1895-02-07,1895-07,58.875,close,54.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.75,5.125
+DLTH,1895-02-08,1895-05,58.0,close,53.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.75,5.25
+DLTH,1895-02-08,1895-07,58.875,close,54.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.6875,5.1875
+DLTH,1895-02-09,1895-05,58.125,close,53.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.5625,5.5625
+DLTH,1895-02-09,1895-07,59.0,close,54.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.375,5.625
+DLTH,1895-02-11,1895-05,58.125,close,53.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.4375,5.6875
+DLTH,1895-02-11,1895-07,59.0,close,54.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.3125,5.6875
+DLTH,1895-02-13,1895-05,58.0,close,53.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.4375,5.5625
+DLTH,1895-02-13,1895-07,58.875,close,54.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.25,5.625
+DLTH,1895-02-14,1895-05,58.125,close,53.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.25,5.875
+DLTH,1895-02-14,1895-07,59.0,close,54.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.25,5.75
+DLTH,1895-02-15,1895-05,58.125,close,53.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.3125,5.8125
+DLTH,1895-02-15,1895-07,59.0,close,54.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.1875,5.8125
+DLTH,1895-02-16,1895-05,57.375,close,52.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.6875,5.6875
+DLTH,1895-02-16,1895-07,58.25,close,53.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.5625,5.6875
+DLTH,1895-02-18,1895-05,57.625,close,52.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.25,6.375
+DLTH,1895-02-18,1895-07,58.5,close,53.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.125,6.375
+DLTH,1895-02-19,1895-05,57.375,close,52.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.625,5.75
+DLTH,1895-02-19,1895-07,58.25,close,53.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.625,5.625
+DLTH,1895-02-20,1895-05,58.125,close,52.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.6875,6.4375
+DLTH,1895-02-20,1895-07,59.0,close,53.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.6875,6.3125
+DLTH,1895-02-21,1895-05,58.125,close,53.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.125,6.0
+DLTH,1895-02-21,1895-07,59.0,close,54.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.0625,5.9375
+DLTH,1895-02-23,1895-05,57.875,close,53.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.9375,5.9375
+DLTH,1895-02-23,1895-07,58.625,close,54.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.0,5.625
+DLTH,1895-02-25,1895-05,57.875,close,52.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),51.75,6.125
+DLTH,1895-02-25,1895-07,58.75,close,54.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.875,5.875
+DLTH,1895-02-26,1895-05,58.875,close,53.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.6875,6.1875
+DLTH,1895-02-26,1895-07,59.75,close,54.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.75,6.0
+DLTH,1895-02-27,1895-05,58.75,close,54.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.125,5.625
+DLTH,1895-02-27,1895-07,59.75,close,55.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.0625,5.6875
+DLTH,1895-02-28,1895-05,58.625,close,54.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.875,5.75
+DLTH,1895-02-28,1895-07,59.5,close,54.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.8125,5.6875
+DLTH,1895-03-01,1895-05,59.5,close,54.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.3125,6.1875
+DLTH,1895-03-01,1895-07,60.25,close,55.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.25,6.0
+DLTH,1895-03-02,1895-05,59.375,close,54.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.0625,6.3125
+DLTH,1895-03-02,1895-07,60.25,close,55.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.0625,6.1875
+DLTH,1895-03-04,1895-05,59.75,close,54.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.5625,6.1875
+DLTH,1895-03-04,1895-07,60.625,close,55.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.5625,6.0625
+DLTH,1895-03-05,1895-05,59.75,close,54.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.3125,6.4375
+DLTH,1895-03-05,1895-07,60.625,close,55.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.3125,6.3125
+DLTH,1895-03-06,1895-05,59.25,close,54.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.0625,6.1875
+DLTH,1895-03-06,1895-07,60.0,close,55.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.0,6.0
+DLTH,1895-03-07,1895-05,59.375,close,53.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),52.6875,6.6875
+DLTH,1895-03-07,1895-07,60.125,close,54.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.6875,6.4375
+DLTH,1895-03-08,1895-05,59.75,close,54.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.0625,6.6875
+DLTH,1895-03-08,1895-07,60.5,close,55.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.0625,6.4375
+DLTH,1895-03-09,1895-05,60.375,close,54.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.5,6.875
+DLTH,1895-03-09,1895-07,61.125,close,55.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.5625,6.5625
+DLTH,1895-03-11,1895-05,60.25,close,54.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.8125,6.4375
+DLTH,1895-03-11,1895-07,61.0,close,55.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.8125,6.1875
+DLTH,1895-03-12,1895-05,62.0,close,56.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.6875,6.3125
+DLTH,1895-03-12,1895-07,62.625,close,57.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.5625,6.0625
+DLTH,1895-03-13,1895-05,61.5,close,56.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.375,6.125
+DLTH,1895-03-13,1895-07,62.125,close,57.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.375,5.75
+DLTH,1895-03-14,1895-05,62.5,close,56.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.5625,6.9375
+DLTH,1895-03-14,1895-07,63.25,close,57.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.5,6.75
+DLTH,1895-03-15,1895-05,62.5,close,57.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.4375,6.0625
+DLTH,1895-03-15,1895-07,63.125,close,58.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.25,5.875
+DLTH,1895-03-16,1895-05,62.125,close,56.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.8125,6.3125
+DLTH,1895-03-16,1895-07,62.75,close,57.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.6875,6.0625
+DLTH,1895-03-18,1895-05,61.75,close,56.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.1875,6.5625
+DLTH,1895-03-18,1895-07,62.375,close,57.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.125,6.25
+DLTH,1895-03-19,1895-05,61.25,close,55.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.6875,6.5625
+DLTH,1895-03-19,1895-07,61.875,close,56.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.6875,6.1875
+DLTH,1895-03-20,1895-05,61.125,close,55.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.8125,6.3125
+DLTH,1895-03-20,1895-07,61.75,close,56.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.8125,5.9375
+DLTH,1895-03-21,1895-05,60.125,close,55.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.1875,5.9375
+DLTH,1895-03-21,1895-07,60.75,close,56.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.1875,5.5625
+DLTH,1895-03-22,1895-05,60.375,close,54.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.25,7.125
+DLTH,1895-03-22,1895-07,60.375,close,55.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.25,6.125
+DLTH,1895-03-23,1895-05,60.375,close,54.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.75,6.625
+DLTH,1895-03-23,1895-07,60.875,close,55.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.8125,6.0625
+DLTH,1895-03-25,1895-05,61.25,close,55.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.5625,6.6875
+DLTH,1895-03-25,1895-07,61.875,close,56.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.8125,6.0625
+DLTH,1895-03-26,1895-05,60.375,close,55.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.4375,5.9375
+DLTH,1895-03-26,1895-07,61.0,close,56.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.625,5.375
+DLTH,1895-03-27,1895-05,60.625,close,55.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.1875,6.4375
+DLTH,1895-03-27,1895-07,61.125,close,56.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.375,5.75
+DLTH,1895-03-28,1895-05,60.625,close,55.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.125,6.5
+DLTH,1895-03-28,1895-07,61.125,close,56.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.4375,5.6875
+DLTH,1895-03-29,1895-05,61.25,close,55.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.5,6.75
+DLTH,1895-03-29,1895-07,61.875,close,57.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.875,6.0
+DLTH,1895-03-30,1895-05,61.5,close,55.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.5,7.0
+DLTH,1895-03-30,1895-07,62.0,close,57.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.875,6.125
+DLTH,1895-04-01,1895-05,60.875,close,54.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.8125,7.0625
+DLTH,1895-04-01,1895-07,61.375,close,56.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.1875,6.1875
+DLTH,1895-04-01,1895-09,59.625,close,57.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.25,3.375
+DLTH,1895-04-03,1895-05,60.375,close,55.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.875,6.5
+DLTH,1895-04-03,1895-07,60.875,close,56.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.25,5.625
+DLTH,1895-04-03,1895-09,59.25,close,57.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.375,2.875
+DLTH,1895-04-04,1895-05,60.375,close,54.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.625,6.75
+DLTH,1895-04-04,1895-07,61.375,close,56.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.125,6.25
+DLTH,1895-04-04,1895-09,59.625,close,57.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.0625,3.5625
+DLTH,1895-04-05,1895-05,61.0,close,55.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.1875,6.8125
+DLTH,1895-04-05,1895-07,61.75,close,56.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.625,6.125
+DLTH,1895-04-05,1895-09,60.0,close,57.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.625,3.375
+DLTH,1895-04-06,1895-05,60.875,close,55.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),54.0625,6.8125
+DLTH,1895-04-06,1895-07,61.625,close,56.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.375,6.25
+DLTH,1895-04-06,1895-09,59.875,close,57.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.375,3.5
+DLTH,1895-04-08,1895-05,60.5,close,55.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.9375,6.5625
+DLTH,1895-04-08,1895-07,61.25,close,56.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.1875,6.0625
+DLTH,1895-04-08,1895-09,59.375,close,57.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.25,3.125
+DLTH,1895-04-09,1895-05,60.375,close,54.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.75,6.625
+DLTH,1895-04-09,1895-07,61.125,close,56.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.0,6.125
+DLTH,1895-04-09,1895-09,59.25,close,57.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.9375,3.3125
+DLTH,1895-04-10,1895-05,60.375,close,55.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.875,6.5
+DLTH,1895-04-10,1895-07,61.25,close,56.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.375,5.875
+DLTH,1895-04-10,1895-09,59.5,close,57.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.1875,3.3125
+DLTH,1895-04-11,1895-05,60.0,close,55.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.9375,6.0625
+DLTH,1895-04-11,1895-07,60.875,close,56.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.125,5.75
+DLTH,1895-04-11,1895-09,59.0,close,57.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.1875,2.8125
+DLTH,1895-04-13,1895-05,60.25,close,54.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),53.8125,6.4375
+DLTH,1895-04-13,1895-07,61.125,close,56.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.0,6.125
+DLTH,1895-04-13,1895-09,59.125,close,57.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.0,3.125
+DLTH,1895-04-15,1895-05,61.5,close,56.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.0625,6.4375
+DLTH,1895-04-15,1895-07,62.25,close,57.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.125,6.125
+DLTH,1895-04-15,1895-09,60.5,close,58.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.125,3.375
+DLTH,1895-04-16,1895-05,61.625,close,56.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.75,5.875
+DLTH,1895-04-16,1895-07,62.5,close,57.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.6875,5.8125
+DLTH,1895-04-16,1895-09,60.625,close,58.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.625,3.0
+DLTH,1895-04-17,1895-05,62.125,close,56.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.5625,6.5625
+DLTH,1895-04-17,1895-07,63.0,close,57.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.5625,6.4375
+DLTH,1895-04-17,1895-09,61.125,close,58.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.6875,3.4375
+DLTH,1895-04-18,1895-05,63.0,close,58.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.0,6.0
+DLTH,1895-04-18,1895-07,63.75,close,59.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.0,5.75
+DLTH,1895-04-18,1895-09,62.0,close,60.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.875,3.125
+DLTH,1895-04-19,1895-05,62.875,close,58.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.6875,5.1875
+DLTH,1895-04-19,1895-07,63.75,close,59.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.5,5.25
+DLTH,1895-04-19,1895-09,61.875,close,60.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.375,2.5
+DLTH,1895-04-20,1895-05,64.375,close,59.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.125,6.25
+DLTH,1895-04-20,1895-07,65.25,close,60.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.125,6.125
+DLTH,1895-04-20,1895-09,63.375,close,61.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),60.125,3.25
+DLTH,1895-04-22,1895-05,65.75,close,61.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),60.125,5.625
+DLTH,1895-04-22,1895-07,66.625,close,62.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),61.1875,5.4375
+DLTH,1895-04-22,1895-09,65.125,close,63.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),62.0625,3.0625
+DLTH,1895-04-23,1895-05,64.25,close,60.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.0625,5.1875
+DLTH,1895-04-23,1895-07,65.0,close,61.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),60.25,4.75
+DLTH,1895-04-23,1895-09,63.5,close,62.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),60.9375,2.5625
+DLTH,1895-04-24,1895-05,64.25,close,59.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.625,5.625
+DLTH,1895-04-24,1895-07,65.125,close,60.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.75,5.375
+DLTH,1895-04-24,1895-09,63.5,close,61.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),60.4375,3.0625
+DLTH,1895-04-25,1895-05,64.625,close,60.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.0,5.625
+DLTH,1895-04-25,1895-07,65.5,close,61.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),60.25,5.25
+DLTH,1895-04-25,1895-09,63.875,close,62.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),61.0,2.875
+DLTH,1895-04-26,1895-05,65.75,close,60.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.4375,6.3125
+DLTH,1895-04-26,1895-07,66.625,close,61.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),60.6875,5.9375
+DLTH,1895-04-26,1895-09,65.0,close,62.5625,1.125,season median of lake differential at Buffalo (weekly) (assumed),61.4375,3.5625
+DLTH,1895-04-27,1895-05,67.625,close,62.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),61.1875,6.4375
+DLTH,1895-04-27,1895-07,68.5,close,63.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),62.625,5.875
+DLTH,1895-04-27,1895-09,66.75,close,64.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),63.25,3.5
+DLTH,1895-04-29,1895-05,68.25,close,63.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),62.375,5.875
+DLTH,1895-04-29,1895-07,69.0,close,64.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),63.5625,5.4375
+DLTH,1895-04-29,1895-09,67.125,close,65.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),64.3125,2.8125
+DLTH,1895-04-30,1895-05,66.25,close,62.6875,1.125,season median of lake differential at Buffalo (weekly) (assumed),61.5625,4.6875
+DLTH,1895-04-30,1895-07,67.25,close,63.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),62.625,4.625
+DLTH,1895-04-30,1895-09,65.5,close,64.0,1.125,season median of lake differential at Buffalo (weekly) (assumed),62.875,2.625
+DLTH,1895-05-01,1895-07,68.875,close,64.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),63.0,5.875
+DLTH,1895-05-01,1895-09,67.125,close,64.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),63.0625,4.0625
+DLTH,1895-05-02,1895-07,68.25,close,65.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),64.25,4.0
+DLTH,1895-05-02,1895-09,66.5,close,64.875,1.125,season median of lake differential at Buffalo (weekly) (assumed),63.75,2.75
+DLTH,1895-05-03,1895-07,68.5,close,64.4375,1.125,season median of lake differential at Buffalo (weekly) (assumed),63.3125,5.1875
+DLTH,1895-05-03,1895-09,66.75,close,64.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),63.5,3.25
+DLTH,1895-05-04,1895-07,67.875,close,64.5625,1.0,lake differential at Buffalo (weekly),63.5625,4.3125
+DLTH,1895-05-04,1895-09,66.0,close,64.8125,1.0,lake differential at Buffalo (weekly),63.8125,2.1875
+DLTH,1895-05-06,1895-07,65.75,close,62.9375,1.0,lake differential at Buffalo (weekly),61.9375,3.8125
+DLTH,1895-05-06,1895-09,63.75,close,63.125,1.0,lake differential at Buffalo (weekly),62.125,1.625
+DLTH,1895-05-07,1895-07,66.125,close,62.4375,1.0,lake differential at Buffalo (weekly),61.4375,4.6875
+DLTH,1895-05-07,1895-09,64.125,close,62.625,1.0,lake differential at Buffalo (weekly),61.625,2.5
+DLTH,1895-05-08,1895-07,65.375,close,62.8125,1.0,lake differential at Buffalo (weekly),61.8125,3.5625
+DLTH,1895-05-08,1895-09,63.375,close,62.9375,1.0,lake differential at Buffalo (weekly),61.9375,1.4375
+DLTH,1895-05-09,1895-07,67.25,close,63.875,1.0,lake differential at Buffalo (weekly),62.875,4.375
+DLTH,1895-05-09,1895-09,65.25,close,64.5625,1.0,lake differential at Buffalo (weekly),63.5625,1.6875
+DLTH,1895-05-10,1895-07,66.75,close,64.1875,1.0,lake differential at Buffalo (weekly),63.1875,3.5625
+DLTH,1895-05-10,1895-09,64.75,close,64.375,1.0,lake differential at Buffalo (weekly),63.375,1.375
+DLTH,1895-05-11,1895-07,67.75,close,63.5625,1.25,lake differential at Buffalo (weekly),62.3125,5.4375
+DLTH,1895-05-11,1895-09,65.75,close,63.75,1.25,lake differential at Buffalo (weekly),62.5,3.25
+DLTH,1895-05-13,1895-07,68.75,close,64.6875,1.25,lake differential at Buffalo (weekly),63.4375,5.3125
+DLTH,1895-05-13,1895-09,66.25,close,64.8125,1.25,lake differential at Buffalo (weekly),63.5625,2.6875
+DLTH,1895-05-14,1895-07,68.75,close,65.3125,1.25,lake differential at Buffalo (weekly),64.0625,4.6875
+DLTH,1895-05-14,1895-09,66.375,close,65.5,1.25,lake differential at Buffalo (weekly),64.25,2.125
+DLTH,1895-05-15,1895-07,70.0,close,65.625,1.25,lake differential at Buffalo (weekly),64.375,5.625
+DLTH,1895-05-15,1895-09,67.375,close,65.75,1.25,lake differential at Buffalo (weekly),64.5,2.875
+DLTH,1895-05-16,1895-07,71.75,close,67.1875,1.25,lake differential at Buffalo (weekly),65.9375,5.8125
+DLTH,1895-05-16,1895-09,68.75,close,67.3125,1.25,lake differential at Buffalo (weekly),66.0625,2.6875
+DLTH,1895-05-17,1895-07,73.25,close,69.4375,1.25,lake differential at Buffalo (weekly),68.1875,5.0625
+DLTH,1895-05-17,1895-09,70.375,close,69.375,1.25,lake differential at Buffalo (weekly),68.125,2.25
+DLTH,1895-05-18,1895-07,75.0,close,71.0,1.125,lake differential at Buffalo (weekly),69.875,5.125
+DLTH,1895-05-18,1895-09,72.0,close,70.875,1.125,lake differential at Buffalo (weekly),69.75,2.25
+DLTH,1895-05-20,1895-07,75.25,close,73.3125,1.125,lake differential at Buffalo (weekly),72.1875,3.0625
+DLTH,1895-05-20,1895-09,72.5,close,73.375,1.125,lake differential at Buffalo (weekly),72.25,0.25
+DLTH,1895-05-21,1895-07,75.75,close,72.8125,1.125,lake differential at Buffalo (weekly),71.6875,4.0625
+DLTH,1895-05-21,1895-09,73.0,close,72.875,1.125,lake differential at Buffalo (weekly),71.75,1.25
+DLTH,1895-05-22,1895-07,79.125,close,75.8125,1.125,lake differential at Buffalo (weekly),74.6875,4.4375
+DLTH,1895-05-22,1895-09,76.875,close,75.9375,1.125,lake differential at Buffalo (weekly),74.8125,2.0625
+DLTH,1895-05-23,1895-07,81.0,close,80.125,1.125,lake differential at Buffalo (weekly),79.0,2.0
+DLTH,1895-05-23,1895-09,78.375,close,80.3125,1.125,lake differential at Buffalo (weekly),79.1875,-0.8125
+DLTH,1895-05-24,1895-07,79.125,close,77.75,1.125,lake differential at Buffalo (weekly),76.625,2.5
+DLTH,1895-05-24,1895-09,76.5,close,78.0,1.125,lake differential at Buffalo (weekly),76.875,-0.375
+DLTH,1895-05-25,1895-07,81.375,close,77.25,1.0,lake differential at Buffalo (weekly),76.25,5.125
+DLTH,1895-05-25,1895-09,78.75,close,77.625,1.0,lake differential at Buffalo (weekly),76.625,2.125
+DLTH,1895-05-27,1895-07,80.375,close,79.9375,1.0,lake differential at Buffalo (weekly),78.9375,1.4375
+DLTH,1895-05-27,1895-09,78.0,close,80.5625,1.0,lake differential at Buffalo (weekly),79.5625,-1.5625
+DLTH,1895-05-28,1895-07,82.0,close,80.0,1.0,lake differential at Buffalo (weekly),79.0,3.0
+DLTH,1895-05-28,1895-09,79.75,close,80.375,1.0,lake differential at Buffalo (weekly),79.375,0.375
+DLTH,1895-05-29,1895-07,81.0,close,81.25,1.0,lake differential at Buffalo (weekly),80.25,0.75
+DLTH,1895-05-29,1895-09,79.0,close,81.6875,1.0,lake differential at Buffalo (weekly),80.6875,-1.6875
+DLTH,1895-05-31,1895-07,79.0,close,79.1875,1.0,lake differential at Buffalo (weekly),78.1875,0.8125
+DLTH,1895-05-31,1895-09,76.75,close,79.75,1.0,lake differential at Buffalo (weekly),78.75,-2.0
+DLTH,1895-06-01,1895-07,80.0,close,79.0625,0.625,lake differential at Buffalo (weekly),78.4375,1.5625
+DLTH,1895-06-01,1895-09,78.0,close,79.8125,0.625,lake differential at Buffalo (weekly),79.1875,-1.1875
+DLTH,1895-06-03,1895-07,79.5,close,78.0,0.625,lake differential at Buffalo (weekly),77.375,2.125
+DLTH,1895-06-03,1895-09,77.25,close,78.8125,0.625,lake differential at Buffalo (weekly),78.1875,-0.9375
+DLTH,1895-06-04,1895-07,78.0,close,77.75,0.625,lake differential at Buffalo (weekly),77.125,0.875
+DLTH,1895-06-04,1895-09,75.75,close,78.8125,0.625,lake differential at Buffalo (weekly),78.1875,-2.4375
+DLTH,1895-06-05,1895-07,78.375,close,76.6875,0.625,lake differential at Buffalo (weekly),76.0625,2.3125
+DLTH,1895-06-05,1895-09,76.125,close,77.625,0.625,lake differential at Buffalo (weekly),77.0,-0.875
+DLTH,1895-06-06,1895-07,80.5,close,78.5,0.625,lake differential at Buffalo (weekly),77.875,2.625
+DLTH,1895-06-06,1895-09,78.375,close,79.4375,0.625,lake differential at Buffalo (weekly),78.8125,-0.4375
+DLTH,1895-06-07,1895-07,81.25,close,80.5625,0.625,lake differential at Buffalo (weekly),79.9375,1.3125
+DLTH,1895-06-07,1895-09,79.25,close,81.5625,0.625,lake differential at Buffalo (weekly),80.9375,-1.6875
+DLTH,1895-06-08,1895-07,82.625,close,80.75,0.875,lake differential at Buffalo (weekly),79.875,2.75
+DLTH,1895-06-08,1895-09,80.625,close,81.75,0.875,lake differential at Buffalo (weekly),80.875,-0.25
+DLTH,1895-06-10,1895-07,80.875,close,80.3125,0.875,lake differential at Buffalo (weekly),79.4375,1.4375
+DLTH,1895-06-10,1895-09,78.875,close,81.3125,0.875,lake differential at Buffalo (weekly),80.4375,-1.5625
+DLTH,1895-06-11,1895-07,82.5,close,80.625,0.875,lake differential at Buffalo (weekly),79.75,2.75
+DLTH,1895-06-11,1895-09,79.5,close,81.5625,0.875,lake differential at Buffalo (weekly),80.6875,-1.1875
+DLTH,1895-06-12,1895-07,79.5,close,79.125,0.875,lake differential at Buffalo (weekly),78.25,1.25
+DLTH,1895-06-12,1895-09,77.5,close,80.0,0.875,lake differential at Buffalo (weekly),79.125,-1.625
+DLTH,1895-06-13,1895-07,80.5,close,78.25,0.875,lake differential at Buffalo (weekly),77.375,3.125
+DLTH,1895-06-13,1895-09,78.5,close,79.3125,0.875,lake differential at Buffalo (weekly),78.4375,0.0625
+DLTH,1895-06-14,1895-07,78.875,close,77.875,0.875,lake differential at Buffalo (weekly),77.0,1.875
+DLTH,1895-06-14,1895-09,76.875,close,78.875,0.875,lake differential at Buffalo (weekly),78.0,-1.125
+DLTH,1895-06-15,1895-07,76.75,close,75.625,1.0,lake differential at Buffalo (weekly),74.625,2.125
+DLTH,1895-06-15,1895-09,74.75,close,76.6875,1.0,lake differential at Buffalo (weekly),75.6875,-0.9375
+DLTH,1895-06-17,1895-07,75.875,close,73.4375,1.0,lake differential at Buffalo (weekly),72.4375,3.4375
+DLTH,1895-06-17,1895-09,74.0,close,74.8125,1.0,lake differential at Buffalo (weekly),73.8125,0.1875
+DLTH,1895-06-18,1895-07,76.625,close,74.1875,1.0,lake differential at Buffalo (weekly),73.1875,3.4375
+DLTH,1895-06-18,1895-09,74.625,close,75.75,1.0,lake differential at Buffalo (weekly),74.75,-0.125
+DLTH,1895-06-19,1895-07,74.0,close,73.1875,1.0,lake differential at Buffalo (weekly),72.1875,1.8125
+DLTH,1895-06-19,1895-09,72.0,close,74.75,1.0,lake differential at Buffalo (weekly),73.75,-1.75
+DLTH,1895-06-20,1895-07,74.125,close,71.8125,1.0,lake differential at Buffalo (weekly),70.8125,3.3125
+DLTH,1895-06-20,1895-09,72.125,close,73.3125,1.0,lake differential at Buffalo (weekly),72.3125,-0.1875
+DLTH,1895-06-21,1895-07,73.125,close,70.3125,1.0,lake differential at Buffalo (weekly),69.3125,3.8125
+DLTH,1895-06-21,1895-09,71.25,close,71.8125,1.0,lake differential at Buffalo (weekly),70.8125,0.4375
+DLTH,1895-06-22,1895-07,72.0,close,70.875,1.0,lake differential at Buffalo (weekly),69.875,2.125
+DLTH,1895-06-22,1895-09,70.125,close,72.4375,1.0,lake differential at Buffalo (weekly),71.4375,-1.3125
+DLTH,1895-06-24,1895-07,72.5,close,69.875,1.0,lake differential at Buffalo (weekly),68.875,3.625
+DLTH,1895-06-24,1895-09,70.5,close,71.6875,1.0,lake differential at Buffalo (weekly),70.6875,-0.1875
+DLTH,1895-06-25,1895-07,74.0,close,70.625,1.0,lake differential at Buffalo (weekly),69.625,4.375
+DLTH,1895-06-25,1895-09,72.125,close,72.4375,1.0,lake differential at Buffalo (weekly),71.4375,0.6875
+DLTH,1895-06-26,1895-07,74.5,close,71.9375,1.0,lake differential at Buffalo (weekly),70.9375,3.5625
+DLTH,1895-06-26,1895-09,72.625,close,74.125,1.0,lake differential at Buffalo (weekly),73.125,-0.5
+DLTH,1895-06-27,1895-07,73.375,close,71.1875,1.0,lake differential at Buffalo (weekly),70.1875,3.1875
+DLTH,1895-06-27,1895-09,71.5,close,73.125,1.0,lake differential at Buffalo (weekly),72.125,-0.625
+DLTH,1895-06-28,1895-07,72.625,close,70.0,1.0,lake differential at Buffalo (weekly),69.0,3.625
+DLTH,1895-06-28,1895-09,70.375,close,72.125,1.0,lake differential at Buffalo (weekly),71.125,-0.75
+DLTH,1895-06-29,1895-07,73.875,close,69.75,1.0,lake differential at Buffalo (weekly),68.75,5.125
+DLTH,1895-06-29,1895-09,71.5,close,72.0,1.0,lake differential at Buffalo (weekly),71.0,0.5
+DLTH,1895-07-01,1895-09,70.0,close,72.1875,1.0,lake differential at Buffalo (weekly),71.1875,-1.1875
+DLTH,1895-07-02,1895-09,70.375,close,71.1875,1.0,lake differential at Buffalo (weekly),70.1875,0.1875
+DLTH,1895-07-02,1895-12,72.25,close,73.5,1.0,lake differential at Buffalo (weekly),72.5,-0.25
+DLTH,1895-07-03,1895-09,69.625,close,71.25,1.0,lake differential at Buffalo (weekly),70.25,-0.625
+DLTH,1895-07-03,1895-12,71.625,close,73.5,1.0,lake differential at Buffalo (weekly),72.5,-0.875
+DLTH,1895-07-05,1895-09,69.125,close,71.1875,1.0,lake differential at Buffalo (weekly),70.1875,-1.0625
+DLTH,1895-07-05,1895-12,71.0,close,72.75,1.0,lake differential at Buffalo (weekly),71.75,-0.75
+DLTH,1895-07-06,1895-09,69.5,close,71.0,1.125,lake differential at Buffalo (weekly),69.875,-0.375
+DLTH,1895-07-06,1895-12,71.5,close,73.3125,1.125,lake differential at Buffalo (weekly),72.1875,-0.6875
+DLTH,1895-07-08,1895-09,66.125,close,69.3125,1.125,lake differential at Buffalo (weekly),68.1875,-2.0625
+DLTH,1895-07-08,1895-12,67.875,close,71.1875,1.125,lake differential at Buffalo (weekly),70.0625,-2.1875
+DLTH,1895-07-09,1895-09,61.625,close,65.0625,1.125,lake differential at Buffalo (weekly),63.9375,-2.3125
+DLTH,1895-07-09,1895-12,63.375,close,67.0,1.125,lake differential at Buffalo (weekly),65.875,-2.5
+DLTH,1895-07-10,1895-09,64.125,close,65.0,1.125,lake differential at Buffalo (weekly),63.875,0.25
+DLTH,1895-07-10,1895-12,66.125,close,67.25,1.125,lake differential at Buffalo (weekly),66.125,0.0
+DLTH,1895-07-11,1895-09,65.625,close,65.875,1.125,lake differential at Buffalo (weekly),64.75,0.875
+DLTH,1895-07-11,1895-12,67.5,close,68.25,1.125,lake differential at Buffalo (weekly),67.125,0.375
+DLTH,1895-07-12,1895-09,67.0,close,68.125,1.125,lake differential at Buffalo (weekly),67.0,0.0
+DLTH,1895-07-12,1895-12,68.875,close,70.5625,1.125,lake differential at Buffalo (weekly),69.4375,-0.5625
+DLTH,1895-07-13,1895-09,65.25,close,67.25,1.125,lake differential at Buffalo (weekly),66.125,-0.875
+DLTH,1895-07-13,1895-12,67.125,close,69.625,1.125,lake differential at Buffalo (weekly),68.5,-1.375
+DLTH,1895-07-15,1895-09,66.375,close,66.875,1.125,lake differential at Buffalo (weekly),65.75,0.625
+DLTH,1895-07-15,1895-12,68.25,close,69.25,1.125,lake differential at Buffalo (weekly),68.125,0.125
+DLTH,1895-07-16,1895-09,66.625,close,67.8125,1.125,lake differential at Buffalo (weekly),66.6875,-0.0625
+DLTH,1895-07-16,1895-12,68.5,close,70.1875,1.125,lake differential at Buffalo (weekly),69.0625,-0.5625
+DLTH,1895-07-17,1895-09,65.75,close,67.9375,1.125,lake differential at Buffalo (weekly),66.8125,-1.0625
+DLTH,1895-07-17,1895-12,67.625,close,70.25,1.125,lake differential at Buffalo (weekly),69.125,-1.5
+DLTH,1895-07-18,1895-09,64.75,close,66.25,1.125,lake differential at Buffalo (weekly),65.125,-0.375
+DLTH,1895-07-18,1895-12,66.5,close,68.6875,1.125,lake differential at Buffalo (weekly),67.5625,-1.0625
+DLTH,1895-07-19,1895-09,65.0,close,66.0,1.125,lake differential at Buffalo (weekly),64.875,0.125
+DLTH,1895-07-19,1895-12,66.5,close,68.25,1.125,lake differential at Buffalo (weekly),67.125,-0.625
+DLTH,1895-07-20,1895-09,65.75,close,66.75,1.125,lake differential at Buffalo (weekly),65.625,0.125
+DLTH,1895-07-20,1895-12,67.25,close,69.0625,1.125,lake differential at Buffalo (weekly),67.9375,-0.6875
+DLTH,1895-07-22,1895-09,67.125,close,68.125,1.125,lake differential at Buffalo (weekly),67.0,0.125
+DLTH,1895-07-22,1895-12,68.625,close,70.1875,1.125,lake differential at Buffalo (weekly),69.0625,-0.4375
+DLTH,1895-07-23,1895-09,66.125,close,68.0,1.125,lake differential at Buffalo (weekly),66.875,-0.75
+DLTH,1895-07-23,1895-12,67.875,close,70.125,1.125,lake differential at Buffalo (weekly),69.0,-1.125
+DLTH,1895-07-24,1895-09,70.5,close,70.375,1.125,lake differential at Buffalo (weekly),69.25,1.25
+DLTH,1895-07-24,1895-12,72.0,close,72.4375,1.125,lake differential at Buffalo (weekly),71.3125,0.6875
+DLTH,1895-07-25,1895-09,69.125,close,71.5,1.125,lake differential at Buffalo (weekly),70.375,-1.25
+DLTH,1895-07-25,1895-12,70.625,close,73.375,1.125,lake differential at Buffalo (weekly),72.25,-1.625
+DLTH,1895-07-26,1895-09,67.875,close,70.1875,1.125,lake differential at Buffalo (weekly),69.0625,-1.1875
+DLTH,1895-07-26,1895-12,69.5,close,72.1875,1.125,lake differential at Buffalo (weekly),71.0625,-1.5625
+DLTH,1895-07-27,1895-09,70.125,close,71.4375,0.875,lake differential at Buffalo (weekly),70.5625,-0.4375
+DLTH,1895-07-27,1895-12,71.75,close,73.375,0.875,lake differential at Buffalo (weekly),72.5,-0.75
+DLTH,1895-07-29,1895-09,70.5,close,71.9375,0.875,lake differential at Buffalo (weekly),71.0625,-0.5625
+DLTH,1895-07-29,1895-12,72.125,close,73.875,0.875,lake differential at Buffalo (weekly),73.0,-0.875
+DLTH,1895-07-30,1895-09,69.0,close,71.0625,0.875,lake differential at Buffalo (weekly),70.1875,-1.1875
+DLTH,1895-07-30,1895-12,70.625,close,73.125,0.875,lake differential at Buffalo (weekly),72.25,-1.625
+DLTH,1895-07-31,1895-09,67.875,close,70.0,0.875,lake differential at Buffalo (weekly),69.125,-1.25
+DLTH,1895-07-31,1895-12,69.5,close,72.0625,0.875,lake differential at Buffalo (weekly),71.1875,-1.6875
+DLTH,1895-08-01,1895-09,67.875,close,69.125,0.875,lake differential at Buffalo (weekly),68.25,-0.375
+DLTH,1895-08-01,1895-12,69.5,close,71.1875,0.875,lake differential at Buffalo (weekly),70.3125,-0.8125
+DLTH,1895-08-02,1895-09,66.625,close,69.0625,0.875,lake differential at Buffalo (weekly),68.1875,-1.5625
+DLTH,1895-08-02,1895-12,68.25,close,71.25,0.875,lake differential at Buffalo (weekly),70.375,-2.125
+DLTH,1895-08-03,1895-09,66.125,close,68.375,0.75,lake differential at Buffalo (weekly),67.625,-1.5
+DLTH,1895-08-03,1895-12,67.75,close,70.625,0.75,lake differential at Buffalo (weekly),69.875,-2.125
+DLTH,1895-08-05,1895-09,66.625,close,68.5625,0.75,lake differential at Buffalo (weekly),67.8125,-1.1875
+DLTH,1895-08-05,1895-12,68.25,close,70.875,0.75,lake differential at Buffalo (weekly),70.125,-1.875
+DLTH,1895-08-06,1895-09,66.125,close,68.375,0.75,lake differential at Buffalo (weekly),67.625,-1.5
+DLTH,1895-08-06,1895-12,67.625,close,70.75,0.75,lake differential at Buffalo (weekly),70.0,-2.375
+DLTH,1895-08-07,1895-09,66.0,close,67.3125,0.75,lake differential at Buffalo (weekly),66.5625,-0.5625
+DLTH,1895-08-07,1895-12,67.5,close,69.8125,0.75,lake differential at Buffalo (weekly),69.0625,-1.5625
+DLTH,1895-08-08,1895-09,66.25,close,67.5,0.75,lake differential at Buffalo (weekly),66.75,-0.5
+DLTH,1895-08-08,1895-12,67.75,close,70.1875,0.75,lake differential at Buffalo (weekly),69.4375,-1.6875
+DLTH,1895-08-09,1895-09,66.625,close,67.9375,0.75,lake differential at Buffalo (weekly),67.1875,-0.5625
+DLTH,1895-08-09,1895-12,68.125,close,70.625,0.75,lake differential at Buffalo (weekly),69.875,-1.75
+DLTH,1895-08-10,1895-09,66.0,close,67.75,1.0,lake differential at Buffalo (weekly),66.75,-0.75
+DLTH,1895-08-10,1895-12,67.75,close,70.4375,1.0,lake differential at Buffalo (weekly),69.4375,-1.6875
+DLTH,1895-08-12,1895-09,64.5,close,66.875,1.0,lake differential at Buffalo (weekly),65.875,-1.375
+DLTH,1895-08-12,1895-12,66.0,close,69.5,1.0,lake differential at Buffalo (weekly),68.5,-2.5
+DLTH,1895-08-13,1895-09,65.5,close,66.0625,1.0,lake differential at Buffalo (weekly),65.0625,0.4375
+DLTH,1895-08-13,1895-12,67.0,close,68.75,1.0,lake differential at Buffalo (weekly),67.75,-0.75
+DLTH,1895-08-14,1895-09,64.75,close,66.375,1.0,lake differential at Buffalo (weekly),65.375,-0.625
+DLTH,1895-08-14,1895-12,66.25,close,69.1875,1.0,lake differential at Buffalo (weekly),68.1875,-1.9375
+DLTH,1895-08-15,1895-09,65.25,close,66.0625,1.0,lake differential at Buffalo (weekly),65.0625,0.1875
+DLTH,1895-08-15,1895-12,66.75,close,68.6875,1.0,lake differential at Buffalo (weekly),67.6875,-0.9375
+DLTH,1895-08-16,1895-09,64.75,close,66.6875,1.0,lake differential at Buffalo (weekly),65.6875,-0.9375
+DLTH,1895-08-16,1895-12,66.125,close,69.125,1.0,lake differential at Buffalo (weekly),68.125,-2.0
+DLTH,1895-08-17,1895-09,64.625,close,66.0625,0.75,lake differential at Buffalo (weekly),65.3125,-0.6875
+DLTH,1895-08-17,1895-12,66.0,close,68.375,0.75,lake differential at Buffalo (weekly),67.625,-1.625
+DLTH,1895-08-19,1895-09,63.625,close,65.75,0.75,lake differential at Buffalo (weekly),65.0,-1.375
+DLTH,1895-08-19,1895-12,65.0,close,68.0625,0.75,lake differential at Buffalo (weekly),67.3125,-2.3125
+DLTH,1895-08-20,1895-09,62.25,close,63.9375,0.75,lake differential at Buffalo (weekly),63.1875,-0.9375
+DLTH,1895-08-20,1895-12,63.625,close,66.375,0.75,lake differential at Buffalo (weekly),65.625,-2.0
+DLTH,1895-08-21,1895-09,61.25,close,63.25,0.75,lake differential at Buffalo (weekly),62.5,-1.25
+DLTH,1895-08-21,1895-12,62.625,close,65.5625,0.75,lake differential at Buffalo (weekly),64.8125,-2.1875
+DLTH,1895-08-22,1895-09,60.375,close,62.5,0.75,lake differential at Buffalo (weekly),61.75,-1.375
+DLTH,1895-08-22,1895-12,61.75,close,64.9375,0.75,lake differential at Buffalo (weekly),64.1875,-2.4375
+DLTH,1895-08-23,1895-09,60.75,close,62.125,0.75,lake differential at Buffalo (weekly),61.375,-0.625
+DLTH,1895-08-23,1895-12,62.0,close,64.5,0.75,lake differential at Buffalo (weekly),63.75,-1.75
+DLTH,1895-08-24,1895-09,60.25,close,62.25,0.875,lake differential at Buffalo (weekly),61.375,-1.125
+DLTH,1895-08-24,1895-12,61.5,close,64.625,0.875,lake differential at Buffalo (weekly),63.75,-2.25
+DLTH,1895-08-26,1895-09,59.375,close,61.0625,0.875,lake differential at Buffalo (weekly),60.1875,-0.8125
+DLTH,1895-08-26,1895-12,60.75,close,63.4375,0.875,lake differential at Buffalo (weekly),62.5625,-1.8125
+DLTH,1895-08-27,1895-09,58.75,close,60.6875,0.875,lake differential at Buffalo (weekly),59.8125,-1.0625
+DLTH,1895-08-27,1895-12,60.25,close,63.0,0.875,lake differential at Buffalo (weekly),62.125,-1.875
+DLTH,1895-08-28,1895-09,58.5,close,59.5625,0.875,lake differential at Buffalo (weekly),58.6875,-0.1875
+DLTH,1895-08-28,1895-12,60.0,close,62.0,0.875,lake differential at Buffalo (weekly),61.125,-1.125
+DLTH,1895-08-29,1895-09,59.75,close,60.6875,0.875,lake differential at Buffalo (weekly),59.8125,-0.0625
+DLTH,1895-08-29,1895-12,61.25,close,62.9375,0.875,lake differential at Buffalo (weekly),62.0625,-0.8125
+DLTH,1895-08-30,1895-09,60.0,close,61.875,0.875,lake differential at Buffalo (weekly),61.0,-1.0
+DLTH,1895-08-30,1895-12,61.75,close,64.0625,0.875,lake differential at Buffalo (weekly),63.1875,-1.4375
+DLTH,1895-08-31,1895-09,59.25,close,61.0,1.25,lake differential at Buffalo (weekly),59.75,-0.5
+DLTH,1895-08-31,1895-12,61.0,close,63.25,1.25,lake differential at Buffalo (weekly),62.0,-1.0
+DLTH,1895-09-03,1895-12,59.625,close,62.6875,1.25,lake differential at Buffalo (weekly),61.4375,-1.8125
+DLTH,1895-09-03,1896-05,63.875,close,67.0,1.25,lake differential at Buffalo (weekly),65.75,-1.875
+DLTH,1895-09-04,1895-12,58.0,close,60.875,1.25,lake differential at Buffalo (weekly),59.625,-1.625
+DLTH,1895-09-04,1896-05,62.25,close,64.875,1.25,lake differential at Buffalo (weekly),63.625,-1.375
+DLTH,1895-09-05,1895-12,58.5,close,60.0,1.25,lake differential at Buffalo (weekly),58.75,-0.25
+DLTH,1895-09-05,1896-05,62.5,close,63.9375,1.25,lake differential at Buffalo (weekly),62.6875,-0.1875
+DLTH,1895-09-06,1895-12,57.625,close,60.125,1.25,lake differential at Buffalo (weekly),58.875,-1.25
+DLTH,1895-09-06,1896-05,61.625,close,64.125,1.25,lake differential at Buffalo (weekly),62.875,-1.25
+DLTH,1895-09-07,1895-12,57.5,close,59.5,1.375,lake differential at Buffalo (weekly),58.125,-0.625
+DLTH,1895-09-07,1896-05,61.5,close,63.5625,1.375,lake differential at Buffalo (weekly),62.1875,-0.6875
+DLTH,1895-09-09,1895-12,57.5,close,59.1875,1.375,lake differential at Buffalo (weekly),57.8125,-0.3125
+DLTH,1895-09-09,1896-05,61.5,close,62.9375,1.375,lake differential at Buffalo (weekly),61.5625,-0.0625
+DLTH,1895-09-10,1895-12,57.0,close,58.8125,1.375,lake differential at Buffalo (weekly),57.4375,-0.4375
+DLTH,1895-09-10,1896-05,61.0,close,62.75,1.375,lake differential at Buffalo (weekly),61.375,-0.375
+DLTH,1895-09-11,1895-12,55.75,close,58.1875,1.375,lake differential at Buffalo (weekly),56.8125,-1.0625
+DLTH,1895-09-11,1896-05,59.75,close,62.0625,1.375,lake differential at Buffalo (weekly),60.6875,-0.9375
+DLTH,1895-09-12,1895-12,56.5,close,57.6875,1.375,lake differential at Buffalo (weekly),56.3125,0.1875
+DLTH,1895-09-12,1896-05,60.5,close,61.5625,1.375,lake differential at Buffalo (weekly),60.1875,0.3125
+DLTH,1895-09-13,1895-12,57.5,close,58.625,1.375,lake differential at Buffalo (weekly),57.25,0.25
+DLTH,1895-09-13,1896-05,61.5,close,62.5625,1.375,lake differential at Buffalo (weekly),61.1875,0.3125
+DLTH,1895-09-14,1895-12,56.25,close,58.3125,1.125,lake differential at Buffalo (weekly),57.1875,-0.9375
+DLTH,1895-09-14,1896-05,60.25,close,62.3125,1.125,lake differential at Buffalo (weekly),61.1875,-0.9375
+DLTH,1895-09-16,1895-12,56.75,close,57.6875,1.125,lake differential at Buffalo (weekly),56.5625,0.1875
+DLTH,1895-09-16,1896-05,60.75,close,61.8125,1.125,lake differential at Buffalo (weekly),60.6875,0.0625
+DLTH,1895-09-17,1895-12,57.0,close,58.4375,1.125,lake differential at Buffalo (weekly),57.3125,-0.3125
+DLTH,1895-09-17,1896-05,61.0,close,62.4375,1.125,lake differential at Buffalo (weekly),61.3125,-0.3125
+DLTH,1895-09-18,1895-12,57.75,close,60.0,1.125,lake differential at Buffalo (weekly),58.875,-1.125
+DLTH,1895-09-18,1896-05,62.0,close,64.1875,1.125,lake differential at Buffalo (weekly),63.0625,-1.0625
+DLTH,1895-09-19,1895-12,57.5,close,60.375,1.125,lake differential at Buffalo (weekly),59.25,-1.75
+DLTH,1895-09-19,1896-05,61.5,close,64.25,1.125,lake differential at Buffalo (weekly),63.125,-1.625
+DLTH,1895-09-20,1895-12,56.375,close,59.25,1.125,lake differential at Buffalo (weekly),58.125,-1.75
+DLTH,1895-09-20,1896-05,60.375,close,63.25,1.125,lake differential at Buffalo (weekly),62.125,-1.75
+DLTH,1895-09-21,1895-12,56.0,close,58.1875,1.0,lake differential at Buffalo (weekly),57.1875,-1.1875
+DLTH,1895-09-21,1896-05,60.125,close,62.25,1.0,lake differential at Buffalo (weekly),61.25,-1.125
+DLTH,1895-09-23,1895-12,56.375,close,58.125,1.0,lake differential at Buffalo (weekly),57.125,-0.75
+DLTH,1895-09-23,1896-05,60.5,close,62.1875,1.0,lake differential at Buffalo (weekly),61.1875,-0.6875
+DLTH,1895-09-24,1895-12,57.375,close,59.25,1.0,lake differential at Buffalo (weekly),58.25,-0.875
+DLTH,1895-09-24,1896-05,61.5,close,63.125,1.0,lake differential at Buffalo (weekly),62.125,-0.625
+DLTH,1895-09-25,1895-12,56.875,close,60.0625,1.0,lake differential at Buffalo (weekly),59.0625,-2.1875
+DLTH,1895-09-25,1896-05,61.0,close,63.8125,1.0,lake differential at Buffalo (weekly),62.8125,-1.8125
+DLTH,1895-09-26,1895-12,58.375,close,60.1875,1.0,lake differential at Buffalo (weekly),59.1875,-0.8125
+DLTH,1895-09-26,1896-05,62.5,close,63.875,1.0,lake differential at Buffalo (weekly),62.875,-0.375
+DLTH,1895-09-27,1895-12,58.375,close,61.125,1.0,lake differential at Buffalo (weekly),60.125,-1.75
+DLTH,1895-09-27,1896-05,62.5,close,64.75,1.0,lake differential at Buffalo (weekly),63.75,-1.25
+DLTH,1895-09-28,1895-12,60.0,close,62.0625,1.5,lake differential at Buffalo (weekly),60.5625,-0.5625
+DLTH,1895-09-28,1896-05,64.125,close,65.6875,1.5,lake differential at Buffalo (weekly),64.1875,-0.0625
+DLTH,1895-09-30,1895-12,60.0,close,63.0625,1.5,lake differential at Buffalo (weekly),61.5625,-1.5625
+DLTH,1895-09-30,1896-05,64.125,close,66.6875,1.5,lake differential at Buffalo (weekly),65.1875,-1.0625
+DLTH,1895-10-01,1895-12,58.0,close,61.8125,1.5,lake differential at Buffalo (weekly),60.3125,-2.3125
+DLTH,1895-10-01,1896-05,62.25,close,65.5625,1.5,lake differential at Buffalo (weekly),64.0625,-1.8125
+DLTH,1895-10-02,1895-12,58.75,close,61.375,1.5,lake differential at Buffalo (weekly),59.875,-1.125
+DLTH,1895-10-02,1896-05,62.875,close,65.25,1.5,lake differential at Buffalo (weekly),63.75,-0.875
+DLTH,1895-10-03,1895-12,57.75,close,61.25,1.5,lake differential at Buffalo (weekly),59.75,-2.0
+DLTH,1895-10-03,1896-05,62.0,close,65.125,1.5,lake differential at Buffalo (weekly),63.625,-1.625
+DLTH,1895-10-04,1895-12,57.0,close,60.5625,1.5,lake differential at Buffalo (weekly),59.0625,-2.0625
+DLTH,1895-10-04,1896-05,61.25,close,64.5625,1.5,lake differential at Buffalo (weekly),63.0625,-1.8125
+DLTH,1895-10-05,1895-12,56.5,close,60.0625,1.375,lake differential at Buffalo (weekly),58.6875,-2.1875
+DLTH,1895-10-05,1896-05,60.75,close,64.125,1.375,lake differential at Buffalo (weekly),62.75,-2.0
+DLTH,1895-10-07,1895-12,56.0,close,59.0625,1.375,lake differential at Buffalo (weekly),57.6875,-1.6875
+DLTH,1895-10-07,1896-05,60.25,close,63.125,1.375,lake differential at Buffalo (weekly),61.75,-1.5
+DLTH,1895-10-08,1895-12,56.75,close,59.9375,1.375,lake differential at Buffalo (weekly),58.5625,-1.8125
+DLTH,1895-10-08,1896-05,61.0,close,64.125,1.375,lake differential at Buffalo (weekly),62.75,-1.75
+DLTH,1895-10-09,1895-12,57.125,close,60.1875,1.375,lake differential at Buffalo (weekly),58.8125,-1.6875
+DLTH,1895-10-09,1896-05,61.375,close,64.375,1.375,lake differential at Buffalo (weekly),63.0,-1.625
+DLTH,1895-10-10,1895-12,56.75,close,59.9375,1.375,lake differential at Buffalo (weekly),58.5625,-1.8125
+DLTH,1895-10-10,1896-05,61.0,close,64.4375,1.375,lake differential at Buffalo (weekly),63.0625,-2.0625
+DLTH,1895-10-11,1895-12,57.25,close,60.375,1.375,lake differential at Buffalo (weekly),59.0,-1.75
+DLTH,1895-10-11,1896-05,61.625,close,64.1875,1.375,lake differential at Buffalo (weekly),62.8125,-1.1875
+DLTH,1895-10-12,1895-12,57.25,close,60.875,1.375,lake differential at Buffalo (weekly),59.5,-2.25
+DLTH,1895-10-12,1896-05,61.625,close,64.9375,1.375,lake differential at Buffalo (weekly),63.5625,-1.9375
+DLTH,1895-10-14,1895-12,56.75,close,60.3125,1.375,lake differential at Buffalo (weekly),58.9375,-2.1875
+DLTH,1895-10-14,1896-05,61.125,close,64.3125,1.375,lake differential at Buffalo (weekly),62.9375,-1.8125
+DLTH,1895-10-15,1895-12,57.375,close,60.8125,1.375,lake differential at Buffalo (weekly),59.4375,-2.0625
+DLTH,1895-10-15,1896-05,61.75,close,64.875,1.375,lake differential at Buffalo (weekly),63.5,-1.75
+DLTH,1895-10-16,1895-12,57.0,close,60.8125,1.375,lake differential at Buffalo (weekly),59.4375,-2.4375
+DLTH,1895-10-16,1896-05,61.375,close,64.875,1.375,lake differential at Buffalo (weekly),63.5,-2.125
+DLTH,1895-10-17,1895-12,57.25,close,60.625,1.375,lake differential at Buffalo (weekly),59.25,-2.0
+DLTH,1895-10-17,1896-05,61.625,close,64.75,1.375,lake differential at Buffalo (weekly),63.375,-1.75
+DLTH,1895-10-18,1895-12,57.125,close,60.5625,1.375,lake differential at Buffalo (weekly),59.1875,-2.0625
+DLTH,1895-10-18,1896-05,61.5,close,64.6875,1.375,lake differential at Buffalo (weekly),63.3125,-1.8125
+DLTH,1895-10-19,1895-12,56.875,close,60.375,0.5,lake differential at Buffalo (weekly),59.875,-3.0
+DLTH,1895-10-19,1896-05,61.25,close,64.375,0.5,lake differential at Buffalo (weekly),63.875,-2.625
+DLTH,1895-10-21,1895-12,56.875,close,59.875,0.5,lake differential at Buffalo (weekly),59.375,-2.5
+DLTH,1895-10-21,1896-05,61.25,close,64.0625,0.5,lake differential at Buffalo (weekly),63.5625,-2.3125
+DLTH,1895-10-22,1895-12,56.875,close,60.25,0.5,lake differential at Buffalo (weekly),59.75,-2.875
+DLTH,1895-10-22,1896-05,61.25,close,64.375,0.5,lake differential at Buffalo (weekly),63.875,-2.625
+DLTH,1895-10-23,1895-12,56.625,close,60.25,0.5,lake differential at Buffalo (weekly),59.75,-3.125
+DLTH,1895-10-23,1896-05,61.0,close,64.375,0.5,lake differential at Buffalo (weekly),63.875,-2.875
+DLTH,1895-10-24,1895-12,57.125,close,60.6875,0.5,lake differential at Buffalo (weekly),60.1875,-3.0625
+DLTH,1895-10-24,1896-05,61.5,close,64.8125,0.5,lake differential at Buffalo (weekly),64.3125,-2.8125
+DLTH,1895-10-25,1895-12,56.875,close,60.9375,0.5,lake differential at Buffalo (weekly),60.4375,-3.5625
+DLTH,1895-10-25,1896-05,61.25,close,65.0,0.5,lake differential at Buffalo (weekly),64.5,-3.25
+DLTH,1895-10-26,1895-12,56.875,close,60.875,2.5,lake differential at Buffalo (weekly),58.375,-1.5
+DLTH,1895-10-26,1896-05,61.25,close,64.9375,2.5,lake differential at Buffalo (weekly),62.4375,-1.1875
+DLTH,1895-10-28,1895-12,56.25,close,60.4375,2.5,lake differential at Buffalo (weekly),57.9375,-1.6875
+DLTH,1895-10-28,1896-05,60.75,close,64.5625,2.5,lake differential at Buffalo (weekly),62.0625,-1.3125
+DLTH,1895-10-29,1895-12,56.0,close,60.0625,2.5,lake differential at Buffalo (weekly),57.5625,-1.5625
+DLTH,1895-10-29,1896-05,60.5,close,64.1875,2.5,lake differential at Buffalo (weekly),61.6875,-1.1875
+DLTH,1895-10-30,1895-12,55.375,close,59.1875,2.5,lake differential at Buffalo (weekly),56.6875,-1.3125
+DLTH,1895-10-30,1896-05,60.0,close,63.375,2.5,lake differential at Buffalo (weekly),60.875,-0.875
+DLTH,1895-10-31,1895-12,56.0,close,59.25,2.5,lake differential at Buffalo (weekly),56.75,-0.75
+DLTH,1895-10-31,1896-05,60.75,close,63.5625,2.5,lake differential at Buffalo (weekly),61.0625,-0.3125
+DLTH,1895-11-01,1895-12,55.125,close,59.0,2.5,lake differential at Buffalo (weekly),56.5,-1.375
+DLTH,1895-11-01,1896-05,60.0,close,63.375,2.5,lake differential at Buffalo (weekly),60.875,-0.875
+DLTH,1895-11-02,1895-12,54.75,close,58.875,2.5,lake differential at Buffalo (weekly),56.375,-1.625
+DLTH,1895-11-02,1896-05,59.5,close,63.125,2.5,lake differential at Buffalo (weekly),60.625,-1.125
+DLTH,1895-11-04,1895-12,54.75,close,58.625,2.5,lake differential at Buffalo (weekly),56.125,-1.375
+DLTH,1895-11-04,1896-05,59.5,close,63.125,2.5,lake differential at Buffalo (weekly),60.625,-1.125
+DLTH,1895-11-06,1895-12,54.375,close,58.25,2.5,lake differential at Buffalo (weekly),55.75,-1.375
+DLTH,1895-11-06,1896-05,59.125,close,62.75,2.5,lake differential at Buffalo (weekly),60.25,-1.125
+DLTH,1895-11-07,1895-12,54.25,close,58.3125,2.5,lake differential at Buffalo (weekly),55.8125,-1.5625
+DLTH,1895-11-07,1896-05,59.0,close,62.625,2.5,lake differential at Buffalo (weekly),60.125,-1.125
+DLTH,1895-11-08,1895-12,54.625,close,58.4375,2.5,lake differential at Buffalo (weekly),55.9375,-1.3125
+DLTH,1895-11-08,1896-05,59.375,close,62.8125,2.5,lake differential at Buffalo (weekly),60.3125,-0.9375
+DLTH,1895-11-09,1895-12,54.5,close,58.375,2.5,lake differential at Buffalo (weekly),55.875,-1.375
+DLTH,1895-11-09,1896-05,59.25,close,62.75,2.5,lake differential at Buffalo (weekly),60.25,-1.0
+DLTH,1895-11-11,1895-12,53.625,close,57.5625,2.5,lake differential at Buffalo (weekly),55.0625,-1.4375
+DLTH,1895-11-11,1896-05,58.375,close,61.875,2.5,lake differential at Buffalo (weekly),59.375,-1.0
+DLTH,1895-11-12,1895-12,53.875,close,57.3125,2.5,lake differential at Buffalo (weekly),54.8125,-0.9375
+DLTH,1895-11-12,1896-05,58.625,close,61.4375,2.5,lake differential at Buffalo (weekly),58.9375,-0.3125
+DLTH,1895-11-13,1895-12,54.25,close,57.6875,2.5,lake differential at Buffalo (weekly),55.1875,-0.9375
+DLTH,1895-11-13,1896-05,59.0,close,62.0,2.5,lake differential at Buffalo (weekly),59.5,-0.5
+DLTH,1895-11-14,1895-12,54.25,close,57.9375,2.5,lake differential at Buffalo (weekly),55.4375,-1.1875
+DLTH,1895-11-14,1896-05,59.0,close,62.25,2.5,lake differential at Buffalo (weekly),59.75,-0.75
+DLTH,1895-11-15,1895-12,54.125,close,57.4375,2.5,lake differential at Buffalo (weekly),54.9375,-0.8125
+DLTH,1895-11-15,1896-05,58.75,close,61.75,2.5,lake differential at Buffalo (weekly),59.25,-0.5
+DLTH,1895-11-16,1895-12,54.25,close,57.375,3.0,lake differential at Buffalo (weekly),54.375,-0.125
+DLTH,1895-11-16,1896-05,58.875,close,61.6875,3.0,lake differential at Buffalo (weekly),58.6875,0.1875
+DLTH,1895-11-18,1895-12,54.125,close,57.4375,3.0,lake differential at Buffalo (weekly),54.4375,-0.3125
+DLTH,1895-11-18,1896-05,58.75,close,61.75,3.0,lake differential at Buffalo (weekly),58.75,0.0
+DLTH,1895-11-19,1895-12,54.25,close,57.125,3.0,lake differential at Buffalo (weekly),54.125,0.125
+DLTH,1895-11-19,1896-05,58.875,close,61.3125,3.0,lake differential at Buffalo (weekly),58.3125,0.5625
+DLTH,1895-11-20,1895-12,54.375,close,57.375,3.0,lake differential at Buffalo (weekly),54.375,0.0
+DLTH,1895-11-20,1896-05,58.875,close,61.5625,3.0,lake differential at Buffalo (weekly),58.5625,0.3125
+DLTH,1895-11-21,1895-12,53.625,close,56.625,3.0,lake differential at Buffalo (weekly),53.625,0.0
+DLTH,1895-11-21,1896-05,58.125,close,60.8125,3.0,lake differential at Buffalo (weekly),57.8125,0.3125
+DLTH,1895-11-22,1895-12,53.625,close,56.0,3.0,lake differential at Buffalo (weekly),53.0,0.625
+DLTH,1895-11-22,1896-05,58.125,close,60.3125,3.0,lake differential at Buffalo (weekly),57.3125,0.8125
+DLTH,1895-11-23,1895-12,53.75,close,56.1875,2.75,lake differential at Buffalo (weekly),53.4375,0.3125
+DLTH,1895-11-23,1896-05,58.25,close,60.4375,2.75,lake differential at Buffalo (weekly),57.6875,0.5625
+DLTH,1895-11-25,1895-12,54.5,close,56.625,2.75,lake differential at Buffalo (weekly),53.875,0.625
+DLTH,1895-11-25,1896-05,59.0,close,60.875,2.75,lake differential at Buffalo (weekly),58.125,0.875
+DLTH,1895-11-26,1895-12,54.375,close,57.0625,2.75,lake differential at Buffalo (weekly),54.3125,0.0625
+DLTH,1895-11-26,1896-05,58.875,close,61.0625,2.75,lake differential at Buffalo (weekly),58.3125,0.5625
+DLTH,1895-11-27,1895-12,53.25,close,56.3125,2.75,lake differential at Buffalo (weekly),53.5625,-0.3125
+DLTH,1895-11-27,1896-05,57.75,close,60.4375,2.75,lake differential at Buffalo (weekly),57.6875,0.0625
+DLTH,1895-11-29,1895-12,53.875,close,56.1875,2.75,lake differential at Buffalo (weekly),53.4375,0.4375
+DLTH,1895-11-29,1896-05,58.375,close,60.4375,2.75,lake differential at Buffalo (weekly),57.6875,0.6875
+DLTH,1895-11-30,1895-12,53.75,close,56.125,3.0,lake differential at Buffalo (weekly),53.125,0.625
+DLTH,1895-11-30,1896-05,58.25,close,60.625,3.0,lake differential at Buffalo (weekly),57.625,0.625
+DLTH,1895-12-02,1896-05,58.625,close,61.0,3.0,lake differential at Buffalo (weekly),58.0,0.625
+DLTH,1895-12-03,1896-05,57.875,close,60.875,3.0,lake differential at Buffalo (weekly),57.875,0.0
+DLTH,1895-12-04,1896-05,57.875,close,60.3125,3.0,lake differential at Buffalo (weekly),57.3125,0.5625
+DLTH,1895-12-05,1896-05,58.375,close,60.8125,3.0,lake differential at Buffalo (weekly),57.8125,0.5625
+DLTH,1895-12-06,1896-05,59.0,close,61.3125,3.0,lake differential at Buffalo (weekly),58.3125,0.6875
+DLTH,1895-12-07,1896-05,59.0,close,61.75,3.0,lake differential at Buffalo (weekly),58.75,0.25
+DLTH,1895-12-09,1896-05,60.0,close,62.25,3.0,lake differential at Buffalo (weekly),59.25,0.75
+DLTH,1895-12-10,1896-05,59.125,close,62.25,3.0,lake differential at Buffalo (weekly),59.25,-0.125
+DLTH,1895-12-11,1896-05,58.5,close,61.5,3.0,lake differential at Buffalo (weekly),58.5,0.0
+DLTH,1895-12-12,1896-05,58.375,close,61.25,3.0,lake differential at Buffalo (weekly),58.25,0.125
+DLTH,1895-12-13,1896-05,57.875,close,60.8125,3.0,lake differential at Buffalo (weekly),57.8125,0.0625
+DLTH,1895-12-14,1896-05,57.625,close,60.1875,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.0625,-1.4375
+DLTH,1895-12-16,1896-05,57.375,close,59.625,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.5,-1.125
+DLTH,1895-12-17,1896-05,57.625,close,59.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.625,-1.0
+DLTH,1895-12-18,1896-05,57.625,close,60.125,1.125,season median of lake differential at Buffalo (weekly) (assumed),59.0,-1.375
+DLTH,1895-12-19,1896-05,56.75,close,59.3125,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.1875,-1.4375
+DLTH,1895-12-20,1896-05,55.25,close,57.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.8125,-1.5625
+DLTH,1895-12-21,1896-05,55.5,close,57.0625,1.125,season median of lake differential at Buffalo (weekly) (assumed),55.9375,-0.4375
+DLTH,1895-12-23,1896-05,55.875,close,57.75,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.625,-0.75
+DLTH,1895-12-26,1896-05,55.375,close,57.8125,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.6875,-1.3125
+DLTH,1895-12-27,1896-05,55.75,close,57.375,1.125,season median of lake differential at Buffalo (weekly) (assumed),56.25,-0.5
+DLTH,1895-12-28,1896-05,56.75,close,58.25,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.125,-0.375
+DLTH,1895-12-30,1896-05,57.125,close,58.9375,1.125,season median of lake differential at Buffalo (weekly) (assumed),57.8125,-0.6875
+DLTH,1895-12-31,1896-05,57.75,close,59.5,1.125,season median of lake differential at Buffalo (weekly) (assumed),58.375,-0.625
 MILW,1886-01-04,1886-02,83.8125,range midpoint,84.0625,-0.125,season median lake differential via Buffalo,84.1875,-0.375
 MILW,1886-01-04,1886-05,90.8125,range midpoint,89.9375,-0.125,season median lake differential via Buffalo,90.0625,0.75
 MILW,1886-01-05,1886-02,82.75,range midpoint,82.625,-0.125,season median lake differential via Buffalo,82.75,0.0
