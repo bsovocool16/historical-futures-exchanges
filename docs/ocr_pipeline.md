@@ -410,6 +410,64 @@ columns (not read). No track prices and no flax in this year.
   base model read as "0(") with `augment_model.py`. Glyph overrides (`models/coo_31924096326107_overrides.csv`)
   hold fraction pieces stuck to a figure ("81^", "^4").
 
+## Minneapolis 1888 (`coo_31924096326115`)
+
+Sixth annual report (year 1888), HathiTrust coo.31924096326115 (https://hdl.handle.net/2027/coo.31924096326115).
+"Daily record of the Minneapolis wheat market", printed pp. 51–62 (PDF pp. 56–67), sideways, one page per month.
+The page images come from branch `raw/mpls-table-pages` (`raw_pages/mpls/mpls_1888_pp*.pdf`, lossless extracts of
+the HathiTrust PDFs), rendered to `data/raw/hathi/coo_31924096326115/` (gitignored). Columns: date, receipts,
+shipments, wheat in store (not read), then for each of No. 1 Hard, No. 1 Northern and No. 2 Northern four futures
+columns (the same delivery months for all grades; a column headed with dots that month is skipped), then track
+No. 1 Hard. From September the prices pass $1 and are printed "1 07", "1 13½"; they are recorded in cents (107).
+
+- Output: 3,126 prices and 310 movement rows, each with printed page and PDF page.
+- 124 checks fired; all reviewed against the page images (`models/coo_31924096326115_checks_reviewed.csv`),
+  0 unresolved. 716 cells read by hand (`models/coo_31924096326115_cell_overrides.csv`): 155 receipts/shipments
+  figures and weekly-total rows (until every weekly total either matched its days or was shown to be a source
+  error), the rest prices. The checks catch few price misreads in this volume, because the commonest error keeps
+  the figure plausible (¼ read as ½ or ¾, ⅜/⅝/⅞ read as ½, "1 19" read as 110). So every table row of every month was
+  compared by eye with the page on row strips that print the pipeline reading under each column (`low_confidence`
+  holds 754 cells, too many to be a useful filter); January–May and the eighths elsewhere were read on enlarged
+  strips or crops, June–December mostly at page scale.
+- Spot check of 150 random cells (seed 1888) after that review: 149 correct, 1 wrong (May 7 July No. 1 Northern
+  printed 82¾, read 82¼; `data/interim/ocr/coo_31924096326115/spot_check_sample.csv`). The miss was in a strip read
+  at page scale; May 7–16 were then re-read enlarged and the cell corrected (the sample keeps the reading it scored).
+  Expect a small residue of fraction-class errors in the rows read at page scale.
+- Type: a worn, broken face (Jan, Feb, Apr, May, Jul–Dec are 600 dpi bilevel and break figures into pieces); March
+  and June (PDF 58, 61) are 300 dpi grey scans of a cleaner face, scaled by 1.14. Neither the 1890/1891 nor the
+  1886 model read it, so a new model.
+- Source oddities kept as printed (notes in the reviewed checks and overrides): weekly totals that do not equal the
+  printed days (Feb 6–11 shipments 226,812 vs 226,782; May 7–12 receipts 384,180 vs 364,180; May 14–19 receipts
+  575,130 vs 504,130; May 21–26 shipments 165,870 vs 165,860; Jun 11–16 shipments 231,420 vs 232,420; Sep 24–29
+  receipts 1,274,160 vs 1,253,160; Nov 26–30 receipts 1,140,000 vs 1,185,000; Dec 3–8 receipts 1,589,160 vs
+  1,559,160; Dec 17–22 shipments 314,160 vs 315,160). Day numbers misprinted with the right weekday (Jan 14 printed
+  "Saturday, 15", Jan 24 "25", May 28 "25", May 29 "28", Jul 24 "25"). May 8 track printed "84¼-84¼". September
+  shipments print the hundreds figure raised (Sep 17 29,070 and Sep 21 29,640, confirmed by the week total). Jan 2,
+  Feb 22, Mar 30 (Good Friday), May 30 and Nov 6 (election day) have receipts and shipments but no prices; Dec 1 is
+  a one-day week (Saturday) whose total row repeats the day. Sep 14 Oct. No. 2 Northern "92½" has a damaged
+  denominator (noted as uncertain).
+- Layout settings (`layouts/make_mpls_1888.py` writes `mpls_1888.json`): hand `grid_x` per page, delivery months per
+  page. New opt-in layout key `cell_pad` ([left, right] padding of the cell window, default [4, 3]): here [4, 0],
+  because receipts run up to the rule and the default right pad dropped the last 0. New opt-in `glyph_params`
+  (`glyphs.py`, all off for every other layout): `INT_PITCH` (already used) with `INT_SPLIT_GAP` — split a number at
+  an ink gap of at least this width, and treat a full-height piece no wider than the pitch before such a gap as one
+  figure (the "1" of "1 30"); `INT_RUNS` — columns holding whole numbers (receipts, shipments), split at commas and
+  cut each run into round(width / `INT_PITCH`) right-anchored slots, with the cuts moved to the least ink nearby.
+  `extract_glyphs.py` sets `glyphs.CELL_COLUMN` so `INT_RUNS` applies by column. A comma is now recognised when it
+  is narrow, low and overlaps no other piece (`_is_comma`), which only `INT_RUNS` uses.
+- Model: `models/mpls1888_glyphs.npz` is the 1886 base plus cluster labels (k=150) on an earlier extraction
+  (`models/labels/mpls1888/`); the final cuts changed after labelling (comma rule, whole-line pieces for `INT_RUNS`),
+  so the cluster indices refer to that earlier glyph file, as for 1894. No glyph overrides; the residue is fixed by
+  cell overrides.
+
+## Minneapolis 1889 (`coo_31924096326123`) — not finished
+
+Seventh annual report, HathiTrust coo.31924096326123, PDF pp. 60–71 (page images from `raw/mpls-table-pages`).
+`layouts/make_mpls_1889.py` writes `mpls_1889.json` with hand `grid_x` and per-page, per-grade delivery months
+(some months head a grade's columns differently, and August has a "Cash." column). Nothing has been extracted or
+built: the 1889 pages use a different, lighter face from 1888, so they need their own glyph model and segmentation
+tuning, and the 1888 work used the time.
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`). For a PDF, record the PDF page with
