@@ -13,7 +13,7 @@ data/processed/daily_prices_<source_id>.csv and data/interim/hand/<name>_checks.
     pair's median over the month;
   - ocr: (if the pipeline's cells.csv is given) cells where the classifier read something else,
     as a second reading (most of these are OCR errors; the ones that are not are corrected).
-Suffixes: B bid, S sellers, N nominal (noted); '!' doubtful print (noted); '?' unreadable (dropped).
+Suffixes: A asked, B bid, S sellers, N nominal (noted); '!' doubtful print (noted); '?' unreadable (dropped).
 """
 import csv
 import datetime as dt
@@ -30,7 +30,7 @@ from hand_table import parse, to_ascii, value  # noqa: E402
 from build_daily_record import contract_month, clean_price  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-SUFFIX = {"B": "bid", "S": "sellers", "N": "nominal"}
+SUFFIX = {"A": "asked", "B": "bid", "S": "sellers", "N": "nominal"}
 COLS = ["date", "exchange", "commodity", "grade", "market", "contract_month", "contract_label", "price_type",
         "price", "source_id", "page", "pdf_page", "ocr_confidence", "note"]
 
@@ -101,6 +101,26 @@ def main(cfg_path, hand_path, ocr_cells=None):
                     if o != h:
                         checks.append({"month": month, "row": ri, "col": c, "date": d.isoformat(), "check": "ocr",
                                        "detail": f"hand {h} / ocr {o}"})
+    checks += value_checks(rows)
+    out = ROOT / "data/processed" / f"daily_prices_{cfg['source_id']}.csv"
+    with open(out, "w", newline="") as f:
+        w = csv.DictWriter(f, COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(sorted(rows, key=lambda r: (r["date"], r["market"], r["grade"], r["contract_month"], r["price_type"])))
+    ck = Path(hand_path).with_name(Path(hand_path).stem + "_checks.csv")
+    with open(ck, "w", newline="") as f:
+        w = csv.DictWriter(f, ["month", "row", "col", "date", "check", "detail"])
+        w.writeheader()
+        w.writerows(checks)
+    n = defaultdict(int)
+    for c in checks:
+        n[c["check"]] += 1
+    print(f"{len(rows)} prices -> {out.relative_to(ROOT)}; checks {dict(n)} -> {ck}")
+
+
+def value_checks(rows):
+    """ohlc, jump and spread checks over daily_prices rows (see the module docstring)."""
+    checks = []
     # ohlc
     day_series = defaultdict(dict)
     for r in rows:
@@ -141,20 +161,7 @@ def main(cfg_path, hand_path, ocr_cells=None):
                     if abs(x - med) >= 1.5:
                         checks.append({"month": m, "row": "", "col": "", "date": d, "check": "spread",
                                        "detail": f"{ka[1]} {ka[0]} {ka[2]} - {kb[1]} {kb[0]} {kb[2]} = {x:+.3f}, month median {med:+.3f}"})
-    out = ROOT / "data/processed" / f"daily_prices_{cfg['source_id']}.csv"
-    with open(out, "w", newline="") as f:
-        w = csv.DictWriter(f, COLS, extrasaction="ignore")
-        w.writeheader()
-        w.writerows(sorted(rows, key=lambda r: (r["date"], r["market"], r["grade"], r["contract_month"], r["price_type"])))
-    ck = Path(hand_path).with_name(Path(hand_path).stem + "_checks.csv")
-    with open(ck, "w", newline="") as f:
-        w = csv.DictWriter(f, ["month", "row", "col", "date", "check", "detail"])
-        w.writeheader()
-        w.writerows(checks)
-    n = defaultdict(int)
-    for c in checks:
-        n[c["check"]] += 1
-    print(f"{len(rows)} prices -> {out.relative_to(ROOT)}; checks {dict(n)} -> {ck}")
+    return checks
 
 
 if __name__ == "__main__":

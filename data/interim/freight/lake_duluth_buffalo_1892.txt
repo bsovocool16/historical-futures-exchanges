@@ -1,0 +1,36 @@
+# chi.52060558 leaf 139 page 132 | Duluth Board of Trade report for 1892, Statement XXVI, "Buffalo rate" column; week dates as printed; navigation opened at Duluth on April 21, so April quotes are for the opening
+04-02 4.5
+04-09 4 4.5
+04-16 3
+04-23 3 2.5
+04-30 3
+05-07 3.5
+05-14 3.5
+05-21 3.25
+06-04 2.5 | May 28 printed "Holiday"
+06-11 2.5
+06-18 2.75
+06-25 3
+07-02 3 | printed "3 n'l" (nominal)
+07-09 3
+07-16 3 3.25
+07-23 3.25
+07-30 3.25
+08-06 3 3.25
+08-13 3.25
+08-20 2.75
+08-27 3
+09-03 2.75 3
+09-10 3
+09-17 3
+09-24 3.25 3.375
+10-01 3.5
+10-08 3.5
+10-15 3.75
+10-22 4
+10-29 4
+11-05 4 3.5
+11-12 4
+11-19 4 3.5
+11-26 3.5 3.75
+12-03 3.75 4
