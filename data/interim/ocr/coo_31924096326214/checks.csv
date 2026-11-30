@@ -1,156 +1,108 @@
 month,date,column,check,detail,row,col,resolution
-1900-04,1900-04-26,future|No. 1 Northern|May.|close,range,low 63.75 / high 63.375 read from '633/4-3/8',26,6,
-1900-09,1900-09-15,track|No. 2 Northern|close,unreadable,cell read as '752/8',16,11,
-1900-09,1900-09-20,track|No. 1 Hard|close,unreadable,cell read as '81--.',20,9,
-1900-09,1900-09-21,track|No. 1 Hard|close,unreadable,cell read as '82/8',21,9,
-1900-09,1900-09-22,future|No. 2 Northern|Sept.|close,unreadable,cell read as '78/8',22,8,
-1900-09,1900-09-27,future|No. 1 Northern|December.|high,unreadable,cell read as '9)7/8',26,4,
-1900-09,1900-09-28,future|No. 1 Northern|December.|open,unreadable,cell read as '79/8',27,3,
-1900-09,1900-09-28,future|No. 1 Northern|December.|high,unreadable,cell read as '7(?3/8',27,4,
-1900-10,1900-10-10,track|No. 1 Hard|close,unreadable,cell read as '9)5/8',13,9,
-1900-01,1900-01-29,wheat|No. 1 Northern|future|1900-05|May.,price_jump,65.375 -> 60.375 -> 66.25,28,3,
-1900-01,1900-01-11,wheat|No. 2 Northern|future|1900-01|Jan.,price_jump,62.125 -> 72.25 -> 62.0,13,8,
-1900-06,1900-06-28,wheat|No. 1 Hard|cash||Track No. 1 Hard,price_jump,88.625 -> 84.75 -> 88.375,28,9,
-1900-09,1900-09-08,wheat|No. 1 Hard|cash||Track No. 1 Hard,price_jump,75.5 -> 70.0 -> 76.375,10,9,
-1900-01,1900-01-31,wheat|No. 1 Northern|cash||Track No. 1 Northern,price_jump,65.0 -> 5.25 -> 64.875,30,10,
-1900-08,1900-08-21,wheat|No. 1 Northern|cash||Track No. 1 Northern,price_jump,72.25 -> 77.875 -> 74.125,22,10,
-1900-09,1900-09-04,wheat|No. 1 Northern|cash||Track No. 1 Northern,price_jump,74.5 -> 79.25 -> 73.75,6,10,
-1900-01,1900-01-31,wheat|No. 2 Northern|cash||Track No. 2 Northern,price_jump,63.0 -> 0.25 -> 62.875,30,11,
-1900-04,1900-04-21,wheat|No. 2 Northern|cash||Track No. 2 Northern,price_jump,63.125 -> 53.25 -> 63.0,22,12,
-1900-11,1900-11-10,wheat|No. 2 Northern|cash||Track No. 2 Northern,price_jump,73.625 -> 734.0 -> 72.0,12,11,
-1900-01,1900-01-31,wheat|No. 1 Northern|future|1900-05|May.,price_jump,62.75 -> 5.375 -> 61.125,30,3,
-1900-01,1900-01-31,wheat|No. 1 Northern|future|1900-05|May.,price_jump,62.875 -> 5.5 -> 61.25,30,3,
-1900-01,1900-01-31,wheat|No. 1 Northern|future|1900-07|July.,price_jump,66.625 -> 0.875 -> 66.25,30,7,
-1900-01,1900-01-31,wheat|No. 1 Northern|future|1900-05|May.,price_jump,64.25 -> 4.625 -> 65.75,30,5,
-1900-01,1900-01-31,wheat|No. 1 Northern|future|1900-05|May.,price_jump,64.375 -> 4.75 -> 65.875,30,5,
-1900-02,1900-02-06,wheat|No. 1 Hard|future|1900-02|Feb.,price_jump,66.25 -> 6.0 -> 66.875,9,1,
-1900-02,1900-02-23,wheat|No. 1 Northern|future|1900-02|Feb.,price_jump,65.0 -> 68.75 -> 63.5,23,2,
-1900-03,1900-03-27,wheat|No. 1 Hard|future|1900-03|March.,price_jump,65.0 -> 5.375 -> 66.375,27,1,
-1900-03,1900-03-19,wheat|No. 2 Northern|future|1900-03|March.,price_jump,64.5 -> 61.125 -> 64.25,20,9,
-1900-05,1900-05-05,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,65.375 -> 5.5 -> 65.25,9,7,
-1900-06,1900-06-25,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,83.75 -> 89.0 -> 84.375,25,7,
-1900-05,1900-05-12,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,65.25 -> 61.25 -> 65.125,15,7,
-1900-06,1900-06-23,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,84.625 -> 88.375 -> 85.25,24,7,
-1900-05,1900-05-12,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,65.375 -> 61.375 -> 65.25,15,7,
-1900-06,1900-06-23,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,84.75 -> 88.5 -> 85.375,24,7,
-1900-06,1900-06-25,wheat|No. 1 Northern|future|1900-07|July.,price_jump,85.5 -> 91.0 -> 84.875,25,3,
-1900-06,1900-06-14,wheat|No. 1 Northern|future|1900-07|July.,price_jump,70.375 -> 79.25 -> 70.75,16,5,
-1900-06,1900-06-28,wheat|No. 1 Hard|future|1900-06|June.,price_jump,87.5 -> 84.0 -> 87.5,28,1,
-1900-07,1900-07-03,wheat|No. 1 Northern|future|1900-09|September.,price_jump,80.875 -> 89.25 -> 81.0,6,4,
-1900-07,1900-07-20,wheat|No. 1 Northern|future|1900-09|September.,price_jump,75.5 -> 114.0 -> 77.75,20,6,
-1900-09,1900-09-11,wheat|No. 1 Hard|future|1900-09|Sept.,price_jump,75.25 -> 79.75 -> 76.25,12,1,
-1900-09,1900-09-26,wheat|No. 1 Hard|future|1900-09|Sept.,price_jump,80.0 -> 89.25 -> 80.75,25,1,
-1900-10,1900-10-16,wheat|No. 1 Northern|future|1900-12|December.,price_jump,77.375 -> 94.625 -> 77.0,18,4,
-1900-10,1900-10-31,wheat|No. 1 Northern|future|1900-12|December.,price_jump,74.5 -> 94.0 -> 75.875,31,4,
-1900-10,1900-10-13,wheat|No. 1 Northern|future|1900-12|December.,price_jump,76.875 -> 7.25 -> 75.25,16,5,
-1900-10,1900-10-22,wheat|No. 1 Northern|future|1900-12|December.,price_jump,76.375 -> 70.125 -> 74.75,23,4,
-1900-10,1900-10-22,wheat|No. 1 Northern|future|1900-12|December.,price_jump,76.5 -> 70.25 -> 74.875,23,4,
-1900-09,1900-09-17,wheat|No. 1 Northern|future|1901-05|May.,price_jump,80.0 -> 89.25 -> 82.125,17,7,
-1900-10,1900-10-31,wheat|No. 1 Northern|future|1901-05|May.,price_jump,77.375 -> 8.875 -> 77.875,31,7,
-1900-12,1900-12-27,wheat|No. 2 Northern|future|1900-12|Dec.,price_jump,70.0 -> 79.25 -> 69.75,27,8,
-1900-01,1900-01-02,May. No. 1 Northern,ohlc,open 60.625 outside low 66.625 / high 7.375,5,3,
-1900-01,1900-01-19,May. No. 1 Northern,ohlc,open 62.25 outside low 62.625 / high 63.125,20,3,
-1900-01,1900-01-29,May. No. 1 Northern,ohlc,open 60.375 outside low 65.375 / high 66.625,28,3,
-1900-02,1900-02-01,May. No. 1 Northern,ohlc,open_low 61.125 outside low 65.0 / high 65.75,5,3,
-1900-02,1900-02-02,May. No. 1 Northern,ohlc,open_low 64.75 outside low 65.75 / high 65.875,6,3,
-1900-02,1900-02-08,May. No. 1 Northern,ohlc,close_low 65.25 outside low 65.5 / high 66.375,11,6,
-1900-02,1900-02-10,May. No. 1 Northern,ohlc,open_low 65.25 outside low 65.5 / high 65.875,13,3,
-1900-02,1900-02-14,May. No. 1 Northern,ohlc,open 65.75 outside low 66.5 / high 66.125,16,3,
-1900-03,1900-03-09,May. No. 1 Northern,ohlc,open 63.75 outside low 64.75 / high 64.375,12,3,
-1900-03,1900-03-12,May. No. 1 Northern,ohlc,open 63.25 outside low 63.625 / high 64.5,14,3,
-1900-03,1900-03-24,May. No. 1 Northern,ohlc,open_low 63.75 outside low 63.5 / high 62.875,25,3,
-1900-03,1900-03-27,May. No. 1 Northern,ohlc,open 64.375 outside low 63.375 / high 63.875,27,3,
-1900-04,1900-04-21,May. No. 1 Northern,ohlc,open 62.75 outside low 63.625 / high 63.875,22,3,
-1900-04,1900-04-23,May. No. 1 Northern,ohlc,open_low 63.5 outside low 64.125 / high 63.625,23,3,
-1900-04,1900-04-26,May. No. 1 Northern,ohlc,close_high 63.375 outside low 63.75 / high 64.625,26,6,
-1900-04,1900-04-30,May. No. 1 Northern,ohlc,open 63.875 outside low 63.75 / high 61.125,29,3,
-1900-05,1900-05-05,July. No. 1 Northern,ohlc,open_high 66.375 outside low 65.875 / high 66.125,9,3,
-1900-06,1900-06-13,July. No. 1 Northern,ohlc,close 71.375 outside low 70.375 / high 71.25,15,6,
-1900-06,1900-06-14,July. No. 1 Northern,ohlc,open_low 72.75 outside low 79.25 / high 73.125,16,3,
-1900-06,1900-06-19,July. No. 1 Northern,ohlc,close_low 79.625 outside low 75.375 / high 77.5,20,6,
-1900-06,1900-06-21,July. No. 1 Northern,ohlc,open 78.75 outside low 81.0 / high 86.375,22,3,
-1900-07,1900-07-16,September. No. 1 Northern,ohlc,open 77.375 outside low 77.5 / high 77.375,16,3,
-1900-07,1900-07-20,September. No. 1 Northern,ohlc,close 114.0 outside low 75.875 / high 77.75,20,6,
-1900-07,1900-07-25,September. No. 1 Northern,ohlc,close_high 75.375 outside low 73.75 / high 75.25,24,6,
-1900-08,1900-08-15,September. No. 1 Northern,ohlc,open 74.125 outside low 74.5 / high 74.625,17,3,
-1900-09,1900-09-13,December. No. 1 Northern,ohlc,open_low 75.25 outside low 75.75 / high 76.25,14,3,
-1900-09,1900-09-17,December. No. 1 Northern,ohlc,open 76.25 outside low 76.625 / high 78.125,17,3,
-1900-09,1900-09-19,December. No. 1 Northern,ohlc,open 79.25 outside low 79.5 / high 81.125,19,3,
-1900-09,1900-09-26,December. No. 1 Northern,ohlc,open 78.25 outside low 78.875 / high 80.0,25,3,
-1900-10,1900-10-01,December. No. 1 Northern,ohlc,open 77.25 outside low 77.75 / high 78.875,5,3,
-1900-10,1900-10-06,December. No. 1 Northern,ohlc,close 78.5 outside low 78.75 / high 79.875,10,6,
-1900-10,1900-10-12,December. No. 1 Northern,ohlc,open 76.625 outside low 76.875 / high 77.625,15,3,
-1900-10,1900-10-16,December. No. 1 Northern,ohlc,open 75.75 outside low 79.25 / high 94.625,18,3,
-1900-10,1900-10-17,December. No. 1 Northern,ohlc,open 76.625 outside low 79.375 / high 77.0,19,3,
-1900-10,1900-10-22,December. No. 1 Northern,ohlc,open 76.125 outside low 75.0 / high 70.25,23,3,
-1900-10,1900-10-23,December. No. 1 Northern,ohlc,open 75.375 outside low 74.125 / high 75.125,24,3,
-1900-11,1900-11-17,December. No. 1 Northern,ohlc,open 73.0 outside low 73.125 / high 72.5,18,3,
-1900-07,1900-07-14,Track No. 1 Hard No. 1 Hard vs July. No. 1 Hard,spread,"80.125 vs 78.0: difference +2.125, usually +1.125",15,9/1,
-1900-10,1900-10-23,Track No. 1 Hard No. 1 Hard vs Oct. No. 1 Hard,spread,"77.125 vs 79.375: difference -2.250, usually +0.750",24,9/1,
-1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs Nov. No. 1 Hard,spread,"77.5 vs 77.625: difference -0.125, usually +1.000",8,9/1,
-1900-12,1900-12-27,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Hard,spread,"74.125 vs 73.75: difference +0.375, usually +1.375",27,9/1,
-1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs Nov. No. 1 Northern,spread,"77.5 vs 75.625: difference +1.875, usually +3.000",8,9/2,
-1900-12,1900-12-06,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Northern,spread,"74.5 vs 72.5: difference +2.000, usually +3.000",9,9/2,
-1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs December. No. 1 Northern,spread,"77.5 vs 75.625: difference +1.875, usually +3.000",8,9/6,
-1900-02,1900-02-09,Track No. 1 Hard No. 1 Hard vs Feb. No. 2 Northern,spread,"67.125 vs 63.0: difference +4.125, usually +2.500",12,9/8,
-1900-10,1900-10-27,Track No. 1 Hard No. 1 Hard vs Oct. No. 2 Northern,spread,"76.0 vs 71.125: difference +4.875, usually +3.750",28,9/8,
-1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs Nov. No. 2 Northern,spread,"77.5 vs 74.625: difference +2.875, usually +4.000",8,9/8,
-1900-11,1900-11-17,Track No. 1 Hard No. 1 Hard vs Nov. No. 2 Northern,spread,"76.0 vs 71.0: difference +5.000, usually +4.000",18,9/8,
-1900-04,1900-04-24,April. No. 1 Hard vs Sept. No. 1 Northern,spread,"66.875 vs 64.625: difference +2.250, usually +1.000",24,1/8,
-1900-05,1900-05-07,May. No. 1 Hard vs May. No. 1 Northern,spread,"66.125 vs 65.5: difference +0.625, usually +2.000",10,1/2,
-1900-05,1900-05-07,May. No. 1 Hard vs July. No. 1 Northern,spread,"66.125 vs 65.625: difference +0.500, usually +1.500",10,1/6,
-1900-05,1900-05-07,May. No. 1 Hard vs May. No. 2 Northern,spread,"66.125 vs 64.125: difference +2.000, usually +3.000",10,1/8,
-1900-06,1900-06-09,June. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"70.0 vs 70.875: difference -0.875, usually +1.250",12,1/10,
-1900-06,1900-06-21,June. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"86.0 vs 81.0: difference +5.000, usually +2.000",22,1/10,
-1900-06,1900-06-08,June. No. 1 Hard vs June. No. 1 Northern,spread,"72.75 vs 69.5: difference +3.250, usually +2.000",11,1/2,
-1900-06,1900-06-28,June. No. 1 Hard vs June. No. 1 Northern,spread,"84.0 vs 82.0: difference +2.000, usually +3.000",28,1/2,
-1900-06,1900-06-08,June. No. 1 Hard vs July. No. 1 Northern,spread,"72.75 vs 69.875: difference +2.875, usually +1.750",11,1/6,
-1900-07,1900-07-14,July. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"78.0 vs 78.125: difference -0.125, usually +0.875",15,1/10,
-1900-07,1900-07-13,July. No. 1 Hard vs July. No. 1 Northern,spread,"79.5 vs 78.5: difference +1.000, usually +2.000",14,1/2,
-1900-07,1900-07-14,July. No. 1 Hard vs July. No. 1 Northern,spread,"78.0 vs 77.0: difference +1.000, usually +2.000",15,1/2,
-1900-07,1900-07-16,July. No. 1 Hard vs July. No. 1 Northern,spread,"77.0 vs 76.0: difference +1.000, usually +2.000",16,1/2,
-1900-07,1900-07-13,July. No. 1 Hard vs July. No. 2 Northern,spread,"79.5 vs 77.5: difference +2.000, usually +3.000",14,1/8,
-1900-07,1900-07-14,July. No. 1 Hard vs July. No. 2 Northern,spread,"78.0 vs 76.0: difference +2.000, usually +3.000",15,1/8,
-1900-07,1900-07-16,July. No. 1 Hard vs July. No. 2 Northern,spread,"77.0 vs 75.0: difference +2.000, usually +3.000",16,1/8,
-1900-08,1900-08-07,Aug. No. 1 Hard vs Aug. No. 1 Northern,spread,"76.375 vs 75.375: difference +1.000, usually +2.000",10,1/2,
-1900-08,1900-08-23,Aug. No. 1 Hard vs Aug. No. 1 Northern,spread,"75.25 vs 74.25: difference +1.000, usually +2.000",24,1/2,
-1900-08,1900-08-28,Aug. No. 1 Hard vs Aug. No. 1 Northern,spread,"74.875 vs 73.875: difference +1.000, usually +2.000",28,1/2,
-1900-08,1900-08-23,Aug. No. 1 Hard vs September. No. 1 Northern,spread,"75.25 vs 74.25: difference +1.000, usually +2.000",24,1/6,
-1900-08,1900-08-28,Aug. No. 1 Hard vs September. No. 1 Northern,spread,"74.875 vs 73.875: difference +1.000, usually +2.000",28,1/6,
-1900-08,1900-08-23,Aug. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"75.25 vs 74.25: difference +1.000, usually +2.500",24,1/11,
-1900-08,1900-08-28,Aug. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"74.875 vs 73.625: difference +1.250, usually +2.250",28,1/11,
-1900-08,1900-08-07,Aug. No. 1 Hard vs Aug. No. 2 Northern,spread,"76.375 vs 74.375: difference +2.000, usually +3.000",10,1/8,
-1900-08,1900-08-23,Aug. No. 1 Hard vs Aug. No. 2 Northern,spread,"75.25 vs 73.25: difference +2.000, usually +3.000",24,1/8,
-1900-08,1900-08-28,Aug. No. 1 Hard vs Aug. No. 2 Northern,spread,"74.875 vs 72.875: difference +2.000, usually +3.000",28,1/8,
-1900-10,1900-10-23,Oct. No. 1 Hard vs Oct. No. 1 Northern,spread,"79.375 vs 74.375: difference +5.000, usually +2.000",24,1/2,
-1900-10,1900-10-23,Oct. No. 1 Hard vs December. No. 1 Northern,spread,"79.375 vs 74.375: difference +5.000, usually +2.000",24,1/6,
-1900-10,1900-10-22,Oct. No. 1 Hard vs Oct. No. 2 Northern,spread,"77.375 vs 73.375: difference +4.000, usually +3.000",23,1/8,
-1900-10,1900-10-23,Oct. No. 1 Hard vs Oct. No. 2 Northern,spread,"79.375 vs 73.0: difference +6.375, usually +3.000",24,1/8,
-1900-11,1900-11-17,Nov. No. 1 Hard vs Nov. No. 2 Northern,spread,"75.5 vs 71.0: difference +4.500, usually +3.000",18,1/8,
-1900-12,1900-12-27,Dec. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"73.75 vs 72.125: difference +1.625, usually +0.625",27,1/10,
-1900-06,1900-06-09,Track No. 1 Northern No. 1 Northern vs June. No. 1 Northern,spread,"70.875 vs 68.0: difference +2.875, usually +0.750",12,10/2,
-1900-06,1900-06-21,Track No. 1 Northern No. 1 Northern vs June. No. 1 Northern,spread,"81.0 vs 83.0: difference -2.000, usually +0.938",22,10/2,
-1900-08,1900-08-21,Track No. 1 Northern No. 1 Northern vs Aug. No. 1 Northern,spread,"77.875 vs 72.125: difference +5.750, usually +0.750",22,10/2,
-1900-08,1900-08-21,Track No. 1 Northern No. 1 Northern vs Dec. No. 1 Northern,spread,"77.875 vs 73.625: difference +4.250, usually -0.562",22,10/7,
-1900-12,1900-12-06,Track No. 1 Northern No. 1 Northern vs Dec. No. 1 Northern,spread,"72.375 vs 72.5: difference -0.125, usually +1.000",9,10/2,
-1900-02,1900-02-09,Track No. 1 Northern No. 1 Northern vs Feb. No. 2 Northern,spread,"65.125 vs 63.0: difference +2.125, usually +1.000",12,10/8,
-1900-03,1900-03-19,Track No. 1 Northern No. 1 Northern vs March. No. 2 Northern,spread,"65.125 vs 61.125: difference +4.000, usually +1.000",20,11/9,
-1900-08,1900-08-21,Track No. 1 Northern No. 1 Northern vs Aug. No. 2 Northern,spread,"77.875 vs 71.125: difference +6.750, usually +1.750",22,10/8,
-1900-11,1900-11-17,Track No. 1 Northern No. 1 Northern vs Nov. No. 2 Northern,spread,"74.0 vs 71.0: difference +3.000, usually +2.000",18,10/8,
-1900-03,1900-03-19,March. No. 1 Northern vs March. No. 2 Northern,spread,"65.5 vs 61.125: difference +4.375, usually +1.000",20,2/9,
-1900-02,1900-02-09,May. No. 1 Northern vs Feb. No. 2 Northern,spread,"65.375 vs 63.0: difference +2.375, usually +1.250",12,6/8,
-1900-03,1900-03-19,May. No. 1 Northern vs March. No. 2 Northern,spread,"64.25 vs 61.125: difference +3.125, usually +0.250",20,6/9,
-1900-06,1900-06-19,June. No. 1 Northern vs July. No. 1 Northern,spread,"76.5 vs 79.625: difference -3.125, usually -0.188",20,2/6,
-1900-06,1900-06-12,June. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"71.0 vs 69.25: difference +1.750, usually +0.750",14,2/11,
-1900-02,1900-02-09,July. No. 1 Northern vs Feb. No. 2 Northern,spread,"66.625 vs 63.0: difference +3.625, usually +2.562",12,7/8,
-1900-09,1900-09-10,Sept. No. 1 Northern vs December. No. 1 Northern,spread,"75.5 vs 74.5: difference +1.000, usually -1.062",11,2/6,
-1900-09,1900-09-10,Sept. No. 1 Northern vs Sept. No. 2 Northern,spread,"75.5 vs 72.5: difference +3.000, usually +1.000",11,2/8,
-1900-09,1900-09-25,Sept. No. 1 Northern vs Sept. No. 2 Northern,spread,"78.0 vs 79.25: difference -1.250, usually +1.000",24,2/8,
-1900-10,1900-10-22,Oct. No. 1 Northern vs Oct. No. 2 Northern,spread,"75.375 vs 73.375: difference +2.000, usually +1.000",23,2/8,
-1900-10,1900-10-27,Oct. No. 1 Northern vs Oct. No. 2 Northern,spread,"73.125 vs 71.125: difference +2.000, usually +1.000",28,2/8,
-1900-11,1900-11-17,Nov. No. 1 Northern vs Nov. No. 2 Northern,spread,"73.5 vs 71.0: difference +2.500, usually +1.000",18,2/8,
-1900-10,1900-10-22,December. No. 1 Northern vs Oct. No. 2 Northern,spread,"75.375 vs 73.375: difference +2.000, usually +1.000",23,6/8,
-1900-10,1900-10-27,December. No. 1 Northern vs Oct. No. 2 Northern,spread,"73.125 vs 71.125: difference +2.000, usually +1.000",28,6/8,
-1900-02,1900-02-09,Track No. 2 Northern No. 2 Northern vs Feb. No. 2 Northern,spread,"63.125 vs 63.0: difference +0.125, usually -1.000",12,11/8,
-1900-03,1900-03-19,Track No. 2 Northern No. 2 Northern vs March. No. 2 Northern,spread,"63.625 vs 61.125: difference +2.500, usually -0.500",20,12/9,
-1900-10,1900-10-22,Track No. 2 Northern No. 2 Northern vs Oct. No. 2 Northern,spread,"73.5 vs 73.375: difference +0.125, usually -1.250",23,11/8,
+1900-04,1900-04-26,future|No. 1 Northern|May.|close,range,low 63.75 / high 63.375 read from '633/4-3/8',26,6,"checked against page image: May close prints 63 3/4-5/8 (high first); opening 64 1/8-1/4, highest 64 1/2-5/8, lowest 63 3/4; kept as printed"
+1900-01,1900-01-11,wheat|No. 2 Northern|future|1900-01|Jan.,price_jump,62.125 -> 72.25 -> 62.0,13,8,checked against page image: January No. 2 Northern prints 72 1/4 between 62 1/8 and 62 (a misprint for 62 1/4); kept as printed
+1900-06,1900-06-28,wheat|No. 1 Hard|cash||Track No. 1 Hard,price_jump,88.625 -> 84.75 -> 88.375,28,9,"checked against page image: row prints 84, 82, 83 3/4, 84 1/2, 80 7/8, 81 1/2, 82, 81, 84 3/4, 82 3/4, 81 1/4 (falling after the June peak); kept as printed"
+1900-04,1900-04-21,wheat|No. 2 Northern|cash||Track No. 2 Northern,price_jump,63.125 -> 53.25 -> 63.0,22,12,"checked against page image: track No. 2 Northern prints 53 1/4 (a misprint for 63 1/4); May prints opening 63 3/4, highest 63 7/8, lowest and close 63 5/8-3/4; kept as printed"
+1900-02,1900-02-01,wheat|No. 1 Northern|future|1900-05|May.,price_jump,65.375 -> 61.125 -> 64.75,5,3,checked against page image: May opening prints 61 1/8-1/4 (misprint; neighbours 65); kept as printed
+1900-02,1900-02-01,wheat|No. 1 Northern|future|1900-05|May.,price_jump,65.5 -> 61.25 -> 64.875,5,3,checked against page image: May opening prints 61 1/8-1/4 (misprint; neighbours 65); kept as printed
+1900-06,1900-06-25,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,83.75 -> 89.0 -> 84.375,25,7,"checked against page image: row prints 91, 88, 91, 91, 86, 88 1/2, 89, 87, 91 7/8, 88 7/8, 87 3/8 (June advance); kept as printed"
+1900-06,1900-06-23,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,84.625 -> 88.375 -> 85.25,24,7,"checked against page image: row prints 90 1/2, 87 1/2, 85 1/2, 88 5/8, 85 1/2, 87 1/2, 88 3/8-1/2, 86 1/2, 90 1/4, 88 1/4, 86 3/4 (June advance); kept as printed"
+1900-06,1900-06-23,wheat|No. 1 Northern|future|1900-09|Sept.,price_jump,84.75 -> 88.5 -> 85.375,24,7,"checked against page image: row prints 90 1/2, 87 1/2, 85 1/2, 88 5/8, 85 1/2, 87 1/2, 88 3/8-1/2, 86 1/2, 90 1/4, 88 1/4, 86 3/4 (June advance); kept as printed"
+1900-06,1900-06-25,wheat|No. 1 Northern|future|1900-07|July.,price_jump,85.5 -> 91.0 -> 84.875,25,3,"checked against page image: row prints 91, 88, 91, 91, 86, 88 1/2, 89, 87, 91 7/8, 88 7/8, 87 3/8 (June advance); kept as printed"
+1900-06,1900-06-28,wheat|No. 1 Hard|future|1900-06|June.,price_jump,87.5 -> 84.0 -> 87.5,28,1,"checked against page image: row prints 84, 82, 83 3/4, 84 1/2, 80 7/8, 81 1/2, 82, 81, 84 3/4, 82 3/4, 81 1/4 (falling after the June peak); kept as printed"
+1900-10,1900-10-22,wheat|No. 1 Northern|future|1900-12|December.,price_jump,76.375 -> 70.125 -> 74.75,23,4,"checked against page image: October No. 2 Northern prints 73 3/8 (No. 1 Northern 75 3/8, track No. 2 Northern 73 1/2-74 1/8); kept as printed"
+1900-10,1900-10-22,wheat|No. 1 Northern|future|1900-12|December.,price_jump,76.5 -> 70.25 -> 74.875,23,4,"checked against page image: October No. 2 Northern prints 73 3/8 (No. 1 Northern 75 3/8, track No. 2 Northern 73 1/2-74 1/8); kept as printed"
+1900-02,1900-02-01,May. No. 1 Northern,ohlc,open_low 61.125 outside low 65.0 / high 65.75,5,3,checked against page image: May opening prints 61 1/8-1/4 against a high of 65 3/4 and low and close 65 (likely a misprint for 64 or 65); kept as printed
+1900-02,1900-02-02,May. No. 1 Northern,ohlc,open_low 64.75 outside low 65.75 / high 65.875,6,3,checked against page image: May prints opening 64 3/4-7/8 below the low 65 3/4-7/8; kept as printed
+1900-02,1900-02-10,May. No. 1 Northern,ohlc,open_low 65.25 outside low 65.5 / high 65.875,13,3,"checked against page image: May prints opening 65 3/4-7/8, highest 65 7/8, lowest 65 1/2-5/8, close 65 3/4; kept as printed"
+1900-02,1900-02-14,May. No. 1 Northern,ohlc,open 65.75 outside low 66.5 / high 66.125,16,3,"checked against page image: May prints opening 65 3/4, highest 66 1/8, lowest 66 1/2-5/8, close 66; kept as printed"
+1900-03,1900-03-09,May. No. 1 Northern,ohlc,open 63.75 outside low 64.75 / high 64.375,12,3,"checked against page image: May prints opening 63 3/4, highest 64 1/4-3/8, lowest 64 3/4, close 63 7/8; kept as printed"
+1900-03,1900-03-12,May. No. 1 Northern,ohlc,open 63.25 outside low 63.625 / high 64.5,14,3,"checked against page image: May prints opening 63 3/4, highest 64 3/8-1/2, lowest 63 5/8, close 64 1/4-3/8; kept as printed"
+1900-03,1900-03-24,May. No. 1 Northern,ohlc,open_low 63.75 outside low 63.5 / high 62.875,25,3,"checked against page image: May prints opening 63 3/4-7/8, highest 62 7/8, lowest and close 63 1/2-5/8; kept as printed"
+1900-04,1900-04-21,May. No. 1 Northern,ohlc,open 62.75 outside low 63.625 / high 63.875,22,3,"checked against page image: track No. 2 Northern prints 53 1/4 (a misprint for 63 1/4); May prints opening 63 3/4, highest 63 7/8, lowest and close 63 5/8-3/4; kept as printed"
+1900-04,1900-04-23,May. No. 1 Northern,ohlc,open_low 63.5 outside low 64.125 / high 63.625,23,3,"checked against page image: May prints opening 63 1/2-5/8, highest 63 5/8, lowest 64 1/8-1/4, close 63 1/2; kept as printed"
+1900-04,1900-04-26,May. No. 1 Northern,ohlc,close_high 63.375 outside low 63.75 / high 64.625,26,6,"checked against page image: May close prints 63 3/4-5/8 (high first); opening 64 1/8-1/4, highest 64 1/2-5/8, lowest 63 3/4; kept as printed"
+1900-05,1900-05-05,July. No. 1 Northern,ohlc,open_high 66.375 outside low 65.875 / high 66.125,9,3,"checked against page image: May prints opening 66-1/8, highest 66-1/8, lowest and close 65 7/8; kept as printed"
+1900-06,1900-06-13,July. No. 1 Northern,ohlc,close 71.375 outside low 70.375 / high 71.25,15,6,"checked against page image: July prints opening 70 1/2, highest 71 3/4, lowest 70 3/8, close 71 3/8 under September close; kept as printed"
+1900-06,1900-06-21,July. No. 1 Northern,ohlc,open 78.75 outside low 81.0 / high 86.375,22,3,"checked against page image: July prints opening 78 3/4, highest 86 3/8, lowest 81, close 83 1/8-1/4 (wide range during the June advance); kept as printed"
+1900-07,1900-07-16,September. No. 1 Northern,ohlc,open 77.375 outside low 77.5 / high 77.375,16,3,"checked against page image: September prints opening 77 3/8, highest 77 3/8, lowest 77 1/2, close 76 1/4; kept as printed"
+1900-07,1900-07-25,September. No. 1 Northern,ohlc,close_high 75.375 outside low 73.75 / high 75.25,24,6,"checked against page image: September prints opening 74 7/8, highest 75 1/4, lowest 73 3/4, close 75-1/8; kept as printed"
+1900-08,1900-08-15,September. No. 1 Northern,ohlc,open 74.125 outside low 74.5 / high 74.625,17,3,"checked against page image: September prints opening 74 1/8, highest 74 5/8, lowest 74 1/2, close 74 1/8-1/4; kept as printed"
+1900-09,1900-09-17,December. No. 1 Northern,ohlc,open 76.25 outside low 76.625 / high 78.125,17,3,"checked against page image: December prints opening 76 3/4, highest 78 1/8, lowest 76 5/8-3/4, close 77 7/8; kept as printed"
+1900-09,1900-09-19,December. No. 1 Northern,ohlc,open 79.25 outside low 79.5 / high 81.125,19,3,"checked against page image: December prints opening 79 3/4, highest 81 1/8, lowest 79 1/2, close 80 7/8; kept as printed"
+1900-10,1900-10-06,December. No. 1 Northern,ohlc,close 78.5 outside low 78.75 / high 79.875,10,6,"checked against page image: December prints opening 79 7/8, highest 79 7/8, lowest 78 3/4, close 78 1/2; kept as printed"
+1900-10,1900-10-12,December. No. 1 Northern,ohlc,open 76.625 outside low 76.875 / high 77.625,15,3,"checked against page image: December prints opening 76 5/8, highest 77 1/2-5/8, lowest 76 5/8, close 77 1/2; kept as printed"
+1900-10,1900-10-22,December. No. 1 Northern,ohlc,open 76.125 outside low 75.375 / high 70.25,23,3,"checked against page image: October No. 2 Northern prints 73 3/8 (No. 1 Northern 75 3/8, track No. 2 Northern 73 1/2-74 1/8); kept as printed"
+1900-11,1900-11-17,December. No. 1 Northern,ohlc,open 73.0 outside low 73.125 / high 72.5,18,3,"checked against page image: December prints opening 73, highest 72 1/2, lowest 73 1/8, close 72 5/8-3/4; November No. 2 Northern 71, track 76, 74, 72; kept as printed"
+1900-07,1900-07-14,Track No. 1 Hard No. 1 Hard vs July. No. 1 Hard,spread,"80.125 vs 78.0: difference +2.125, usually +1.125",15,9/1,"checked against page image: July No. 1 Hard prints 78, No. 1 Northern 77, track No. 1 Hard 80 1/8, No. 2 Northern 76; kept as printed"
+1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs Nov. No. 1 Hard,spread,"77.5 vs 77.625: difference -0.125, usually +1.000",8,9/1,"checked against page image: track No. 1 Hard prints 77 1/2 (November No. 1 Hard 77 5/8, No. 1 Northern 75 5/8); kept as printed"
+1900-12,1900-12-27,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Hard,spread,"74.125 vs 73.75: difference +0.375, usually +1.375",27,9/1,"checked against page image: row prints 73 3/4 (Hard), 71 3/4, ..., December No. 2 Northern 70 3/4, track 74 1/8, 72 1/8, 69 1/8; kept as printed"
+1900-06,1900-06-28,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"84.75 vs 82.75: difference +2.000, usually +3.000",28,9/10,"checked against page image: track prints No. 1 Hard 84 3/4, No. 1 Northern 82 3/4; kept as printed"
+1900-08,1900-08-23,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"76.25 vs 75.25: difference +1.000, usually +2.000",24,9/10,"checked against page image: August No. 1 Hard prints 75 1/4, track No. 1 Hard 76 1/4, No. 1 Northern 75 1/4; kept as printed"
+1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"77.5 vs 76.625: difference +0.875, usually +2.000",8,9/10,"checked against page image: track No. 1 Hard prints 77 1/2, No. 1 Northern 76 5/8, May 78 3/4-7/8; kept as printed"
+1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs Nov. No. 1 Northern,spread,"77.5 vs 75.625: difference +1.875, usually +3.000",8,9/2,"checked against page image: track No. 1 Hard prints 77 1/2 (November No. 1 Hard 77 5/8, No. 1 Northern 75 5/8); kept as printed"
+1900-12,1900-12-06,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Northern,spread,"74.5 vs 72.5: difference +2.000, usually +3.000",9,9/2,"checked against page image: December No. 1 Northern prints 72 1/8, track No. 1 Hard 74 1/2, No. 1 Northern 72 1/2; kept as printed"
+1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs December. No. 1 Northern,spread,"77.5 vs 75.625: difference +1.875, usually +3.000",8,9/6,"checked against page image: track No. 1 Hard prints 77 1/2 (November No. 1 Hard 77 5/8, No. 1 Northern 75 5/8); kept as printed"
+1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs May. No. 1 Northern,spread,"77.5 vs 78.75: difference -1.250, usually -0.062",8,9/7,"checked against page image: track No. 1 Hard prints 77 1/2, No. 1 Northern 76 5/8, May 78 3/4-7/8; kept as printed"
+1900-02,1900-02-09,Track No. 1 Hard No. 1 Hard vs Feb. No. 2 Northern,spread,"67.125 vs 63.0: difference +4.125, usually +2.500",12,9/8,"checked against page image: February No. 2 Northern prints 63 (No. 1 Northern 65, track 67 1/8, 65 1/8, 63 1/8); kept as printed"
+1900-10,1900-10-27,Track No. 1 Hard No. 1 Hard vs Oct. No. 2 Northern,spread,"76.0 vs 71.125: difference +4.875, usually +3.750",28,9/8,"checked against page image: October No. 1 Hard prints 75, track No. 1 Hard 76, October No. 2 Northern 71 1/8; kept as printed"
+1900-11,1900-11-05,Track No. 1 Hard No. 1 Hard vs Nov. No. 2 Northern,spread,"77.5 vs 74.625: difference +2.875, usually +4.000",8,9/8,"checked against page image: track No. 1 Hard prints 77 1/2 (November No. 1 Hard 77 5/8, No. 1 Northern 75 5/8); kept as printed"
+1900-11,1900-11-17,Track No. 1 Hard No. 1 Hard vs Nov. No. 2 Northern,spread,"76.0 vs 71.0: difference +5.000, usually +4.000",18,9/8,"checked against page image: December prints opening 73, highest 72 1/2, lowest 73 1/8, close 72 5/8-3/4; November No. 2 Northern 71, track 76, 74, 72; kept as printed"
+1900-01,1900-01-15,Jan. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"65.375 vs 62.875: difference +2.500, usually +1.500",16,1/10,"checked against page image: January No. 1 Hard prints 65 3/8, No. 1 Northern 62 3/8; kept as printed"
+1900-01,1900-01-13,Jan. No. 1 Hard vs Jan. No. 1 Northern,spread,"66.0 vs 63.0: difference +3.000, usually +2.000",15,1/2,"checked against page image: January No. 1 Hard prints 66, No. 1 Northern 63; kept as printed"
+1900-01,1900-01-15,Jan. No. 1 Hard vs Jan. No. 1 Northern,spread,"65.375 vs 62.375: difference +3.000, usually +2.000",16,1/2,"checked against page image: January No. 1 Hard prints 65 3/8, No. 1 Northern 62 3/8; kept as printed"
+1900-02,1900-02-07,Feb. No. 1 Hard vs July. No. 1 Northern,spread,"66.875 vs 67.875: difference -1.000, usually +0.312",10,1/7,"checked against page image: February No. 1 Hard prints 66 7/8, July 67 7/8-8; kept as printed"
+1900-02,1900-02-09,Feb. No. 1 Hard vs Feb. No. 2 Northern,spread,"67.0 vs 63.0: difference +4.000, usually +3.000",12,1/8,"checked against page image: February No. 1 Hard prints 67, No. 1 Northern 65, No. 2 Northern 63; kept as printed"
+1900-02,1900-02-23,Feb. No. 1 Hard vs Feb. No. 2 Northern,spread,"64.75 vs 62.75: difference +2.000, usually +3.000",23,1/8,"checked against page image: February No. 1 Hard prints 64 3/4, No. 2 Northern 62 3/4; kept as printed"
+1900-04,1900-04-24,April. No. 1 Hard vs Sept. No. 1 Northern,spread,"66.875 vs 64.625: difference +2.250, usually +1.000",24,1/8,"checked against page image: April No. 1 Hard prints 66 7/8, No. 2 Northern 64 5/8-3/4; kept as printed"
+1900-05,1900-05-07,May. No. 1 Hard vs May. No. 1 Northern,spread,"66.125 vs 65.5: difference +0.625, usually +2.000",10,1/2,"checked against page image: May No. 1 Hard prints 66 1/8, No. 1 Northern 65 1/8; kept as printed"
+1900-05,1900-05-07,May. No. 1 Hard vs July. No. 1 Northern,spread,"66.125 vs 65.625: difference +0.500, usually +1.500",10,1/6,"checked against page image: May No. 1 Hard prints 66 1/8, No. 1 Northern 65 1/8; kept as printed"
+1900-05,1900-05-07,May. No. 1 Hard vs May. No. 2 Northern,spread,"66.125 vs 64.125: difference +2.000, usually +3.000",10,1/8,"checked against page image: May No. 1 Hard prints 66 1/8, No. 1 Northern 65 1/8; kept as printed"
+1900-06,1900-06-09,June. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"70.0 vs 70.875: difference -0.875, usually +1.250",12,1/10,"checked against page image: June No. 1 Hard prints 70, track No. 1 Northern 70 7/8, No. 1 Northern 68; kept as printed"
+1900-06,1900-06-08,June. No. 1 Hard vs June. No. 1 Northern,spread,"72.5 vs 69.5: difference +3.000, usually +2.000",11,1/2,"checked against page image: June No. 1 Hard prints 72 1/2, No. 1 Northern 69 1/2, July 68 1/2; kept as printed"
+1900-06,1900-06-28,June. No. 1 Hard vs June. No. 1 Northern,spread,"84.0 vs 82.0: difference +2.000, usually +3.000",28,1/2,"checked against page image: row prints 84, 82, 83 3/4, 84 1/2, 80 7/8, 81 1/2, 82, 81, 84 3/4, 82 3/4, 81 1/4 (falling after the June peak); kept as printed"
+1900-07,1900-07-14,July. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"78.0 vs 78.125: difference -0.125, usually +0.875",15,1/10,"checked against page image: July No. 1 Hard prints 78, No. 1 Northern 77, track No. 1 Hard 80 1/8, No. 2 Northern 76; kept as printed"
+1900-07,1900-07-13,July. No. 1 Hard vs July. No. 1 Northern,spread,"79.5 vs 78.5: difference +1.000, usually +2.000",14,1/2,"checked against page image: July No. 1 Hard prints 79 1/2, No. 1 Northern 78 1/2, No. 2 Northern 77 1/2; kept as printed"
+1900-07,1900-07-14,July. No. 1 Hard vs July. No. 1 Northern,spread,"78.0 vs 77.0: difference +1.000, usually +2.000",15,1/2,"checked against page image: July No. 1 Hard prints 78, No. 1 Northern 77, track No. 1 Hard 80 1/8, No. 2 Northern 76; kept as printed"
+1900-07,1900-07-16,July. No. 1 Hard vs July. No. 1 Northern,spread,"77.0 vs 76.0: difference +1.000, usually +2.000",16,1/2,"checked against page image: September prints opening 77 3/8, highest 77 3/8, lowest 77 1/2, close 76 1/4; kept as printed"
+1900-07,1900-07-14,July. No. 1 Hard vs September. No. 1 Northern,spread,"78.0 vs 77.375: difference +0.625, usually +1.688",15,1/6,"checked against page image: July No. 1 Hard prints 78, September close 77 3/8; kept as printed"
+1900-07,1900-07-16,July. No. 1 Hard vs September. No. 1 Northern,spread,"77.0 vs 76.25: difference +0.750, usually +1.750",16,1/6,"checked against page image: July No. 1 Hard prints 77, September close 76 1/4; kept as printed"
+1900-07,1900-07-13,July. No. 1 Hard vs July. No. 2 Northern,spread,"79.5 vs 77.5: difference +2.000, usually +3.000",14,1/8,"checked against page image: July No. 1 Hard prints 79 1/2, No. 1 Northern 78 1/2, No. 2 Northern 77 1/2; kept as printed"
+1900-07,1900-07-14,July. No. 1 Hard vs July. No. 2 Northern,spread,"78.0 vs 76.0: difference +2.000, usually +3.000",15,1/8,"checked against page image: July No. 1 Hard prints 78, No. 1 Northern 77, track No. 1 Hard 80 1/8, No. 2 Northern 76; kept as printed"
+1900-07,1900-07-16,July. No. 1 Hard vs July. No. 2 Northern,spread,"77.0 vs 75.0: difference +2.000, usually +3.000",16,1/8,"checked against page image: September prints opening 77 3/8, highest 77 3/8, lowest 77 1/2, close 76 1/4; kept as printed"
+1900-08,1900-08-23,Aug. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"75.25 vs 75.25: difference +0.000, usually +1.250",24,1/10,"checked against page image: August No. 1 Hard prints 75 1/4, track No. 1 Hard 76 1/4, No. 1 Northern 75 1/4; kept as printed"
+1900-08,1900-08-07,Aug. No. 1 Hard vs Aug. No. 1 Northern,spread,"76.375 vs 75.375: difference +1.000, usually +2.000",10,1/2,"checked against page image: August No. 1 Hard prints 76 3/8, No. 1 Northern 75 3/8, track No. 1 Northern 75 7/8; kept as printed"
+1900-08,1900-08-23,Aug. No. 1 Hard vs Aug. No. 1 Northern,spread,"75.25 vs 74.25: difference +1.000, usually +2.000",24,1/2,"checked against page image: August No. 1 Hard prints 75 1/4, No. 1 Northern 74 1/4; kept as printed"
+1900-08,1900-08-28,Aug. No. 1 Hard vs Aug. No. 1 Northern,spread,"74.875 vs 73.875: difference +1.000, usually +2.000",28,1/2,"checked against page image: August No. 1 Hard prints 74 7/8, No. 1 Northern 73 7/8; kept as printed"
+1900-08,1900-08-23,Aug. No. 1 Hard vs September. No. 1 Northern,spread,"75.25 vs 74.25: difference +1.000, usually +2.000",24,1/6,"checked against page image: August No. 1 Hard prints 75 1/4, No. 1 Northern 74 1/4; kept as printed"
+1900-08,1900-08-28,Aug. No. 1 Hard vs September. No. 1 Northern,spread,"74.875 vs 73.875: difference +1.000, usually +2.000",28,1/6,"checked against page image: August No. 1 Hard prints 74 7/8, No. 1 Northern 73 7/8; kept as printed"
+1900-08,1900-08-23,Aug. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"75.25 vs 74.25: difference +1.000, usually +2.500",24,1/11,"checked against page image: August No. 1 Hard prints 75 1/4, No. 1 Northern 74 1/4; kept as printed"
+1900-08,1900-08-28,Aug. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"74.875 vs 73.625: difference +1.250, usually +2.250",28,1/11,"checked against page image: August No. 1 Hard prints 74 7/8, No. 1 Northern 73 7/8; kept as printed"
+1900-08,1900-08-07,Aug. No. 1 Hard vs Aug. No. 2 Northern,spread,"76.375 vs 74.375: difference +2.000, usually +3.000",10,1/8,"checked against page image: August No. 1 Hard prints 76 3/8, No. 1 Northern 75 3/8, track No. 1 Northern 75 7/8; kept as printed"
+1900-08,1900-08-23,Aug. No. 1 Hard vs Aug. No. 2 Northern,spread,"75.25 vs 73.25: difference +2.000, usually +3.000",24,1/8,"checked against page image: August No. 1 Hard prints 75 1/4, No. 1 Northern 74 1/4; kept as printed"
+1900-08,1900-08-28,Aug. No. 1 Hard vs Aug. No. 2 Northern,spread,"74.875 vs 72.875: difference +2.000, usually +3.000",28,1/8,"checked against page image: August No. 1 Hard prints 74 7/8, No. 1 Northern 73 7/8; kept as printed"
+1900-10,1900-10-22,Oct. No. 1 Hard vs Oct. No. 2 Northern,spread,"77.375 vs 73.375: difference +4.000, usually +3.000",23,1/8,"checked against page image: October No. 2 Northern prints 73 3/8 (No. 1 Northern 75 3/8, track No. 2 Northern 73 1/2-74 1/8); kept as printed"
+1900-11,1900-11-17,Nov. No. 1 Hard vs Nov. No. 2 Northern,spread,"75.5 vs 71.0: difference +4.500, usually +3.000",18,1/8,"checked against page image: December prints opening 73, highest 72 1/2, lowest 73 1/8, close 72 5/8-3/4; November No. 2 Northern 71, track 76, 74, 72; kept as printed"
+1900-12,1900-12-27,Dec. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"73.75 vs 72.125: difference +1.625, usually +0.625",27,1/10,"checked against page image: row prints 73 3/4 (Hard), 71 3/4, ..., December No. 2 Northern 70 3/4, track 74 1/8, 72 1/8, 69 1/8; kept as printed"
+1900-06,1900-06-09,Track No. 1 Northern No. 1 Northern vs June. No. 1 Northern,spread,"70.875 vs 68.0: difference +2.875, usually +0.750",12,10/2,"checked against page image: June No. 1 Hard prints 70, track No. 1 Northern 70 7/8, No. 1 Northern 68; kept as printed"
+1900-12,1900-12-06,Track No. 1 Northern No. 1 Northern vs Dec. No. 1 Northern,spread,"72.375 vs 72.5: difference -0.125, usually +1.000",9,10/2,"checked against page image: December No. 1 Northern prints 72 1/8, track No. 1 Hard 74 1/2, No. 1 Northern 72 1/2; kept as printed"
+1900-04,1900-04-21,Track No. 1 Northern No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"64.75 vs 53.25: difference +11.500, usually +1.500",22,11/12,checked against page image: track No. 2 Northern prints 53 1/4 (misprint for 63 1/4); kept as printed
+1900-06,1900-06-12,Track No. 1 Northern No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"71.875 vs 69.25: difference +2.625, usually +1.500",14,10/11,"checked against page image: track No. 1 Northern prints 71 7/8, No. 2 Northern 69 1/4; kept as printed"
+1900-02,1900-02-09,Track No. 1 Northern No. 1 Northern vs Feb. No. 2 Northern,spread,"65.125 vs 63.0: difference +2.125, usually +1.000",12,10/8,"checked against page image: February No. 2 Northern prints 63 (No. 1 Northern 65, track 67 1/8, 65 1/8, 63 1/8); kept as printed"
+1900-10,1900-10-22,Track No. 1 Northern No. 1 Northern vs Oct. No. 2 Northern,spread,"76.125 vs 73.375: difference +2.750, usually +1.750",23,10/8,checked against page image: October No. 2 Northern prints 73 3/8; kept as printed
+1900-10,1900-10-27,Track No. 1 Northern No. 1 Northern vs Oct. No. 2 Northern,spread,"73.875 vs 71.125: difference +2.750, usually +1.750",28,10/8,checked against page image: October No. 2 Northern prints 71 1/8; kept as printed
+1900-11,1900-11-17,Track No. 1 Northern No. 1 Northern vs Nov. No. 2 Northern,spread,"74.0 vs 71.0: difference +3.000, usually +2.000",18,10/8,"checked against page image: December prints opening 73, highest 72 1/2, lowest 73 1/8, close 72 5/8-3/4; November No. 2 Northern 71, track 76, 74, 72; kept as printed"
+1900-02,1900-02-09,Feb. No. 1 Northern vs Feb. No. 2 Northern,spread,"65.0 vs 63.0: difference +2.000, usually +1.000",12,2/8,"checked against page image: February No. 1 Hard prints 67, No. 1 Northern 65, No. 2 Northern 63; kept as printed"
+1900-02,1900-02-09,May. No. 1 Northern vs Feb. No. 2 Northern,spread,"65.375 vs 63.0: difference +2.375, usually +1.250",12,6/8,"checked against page image: February No. 2 Northern prints 63 (No. 1 Northern 65, track 67 1/8, 65 1/8, 63 1/8); kept as printed"
+1900-06,1900-06-12,June. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"71.0 vs 69.25: difference +1.750, usually +0.750",14,2/11,"checked against page image: June No. 1 Northern prints 71, track No. 2 Northern 69 7/8; kept as printed"
+1900-02,1900-02-09,July. No. 1 Northern vs Feb. No. 2 Northern,spread,"66.625 vs 63.0: difference +3.625, usually +2.562",12,7/8,"checked against page image: February No. 2 Northern prints 63 (No. 1 Northern 65, track 67 1/8, 65 1/8, 63 1/8); kept as printed"
+1900-10,1900-10-22,Oct. No. 1 Northern vs Oct. No. 2 Northern,spread,"75.375 vs 73.375: difference +2.000, usually +1.000",23,2/8,"checked against page image: October No. 2 Northern prints 73 3/8 (No. 1 Northern 75 3/8, track No. 2 Northern 73 1/2-74 1/8); kept as printed"
+1900-10,1900-10-27,Oct. No. 1 Northern vs Oct. No. 2 Northern,spread,"73.125 vs 71.125: difference +2.000, usually +1.000",28,2/8,"checked against page image: October No. 1 Hard prints 75, track No. 1 Hard 76, October No. 2 Northern 71 1/8; kept as printed"
+1900-11,1900-11-17,Nov. No. 1 Northern vs Nov. No. 2 Northern,spread,"73.5 vs 71.0: difference +2.500, usually +1.000",18,2/8,"checked against page image: December prints opening 73, highest 72 1/2, lowest 73 1/8, close 72 5/8-3/4; November No. 2 Northern 71, track 76, 74, 72; kept as printed"
+1900-10,1900-10-22,December. No. 1 Northern vs Oct. No. 2 Northern,spread,"75.375 vs 73.375: difference +2.000, usually +1.000",23,6/8,"checked against page image: October No. 2 Northern prints 73 3/8 (No. 1 Northern 75 3/8, track No. 2 Northern 73 1/2-74 1/8); kept as printed"
+1900-10,1900-10-27,December. No. 1 Northern vs Oct. No. 2 Northern,spread,"73.125 vs 71.125: difference +2.000, usually +1.000",28,6/8,"checked against page image: October No. 1 Hard prints 75, track No. 1 Hard 76, October No. 2 Northern 71 1/8; kept as printed"
+1900-10,1900-10-22,May. No. 1 Northern vs Oct. No. 2 Northern,spread,"78.25 vs 73.375: difference +4.875, usually +3.812",23,7/8,checked against page image: October No. 2 Northern prints 73 3/8; kept as printed
+1900-10,1900-10-27,May. No. 1 Northern vs Oct. No. 2 Northern,spread,"76.125 vs 71.125: difference +5.000, usually +3.875",28,7/8,checked against page image: October No. 2 Northern prints 71 1/8; kept as printed
+1900-12,1900-12-27,July. No. 1 Northern vs Dec. No. 2 Northern,spread,"74.625 vs 70.75: difference +3.875, usually +5.000",27,7/8,"checked against page image: row prints 73 3/4 (Hard), 71 3/4, ..., December No. 2 Northern 70 3/4, track 74 1/8, 72 1/8, 69 1/8; kept as printed"
+1900-02,1900-02-09,Track No. 2 Northern No. 2 Northern vs Feb. No. 2 Northern,spread,"63.125 vs 63.0: difference +0.125, usually -1.000",12,11/8,"checked against page image: February No. 2 Northern prints 63 (No. 1 Northern 65, track 67 1/8, 65 1/8, 63 1/8); kept as printed"
+1900-10,1900-10-22,Track No. 2 Northern No. 2 Northern vs Oct. No. 2 Northern,spread,"73.5 vs 73.375: difference +0.125, usually -1.250",23,11/8,"checked against page image: October No. 2 Northern prints 73 3/8 (No. 1 Northern 75 3/8, track No. 2 Northern 73 1/2-74 1/8); kept as printed"
