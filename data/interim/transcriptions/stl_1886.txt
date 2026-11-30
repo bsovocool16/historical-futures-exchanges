@@ -1,0 +1,72 @@
+# St. Louis 1886, "Weekly comparative prices of wheat for two years" (No. 2 Red, No. 3 Red, No. 4; columns for
+# 1885 and 1886). Only the No. 2 Red 1886 column is transcribed: the dates printed are 1886 dates, so the 1885
+# column is not dated to the day. One quotation (or range) per week, on the date printed.
+# HathiTrust nyp.33433020881722 (Google scan of NYPL copy).
+S nyp_33433020881722 nyp.33433020881722 1886
+L No. 2 Red, cash (Weekly comparative prices of wheat for two years; weekly quotation)
+P 139 132
+M 1886-01
+2 92f-93
+8 90q-90h
+15 88h-90s
+22 88-90
+29 92-93
+M 1886-02
+5 88h-90
+12 90h-91
+19 90s-91
+26 91h-92
+M 1886-03
+5 91f-91h ? first fraction 5/8 or 1/8
+12 91f-91r
+19 90q
+26 88h-89h
+M 1886-04
+2 87h-88q
+9 85h-86
+16 87e-88h
+24 88e-88h
+30 87-88h
+M 1886-05
+7 85-85q
+14 80-80h
+21 78h-79h
+28 76-77h
+M 1886-06
+4 77q-78h
+11 75-76
+18 76h-78h
+25 80h-81
+M 1886-07
+2 75-75h
+9 77-77h
+16 76r-77e
+23 74r-75
+30 75h-75r
+M 1886-08
+6 76f-76r
+13 77f-77h
+20 79r-79s
+27 78-78e
+M 1886-09
+3 77r
+10 76r-76s
+17 74r
+24 74-74e
+M 1886-10
+1 74h-74r
+8 73r-74
+15 73h-74
+22 75-75q
+29 74f-74r
+M 1886-11
+5 75e
+12 74s-75
+19 75r-76
+26 75r-76
+M 1886-12
+3 79
+10 79r-80
+17 80q-80h
+24 80r-81
+30 81r-82
