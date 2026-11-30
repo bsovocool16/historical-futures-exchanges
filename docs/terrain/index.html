@@ -379,6 +379,8 @@ function start(D) {
     const prev = i ? (tms[i] - tms[i - 1]) / 864e5 : 0;
     $('gapnote').textContent = prev > 40 ? `Jumped ${Math.round(prev / 30)} months: no matched data in between` : (st.sm > 1 ? `${st.sm}-${D.weekly ? 'week' : 'trading-day'} centred mean` : (D.weekly ? `Week ended ${fmtDate(d)}; cash, same grade` : st.mode === 'front' ? 'Nearest delivery month only' : 'Mean over all matched delivery months'));
     $('hubrows').innerHTML = '';
+    const warn = D.weekly ? 'Same grade names, different test-weight rules: Chicago had no minimum, the hubs did' : d >= '1897-10-01' ? 'Chicago futures are "contract wheat" from 1 Oct 1897 (No. 1 red, No. 2 red or No. 1 Northern): sea level breaks there' : 'Chicago futures: No. 2 spring or No. 2 red, until 1 Oct 1897';
+    const wn = document.createElement('div'); wn.className = 'gap'; wn.style.color = 'var(--mag)'; wn.textContent = warn; $('hubrows').append(wn);
     live.forEach(h => {
       const S = D.series[h.code], v = series(h.code, st.mode, st.sm)[i];
       const row = document.createElement('div'); row.className = 'hubrow';
@@ -424,6 +426,7 @@ function start(D) {
       S.fbasis.forEach((b, i) => { const rep = b != null && /reported|median/.test(D.freight_bases[b]);
         if (rep && a == null) a = i; if ((!rep || i === N - 1) && a != null) { s += `<rect x="${x(tms[a])}" y="${T}" width="${Math.max(2, x(tms[i - 1]) - x(tms[a]))}" height="4" fill="var(--mag)" opacity=".6"/>`; a = null; } }); });
     s += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink)" stroke-width="1"/>`;
+    if (!D.weekly) { const xb = x(Date.UTC(1897, 9, 1)); s += `<line x1="${xb}" x2="${xb}" y1="${T}" y2="${H - B}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="2 3"/><text x="${xb - 4}" y="${H - B - 6}" text-anchor="end">Chicago contract change</text>`; }
     const tick = M > 40 ? 20 : M > 10 ? 10 : 5;
     for (let v = -Math.floor(M / tick) * tick; v <= M; v += tick) s += `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' : ''}${v}</text>`;
     live.forEach(h => { const v = series(h.code, st.mode, st.sm); let d = '';
