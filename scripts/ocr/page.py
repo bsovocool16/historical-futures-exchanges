@@ -144,9 +144,7 @@ def hand_geometry(u, pcfg, cfg):
     if len(xs) != len(pcfg["columns"]):
         raise ValueError(f"{pcfg['month']}: {len(xs)} grid_x values for {len(pcfg['columns'])} columns")
     left = max(xs[0] - cfg.get("date_tail", 700), 0)
-    # row_glyph_h: height range (px) of the components that place the rows; a layout whose small fraction
-    # numerators would pull the row centres up counts only full-height digits
-    centers = layout.row_centers(u, left, xs[-1], 150, u.shape[0] - 30, glyph_h=tuple(cfg.get("row_glyph_h", (14, 26))))
+    centers = layout.row_centers(u, left, xs[-1], 150, u.shape[0] - 30)
     snap = pcfg.get("grid_snap", cfg.get("grid_snap"))
     if snap:
         # move each hand edge (within +-snap px) to the column with least ink over

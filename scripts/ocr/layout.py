@@ -140,7 +140,7 @@ def column_lines(gray, n_lines=None, suppress=35):
     return [c["x"] for c in kept], kept
 
 
-def row_centers(gray, x0, x1, y0, y1, min_score=1.0, min_sep=24, glyph_h=(14, 26)):
+def row_centers(gray, x0, x1, y0, y1, min_score=1.0, min_sep=24):
     """Vertical centres of text rows, from full-height glyphs (14-26 px tall).
 
     Rows on some pages are only ~21 px apart with no blank gap, so take a
@@ -150,7 +150,7 @@ def row_centers(gray, x0, x1, y0, y1, min_score=1.0, min_sep=24, glyph_h=(14, 26
     n, lab, st, cen = cv2.connectedComponentsWithStats(bw)
     hist = np.zeros(y1 - y0 + 1)
     for i in range(1, n):
-        if glyph_h[0] <= st[i, 3] <= glyph_h[1] and 5 <= st[i, 2] <= 30:
+        if 14 <= st[i, 3] <= 26 and 5 <= st[i, 2] <= 30:
             hist[int(round(st[i, 1] + st[i, 3] / 2))] += 1
     k = np.exp(-0.5 * (np.arange(-6, 7) / 2.0) ** 2)
     sm = np.convolve(hist, k / k.sum() * 3, mode="same")
