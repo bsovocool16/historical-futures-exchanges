@@ -31,6 +31,8 @@ Sources are the exchange annual reports already used for prices. Each report rep
 
 ## Can grade definitions explain part of the gaps?
 
+> **Update:** `docs/grade_premium.md` tests this against prices, and the answer is mostly no. Hubs with stricter rules (Milwaukee, Duluth, Cincinnati) price at Chicago parity. Minneapolis and Duluth use identical grades, yet Minneapolis sits 2c under Duluth. So the Minneapolis gap is a freight-benchmark issue. The 6.75c step below is from Leiter's December 1897 corner, not a normal grade step. The text below is kept as first written.
+
 Yes. For spring wheat they plausibly explain a large share of the gap.
 
 **Spring wheat.**
