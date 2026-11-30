@@ -121,7 +121,54 @@
           "percentage-system differential (derived)"
         ]
       },
-      "_note": "No futures were printed at Cincinnati. Prices are weekly cash No. 2 Red Winter (docs/cincinnati.md). No futures_grade, so build_terrain.py skips the hub until it reads cash prices."
+      "_note": "No futures were printed at Cincinnati. Prices are weekly cash No. 2 Red Winter (docs/cincinnati.md). No futures_grade, so build_terrain.py skips the hub until it reads cash prices.",
+      "band": false,
+      "band_why": "freight is a percentage-system differential on the New York rate, not the cost of shipping between Cincinnati and Chicago"
     }
-  ]
+  ],
+  "par_layers": {
+    "winter": {
+      "title": "Winter wheat at par: cash No. 2 Red, weekly",
+      "chicago_grade": "No. 2 red winter",
+      "hubs": {
+        "CIN": [
+          {
+            "grade": "No. 2 red winter"
+          }
+        ],
+        "STL": [
+          {
+            "grade": "No. 2 red winter"
+          }
+        ],
+        "TOL": [
+          {
+            "grade": "No. 2 red winter"
+          }
+        ]
+      }
+    },
+    "spring": {
+      "title": "Spring wheat at par: cash by grade, weekly",
+      "hubs": {
+        "MPLS": [
+          {
+            "grade": "No. 1 Northern",
+            "chicago_grade": "No. 1 northern spring"
+          },
+          {
+            "grade": "No. 2 Northern",
+            "chicago_grade": "No. 2 northern spring"
+          }
+        ],
+        "DLTH": [
+          {
+            "grade": "No. 1 Northern",
+            "chicago_grade": "No. 1 northern spring"
+          }
+        ]
+      }
+    }
+  },
+  "_doc_par": "par_layers: same grade against same grade, cash against cash, on Chicago's weekly table (data/processed/weekly_cash_cbot.csv). Each hub lists (hub grade, Chicago grade) pairs; the hub's cash quotes in each Chicago week (the 7 days ending on the week-ended date) are averaged. Built by build_par.py."
 }
