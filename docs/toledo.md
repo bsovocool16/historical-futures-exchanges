@@ -69,9 +69,10 @@ Rules:
 | 1896 | 224 | Indianapolis Journal |
 | 1897 | 254 | Indianapolis Journal |
 | 1898 | 269 | Indianapolis Journal |
-| 1899–1900 | 0 | In progress (Indianapolis Journal). |
+| 1899 | 251 | Indianapolis Journal |
+| 1900 | 0 | In progress (Indianapolis Journal). |
 
-There are 2,500 days and 2,871 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
+There are 2,751 days and 3,123 rows. From 1890 the telegram usually says "No. 2, cash" explicitly. Some days are missing: the telegram has no cash quote (about 1 day in 12 in 1887, when
 only futures were quoted), the page search missed the issue, or the crop cut off the price line.
 1889–1900 is next. It goes slowly because Chronicling America rate-limits automated access.
 
