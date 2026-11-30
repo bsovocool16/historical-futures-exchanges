@@ -1,0 +1,1027 @@
+layer,hub,date,grade,chicago_grade,local,n,chicago,freight,freight_basis,implied,deviation
+winter,CIN,1886-03-13,No. 2 red winter,No. 2 red winter,94.5,1,85.0,1.95,percentage-system differential (derived),86.95,7.55
+winter,CIN,1886-04-17,No. 2 red winter,No. 2 red winter,89.0,1,82.0,1.95,percentage-system differential (derived),83.95,5.05
+winter,CIN,1886-06-05,No. 2 red winter,No. 2 red winter,76.0,1,75.0,1.95,percentage-system differential (derived),76.95,-0.95
+winter,CIN,1886-06-12,No. 2 red winter,No. 2 red winter,81.0,1,75.125,1.95,percentage-system differential (derived),77.075,3.925
+winter,CIN,1886-06-19,No. 2 red winter,No. 2 red winter,81.0,1,73.0,1.95,percentage-system differential (derived),74.95,6.05
+winter,CIN,1886-07-10,No. 2 red winter,No. 2 red winter,79.0,1,80.375,1.95,percentage-system differential (derived),82.325,-3.325
+winter,CIN,1886-07-17,No. 2 red winter,No. 2 red winter,78.0,1,79.75,1.95,percentage-system differential (derived),81.7,-3.7
+winter,CIN,1886-07-24,No. 2 red winter,No. 2 red winter,77.5,1,78.25,1.95,percentage-system differential (derived),80.2,-2.7
+winter,CIN,1886-07-31,No. 2 red winter,No. 2 red winter,75.75,1,76.5,1.95,percentage-system differential (derived),78.45,-2.7
+winter,CIN,1886-08-07,No. 2 red winter,No. 2 red winter,75.25,1,76.375,1.95,percentage-system differential (derived),78.325,-3.075
+winter,CIN,1886-08-14,No. 2 red winter,No. 2 red winter,74.5,1,76.8125,1.95,percentage-system differential (derived),78.7625,-4.2625
+winter,CIN,1886-08-21,No. 2 red winter,No. 2 red winter,76.75,1,78.5625,1.95,percentage-system differential (derived),80.5125,-3.7625
+winter,CIN,1886-08-28,No. 2 red winter,No. 2 red winter,79.0,1,79.25,1.95,percentage-system differential (derived),81.2,-2.2
+winter,CIN,1886-09-04,No. 2 red winter,No. 2 red winter,76.5,1,78.0,1.95,percentage-system differential (derived),79.95,-3.45
+winter,CIN,1886-09-11,No. 2 red winter,No. 2 red winter,78.0,1,76.875,1.95,percentage-system differential (derived),78.825,-0.825
+winter,CIN,1886-09-18,No. 2 red winter,No. 2 red winter,77.5,1,75.375,1.95,percentage-system differential (derived),77.325,0.175
+winter,CIN,1886-09-25,No. 2 red winter,No. 2 red winter,76.25,1,74.5,1.95,percentage-system differential (derived),76.45,-0.2
+winter,CIN,1886-10-02,No. 2 red winter,No. 2 red winter,75.75,1,74.125,1.95,percentage-system differential (derived),76.075,-0.325
+winter,CIN,1886-10-09,No. 2 red winter,No. 2 red winter,75.5,1,73.375,1.95,percentage-system differential (derived),75.325,0.175
+winter,CIN,1886-10-16,No. 2 red winter,No. 2 red winter,75.25,1,71.5,1.95,percentage-system differential (derived),73.45,1.8
+winter,CIN,1886-10-23,No. 2 red winter,No. 2 red winter,76.75,1,73.0,1.95,percentage-system differential (derived),74.95,1.8
+winter,CIN,1886-10-30,No. 2 red winter,No. 2 red winter,77.5,1,74.375,1.95,percentage-system differential (derived),76.325,1.175
+winter,CIN,1886-11-06,No. 2 red winter,No. 2 red winter,76.75,1,74.0625,1.95,percentage-system differential (derived),76.0125,0.7375
+winter,CIN,1886-11-13,No. 2 red winter,No. 2 red winter,75.75,1,74.0,1.95,percentage-system differential (derived),75.95,-0.2
+winter,CIN,1886-11-20,No. 2 red winter,No. 2 red winter,75.5,1,74.25,1.95,percentage-system differential (derived),76.2,-0.7
+winter,CIN,1886-11-27,No. 2 red winter,No. 2 red winter,77.5,1,74.6875,1.95,percentage-system differential (derived),76.6375,0.8625
+winter,CIN,1886-12-04,No. 2 red winter,No. 2 red winter,77.25,1,76.75,1.95,percentage-system differential (derived),78.7,-1.45
+winter,CIN,1886-12-11,No. 2 red winter,No. 2 red winter,80.0,1,78.125,1.95,percentage-system differential (derived),80.075,-0.075
+winter,CIN,1886-12-18,No. 2 red winter,No. 2 red winter,79.5,1,77.25,1.95,percentage-system differential (derived),79.2,0.3
+winter,CIN,1886-12-25,No. 2 red winter,No. 2 red winter,79.75,1,76.75,2.34,percentage-system differential (derived),79.09,0.66
+winter,CIN,1887-01-01,No. 2 red winter,No. 2 red winter,80.5,1,78.0,2.34,percentage-system differential (derived),80.34,0.16
+winter,CIN,1887-01-08,No. 2 red winter,No. 2 red winter,82.5,1,80.0,2.34,percentage-system differential (derived),82.34,0.16
+winter,CIN,1887-01-15,No. 2 red winter,No. 2 red winter,83.75,1,79.5,2.34,percentage-system differential (derived),81.84,1.91
+winter,CIN,1887-01-22,No. 2 red winter,No. 2 red winter,84.75,1,79.1875,2.34,percentage-system differential (derived),81.5275,3.2225
+winter,CIN,1887-01-29,No. 2 red winter,No. 2 red winter,85.0,1,79.625,2.34,percentage-system differential (derived),81.965,3.035
+winter,CIN,1887-02-05,No. 2 red winter,No. 2 red winter,84.5,1,79.1875,2.34,percentage-system differential (derived),81.5275,2.9725
+winter,CIN,1887-02-12,No. 2 red winter,No. 2 red winter,84.75,1,78.25,2.34,percentage-system differential (derived),80.59,4.16
+winter,CIN,1887-02-19,No. 2 red winter,No. 2 red winter,83.75,1,76.25,2.34,percentage-system differential (derived),78.59,5.16
+winter,CIN,1887-02-26,No. 2 red winter,No. 2 red winter,83.0,1,77.625,2.34,percentage-system differential (derived),79.965,3.035
+winter,CIN,1887-03-05,No. 2 red winter,No. 2 red winter,82.5,1,77.4375,2.34,percentage-system differential (derived),79.7775,2.7225
+winter,CIN,1887-03-12,No. 2 red winter,No. 2 red winter,84.5,1,80.75,2.34,percentage-system differential (derived),83.09,1.41
+winter,CIN,1887-03-19,No. 2 red winter,No. 2 red winter,82.75,1,79.25,2.34,percentage-system differential (derived),81.59,1.16
+winter,CIN,1887-03-26,No. 2 red winter,No. 2 red winter,82.5,1,78.3125,1.95,percentage-system differential (derived),80.2625,2.2375
+winter,CIN,1887-04-02,No. 2 red winter,No. 2 red winter,81.5,1,79.8125,1.95,percentage-system differential (derived),81.7625,-0.2625
+winter,CIN,1887-04-09,No. 2 red winter,No. 2 red winter,83.75,1,80.1875,1.95,percentage-system differential (derived),82.1375,1.6125
+winter,CIN,1887-04-16,No. 2 red winter,No. 2 red winter,83.0,1,82.25,1.95,percentage-system differential (derived),84.2,-1.2
+winter,CIN,1887-04-23,No. 2 red winter,No. 2 red winter,82.5,1,82.4375,1.95,percentage-system differential (derived),84.3875,-1.8875
+winter,CIN,1887-04-30,No. 2 red winter,No. 2 red winter,83.5,1,81.875,1.95,percentage-system differential (derived),83.825,-0.325
+winter,CIN,1887-05-07,No. 2 red winter,No. 2 red winter,82.75,1,83.125,1.95,percentage-system differential (derived),85.075,-2.325
+winter,CIN,1887-05-14,No. 2 red winter,No. 2 red winter,84.75,1,84.75,1.95,percentage-system differential (derived),86.7,-1.95
+winter,CIN,1887-05-21,No. 2 red winter,No. 2 red winter,86.5,1,86.875,1.95,percentage-system differential (derived),88.825,-2.325
+winter,CIN,1887-05-28,No. 2 red winter,No. 2 red winter,87.0,1,88.0,1.95,percentage-system differential (derived),89.95,-2.95
+winter,CIN,1887-06-04,No. 2 red winter,No. 2 red winter,87.5,1,88.5625,1.95,percentage-system differential (derived),90.5125,-3.0125
+winter,CIN,1887-06-11,No. 2 red winter,No. 2 red winter,88.5,1,91.375,1.95,percentage-system differential (derived),93.325,-4.825
+winter,CIN,1887-06-18,No. 2 red winter,No. 2 red winter,84.5,1,82.75,1.95,percentage-system differential (derived),84.7,-0.2
+winter,CIN,1887-06-25,No. 2 red winter,No. 2 red winter,80.0,1,73.25,1.95,percentage-system differential (derived),75.2,4.8
+winter,CIN,1887-07-02,No. 2 red winter,No. 2 red winter,76.5,1,72.625,1.95,percentage-system differential (derived),74.575,1.925
+winter,CIN,1887-07-09,No. 2 red winter,No. 2 red winter,73.5,1,73.25,1.95,percentage-system differential (derived),75.2,-1.7
+winter,CIN,1887-07-16,No. 2 red winter,No. 2 red winter,74.5,1,74.0,1.95,percentage-system differential (derived),75.95,-1.45
+winter,CIN,1887-07-23,No. 2 red winter,No. 2 red winter,73.25,1,73.0,1.95,percentage-system differential (derived),74.95,-1.7
+winter,CIN,1887-07-30,No. 2 red winter,No. 2 red winter,71.0,1,71.0,1.95,percentage-system differential (derived),72.95,-1.95
+winter,CIN,1887-08-06,No. 2 red winter,No. 2 red winter,71.5,1,70.75,1.95,percentage-system differential (derived),72.7,-1.2
+winter,CIN,1887-08-13,No. 2 red winter,No. 2 red winter,71.5,1,70.8125,1.95,percentage-system differential (derived),72.7625,-1.2625
+winter,CIN,1887-08-20,No. 2 red winter,No. 2 red winter,73.75,1,72.375,1.95,percentage-system differential (derived),74.325,-0.575
+winter,CIN,1887-08-27,No. 2 red winter,No. 2 red winter,73.5,1,71.125,1.95,percentage-system differential (derived),73.075,0.425
+winter,CIN,1887-09-03,No. 2 red winter,No. 2 red winter,71.5,1,71.125,1.95,percentage-system differential (derived),73.075,-1.575
+winter,CIN,1887-09-10,No. 2 red winter,No. 2 red winter,71.5,1,71.125,1.95,percentage-system differential (derived),73.075,-1.575
+winter,CIN,1887-09-17,No. 2 red winter,No. 2 red winter,72.0,1,70.5,1.95,percentage-system differential (derived),72.45,-0.45
+winter,CIN,1887-09-24,No. 2 red winter,No. 2 red winter,73.25,1,71.125,1.95,percentage-system differential (derived),73.075,0.175
+winter,CIN,1887-10-01,No. 2 red winter,No. 2 red winter,76.0,1,72.25,1.95,percentage-system differential (derived),74.2,1.8
+winter,CIN,1887-10-08,No. 2 red winter,No. 2 red winter,76.5,1,72.625,1.95,percentage-system differential (derived),74.575,1.925
+winter,CIN,1887-10-15,No. 2 red winter,No. 2 red winter,77.5,1,72.25,1.95,percentage-system differential (derived),74.2,3.3
+winter,CIN,1887-10-22,No. 2 red winter,No. 2 red winter,73.5,1,72.25,1.95,percentage-system differential (derived),74.2,-0.7
+winter,CIN,1887-10-29,No. 2 red winter,No. 2 red winter,74.0,1,72.0,1.95,percentage-system differential (derived),73.95,0.05
+winter,CIN,1887-11-05,No. 2 red winter,No. 2 red winter,75.5,1,72.5,1.95,percentage-system differential (derived),74.45,1.05
+winter,CIN,1887-11-12,No. 2 red winter,No. 2 red winter,75.75,1,73.25,1.95,percentage-system differential (derived),75.2,0.55
+winter,CIN,1887-11-19,No. 2 red winter,No. 2 red winter,77.75,1,74.625,1.95,percentage-system differential (derived),76.575,1.175
+winter,CIN,1887-11-26,No. 2 red winter,No. 2 red winter,79.75,1,75.75,1.95,percentage-system differential (derived),77.7,2.05
+winter,CIN,1887-12-03,No. 2 red winter,No. 2 red winter,81.0,1,77.5625,1.95,percentage-system differential (derived),79.5125,1.4875
+winter,CIN,1887-12-10,No. 2 red winter,No. 2 red winter,86.25,1,79.0,1.95,percentage-system differential (derived),80.95,5.3
+winter,CIN,1887-12-17,No. 2 red winter,No. 2 red winter,85.75,1,77.0,1.95,percentage-system differential (derived),78.95,6.8
+winter,CIN,1887-12-24,No. 2 red winter,No. 2 red winter,85.25,1,78.0625,1.95,percentage-system differential (derived),80.0125,5.2375
+winter,CIN,1887-12-31,No. 2 red winter,No. 2 red winter,86.75,1,80.5,1.95,percentage-system differential (derived),82.45,4.3
+winter,CIN,1888-01-21,No. 2 red winter,No. 2 red winter,89.5,1,83.5,2.145,percentage-system differential (derived),85.645,3.855
+winter,CIN,1888-01-28,No. 2 red winter,No. 2 red winter,88.75,1,80.75,2.145,percentage-system differential (derived),82.895,5.855
+winter,CIN,1888-02-04,No. 2 red winter,No. 2 red winter,87.25,1,79.25,2.145,percentage-system differential (derived),81.395,5.855
+winter,CIN,1888-02-18,No. 2 red winter,No. 2 red winter,86.5,1,80.75,2.145,percentage-system differential (derived),82.895,3.605
+winter,CIN,1888-02-25,No. 2 red winter,No. 2 red winter,85.75,1,80.75,2.145,percentage-system differential (derived),82.895,2.855
+winter,CIN,1888-03-03,No. 2 red winter,No. 2 red winter,84.5,1,81.25,2.145,percentage-system differential (derived),83.395,1.105
+winter,CIN,1888-03-17,No. 2 red winter,No. 2 red winter,87.75,1,81.5,1.95,percentage-system differential (derived),83.45,4.3
+winter,CIN,1888-03-24,No. 2 red winter,No. 2 red winter,86.75,1,80.5,1.95,percentage-system differential (derived),82.45,4.3
+winter,CIN,1888-03-31,No. 2 red winter,No. 2 red winter,85.5,1,81.0,1.95,percentage-system differential (derived),82.95,2.55
+winter,CIN,1888-04-07,No. 2 red winter,No. 2 red winter,86.5,1,79.25,1.95,percentage-system differential (derived),81.2,5.3
+winter,CIN,1888-04-14,No. 2 red winter,No. 2 red winter,86.75,1,82.5,1.95,percentage-system differential (derived),84.45,2.3
+winter,CIN,1888-05-05,No. 2 red winter,No. 2 red winter,88.25,1,86.0,1.95,percentage-system differential (derived),87.95,0.3
+winter,CIN,1888-05-12,No. 2 red winter,No. 2 red winter,90.5,1,91.0,1.95,percentage-system differential (derived),92.95,-2.45
+winter,CIN,1888-05-19,No. 2 red winter,No. 2 red winter,95.5,1,94.0,1.95,percentage-system differential (derived),95.95,-0.45
+winter,CIN,1888-05-26,No. 2 red winter,No. 2 red winter,92.5,1,89.0,1.95,percentage-system differential (derived),90.95,1.55
+winter,CIN,1888-06-02,No. 2 red winter,No. 2 red winter,94.5,1,86.125,1.95,percentage-system differential (derived),88.075,6.425
+winter,CIN,1888-06-09,No. 2 red winter,No. 2 red winter,93.5,1,86.0625,1.95,percentage-system differential (derived),88.0125,5.4875
+winter,CIN,1888-07-07,No. 2 red winter,No. 2 red winter,85.0,1,82.5,1.95,percentage-system differential (derived),84.45,0.55
+winter,CIN,1888-07-21,No. 2 red winter,No. 2 red winter,84.5,1,83.0,1.95,percentage-system differential (derived),84.95,-0.45
+winter,CIN,1888-07-28,No. 2 red winter,No. 2 red winter,85.5,1,83.0,1.95,percentage-system differential (derived),84.95,0.55
+winter,CIN,1888-08-04,No. 2 red winter,No. 2 red winter,85.0,1,86.5,1.95,percentage-system differential (derived),88.45,-3.45
+winter,CIN,1888-08-11,No. 2 red winter,No. 2 red winter,85.0,1,85.5,1.95,percentage-system differential (derived),87.45,-2.45
+winter,CIN,1888-08-18,No. 2 red winter,No. 2 red winter,82.0,1,85.5,1.95,percentage-system differential (derived),87.45,-5.45
+winter,CIN,1888-08-25,No. 2 red winter,No. 2 red winter,86.5,1,92.0,1.95,percentage-system differential (derived),93.95,-7.45
+winter,CIN,1888-09-01,No. 2 red winter,No. 2 red winter,89.5,1,92.625,1.95,percentage-system differential (derived),94.575,-5.075
+winter,CIN,1888-09-08,No. 2 red winter,No. 2 red winter,89.5,1,92.9375,1.95,percentage-system differential (derived),94.8875,-5.3875
+winter,CIN,1888-09-15,No. 2 red winter,No. 2 red winter,89.5,1,91.4375,1.95,percentage-system differential (derived),93.3875,-3.8875
+winter,CIN,1888-09-22,No. 2 red winter,No. 2 red winter,88.5,1,96.375,1.95,percentage-system differential (derived),98.325,-9.825
+winter,CIN,1888-09-29,No. 2 red winter,No. 2 red winter,92.5,1,172.5,1.95,percentage-system differential (derived),174.45,-81.95
+winter,CIN,1888-10-06,No. 2 red winter,No. 2 red winter,101.0,1,116.5,1.95,percentage-system differential (derived),118.45,-17.45
+winter,CIN,1888-10-13,No. 2 red winter,No. 2 red winter,115.0,1,113.5,1.56,percentage-system differential (derived),115.06,-0.06
+winter,CIN,1888-10-20,No. 2 red winter,No. 2 red winter,106.0,1,112.5,1.56,percentage-system differential (derived),114.06,-8.06
+winter,CIN,1888-10-27,No. 2 red winter,No. 2 red winter,104.5,1,115.25,1.56,percentage-system differential (derived),116.81,-12.31
+winter,CIN,1888-11-03,No. 2 red winter,No. 2 red winter,108.5,1,112.5,1.56,percentage-system differential (derived),114.06,-5.56
+winter,CIN,1888-11-10,No. 2 red winter,No. 2 red winter,106.0,1,113.125,1.56,percentage-system differential (derived),114.685,-8.685
+winter,CIN,1888-11-17,No. 2 red winter,No. 2 red winter,106.0,1,111.5,1.56,percentage-system differential (derived),113.06,-7.06
+winter,CIN,1888-11-24,No. 2 red winter,No. 2 red winter,102.5,1,104.375,1.56,percentage-system differential (derived),105.935,-3.435
+winter,CIN,1888-12-01,No. 2 red winter,No. 2 red winter,104.0,1,103.125,1.56,percentage-system differential (derived),104.685,-0.685
+winter,CIN,1888-12-15,No. 2 red winter,No. 2 red winter,104.5,1,104.75,1.95,percentage-system differential (derived),106.7,-2.2
+winter,CIN,1888-12-22,No. 2 red winter,No. 2 red winter,104.5,1,101.875,1.95,percentage-system differential (derived),103.825,0.675
+winter,CIN,1888-12-29,No. 2 red winter,No. 2 red winter,98.0,1,98.8125,1.95,percentage-system differential (derived),100.7625,-2.7625
+winter,CIN,1889-01-04,No. 2 red winter,No. 2 red winter,96.0,1,100.0,1.95,percentage-system differential (derived),101.95,-5.95
+winter,CIN,1889-01-11,No. 2 red winter,No. 2 red winter,99.0,1,98.875,1.95,percentage-system differential (derived),100.825,-1.825
+winter,CIN,1889-01-18,No. 2 red winter,No. 2 red winter,100.0,1,95.75,1.95,percentage-system differential (derived),97.7,2.3
+winter,CIN,1889-01-25,No. 2 red winter,No. 2 red winter,100.5,1,94.5,1.95,percentage-system differential (derived),96.45,4.05
+winter,CIN,1889-02-01,No. 2 red winter,No. 2 red winter,99.0,1,94.875,1.95,percentage-system differential (derived),96.825,2.175
+winter,CIN,1889-02-08,No. 2 red winter,No. 2 red winter,98.5,1,97.625,1.95,percentage-system differential (derived),99.575,-1.075
+winter,CIN,1889-02-15,No. 2 red winter,No. 2 red winter,99.0,1,103.375,1.95,percentage-system differential (derived),105.325,-6.325
+winter,CIN,1889-02-22,No. 2 red winter,No. 2 red winter,99.0,1,106.625,1.95,percentage-system differential (derived),108.575,-9.575
+winter,CIN,1889-03-01,No. 2 red winter,No. 2 red winter,97.0,1,105.375,1.95,percentage-system differential (derived),107.325,-10.325
+winter,CIN,1889-03-08,No. 2 red winter,No. 2 red winter,96.5,1,101.375,1.95,percentage-system differential (derived),103.325,-6.825
+winter,CIN,1889-03-15,No. 2 red winter,No. 2 red winter,94.5,1,95.625,1.95,percentage-system differential (derived),97.575,-3.075
+winter,CIN,1889-03-22,No. 2 red winter,No. 2 red winter,96.0,1,96.25,1.95,percentage-system differential (derived),98.2,-2.2
+winter,CIN,1889-03-29,No. 2 red winter,No. 2 red winter,95.0,1,101.25,1.95,percentage-system differential (derived),103.2,-8.2
+winter,CIN,1889-04-05,No. 2 red winter,No. 2 red winter,93.5,1,95.5,1.95,percentage-system differential (derived),97.45,-3.95
+winter,CIN,1889-04-12,No. 2 red winter,No. 2 red winter,86.5,1,86.75,1.95,percentage-system differential (derived),88.7,-2.2
+winter,CIN,1889-04-19,No. 2 red winter,No. 2 red winter,86.0,1,87.875,1.95,percentage-system differential (derived),89.825,-3.825
+winter,CIN,1889-04-26,No. 2 red winter,No. 2 red winter,85.0,1,82.25,1.95,percentage-system differential (derived),84.2,0.8
+winter,CIN,1889-05-03,No. 2 red winter,No. 2 red winter,84.0,1,80.5,1.95,percentage-system differential (derived),82.45,1.55
+winter,CIN,1889-05-10,No. 2 red winter,No. 2 red winter,85.0,1,83.5,1.95,percentage-system differential (derived),85.45,-0.45
+winter,CIN,1889-05-17,No. 2 red winter,No. 2 red winter,88.0,1,83.625,1.95,percentage-system differential (derived),85.575,2.425
+winter,CIN,1889-05-24,No. 2 red winter,No. 2 red winter,84.0,1,83.0,1.95,percentage-system differential (derived),84.95,-0.95
+winter,CIN,1889-05-31,No. 2 red winter,No. 2 red winter,80.5,1,79.125,1.95,percentage-system differential (derived),81.075,-0.575
+winter,CIN,1889-06-07,No. 2 red winter,No. 2 red winter,81.0,1,76.75,1.95,percentage-system differential (derived),78.7,2.3
+winter,CIN,1889-06-14,No. 2 red winter,No. 2 red winter,84.0,1,79.625,1.95,percentage-system differential (derived),81.575,2.425
+winter,CIN,1889-06-21,No. 2 red winter,No. 2 red winter,87.0,1,81.25,1.95,percentage-system differential (derived),83.2,3.8
+winter,CIN,1889-06-28,No. 2 red winter,No. 2 red winter,86.0,1,80.375,1.95,percentage-system differential (derived),82.325,3.675
+winter,CIN,1889-07-05,No. 2 red winter,No. 2 red winter,89.0,1,83.375,1.95,percentage-system differential (derived),85.325,3.675
+winter,CIN,1889-07-12,No. 2 red winter,No. 2 red winter,85.5,1,82.0,1.95,percentage-system differential (derived),83.95,1.55
+winter,CIN,1889-07-19,No. 2 red winter,No. 2 red winter,84.5,1,80.0,1.56,percentage-system differential (derived),81.56,2.94
+winter,CIN,1889-07-26,No. 2 red winter,No. 2 red winter,84.0,1,81.25,1.56,percentage-system differential (derived),82.81,1.19
+winter,CIN,1889-08-02,No. 2 red winter,No. 2 red winter,84.0,1,80.125,1.95,percentage-system differential (derived),82.075,1.925
+winter,CIN,1889-08-09,No. 2 red winter,No. 2 red winter,84.0,1,77.125,1.95,percentage-system differential (derived),79.075,4.925
+winter,CIN,1889-08-16,No. 2 red winter,No. 2 red winter,76.5,1,77.5,1.95,percentage-system differential (derived),79.45,-2.95
+winter,CIN,1889-08-23,No. 2 red winter,No. 2 red winter,75.25,1,78.0,1.95,percentage-system differential (derived),79.95,-4.7
+winter,CIN,1889-08-30,No. 2 red winter,No. 2 red winter,74.5,1,77.75,1.95,percentage-system differential (derived),79.7,-5.2
+winter,CIN,1889-09-06,No. 2 red winter,No. 2 red winter,76.0,1,77.25,1.95,percentage-system differential (derived),79.2,-3.2
+winter,CIN,1889-09-13,No. 2 red winter,No. 2 red winter,77.0,1,76.5625,1.95,percentage-system differential (derived),78.5125,-1.5125
+winter,CIN,1889-09-20,No. 2 red winter,No. 2 red winter,77.0,1,77.375,1.95,percentage-system differential (derived),79.325,-2.325
+winter,CIN,1889-09-27,No. 2 red winter,No. 2 red winter,77.5,1,80.25,1.95,percentage-system differential (derived),82.2,-4.7
+winter,CIN,1889-10-04,No. 2 red winter,No. 2 red winter,82.0,1,81.125,1.95,percentage-system differential (derived),83.075,-1.075
+winter,CIN,1889-10-11,No. 2 red winter,No. 2 red winter,80.5,1,81.375,1.95,percentage-system differential (derived),83.325,-2.825
+winter,CIN,1889-10-18,No. 2 red winter,No. 2 red winter,80.0,1,80.5,1.95,percentage-system differential (derived),82.45,-2.45
+winter,CIN,1889-10-25,No. 2 red winter,No. 2 red winter,79.0,1,79.125,1.95,percentage-system differential (derived),81.075,-2.075
+winter,CIN,1889-11-01,No. 2 red winter,No. 2 red winter,78.0,1,78.6875,1.95,percentage-system differential (derived),80.6375,-2.6375
+winter,CIN,1889-11-08,No. 2 red winter,No. 2 red winter,78.5,1,79.1875,1.95,percentage-system differential (derived),81.1375,-2.6375
+winter,CIN,1889-11-15,No. 2 red winter,No. 2 red winter,77.5,1,80.625,1.95,percentage-system differential (derived),82.575,-5.075
+winter,CIN,1889-11-22,No. 2 red winter,No. 2 red winter,77.5,1,80.75,1.95,percentage-system differential (derived),82.7,-5.2
+winter,CIN,1889-11-29,No. 2 red winter,No. 2 red winter,77.5,1,79.25,1.95,percentage-system differential (derived),81.2,-3.7
+winter,CIN,1889-12-06,No. 2 red winter,No. 2 red winter,79.0,1,79.1875,1.95,percentage-system differential (derived),81.1375,-2.1375
+winter,CIN,1889-12-13,No. 2 red winter,No. 2 red winter,80.0,1,78.0,1.95,percentage-system differential (derived),79.95,0.05
+winter,CIN,1889-12-20,No. 2 red winter,No. 2 red winter,78.0,1,77.375,1.95,percentage-system differential (derived),79.325,-1.325
+winter,CIN,1889-12-27,No. 2 red winter,No. 2 red winter,78.0,1,77.8125,1.95,percentage-system differential (derived),79.7625,-1.7625
+winter,CIN,1890-01-03,No. 2 red winter,No. 2 red winter,77.0,1,78.0,1.95,percentage-system differential (derived),79.95,-2.95
+winter,CIN,1890-01-10,No. 2 red winter,No. 2 red winter,77.0,1,77.1875,1.95,percentage-system differential (derived),79.1375,-2.1375
+winter,CIN,1890-01-17,No. 2 red winter,No. 2 red winter,79.0,1,76.625,1.95,percentage-system differential (derived),78.575,0.425
+winter,CIN,1890-01-24,No. 2 red winter,No. 2 red winter,79.0,1,77.25,1.95,percentage-system differential (derived),79.2,-0.2
+winter,CIN,1890-01-31,No. 2 red winter,No. 2 red winter,78.0,1,75.25,1.95,percentage-system differential (derived),77.2,0.8
+winter,CIN,1890-02-07,No. 2 red winter,No. 2 red winter,77.0,1,75.1875,1.95,percentage-system differential (derived),77.1375,-0.1375
+winter,CIN,1890-02-21,No. 2 red winter,No. 2 red winter,78.0,1,75.6875,1.95,percentage-system differential (derived),77.6375,0.3625
+winter,CIN,1890-02-28,No. 2 red winter,No. 2 red winter,78.0,1,76.125,1.95,percentage-system differential (derived),78.075,-0.075
+winter,CIN,1890-03-07,No. 2 red winter,No. 2 red winter,78.0,1,77.625,1.95,percentage-system differential (derived),79.575,-1.575
+winter,CIN,1890-03-14,No. 2 red winter,No. 2 red winter,77.5,1,78.0625,1.95,percentage-system differential (derived),80.0125,-2.5125
+winter,CIN,1890-03-21,No. 2 red winter,No. 2 red winter,77.5,1,79.625,1.95,percentage-system differential (derived),81.575,-4.075
+winter,CIN,1890-03-28,No. 2 red winter,No. 2 red winter,80.5,1,79.5625,1.95,percentage-system differential (derived),81.5125,-1.0125
+winter,CIN,1890-04-04,No. 2 red winter,No. 2 red winter,80.0,1,78.5,1.95,percentage-system differential (derived),80.45,-0.45
+winter,CIN,1890-04-11,No. 2 red winter,No. 2 red winter,80.5,1,81.75,1.95,percentage-system differential (derived),83.7,-3.2
+winter,CIN,1890-04-18,No. 2 red winter,No. 2 red winter,87.0,1,87.875,1.95,percentage-system differential (derived),89.825,-2.825
+winter,CIN,1890-04-25,No. 2 red winter,No. 2 red winter,89.0,1,88.4375,1.95,percentage-system differential (derived),90.3875,-1.3875
+winter,CIN,1890-05-02,No. 2 red winter,No. 2 red winter,89.0,1,91.125,1.95,percentage-system differential (derived),93.075,-4.075
+winter,CIN,1890-05-09,No. 2 red winter,No. 2 red winter,95.0,1,95.5,1.95,percentage-system differential (derived),97.45,-2.45
+winter,CIN,1890-05-16,No. 2 red winter,No. 2 red winter,96.0,1,94.0,1.95,percentage-system differential (derived),95.95,0.05
+winter,CIN,1890-05-23,No. 2 red winter,No. 2 red winter,95.0,1,95.125,1.95,percentage-system differential (derived),97.075,-2.075
+winter,CIN,1890-05-30,No. 2 red winter,No. 2 red winter,94.0,1,93.875,1.95,percentage-system differential (derived),95.825,-1.825
+winter,CIN,1890-06-06,No. 2 red winter,No. 2 red winter,93.5,1,91.375,1.95,percentage-system differential (derived),93.325,0.175
+winter,CIN,1890-06-13,No. 2 red winter,No. 2 red winter,92.5,1,89.375,1.755,percentage-system differential (derived),91.13,1.37
+winter,CIN,1890-06-20,No. 2 red winter,No. 2 red winter,84.5,1,86.25,1.755,percentage-system differential (derived),88.005,-3.505
+winter,CIN,1890-06-27,No. 2 red winter,No. 2 red winter,84.0,1,85.75,1.755,percentage-system differential (derived),87.505,-3.505
+winter,CIN,1890-07-04,No. 2 red winter,No. 2 red winter,86.0,1,86.875,1.755,percentage-system differential (derived),88.63,-2.63
+winter,CIN,1890-07-11,No. 2 red winter,No. 2 red winter,86.5,1,88.625,1.755,percentage-system differential (derived),90.38,-3.88
+winter,CIN,1890-07-18,No. 2 red winter,No. 2 red winter,86.5,1,87.875,1.755,percentage-system differential (derived),89.63,-3.13
+winter,CIN,1890-07-25,No. 2 red winter,No. 2 red winter,86.75,1,90.5,1.755,percentage-system differential (derived),92.255,-5.505
+winter,CIN,1890-08-01,No. 2 red winter,No. 2 red winter,95.25,1,92.8125,1.755,percentage-system differential (derived),94.5675,0.6825
+winter,CIN,1890-08-08,No. 2 red winter,No. 2 red winter,93.25,1,93.6875,1.755,percentage-system differential (derived),95.4425,-2.1925
+winter,CIN,1890-08-15,No. 2 red winter,No. 2 red winter,97.75,1,98.625,1.755,percentage-system differential (derived),100.38,-2.63
+winter,CIN,1890-08-22,No. 2 red winter,No. 2 red winter,101.0,1,104.125,1.755,percentage-system differential (derived),105.88,-4.88
+winter,CIN,1890-08-29,No. 2 red winter,No. 2 red winter,102.25,1,104.875,1.755,percentage-system differential (derived),106.63,-4.38
+winter,CIN,1890-09-05,No. 2 red winter,No. 2 red winter,100.25,1,101.0,1.755,percentage-system differential (derived),102.755,-2.505
+winter,CIN,1890-09-12,No. 2 red winter,No. 2 red winter,98.5,1,101.0625,1.755,percentage-system differential (derived),102.8175,-4.3175
+winter,CIN,1890-09-19,No. 2 red winter,No. 2 red winter,99.0,1,100.625,1.755,percentage-system differential (derived),102.38,-3.38
+winter,CIN,1890-09-26,No. 2 red winter,No. 2 red winter,98.5,1,97.125,1.755,percentage-system differential (derived),98.88,-0.38
+winter,CIN,1890-10-03,No. 2 red winter,No. 2 red winter,98.0,1,96.5,1.755,percentage-system differential (derived),98.255,-0.255
+winter,CIN,1890-10-10,No. 2 red winter,No. 2 red winter,99.75,1,99.625,1.755,percentage-system differential (derived),101.38,-1.63
+winter,CIN,1890-10-17,No. 2 red winter,No. 2 red winter,98.75,1,100.4375,1.755,percentage-system differential (derived),102.1925,-3.4425
+winter,CIN,1890-10-24,No. 2 red winter,No. 2 red winter,100.75,1,102.125,1.755,percentage-system differential (derived),103.88,-3.13
+winter,CIN,1890-10-31,No. 2 red winter,No. 2 red winter,98.5,1,100.9375,1.755,percentage-system differential (derived),102.6925,-4.1925
+winter,CIN,1890-11-07,No. 2 red winter,No. 2 red winter,99.25,1,100.375,1.755,percentage-system differential (derived),102.13,-2.88
+winter,CIN,1890-11-14,No. 2 red winter,No. 2 red winter,97.25,1,95.1875,1.755,percentage-system differential (derived),96.9425,0.3075
+winter,CIN,1890-11-21,No. 2 red winter,No. 2 red winter,92.5,1,90.375,1.755,percentage-system differential (derived),92.13,0.37
+winter,CIN,1890-11-28,No. 2 red winter,No. 2 red winter,95.0,1,93.5,1.755,percentage-system differential (derived),95.255,-0.255
+winter,CIN,1890-12-05,No. 2 red winter,No. 2 red winter,96.5,1,92.0,1.755,percentage-system differential (derived),93.755,2.745
+winter,CIN,1890-12-12,No. 2 red winter,No. 2 red winter,98.5,1,91.625,1.755,percentage-system differential (derived),93.38,5.12
+winter,CIN,1890-12-19,No. 2 red winter,No. 2 red winter,99.5,1,93.5,1.755,percentage-system differential (derived),95.255,4.245
+winter,CIN,1890-12-26,No. 2 red winter,No. 2 red winter,96.5,1,92.0,1.755,percentage-system differential (derived),93.755,2.745
+winter,CIN,1891-01-02,No. 2 red winter,No. 2 red winter,95.75,1,92.125,1.95,percentage-system differential (derived),94.075,1.675
+winter,CIN,1891-01-09,No. 2 red winter,No. 2 red winter,97.25,1,91.0,1.95,percentage-system differential (derived),92.95,4.3
+winter,CIN,1891-01-16,No. 2 red winter,No. 2 red winter,99.25,1,92.8125,1.95,percentage-system differential (derived),94.7625,4.4875
+winter,CIN,1891-01-23,No. 2 red winter,No. 2 red winter,96.0,1,91.5,1.95,percentage-system differential (derived),93.45,2.55
+winter,CIN,1891-01-30,No. 2 red winter,No. 2 red winter,97.25,1,95.0,1.95,percentage-system differential (derived),96.95,0.3
+winter,CIN,1891-02-06,No. 2 red winter,No. 2 red winter,99.75,1,97.5,1.95,percentage-system differential (derived),99.45,0.3
+winter,CIN,1891-02-13,No. 2 red winter,No. 2 red winter,99.75,1,96.5,1.95,percentage-system differential (derived),98.45,1.3
+winter,CIN,1891-02-20,No. 2 red winter,No. 2 red winter,99.5,1,96.875,1.95,percentage-system differential (derived),98.825,0.675
+winter,CIN,1891-02-27,No. 2 red winter,No. 2 red winter,99.75,1,96.0,1.95,percentage-system differential (derived),97.95,1.8
+winter,CIN,1891-03-06,No. 2 red winter,No. 2 red winter,98.25,1,97.625,1.95,percentage-system differential (derived),99.575,-1.325
+winter,CIN,1891-03-13,No. 2 red winter,No. 2 red winter,102.0,1,101.0,1.95,percentage-system differential (derived),102.95,-0.95
+winter,CIN,1891-03-20,No. 2 red winter,No. 2 red winter,101.5,1,100.75,1.95,percentage-system differential (derived),102.7,-1.2
+winter,CIN,1891-03-27,No. 2 red winter,No. 2 red winter,104.75,1,103.125,1.95,percentage-system differential (derived),105.075,-0.325
+winter,CIN,1891-04-03,No. 2 red winter,No. 2 red winter,106.5,1,103.8125,1.95,percentage-system differential (derived),105.7625,0.7375
+winter,CIN,1891-04-10,No. 2 red winter,No. 2 red winter,107.5,1,103.875,1.95,percentage-system differential (derived),105.825,1.675
+winter,CIN,1891-04-17,No. 2 red winter,No. 2 red winter,110.0,1,106.375,1.95,percentage-system differential (derived),108.325,1.675
+winter,CIN,1891-04-24,No. 2 red winter,No. 2 red winter,117.0,1,113.5,1.95,percentage-system differential (derived),115.45,1.55
+winter,CIN,1891-05-01,No. 2 red winter,No. 2 red winter,110.5,1,110.0,1.95,percentage-system differential (derived),111.95,-1.45
+winter,CIN,1891-05-08,No. 2 red winter,No. 2 red winter,107.5,1,104.0,1.95,percentage-system differential (derived),105.95,1.55
+winter,CIN,1891-05-15,No. 2 red winter,No. 2 red winter,106.75,1,105.5,1.95,percentage-system differential (derived),107.45,-0.7
+winter,CIN,1891-05-22,No. 2 red winter,No. 2 red winter,107.5,1,105.5,1.95,percentage-system differential (derived),107.45,0.05
+winter,CIN,1891-05-29,No. 2 red winter,No. 2 red winter,105.75,1,104.25,1.95,percentage-system differential (derived),106.2,-0.45
+winter,CIN,1891-06-05,No. 2 red winter,No. 2 red winter,104.5,1,102.5,1.95,percentage-system differential (derived),104.45,0.05
+winter,CIN,1891-06-12,No. 2 red winter,No. 2 red winter,103.25,1,99.375,1.95,percentage-system differential (derived),101.325,1.925
+winter,CIN,1891-06-19,No. 2 red winter,No. 2 red winter,102.0,1,98.5,1.95,percentage-system differential (derived),100.45,1.55
+winter,CIN,1891-06-26,No. 2 red winter,No. 2 red winter,103.25,1,97.875,1.95,percentage-system differential (derived),99.825,3.425
+winter,CIN,1891-07-03,No. 2 red winter,No. 2 red winter,100.5,1,93.0,1.95,percentage-system differential (derived),94.95,5.55
+winter,CIN,1891-07-10,No. 2 red winter,No. 2 red winter,90.25,1,94.0,1.95,percentage-system differential (derived),95.95,-5.7
+winter,CIN,1891-07-17,No. 2 red winter,No. 2 red winter,88.5,1,89.5,1.95,percentage-system differential (derived),91.45,-2.95
+winter,CIN,1891-07-24,No. 2 red winter,No. 2 red winter,83.5,1,87.75,1.95,percentage-system differential (derived),89.7,-6.2
+winter,CIN,1891-07-31,No. 2 red winter,No. 2 red winter,85.75,1,89.5,1.95,percentage-system differential (derived),91.45,-5.7
+winter,CIN,1891-08-07,No. 2 red winter,No. 2 red winter,87.25,1,88.75,1.95,percentage-system differential (derived),90.7,-3.45
+winter,CIN,1891-08-14,No. 2 red winter,No. 2 red winter,89.625,1,94.5,1.95,percentage-system differential (derived),96.45,-6.825
+winter,CIN,1891-08-21,No. 2 red winter,No. 2 red winter,99.25,1,103.625,1.95,percentage-system differential (derived),105.575,-6.325
+winter,CIN,1891-08-28,No. 2 red winter,No. 2 red winter,101.0,1,102.5,1.95,percentage-system differential (derived),104.45,-3.45
+winter,CIN,1891-09-04,No. 2 red winter,No. 2 red winter,98.75,1,98.875,1.95,percentage-system differential (derived),100.825,-2.075
+winter,CIN,1891-09-11,No. 2 red winter,No. 2 red winter,97.5,1,94.5,1.95,percentage-system differential (derived),96.45,1.05
+winter,CIN,1891-09-18,No. 2 red winter,No. 2 red winter,97.25,1,95.25,1.95,percentage-system differential (derived),97.2,0.05
+winter,CIN,1891-09-25,No. 2 red winter,No. 2 red winter,96.5,1,96.875,1.95,percentage-system differential (derived),98.825,-2.325
+winter,CIN,1891-10-02,No. 2 red winter,No. 2 red winter,98.0,1,95.125,1.95,percentage-system differential (derived),97.075,0.925
+winter,CIN,1891-10-09,No. 2 red winter,No. 2 red winter,97.75,1,97.0,1.95,percentage-system differential (derived),98.95,-1.2
+winter,CIN,1891-10-16,No. 2 red winter,No. 2 red winter,100.5,1,98.0,1.95,percentage-system differential (derived),99.95,0.55
+winter,CIN,1891-10-23,No. 2 red winter,No. 2 red winter,96.5,1,95.125,1.95,percentage-system differential (derived),97.075,-0.575
+winter,CIN,1891-10-30,No. 2 red winter,No. 2 red winter,94.5,1,94.875,1.95,percentage-system differential (derived),96.825,-2.325
+winter,CIN,1891-11-06,No. 2 red winter,No. 2 red winter,94.0,1,95.625,1.95,percentage-system differential (derived),97.575,-3.575
+winter,CIN,1891-11-13,No. 2 red winter,No. 2 red winter,96.5,1,96.25,1.95,percentage-system differential (derived),98.2,-1.7
+winter,CIN,1891-11-20,No. 2 red winter,No. 2 red winter,97.5,1,93.875,1.95,percentage-system differential (derived),95.825,1.675
+winter,CIN,1891-11-27,No. 2 red winter,No. 2 red winter,97.5,1,93.625,1.95,percentage-system differential (derived),95.575,1.925
+winter,CIN,1891-12-04,No. 2 red winter,No. 2 red winter,96.0,1,91.25,1.95,percentage-system differential (derived),93.2,2.8
+winter,CIN,1891-12-11,No. 2 red winter,No. 2 red winter,96.25,1,91.875,1.95,percentage-system differential (derived),93.825,2.425
+winter,CIN,1891-12-18,No. 2 red winter,No. 2 red winter,93.75,1,92.125,1.95,percentage-system differential (derived),94.075,-0.325
+winter,CIN,1891-12-25,No. 2 red winter,No. 2 red winter,92.5,1,91.125,1.95,percentage-system differential (derived),93.075,-0.575
+winter,CIN,1892-01-01,No. 2 red winter,No. 2 red winter,94.0,1,91.125,1.95,percentage-system differential (derived),93.075,0.925
+winter,CIN,1892-01-08,No. 2 red winter,No. 2 red winter,95.75,1,90.625,1.95,percentage-system differential (derived),92.575,3.175
+winter,CIN,1892-01-15,No. 2 red winter,No. 2 red winter,94.25,1,88.75,1.95,percentage-system differential (derived),90.7,3.55
+winter,CIN,1892-01-22,No. 2 red winter,No. 2 red winter,95.0,1,89.5,1.95,percentage-system differential (derived),91.45,3.55
+winter,CIN,1892-01-29,No. 2 red winter,No. 2 red winter,92.5,1,90.0,1.95,percentage-system differential (derived),91.95,0.55
+winter,CIN,1892-02-05,No. 2 red winter,No. 2 red winter,93.125,1,89.0,1.95,percentage-system differential (derived),90.95,2.175
+winter,CIN,1892-02-12,No. 2 red winter,No. 2 red winter,93.5,1,90.5,1.95,percentage-system differential (derived),92.45,1.05
+winter,CIN,1892-02-19,No. 2 red winter,No. 2 red winter,94.25,1,93.0,1.95,percentage-system differential (derived),94.95,-0.7
+winter,CIN,1892-02-26,No. 2 red winter,No. 2 red winter,97.5,1,94.75,1.95,percentage-system differential (derived),96.7,0.8
+winter,CIN,1892-03-04,No. 2 red winter,No. 2 red winter,95.5,1,92.75,1.95,percentage-system differential (derived),94.7,0.8
+winter,CIN,1892-03-11,No. 2 red winter,No. 2 red winter,93.5,1,91.875,1.95,percentage-system differential (derived),93.825,-0.325
+winter,CIN,1892-03-18,No. 2 red winter,No. 2 red winter,93.25,1,87.875,1.95,percentage-system differential (derived),89.825,3.425
+winter,CIN,1892-03-25,No. 2 red winter,No. 2 red winter,92.0,1,86.75,1.95,percentage-system differential (derived),88.7,3.3
+winter,CIN,1892-04-01,No. 2 red winter,No. 2 red winter,90.0,1,84.1875,1.95,percentage-system differential (derived),86.1375,3.8625
+winter,CIN,1892-04-08,No. 2 red winter,No. 2 red winter,89.25,1,83.0,1.95,percentage-system differential (derived),84.95,4.3
+winter,CIN,1892-04-15,No. 2 red winter,No. 2 red winter,90.25,1,86.625,1.95,percentage-system differential (derived),88.575,1.675
+winter,CIN,1892-04-22,No. 2 red winter,No. 2 red winter,90.75,1,86.0,1.95,percentage-system differential (derived),87.95,2.8
+winter,CIN,1892-04-29,No. 2 red winter,No. 2 red winter,91.75,1,87.25,1.95,percentage-system differential (derived),89.2,2.55
+winter,CIN,1892-05-06,No. 2 red winter,No. 2 red winter,89.25,1,86.625,1.95,percentage-system differential (derived),88.575,0.675
+winter,CIN,1892-05-13,No. 2 red winter,No. 2 red winter,89.0,1,86.0,1.56,percentage-system differential (derived),87.56,1.44
+winter,CIN,1892-05-20,No. 2 red winter,No. 2 red winter,86.0,1,88.0,1.56,percentage-system differential (derived),89.56,-3.56
+winter,CIN,1892-05-27,No. 2 red winter,No. 2 red winter,86.875,1,89.75,1.56,percentage-system differential (derived),91.31,-4.435
+winter,CIN,1892-06-03,No. 2 red winter,No. 2 red winter,87.75,1,88.5,1.56,percentage-system differential (derived),90.06,-2.31
+winter,CIN,1892-06-10,No. 2 red winter,No. 2 red winter,89.0,1,87.5,1.56,percentage-system differential (derived),89.06,-0.06
+winter,CIN,1892-06-17,No. 2 red winter,No. 2 red winter,83.0,1,81.25,1.755,percentage-system differential (derived),83.005,-0.005
+winter,CIN,1892-06-24,No. 2 red winter,No. 2 red winter,82.0,1,80.1875,1.755,percentage-system differential (derived),81.9425,0.0575
+winter,CIN,1892-07-01,No. 2 red winter,No. 2 red winter,83.0,1,80.5,1.755,percentage-system differential (derived),82.255,0.745
+winter,CIN,1892-07-08,No. 2 red winter,No. 2 red winter,80.0,1,79.5,1.755,percentage-system differential (derived),81.255,-1.255
+winter,CIN,1892-07-15,No. 2 red winter,No. 2 red winter,75.0,1,78.125,1.755,percentage-system differential (derived),79.88,-4.88
+winter,CIN,1892-07-22,No. 2 red winter,No. 2 red winter,74.5,1,79.125,1.755,percentage-system differential (derived),80.88,-6.38
+winter,CIN,1892-07-29,No. 2 red winter,No. 2 red winter,75.25,1,78.375,1.755,percentage-system differential (derived),80.13,-4.88
+winter,CIN,1892-08-05,No. 2 red winter,No. 2 red winter,75.0,1,78.0,1.755,percentage-system differential (derived),79.755,-4.755
+winter,CIN,1892-08-12,No. 2 red winter,No. 2 red winter,76.0,1,78.5625,1.755,percentage-system differential (derived),80.3175,-4.3175
+winter,CIN,1892-08-19,No. 2 red winter,No. 2 red winter,75.5,1,76.875,1.755,percentage-system differential (derived),78.63,-3.13
+winter,CIN,1892-08-26,No. 2 red winter,No. 2 red winter,74.0,1,75.625,1.755,percentage-system differential (derived),77.38,-3.38
+winter,CIN,1892-09-02,No. 2 red winter,No. 2 red winter,74.25,1,75.25,1.755,percentage-system differential (derived),77.005,-2.755
+winter,CIN,1892-09-09,No. 2 red winter,No. 2 red winter,72.25,1,73.125,1.755,percentage-system differential (derived),74.88,-2.63
+winter,CIN,1892-09-16,No. 2 red winter,No. 2 red winter,72.5,1,73.125,1.755,percentage-system differential (derived),74.88,-2.38
+winter,CIN,1892-09-23,No. 2 red winter,No. 2 red winter,71.25,1,73.0625,1.755,percentage-system differential (derived),74.8175,-3.5675
+winter,CIN,1892-09-30,No. 2 red winter,No. 2 red winter,72.0,1,73.875,1.755,percentage-system differential (derived),75.63,-3.63
+winter,CIN,1892-10-07,No. 2 red winter,No. 2 red winter,74.0,1,73.625,1.755,percentage-system differential (derived),75.38,-1.38
+winter,CIN,1892-10-14,No. 2 red winter,No. 2 red winter,72.0,1,73.875,1.95,percentage-system differential (derived),75.825,-3.825
+winter,CIN,1892-10-21,No. 2 red winter,No. 2 red winter,71.75,1,72.875,1.95,percentage-system differential (derived),74.825,-3.075
+winter,CIN,1892-10-28,No. 2 red winter,No. 2 red winter,69.25,1,71.125,1.95,percentage-system differential (derived),73.075,-3.825
+winter,CIN,1892-11-04,No. 2 red winter,No. 2 red winter,66.0,1,70.5,1.95,percentage-system differential (derived),72.45,-6.45
+winter,CIN,1892-11-11,No. 2 red winter,No. 2 red winter,70.0,1,71.75,1.95,percentage-system differential (derived),73.7,-3.7
+winter,CIN,1892-11-18,No. 2 red winter,No. 2 red winter,72.25,1,72.25,1.95,percentage-system differential (derived),74.2,-1.95
+winter,CIN,1892-11-25,No. 2 red winter,No. 2 red winter,71.0,1,72.25,1.95,percentage-system differential (derived),74.2,-3.2
+winter,CIN,1892-12-02,No. 2 red winter,No. 2 red winter,70.0,1,71.75,1.95,percentage-system differential (derived),73.7,-3.7
+winter,CIN,1892-12-09,No. 2 red winter,No. 2 red winter,70.0,1,71.75,1.95,percentage-system differential (derived),73.7,-3.7
+winter,CIN,1892-12-16,No. 2 red winter,No. 2 red winter,70.0,1,72.125,1.95,percentage-system differential (derived),74.075,-4.075
+winter,CIN,1892-12-23,No. 2 red winter,No. 2 red winter,67.5,1,71.0,1.95,percentage-system differential (derived),72.95,-5.45
+winter,CIN,1892-12-30,No. 2 red winter,No. 2 red winter,69.0,1,72.25,1.95,percentage-system differential (derived),74.2,-5.2
+winter,CIN,1893-01-06,No. 2 red winter,No. 2 red winter,70.0,1,72.25,1.95,percentage-system differential (derived),74.2,-4.2
+winter,CIN,1893-01-13,No. 2 red winter,No. 2 red winter,70.5,1,74.125,1.95,percentage-system differential (derived),76.075,-5.575
+winter,CIN,1893-01-20,No. 2 red winter,No. 2 red winter,73.25,1,75.625,1.95,percentage-system differential (derived),77.575,-4.325
+winter,CIN,1893-01-27,No. 2 red winter,No. 2 red winter,73.0,1,73.375,1.95,percentage-system differential (derived),75.325,-2.325
+winter,CIN,1893-02-03,No. 2 red winter,No. 2 red winter,71.0,1,73.5,1.95,percentage-system differential (derived),75.45,-4.45
+winter,CIN,1893-02-10,No. 2 red winter,No. 2 red winter,71.5,1,74.5625,1.95,percentage-system differential (derived),76.5125,-5.0125
+winter,CIN,1893-02-17,No. 2 red winter,No. 2 red winter,73.5,1,74.25,1.95,percentage-system differential (derived),76.2,-2.7
+winter,CIN,1893-02-24,No. 2 red winter,No. 2 red winter,71.75,1,73.125,1.95,percentage-system differential (derived),75.075,-3.325
+winter,CIN,1893-03-03,No. 2 red winter,No. 2 red winter,70.0,1,73.625,1.95,percentage-system differential (derived),75.575,-5.575
+winter,CIN,1893-03-10,No. 2 red winter,No. 2 red winter,70.0,1,73.6875,1.95,percentage-system differential (derived),75.6375,-5.6375
+winter,CIN,1893-03-17,No. 2 red winter,No. 2 red winter,69.5,1,72.875,1.95,percentage-system differential (derived),74.825,-5.325
+winter,CIN,1893-03-24,No. 2 red winter,No. 2 red winter,68.5,1,73.375,1.95,percentage-system differential (derived),75.325,-6.825
+winter,CIN,1893-03-31,No. 2 red winter,No. 2 red winter,67.75,1,75.5,1.95,percentage-system differential (derived),77.45,-9.7
+winter,CIN,1893-04-07,No. 2 red winter,No. 2 red winter,67.5,1,75.5,1.95,percentage-system differential (derived),77.45,-9.95
+winter,CIN,1893-04-14,No. 2 red winter,No. 2 red winter,68.25,1,81.75,1.95,percentage-system differential (derived),83.7,-15.45
+winter,CIN,1893-04-21,No. 2 red winter,No. 2 red winter,66.75,1,74.5,1.95,percentage-system differential (derived),76.45,-9.7
+winter,CIN,1893-04-28,No. 2 red winter,No. 2 red winter,66.75,1,71.5,1.95,percentage-system differential (derived),73.45,-6.7
+winter,CIN,1893-05-05,No. 2 red winter,No. 2 red winter,67.75,1,71.5,1.95,percentage-system differential (derived),73.45,-5.7
+winter,CIN,1893-05-12,No. 2 red winter,No. 2 red winter,70.0,1,74.25,1.95,percentage-system differential (derived),76.2,-6.2
+winter,CIN,1893-05-19,No. 2 red winter,No. 2 red winter,71.0,1,71.1875,1.95,percentage-system differential (derived),73.1375,-2.1375
+winter,CIN,1893-05-26,No. 2 red winter,No. 2 red winter,68.5,1,71.0,1.95,percentage-system differential (derived),72.95,-4.45
+winter,CIN,1893-06-02,No. 2 red winter,No. 2 red winter,65.0,1,68.9375,1.95,percentage-system differential (derived),70.8875,-5.8875
+winter,CIN,1893-06-09,No. 2 red winter,No. 2 red winter,64.0,1,64.25,1.95,percentage-system differential (derived),66.2,-2.2
+winter,CIN,1893-06-16,No. 2 red winter,No. 2 red winter,64.75,1,65.375,1.95,percentage-system differential (derived),67.325,-2.575
+winter,CIN,1893-06-23,No. 2 red winter,No. 2 red winter,62.0,1,65.1875,1.95,percentage-system differential (derived),67.1375,-5.1375
+winter,CIN,1893-06-30,No. 2 red winter,No. 2 red winter,60.0,1,64.9375,1.95,percentage-system differential (derived),66.8875,-6.8875
+winter,CIN,1893-07-07,No. 2 red winter,No. 2 red winter,59.5,1,65.0,1.95,percentage-system differential (derived),66.95,-7.45
+winter,CIN,1893-07-14,No. 2 red winter,No. 2 red winter,60.0,1,65.5625,1.95,percentage-system differential (derived),67.5125,-7.5125
+winter,CIN,1893-07-21,No. 2 red winter,No. 2 red winter,60.0,1,64.375,1.95,percentage-system differential (derived),66.325,-6.325
+winter,CIN,1893-07-28,No. 2 red winter,No. 2 red winter,59.0,1,62.5,1.95,percentage-system differential (derived),64.45,-5.45
+winter,CIN,1893-08-04,No. 2 red winter,No. 2 red winter,52.75,1,57.375,1.95,percentage-system differential (derived),59.325,-6.575
+winter,CIN,1893-08-11,No. 2 red winter,No. 2 red winter,54.75,1,59.5,1.95,percentage-system differential (derived),61.45,-6.7
+winter,CIN,1893-08-18,No. 2 red winter,No. 2 red winter,58.0,1,62.0,1.95,percentage-system differential (derived),63.95,-5.95
+winter,CIN,1893-08-25,No. 2 red winter,No. 2 red winter,59.25,1,61.375,1.95,percentage-system differential (derived),63.325,-4.075
+winter,CIN,1893-09-01,No. 2 red winter,No. 2 red winter,58.25,1,62.4375,1.95,percentage-system differential (derived),64.3875,-6.1375
+winter,CIN,1893-09-08,No. 2 red winter,No. 2 red winter,58.0,1,64.5,1.95,percentage-system differential (derived),66.45,-8.45
+winter,CIN,1893-09-15,No. 2 red winter,No. 2 red winter,61.0,1,67.25,1.95,percentage-system differential (derived),69.2,-8.2
+winter,CIN,1893-09-22,No. 2 red winter,No. 2 red winter,63.0,1,67.875,1.95,percentage-system differential (derived),69.825,-6.825
+winter,CIN,1893-09-29,No. 2 red winter,No. 2 red winter,66.0,1,66.3125,1.95,percentage-system differential (derived),68.2625,-2.2625
+winter,CIN,1893-10-06,No. 2 red winter,No. 2 red winter,64.0,1,65.5,1.95,percentage-system differential (derived),67.45,-3.45
+winter,CIN,1893-10-13,No. 2 red winter,No. 2 red winter,63.75,1,63.6875,1.95,percentage-system differential (derived),65.6375,-1.8875
+winter,CIN,1893-10-20,No. 2 red winter,No. 2 red winter,61.0,1,62.125,1.95,percentage-system differential (derived),64.075,-3.075
+winter,CIN,1893-10-27,No. 2 red winter,No. 2 red winter,62.0,1,62.625,1.95,percentage-system differential (derived),64.575,-2.575
+winter,CIN,1893-11-03,No. 2 red winter,No. 2 red winter,60.0,1,64.0,1.95,percentage-system differential (derived),65.95,-5.95
+winter,CIN,1893-11-10,No. 2 red winter,No. 2 red winter,58.5,1,61.5,1.95,percentage-system differential (derived),63.45,-4.95
+winter,CIN,1893-11-17,No. 2 red winter,No. 2 red winter,60.0,1,61.5625,1.95,percentage-system differential (derived),63.5125,-3.5125
+winter,CIN,1893-11-24,No. 2 red winter,No. 2 red winter,57.0,1,61.0,1.95,percentage-system differential (derived),62.95,-5.95
+winter,CIN,1893-12-01,No. 2 red winter,No. 2 red winter,60.0,1,62.8125,1.95,percentage-system differential (derived),64.7625,-4.7625
+winter,CIN,1893-12-08,No. 2 red winter,No. 2 red winter,59.0,1,63.5625,1.56,percentage-system differential (derived),65.1225,-6.1225
+winter,CIN,1893-12-15,No. 2 red winter,No. 2 red winter,59.0,1,63.0,1.56,percentage-system differential (derived),64.56,-5.56
+winter,CIN,1893-12-22,No. 2 red winter,No. 2 red winter,58.0,1,61.875,1.365,percentage-system differential (derived),63.24,-5.24
+winter,CIN,1893-12-29,No. 2 red winter,No. 2 red winter,59.0,1,60.4375,1.17,percentage-system differential (derived),61.6075,-2.6075
+winter,CIN,1894-01-05,No. 2 red winter,No. 2 red winter,59.25,1,62.0,1.95,percentage-system differential (derived),63.95,-4.7
+winter,CIN,1894-01-12,No. 2 red winter,No. 2 red winter,60.0,1,63.0,1.95,percentage-system differential (derived),64.95,-4.95
+winter,CIN,1894-01-19,No. 2 red winter,No. 2 red winter,58.75,1,61.125,1.95,percentage-system differential (derived),63.075,-4.325
+winter,CIN,1894-01-26,No. 2 red winter,No. 2 red winter,59.5,1,60.125,1.95,percentage-system differential (derived),62.075,-2.575
+winter,CIN,1894-02-02,No. 2 red winter,No. 2 red winter,60.0,1,60.0625,1.95,percentage-system differential (derived),62.0125,-2.0125
+winter,CIN,1894-02-09,No. 2 red winter,No. 2 red winter,59.0,1,59.5,1.95,percentage-system differential (derived),61.45,-2.45
+winter,CIN,1894-02-16,No. 2 red winter,No. 2 red winter,57.5,1,56.0,1.95,percentage-system differential (derived),57.95,-0.45
+winter,CIN,1894-02-23,No. 2 red winter,No. 2 red winter,57.5,1,56.625,1.95,percentage-system differential (derived),58.575,-1.075
+winter,CIN,1894-03-02,No. 2 red winter,No. 2 red winter,57.25,1,57.625,1.56,percentage-system differential (derived),59.185,-1.935
+winter,CIN,1894-03-09,No. 2 red winter,No. 2 red winter,57.0,1,57.875,1.56,percentage-system differential (derived),59.435,-2.435
+winter,CIN,1894-03-16,No. 2 red winter,No. 2 red winter,56.5,1,57.75,1.56,percentage-system differential (derived),59.31,-2.81
+winter,CIN,1894-03-23,No. 2 red winter,No. 2 red winter,55.5,1,57.0,1.56,percentage-system differential (derived),58.56,-3.06
+winter,CIN,1894-03-30,No. 2 red winter,No. 2 red winter,56.0,1,58.0,1.56,percentage-system differential (derived),59.56,-3.56
+winter,CIN,1894-04-06,No. 2 red winter,No. 2 red winter,56.5,1,61.5,1.56,percentage-system differential (derived),63.06,-6.56
+winter,CIN,1894-04-13,No. 2 red winter,No. 2 red winter,57.75,1,60.9375,1.56,percentage-system differential (derived),62.4975,-4.7475
+winter,CIN,1894-04-20,No. 2 red winter,No. 2 red winter,57.5,1,59.875,1.56,percentage-system differential (derived),61.435,-3.935
+winter,CIN,1894-04-27,No. 2 red winter,No. 2 red winter,57.25,1,58.75,1.56,percentage-system differential (derived),60.31,-3.06
+winter,CIN,1894-05-04,No. 2 red winter,No. 2 red winter,56.5,1,58.125,1.56,percentage-system differential (derived),59.685,-3.185
+winter,CIN,1894-05-11,No. 2 red winter,No. 2 red winter,55.5,1,57.5,1.56,percentage-system differential (derived),59.06,-3.56
+winter,CIN,1894-05-18,No. 2 red winter,No. 2 red winter,51.5,1,55.375,1.56,percentage-system differential (derived),56.935,-5.435
+winter,CIN,1894-05-25,No. 2 red winter,No. 2 red winter,52.0,1,55.75,1.56,percentage-system differential (derived),57.31,-5.31
+winter,CIN,1894-06-01,No. 2 red winter,No. 2 red winter,52.5,1,54.9375,1.56,percentage-system differential (derived),56.4975,-3.9975
+winter,CIN,1894-06-08,No. 2 red winter,No. 2 red winter,53.5,1,56.6875,1.56,percentage-system differential (derived),58.2475,-4.7475
+winter,CIN,1894-06-15,No. 2 red winter,No. 2 red winter,57.5,1,59.0625,1.56,percentage-system differential (derived),60.6225,-3.1225
+winter,CIN,1894-06-22,No. 2 red winter,No. 2 red winter,57.0,1,58.75,1.56,percentage-system differential (derived),60.31,-3.31
+winter,CIN,1894-06-29,No. 2 red winter,No. 2 red winter,57.0,1,59.0625,1.56,percentage-system differential (derived),60.6225,-3.6225
+winter,CIN,1894-07-06,No. 2 red winter,No. 2 red winter,56.75,1,56.75,1.56,percentage-system differential (derived),58.31,-1.56
+winter,CIN,1894-07-13,No. 2 red winter,No. 2 red winter,53.5,1,55.875,1.56,percentage-system differential (derived),57.435,-3.935
+winter,CIN,1894-07-20,No. 2 red winter,No. 2 red winter,52.0,1,55.3125,1.56,percentage-system differential (derived),56.8725,-4.8725
+winter,CIN,1894-07-27,No. 2 red winter,No. 2 red winter,48.5,1,52.625,1.56,percentage-system differential (derived),54.185,-5.685
+winter,CIN,1894-08-03,No. 2 red winter,No. 2 red winter,48.375,1,52.875,1.56,percentage-system differential (derived),54.435,-6.06
+winter,CIN,1894-08-10,No. 2 red winter,No. 2 red winter,50.0,1,54.5,1.56,percentage-system differential (derived),56.06,-6.06
+winter,CIN,1894-08-17,No. 2 red winter,No. 2 red winter,51.0,1,54.625,1.56,percentage-system differential (derived),56.185,-5.185
+winter,CIN,1894-08-24,No. 2 red winter,No. 2 red winter,50.25,1,54.125,1.56,percentage-system differential (derived),55.685,-5.435
+winter,CIN,1894-08-31,No. 2 red winter,No. 2 red winter,51.0,1,53.6875,1.56,percentage-system differential (derived),55.2475,-4.2475
+winter,CIN,1894-09-07,No. 2 red winter,No. 2 red winter,51.0,1,54.0,1.56,percentage-system differential (derived),55.56,-4.56
+winter,CIN,1894-09-14,No. 2 red winter,No. 2 red winter,51.75,1,54.25,1.56,percentage-system differential (derived),55.81,-4.06
+winter,CIN,1894-09-21,No. 2 red winter,No. 2 red winter,52.5,1,53.125,1.56,percentage-system differential (derived),54.685,-2.185
+winter,CIN,1894-09-28,No. 2 red winter,No. 2 red winter,51.75,1,51.375,1.56,percentage-system differential (derived),52.935,-1.185
+winter,CIN,1894-10-05,No. 2 red winter,No. 2 red winter,50.875,1,51.875,1.56,percentage-system differential (derived),53.435,-2.56
+winter,CIN,1894-10-12,No. 2 red winter,No. 2 red winter,50.75,1,52.375,1.56,percentage-system differential (derived),53.935,-3.185
+winter,CIN,1894-10-19,No. 2 red winter,No. 2 red winter,50.5,1,52.0,1.56,percentage-system differential (derived),53.56,-3.06
+winter,CIN,1894-10-26,No. 2 red winter,No. 2 red winter,50.5,1,52.6875,1.56,percentage-system differential (derived),54.2475,-3.7475
+winter,CIN,1894-11-02,No. 2 red winter,No. 2 red winter,50.0,1,52.8125,1.56,percentage-system differential (derived),54.3725,-4.3725
+winter,CIN,1894-11-09,No. 2 red winter,No. 2 red winter,52.125,1,54.25,1.56,percentage-system differential (derived),55.81,-3.685
+winter,CIN,1894-11-16,No. 2 red winter,No. 2 red winter,53.5,1,56.0,1.95,percentage-system differential (derived),57.95,-4.45
+winter,CIN,1894-11-23,No. 2 red winter,No. 2 red winter,54.5,1,55.25,1.95,percentage-system differential (derived),57.2,-2.7
+winter,CIN,1894-11-30,No. 2 red winter,No. 2 red winter,53.25,1,54.8125,1.95,percentage-system differential (derived),56.7625,-3.5125
+winter,CIN,1894-12-07,No. 2 red winter,No. 2 red winter,54.0,1,56.125,1.95,percentage-system differential (derived),58.075,-4.075
+winter,CIN,1894-12-14,No. 2 red winter,No. 2 red winter,54.0,1,55.25,1.95,percentage-system differential (derived),57.2,-3.2
+winter,CIN,1894-12-21,No. 2 red winter,No. 2 red winter,54.5,1,54.8125,1.95,percentage-system differential (derived),56.7625,-2.2625
+winter,CIN,1894-12-28,No. 2 red winter,No. 2 red winter,54.0,1,54.125,1.95,percentage-system differential (derived),56.075,-2.075
+winter,CIN,1895-01-04,No. 2 red winter,No. 2 red winter,54.5,1,53.75,1.95,percentage-system differential (derived),55.7,-1.2
+winter,CIN,1895-01-11,No. 2 red winter,No. 2 red winter,54.5,1,54.8125,1.95,percentage-system differential (derived),56.7625,-2.2625
+winter,CIN,1895-01-18,No. 2 red winter,No. 2 red winter,55.5,1,55.125,1.95,percentage-system differential (derived),57.075,-1.575
+winter,CIN,1895-01-25,No. 2 red winter,No. 2 red winter,54.25,1,53.0,1.95,percentage-system differential (derived),54.95,-0.7
+winter,CIN,1895-02-01,No. 2 red winter,No. 2 red winter,53.5,1,50.375,1.95,percentage-system differential (derived),52.325,1.175
+winter,CIN,1895-02-08,No. 2 red winter,No. 2 red winter,54.0,1,51.375,1.56,percentage-system differential (derived),52.935,1.065
+winter,CIN,1895-02-15,No. 2 red winter,No. 2 red winter,54.75,1,51.25,1.56,percentage-system differential (derived),52.81,1.94
+winter,CIN,1895-03-01,No. 2 red winter,No. 2 red winter,54.5,1,52.5,1.56,percentage-system differential (derived),54.06,0.44
+winter,CIN,1895-03-08,No. 2 red winter,No. 2 red winter,55.0,1,52.6875,1.56,percentage-system differential (derived),54.2475,0.7525
+winter,CIN,1895-03-15,No. 2 red winter,No. 2 red winter,57.25,1,55.0,1.56,percentage-system differential (derived),56.56,0.69
+winter,CIN,1895-03-22,No. 2 red winter,No. 2 red winter,59.0,1,54.75,1.56,percentage-system differential (derived),56.31,2.69
+winter,CIN,1895-03-29,No. 2 red winter,No. 2 red winter,58.25,1,54.3125,1.56,percentage-system differential (derived),55.8725,2.3775
+winter,CIN,1895-04-05,No. 2 red winter,No. 2 red winter,59.25,1,54.5,1.56,percentage-system differential (derived),56.06,3.19
+winter,CIN,1895-04-12,No. 2 red winter,No. 2 red winter,60.375,1,54.875,1.56,percentage-system differential (derived),56.435,3.94
+winter,CIN,1895-04-19,No. 2 red winter,No. 2 red winter,60.5,1,56.625,1.56,percentage-system differential (derived),58.185,2.315
+winter,CIN,1895-04-26,No. 2 red winter,No. 2 red winter,66.0,1,60.5,1.56,percentage-system differential (derived),62.06,3.94
+winter,CIN,1895-05-03,No. 2 red winter,No. 2 red winter,69.25,1,63.25,1.56,percentage-system differential (derived),64.81,4.44
+winter,CIN,1895-05-10,No. 2 red winter,No. 2 red winter,69.0,1,63.1875,1.56,percentage-system differential (derived),64.7475,4.2525
+winter,CIN,1895-05-17,No. 2 red winter,No. 2 red winter,70.0,1,66.0,1.56,percentage-system differential (derived),67.56,2.44
+winter,CIN,1895-05-24,No. 2 red winter,No. 2 red winter,78.0,1,77.5625,1.56,percentage-system differential (derived),79.1225,-1.1225
+winter,CIN,1895-05-31,No. 2 red winter,No. 2 red winter,86.25,1,77.8125,1.56,percentage-system differential (derived),79.3725,6.8775
+winter,CIN,1895-06-07,No. 2 red winter,No. 2 red winter,86.0,1,78.1875,1.56,percentage-system differential (derived),79.7475,6.2525
+winter,CIN,1895-06-14,No. 2 red winter,No. 2 red winter,90.0,1,79.3125,1.56,percentage-system differential (derived),80.8725,9.1275
+winter,CIN,1895-06-21,No. 2 red winter,No. 2 red winter,81.0,1,73.625,1.56,percentage-system differential (derived),75.185,5.815
+winter,CIN,1895-06-28,No. 2 red winter,No. 2 red winter,75.0,1,71.4375,1.17,percentage-system differential (derived),72.6075,2.3925
+winter,CIN,1895-07-05,No. 2 red winter,No. 2 red winter,75.0,1,70.3125,1.17,percentage-system differential (derived),71.4825,3.5175
+winter,CIN,1895-07-12,No. 2 red winter,No. 2 red winter,68.0,1,66.9375,1.56,percentage-system differential (derived),68.4975,-0.4975
+winter,CIN,1895-07-19,No. 2 red winter,No. 2 red winter,67.375,1,66.25,1.56,percentage-system differential (derived),67.81,-0.435
+winter,CIN,1895-07-26,No. 2 red winter,No. 2 red winter,67.5,1,69.375,1.56,percentage-system differential (derived),70.935,-3.435
+winter,CIN,1895-08-02,No. 2 red winter,No. 2 red winter,71.0,1,70.0,1.56,percentage-system differential (derived),71.56,-0.56
+winter,CIN,1895-08-09,No. 2 red winter,No. 2 red winter,71.0,1,67.4375,1.56,percentage-system differential (derived),68.9975,2.0025
+winter,CIN,1895-08-16,No. 2 red winter,No. 2 red winter,68.75,1,66.625,1.56,percentage-system differential (derived),68.185,0.565
+winter,CIN,1895-08-23,No. 2 red winter,No. 2 red winter,69.0,1,64.0,1.56,percentage-system differential (derived),65.56,3.44
+winter,CIN,1895-08-30,No. 2 red winter,No. 2 red winter,64.0,1,61.5,1.56,percentage-system differential (derived),63.06,0.94
+winter,CIN,1895-09-06,No. 2 red winter,No. 2 red winter,64.0,1,59.625,1.56,percentage-system differential (derived),61.185,2.815
+winter,CIN,1895-09-13,No. 2 red winter,No. 2 red winter,63.0,1,56.875,1.56,percentage-system differential (derived),58.435,4.565
+winter,CIN,1895-09-20,No. 2 red winter,No. 2 red winter,63.0,1,58.5,1.56,percentage-system differential (derived),60.06,2.94
+winter,CIN,1895-09-27,No. 2 red winter,No. 2 red winter,65.25,1,60.375,1.56,percentage-system differential (derived),61.935,3.315
+winter,CIN,1895-10-04,No. 2 red winter,No. 2 red winter,70.0,1,61.875,1.56,percentage-system differential (derived),63.435,6.565
+winter,CIN,1895-10-11,No. 2 red winter,No. 2 red winter,66.75,1,60.6875,1.56,percentage-system differential (derived),62.2475,4.5025
+winter,CIN,1895-10-18,No. 2 red winter,No. 2 red winter,68.5,1,62.5,1.56,percentage-system differential (derived),64.06,4.44
+winter,CIN,1895-10-25,No. 2 red winter,No. 2 red winter,65.75,1,63.125,1.56,percentage-system differential (derived),64.685,1.065
+winter,CIN,1895-11-01,No. 2 red winter,No. 2 red winter,66.25,1,62.9375,1.56,percentage-system differential (derived),64.4975,1.7525
+winter,CIN,1895-11-15,No. 2 red winter,No. 2 red winter,66.75,1,61.0,1.56,percentage-system differential (derived),62.56,4.19
+winter,CIN,1895-11-22,No. 2 red winter,No. 2 red winter,67.0,1,62.625,1.56,percentage-system differential (derived),64.185,2.815
+winter,CIN,1895-11-29,No. 2 red winter,No. 2 red winter,66.0,1,60.0,1.56,percentage-system differential (derived),61.56,4.44
+winter,CIN,1895-12-06,No. 2 red winter,No. 2 red winter,67.0,1,61.375,1.56,percentage-system differential (derived),62.935,4.065
+winter,CIN,1895-12-13,No. 2 red winter,No. 2 red winter,69.0,1,63.3125,1.56,percentage-system differential (derived),64.8725,4.1275
+winter,CIN,1895-12-20,No. 2 red winter,No. 2 red winter,66.5,1,60.25,1.56,percentage-system differential (derived),61.81,4.69
+winter,CIN,1895-12-27,No. 2 red winter,No. 2 red winter,64.75,1,59.375,1.56,percentage-system differential (derived),60.935,3.815
+winter,CIN,1896-01-03,No. 2 red winter,No. 2 red winter,66.5,1,60.8125,1.56,percentage-system differential (derived),62.3725,4.1275
+winter,CIN,1896-01-10,No. 2 red winter,No. 2 red winter,68.0,1,62.4375,1.56,percentage-system differential (derived),63.9975,4.0025
+winter,CIN,1896-01-17,No. 2 red winter,No. 2 red winter,68.25,1,62.0625,1.56,percentage-system differential (derived),63.6225,4.6275
+winter,CIN,1896-01-24,No. 2 red winter,No. 2 red winter,68.75,1,64.6875,1.56,percentage-system differential (derived),66.2475,2.5025
+winter,CIN,1896-01-31,No. 2 red winter,No. 2 red winter,71.0,1,67.125,1.56,percentage-system differential (derived),68.685,2.315
+winter,CIN,1896-02-07,No. 2 red winter,No. 2 red winter,76.0,1,70.0625,1.56,percentage-system differential (derived),71.6225,4.3775
+winter,CIN,1896-02-14,No. 2 red winter,No. 2 red winter,75.0,1,68.6875,1.56,percentage-system differential (derived),70.2475,4.7525
+winter,CIN,1896-02-21,No. 2 red winter,No. 2 red winter,73.625,1,67.5625,1.56,percentage-system differential (derived),69.1225,4.5025
+winter,CIN,1896-02-28,No. 2 red winter,No. 2 red winter,74.0,1,67.75,1.56,percentage-system differential (derived),69.31,4.69
+winter,CIN,1896-03-06,No. 2 red winter,No. 2 red winter,75.0,1,70.1875,1.56,percentage-system differential (derived),71.7475,3.2525
+winter,CIN,1896-03-27,No. 2 red winter,No. 2 red winter,71.25,1,63.875,1.56,percentage-system differential (derived),65.435,5.815
+winter,CIN,1896-05-01,No. 2 red winter,No. 2 red winter,70.5,1,66.75,1.56,percentage-system differential (derived),68.31,2.19
+winter,CIN,1896-05-08,No. 2 red winter,No. 2 red winter,67.0,1,63.375,1.56,percentage-system differential (derived),64.935,2.065
+winter,CIN,1896-05-29,No. 2 red winter,No. 2 red winter,67.0,1,62.0,1.56,percentage-system differential (derived),63.56,3.44
+winter,CIN,1896-06-05,No. 2 red winter,No. 2 red winter,62.25,1,61.5,1.56,percentage-system differential (derived),63.06,-0.81
+winter,CIN,1896-06-12,No. 2 red winter,No. 2 red winter,64.0,1,61.5,1.56,percentage-system differential (derived),63.06,0.94
+winter,CIN,1896-06-26,No. 2 red winter,No. 2 red winter,64.0,1,58.5625,1.56,percentage-system differential (derived),60.1225,3.8775
+winter,CIN,1896-07-03,No. 2 red winter,No. 2 red winter,59.5,1,56.0,1.56,percentage-system differential (derived),57.56,1.94
+winter,CIN,1896-07-10,No. 2 red winter,No. 2 red winter,57.0,1,56.0625,1.56,percentage-system differential (derived),57.6225,-0.6225
+winter,CIN,1896-07-17,No. 2 red winter,No. 2 red winter,55.5,1,57.25,1.56,percentage-system differential (derived),58.81,-3.31
+winter,CIN,1896-07-24,No. 2 red winter,No. 2 red winter,58.0,1,59.0,1.56,percentage-system differential (derived),60.56,-2.56
+winter,CIN,1896-07-31,No. 2 red winter,No. 2 red winter,62.0,1,61.4375,1.56,percentage-system differential (derived),62.9975,-0.9975
+winter,CIN,1896-08-07,No. 2 red winter,No. 2 red winter,61.25,1,61.125,1.56,percentage-system differential (derived),62.685,-1.435
+winter,CIN,1896-08-14,No. 2 red winter,No. 2 red winter,61.0,1,60.25,1.56,percentage-system differential (derived),61.81,-0.81
+winter,CIN,1896-08-21,No. 2 red winter,No. 2 red winter,60.0,1,60.5,1.56,percentage-system differential (derived),62.06,-2.06
+winter,CIN,1896-08-28,No. 2 red winter,No. 2 red winter,61.0,1,60.75,1.56,percentage-system differential (derived),62.31,-1.31
+winter,CIN,1896-09-04,No. 2 red winter,No. 2 red winter,61.0,1,60.0,1.56,percentage-system differential (derived),61.56,-0.56
+winter,CIN,1896-09-11,No. 2 red winter,No. 2 red winter,60.0,1,59.0,1.56,percentage-system differential (derived),60.56,-0.56
+winter,CIN,1896-09-18,No. 2 red winter,No. 2 red winter,61.5,1,61.5,1.56,percentage-system differential (derived),63.06,-1.56
+winter,CIN,1896-09-25,No. 2 red winter,No. 2 red winter,66.0,1,63.0,1.56,percentage-system differential (derived),64.56,1.44
+winter,CIN,1896-10-02,No. 2 red winter,No. 2 red winter,72.0,1,68.5,1.56,percentage-system differential (derived),70.06,1.94
+winter,CIN,1896-10-09,No. 2 red winter,No. 2 red winter,74.25,1,71.0,1.56,percentage-system differential (derived),72.56,1.69
+winter,CIN,1896-10-16,No. 2 red winter,No. 2 red winter,75.0,1,70.0,1.56,percentage-system differential (derived),71.56,3.44
+winter,CIN,1896-11-06,No. 2 red winter,No. 2 red winter,85.0,1,81.25,1.56,percentage-system differential (derived),82.81,2.19
+winter,CIN,1896-11-20,No. 2 red winter,No. 2 red winter,90.0,1,85.6875,1.56,percentage-system differential (derived),87.2475,2.7525
+winter,CIN,1896-11-27,No. 2 red winter,No. 2 red winter,89.0,1,86.5,1.56,percentage-system differential (derived),88.06,0.94
+winter,CIN,1897-01-01,No. 2 red winter,No. 2 red winter,95.0,1,91.4375,1.56,percentage-system differential (derived),92.9975,2.0025
+winter,CIN,1897-01-29,No. 2 red winter,No. 2 red winter,90.0,1,89.125,1.56,percentage-system differential (derived),90.685,-0.685
+winter,CIN,1897-02-19,No. 2 red winter,No. 2 red winter,89.5,1,85.125,1.56,percentage-system differential (derived),86.685,2.815
+winter,CIN,1897-03-05,No. 2 red winter,No. 2 red winter,89.0,1,86.1875,1.56,percentage-system differential (derived),87.7475,1.2525
+winter,CIN,1897-04-02,No. 2 red winter,No. 2 red winter,89.5,1,89.6875,1.56,percentage-system differential (derived),91.2475,-1.7475
+winter,CIN,1897-04-23,No. 2 red winter,No. 2 red winter,92.5,1,91.0,1.56,percentage-system differential (derived),92.56,-0.06
+winter,CIN,1897-07-16,No. 2 red winter,No. 2 red winter,74.75,1,72.5625,1.56,percentage-system differential (derived),74.1225,0.6275
+winter,CIN,1897-07-23,No. 2 red winter,No. 2 red winter,72.0,1,75.25,1.56,percentage-system differential (derived),76.81,-4.81
+winter,CIN,1897-07-30,No. 2 red winter,No. 2 red winter,73.75,1,76.75,1.56,percentage-system differential (derived),78.31,-4.56
+winter,CIN,1897-08-06,No. 2 red winter,No. 2 red winter,76.5,1,78.4375,1.56,percentage-system differential (derived),79.9975,-3.4975
+winter,CIN,1897-08-13,No. 2 red winter,No. 2 red winter,79.5,1,83.75,1.56,percentage-system differential (derived),85.31,-5.81
+winter,CIN,1897-08-20,No. 2 red winter,No. 2 red winter,88.25,1,93.75,1.56,percentage-system differential (derived),95.31,-7.06
+winter,CIN,1897-08-27,No. 2 red winter,No. 2 red winter,93.5,1,98.75,1.56,percentage-system differential (derived),100.31,-6.81
+winter,CIN,1897-09-03,No. 2 red winter,No. 2 red winter,94.0,1,95.4375,1.56,percentage-system differential (derived),96.9975,-2.9975
+winter,CIN,1897-09-10,No. 2 red winter,No. 2 red winter,95.25,1,97.5,1.56,percentage-system differential (derived),99.06,-3.81
+winter,CIN,1897-09-17,No. 2 red winter,No. 2 red winter,95.5,1,94.625,1.56,percentage-system differential (derived),96.185,-0.685
+winter,CIN,1897-09-24,No. 2 red winter,No. 2 red winter,93.0,1,93.625,1.56,percentage-system differential (derived),95.185,-2.185
+winter,CIN,1897-10-15,No. 2 red winter,No. 2 red winter,92.25,1,94.0,1.755,percentage-system differential (derived),95.755,-3.505
+winter,CIN,1897-10-29,No. 2 red winter,No. 2 red winter,95.0,1,96.0,1.755,percentage-system differential (derived),97.755,-2.755
+winter,CIN,1897-11-05,No. 2 red winter,No. 2 red winter,94.0,1,97.0,1.755,percentage-system differential (derived),98.755,-4.755
+winter,CIN,1897-11-26,No. 2 red winter,No. 2 red winter,94.0,1,96.5,1.755,percentage-system differential (derived),98.255,-4.255
+winter,CIN,1897-12-03,No. 2 red winter,No. 2 red winter,94.0,1,95.875,1.755,percentage-system differential (derived),97.63,-3.63
+winter,CIN,1897-12-10,No. 2 red winter,No. 2 red winter,93.0,1,96.5,1.755,percentage-system differential (derived),98.255,-5.255
+winter,CIN,1897-12-17,No. 2 red winter,No. 2 red winter,93.25,1,100.25,1.755,percentage-system differential (derived),102.005,-8.755
+winter,CIN,1897-12-24,No. 2 red winter,No. 2 red winter,93.875,1,99.875,1.755,percentage-system differential (derived),101.63,-7.755
+winter,CIN,1897-12-31,No. 2 red winter,No. 2 red winter,94.75,1,95.75,1.755,percentage-system differential (derived),97.505,-2.755
+winter,CIN,1898-01-07,No. 2 red winter,No. 2 red winter,91.0,1,92.25,1.56,percentage-system differential (derived),93.81,-2.81
+winter,CIN,1898-01-21,No. 2 red winter,No. 2 red winter,94.5,1,92.5,1.56,percentage-system differential (derived),94.06,0.44
+winter,CIN,1898-01-28,No. 2 red winter,No. 2 red winter,95.0,1,97.0,1.56,percentage-system differential (derived),98.56,-3.56
+winter,CIN,1898-02-04,No. 2 red winter,No. 2 red winter,96.25,1,99.0,1.56,percentage-system differential (derived),100.56,-4.31
+winter,CIN,1898-02-18,No. 2 red winter,No. 2 red winter,97.25,1,102.75,1.56,percentage-system differential (derived),104.31,-7.06
+winter,CIN,1898-02-25,No. 2 red winter,No. 2 red winter,99.0,1,103.0,1.56,percentage-system differential (derived),104.56,-5.56
+winter,CIN,1898-03-04,No. 2 red winter,No. 2 red winter,97.25,1,103.0,1.56,percentage-system differential (derived),104.56,-7.31
+winter,CIN,1898-03-11,No. 2 red winter,No. 2 red winter,97.0,1,102.0,1.56,percentage-system differential (derived),103.56,-6.56
+winter,CIN,1898-03-18,No. 2 red winter,No. 2 red winter,97.75,1,101.5,1.56,percentage-system differential (derived),103.06,-5.31
+winter,CIN,1898-03-25,No. 2 red winter,No. 2 red winter,97.5,1,102.125,1.56,percentage-system differential (derived),103.685,-6.185
+winter,CIN,1898-04-01,No. 2 red winter,No. 2 red winter,95.0,1,101.25,1.56,percentage-system differential (derived),102.81,-7.81
+winter,CIN,1898-04-08,No. 2 red winter,No. 2 red winter,94.25,1,103.0,1.56,percentage-system differential (derived),104.56,-10.31
+winter,CIN,1898-04-15,No. 2 red winter,No. 2 red winter,95.75,1,106.75,1.56,percentage-system differential (derived),108.31,-12.56
+winter,CIN,1898-04-22,No. 2 red winter,No. 2 red winter,99.0,1,109.0625,1.56,percentage-system differential (derived),110.6225,-11.6225
+winter,CIN,1898-04-29,No. 2 red winter,No. 2 red winter,107.0,1,117.75,1.56,percentage-system differential (derived),119.31,-12.31
+winter,CIN,1898-05-06,No. 2 red winter,No. 2 red winter,109.0,1,133.5,1.56,percentage-system differential (derived),135.06,-26.06
+winter,CIN,1898-05-13,No. 2 red winter,No. 2 red winter,145.0,1,164.5,1.56,percentage-system differential (derived),166.06,-21.06
+winter,CIN,1898-05-20,No. 2 red winter,No. 2 red winter,126.5,1,142.5,1.56,percentage-system differential (derived),144.06,-17.56
+winter,CIN,1898-05-27,No. 2 red winter,No. 2 red winter,129.0,1,161.0,1.56,percentage-system differential (derived),162.56,-33.56
+winter,CIN,1898-06-03,No. 2 red winter,No. 2 red winter,109.0,1,136.5,1.56,percentage-system differential (derived),138.06,-29.06
+winter,CIN,1898-06-17,No. 2 red winter,No. 2 red winter,86.5,1,83.5,1.56,percentage-system differential (derived),85.06,1.44
+winter,CIN,1898-06-24,No. 2 red winter,No. 2 red winter,78.0,1,82.125,1.56,percentage-system differential (derived),83.685,-5.685
+winter,CIN,1898-07-01,No. 2 red winter,No. 2 red winter,83.5,1,79.25,1.404,percentage-system differential (derived),80.654,2.846
+winter,CIN,1898-07-08,No. 2 red winter,No. 2 red winter,84.5,1,84.0,1.404,percentage-system differential (derived),85.404,-0.904
+winter,CIN,1898-07-15,No. 2 red winter,No. 2 red winter,76.5,1,75.5,1.404,percentage-system differential (derived),76.904,-0.404
+winter,CIN,1898-07-22,No. 2 red winter,No. 2 red winter,75.25,1,78.0,1.404,percentage-system differential (derived),79.404,-4.154
+winter,CIN,1898-07-29,No. 2 red winter,No. 2 red winter,71.5,1,72.5,1.404,percentage-system differential (derived),73.904,-2.404
+winter,CIN,1898-08-05,No. 2 red winter,No. 2 red winter,67.0,1,67.625,1.404,percentage-system differential (derived),69.029,-2.029
+winter,CIN,1898-08-12,No. 2 red winter,No. 2 red winter,73.0,1,72.125,1.404,percentage-system differential (derived),73.529,-0.529
+winter,CIN,1898-08-19,No. 2 red winter,No. 2 red winter,72.0,1,70.75,1.404,percentage-system differential (derived),72.154,-0.154
+winter,CIN,1898-08-26,No. 2 red winter,No. 2 red winter,67.0,1,68.0,1.404,percentage-system differential (derived),69.404,-2.404
+winter,CIN,1898-09-02,No. 2 red winter,No. 2 red winter,67.5,1,69.0,1.404,percentage-system differential (derived),70.404,-2.904
+winter,CIN,1898-09-09,No. 2 red winter,No. 2 red winter,64.75,1,64.0,1.404,percentage-system differential (derived),65.404,-0.654
+winter,CIN,1898-09-16,No. 2 red winter,No. 2 red winter,65.5,1,65.5,1.404,percentage-system differential (derived),66.904,-1.404
+winter,CIN,1898-09-23,No. 2 red winter,No. 2 red winter,68.0,1,65.9375,1.404,percentage-system differential (derived),67.3415,0.6585
+winter,CIN,1898-09-30,No. 2 red winter,No. 2 red winter,70.0,1,66.75,1.404,percentage-system differential (derived),68.154,1.846
+winter,CIN,1898-10-07,No. 2 red winter,No. 2 red winter,66.0,1,63.0,1.404,percentage-system differential (derived),64.404,1.596
+winter,CIN,1898-10-14,No. 2 red winter,No. 2 red winter,67.75,1,65.5,1.404,percentage-system differential (derived),66.904,0.846
+winter,CIN,1898-10-21,No. 2 red winter,No. 2 red winter,68.5,1,67.125,1.404,percentage-system differential (derived),68.529,-0.029
+winter,CIN,1898-10-28,No. 2 red winter,No. 2 red winter,70.0,1,69.0,1.404,percentage-system differential (derived),70.404,-0.404
+winter,CIN,1898-11-04,No. 2 red winter,No. 2 red winter,68.0,1,68.25,1.404,percentage-system differential (derived),69.654,-1.654
+winter,CIN,1898-12-23,No. 2 red winter,No. 2 red winter,69.0,1,69.0,1.56,percentage-system differential (derived),70.56,-1.56
+winter,CIN,1899-02-03,No. 2 red winter,No. 2 red winter,75.75,1,72.5,1.365,percentage-system differential (derived),73.865,1.885
+winter,CIN,1899-03-03,No. 2 red winter,No. 2 red winter,75.0,1,73.0625,1.365,percentage-system differential (derived),74.4275,0.5725
+winter,CIN,1899-03-10,No. 2 red winter,No. 2 red winter,74.25,1,72.0,1.365,percentage-system differential (derived),73.365,0.885
+winter,CIN,1899-04-07,No. 2 red winter,No. 2 red winter,72.75,1,73.6875,1.365,percentage-system differential (derived),75.0525,-2.3025
+winter,CIN,1899-04-14,No. 2 red winter,No. 2 red winter,73.0,1,72.0,1.365,percentage-system differential (derived),73.365,-0.365
+winter,CIN,1899-05-05,No. 2 red winter,No. 2 red winter,72.0,1,74.5,1.326,percentage-system differential (derived),75.826,-3.826
+winter,CIN,1899-05-19,No. 2 red winter,No. 2 red winter,71.0,1,74.25,1.326,percentage-system differential (derived),75.576,-4.576
+winter,CIN,1899-05-26,No. 2 red winter,No. 2 red winter,73.75,1,77.25,1.326,percentage-system differential (derived),78.576,-4.826
+winter,CIN,1899-06-02,No. 2 red winter,No. 2 red winter,75.75,1,77.375,1.326,percentage-system differential (derived),78.701,-2.951
+winter,CIN,1899-06-09,No. 2 red winter,No. 2 red winter,75.0,1,77.5,1.326,percentage-system differential (derived),78.826,-3.826
+winter,CIN,1899-06-16,No. 2 red winter,No. 2 red winter,74.25,1,76.125,1.326,percentage-system differential (derived),77.451,-3.201
+winter,CIN,1899-06-23,No. 2 red winter,No. 2 red winter,74.25,1,76.75,1.326,percentage-system differential (derived),78.076,-3.826
+winter,CIN,1899-06-30,No. 2 red winter,No. 2 red winter,73.0,1,73.75,1.326,percentage-system differential (derived),75.076,-2.076
+winter,CIN,1899-07-07,No. 2 red winter,No. 2 red winter,72.0,1,75.375,1.326,percentage-system differential (derived),76.701,-4.701
+winter,CIN,1899-07-21,No. 2 red winter,No. 2 red winter,70.0,1,72.0,1.326,percentage-system differential (derived),73.326,-3.326
+winter,CIN,1899-07-28,No. 2 red winter,No. 2 red winter,69.0,1,71.25,1.326,percentage-system differential (derived),72.576,-3.576
+winter,CIN,1899-08-04,No. 2 red winter,No. 2 red winter,68.75,1,70.9375,1.326,percentage-system differential (derived),72.2635,-3.5135
+winter,CIN,1899-08-18,No. 2 red winter,No. 2 red winter,70.5,1,71.875,1.326,percentage-system differential (derived),73.201,-2.701
+winter,CIN,1899-08-25,No. 2 red winter,No. 2 red winter,71.0,1,72.5,1.326,percentage-system differential (derived),73.826,-2.826
+winter,CIN,1899-09-22,No. 2 red winter,No. 2 red winter,69.25,1,71.0625,1.56,percentage-system differential (derived),72.6225,-3.3725
+winter,CIN,1899-09-29,No. 2 red winter,No. 2 red winter,71.75,1,73.5,1.56,percentage-system differential (derived),75.06,-3.31
+winter,CIN,1899-10-06,No. 2 red winter,No. 2 red winter,73.25,1,72.875,1.56,percentage-system differential (derived),74.435,-1.185
+winter,CIN,1899-10-13,No. 2 red winter,No. 2 red winter,71.625,1,72.5625,1.56,percentage-system differential (derived),74.1225,-2.4975
+winter,CIN,1899-10-20,No. 2 red winter,No. 2 red winter,71.0,1,71.875,1.56,percentage-system differential (derived),73.435,-2.435
+winter,CIN,1900-01-19,No. 2 red winter,No. 2 red winter,71.25,1,66.75,1.716,percentage-system differential (derived),68.466,2.784
+winter,CIN,1900-05-11,No. 2 red winter,No. 2 red winter,74.0,1,70.6875,1.17,percentage-system differential (derived),71.8575,2.1425
+winter,CIN,1900-07-13,No. 2 red winter,No. 2 red winter,78.5,1,78.75,1.17,percentage-system differential (derived),79.92,-1.42
+winter,CIN,1900-07-20,No. 2 red winter,No. 2 red winter,77.0,1,78.0625,1.17,percentage-system differential (derived),79.2325,-2.2325
+winter,CIN,1900-07-27,No. 2 red winter,No. 2 red winter,76.0,1,77.5,1.17,percentage-system differential (derived),78.67,-2.67
+winter,CIN,1900-08-03,No. 2 red winter,No. 2 red winter,76.0,1,76.875,1.17,percentage-system differential (derived),78.045,-2.045
+winter,CIN,1900-08-10,No. 2 red winter,No. 2 red winter,76.25,1,77.0,1.17,percentage-system differential (derived),78.17,-1.92
+winter,CIN,1900-08-17,No. 2 red winter,No. 2 red winter,72.75,1,76.5625,1.17,percentage-system differential (derived),77.7325,-4.9825
+winter,CIN,1900-08-24,No. 2 red winter,No. 2 red winter,71.25,1,74.25,1.17,percentage-system differential (derived),75.42,-4.17
+winter,CIN,1900-08-31,No. 2 red winter,No. 2 red winter,73.0,1,75.5,1.17,percentage-system differential (derived),76.67,-3.67
+winter,CIN,1900-09-07,No. 2 red winter,No. 2 red winter,75.0,1,75.5,1.17,percentage-system differential (derived),76.67,-1.67
+winter,CIN,1900-09-14,No. 2 red winter,No. 2 red winter,75.5,1,76.25,1.17,percentage-system differential (derived),77.42,-1.92
+winter,CIN,1900-09-21,No. 2 red winter,No. 2 red winter,76.5,1,77.875,1.17,percentage-system differential (derived),79.045,-2.545
+winter,CIN,1900-09-28,No. 2 red winter,No. 2 red winter,78.0,1,78.0,1.17,percentage-system differential (derived),79.17,-1.17
+winter,CIN,1900-10-05,No. 2 red winter,No. 2 red winter,78.25,1,77.75,1.17,percentage-system differential (derived),78.92,-0.67
+winter,CIN,1900-10-12,No. 2 red winter,No. 2 red winter,78.75,1,75.75,1.17,percentage-system differential (derived),76.92,1.83
+winter,CIN,1900-10-26,No. 2 red winter,No. 2 red winter,75.25,1,75.75,1.17,percentage-system differential (derived),76.92,-1.67
+winter,CIN,1900-11-02,No. 2 red winter,No. 2 red winter,75.0,1,74.125,1.365,percentage-system differential (derived),75.49,-0.49
+winter,CIN,1900-11-16,No. 2 red winter,No. 2 red winter,76.5,1,75.5,1.365,percentage-system differential (derived),76.865,-0.365
+winter,STL,1891-01-02,No. 2 red winter,No. 2 red winter,93.125,1,92.125,2.4,percentage-system differential (derived),89.725,3.4
+winter,STL,1891-01-09,No. 2 red winter,No. 2 red winter,93.9792,6,91.0,2.4,percentage-system differential (derived),88.6,5.3792
+winter,STL,1891-01-16,No. 2 red winter,No. 2 red winter,94.5208,6,92.8125,2.4,percentage-system differential (derived),90.4125,4.1083
+winter,STL,1891-01-23,No. 2 red winter,No. 2 red winter,93.0104,6,91.5,2.4,percentage-system differential (derived),89.1,3.9104
+winter,STL,1891-01-30,No. 2 red winter,No. 2 red winter,96.875,6,95.0,2.4,percentage-system differential (derived),92.6,4.275
+winter,STL,1891-02-06,No. 2 red winter,No. 2 red winter,99.7396,6,97.5,2.4,percentage-system differential (derived),95.1,4.6396
+winter,STL,1891-02-13,No. 2 red winter,No. 2 red winter,96.8125,6,96.5,2.4,percentage-system differential (derived),94.1,2.7125
+winter,STL,1891-02-20,No. 2 red winter,No. 2 red winter,96.5312,6,96.875,2.4,percentage-system differential (derived),94.475,2.0563
+winter,STL,1891-02-27,No. 2 red winter,No. 2 red winter,96.9688,4,96.0,2.4,percentage-system differential (derived),93.6,3.3688
+winter,STL,1891-03-06,No. 2 red winter,No. 2 red winter,98.3438,6,97.625,2.4,percentage-system differential (derived),95.225,3.1188
+winter,STL,1891-03-13,No. 2 red winter,No. 2 red winter,101.4062,6,101.0,2.4,percentage-system differential (derived),98.6,2.8063
+winter,STL,1891-03-20,No. 2 red winter,No. 2 red winter,100.625,6,100.75,2.4,percentage-system differential (derived),98.35,2.275
+winter,STL,1891-03-27,No. 2 red winter,No. 2 red winter,102.725,5,103.125,2.4,percentage-system differential (derived),100.725,2.0
+winter,STL,1891-04-03,No. 2 red winter,No. 2 red winter,103.9375,6,103.8125,2.4,percentage-system differential (derived),101.4125,2.525
+winter,STL,1891-04-10,No. 2 red winter,No. 2 red winter,104.7188,6,103.875,2.4,percentage-system differential (derived),101.475,3.2438
+winter,STL,1891-04-17,No. 2 red winter,No. 2 red winter,107.0,6,106.375,2.4,percentage-system differential (derived),103.975,3.025
+winter,STL,1891-04-24,No. 2 red winter,No. 2 red winter,110.9375,6,113.5,2.4,percentage-system differential (derived),111.1,-0.1625
+winter,STL,1891-05-01,No. 2 red winter,No. 2 red winter,107.1667,6,110.0,2.4,percentage-system differential (derived),107.6,-0.4333
+winter,STL,1891-05-08,No. 2 red winter,No. 2 red winter,102.8125,6,104.0,2.4,percentage-system differential (derived),101.6,1.2125
+winter,STL,1891-05-15,No. 2 red winter,No. 2 red winter,103.0417,6,105.5,2.4,percentage-system differential (derived),103.1,-0.0583
+winter,STL,1891-05-22,No. 2 red winter,No. 2 red winter,103.6667,6,105.5,2.4,percentage-system differential (derived),103.1,0.5667
+winter,STL,1891-05-29,No. 2 red winter,No. 2 red winter,102.9583,6,104.25,2.4,percentage-system differential (derived),101.85,1.1083
+winter,STL,1891-06-05,No. 2 red winter,No. 2 red winter,100.5375,5,102.5,2.4,percentage-system differential (derived),100.1,0.4375
+winter,STL,1891-06-12,No. 2 red winter,No. 2 red winter,98.6458,6,99.375,2.4,percentage-system differential (derived),96.975,1.6708
+winter,STL,1891-06-19,No. 2 red winter,No. 2 red winter,99.5625,6,98.5,2.4,percentage-system differential (derived),96.1,3.4625
+winter,STL,1891-06-26,No. 2 red winter,No. 2 red winter,99.1458,6,97.875,2.4,percentage-system differential (derived),95.475,3.6708
+winter,STL,1891-07-03,No. 2 red winter,No. 2 red winter,90.1667,6,93.0,2.4,percentage-system differential (derived),90.6,-0.4333
+winter,STL,1891-07-10,No. 2 red winter,No. 2 red winter,88.0625,5,94.0,2.4,percentage-system differential (derived),91.6,-3.5375
+winter,STL,1891-07-17,No. 2 red winter,No. 2 red winter,85.6771,6,89.5,2.4,percentage-system differential (derived),87.1,-1.4229
+winter,STL,1891-07-24,No. 2 red winter,No. 2 red winter,84.4271,6,87.75,2.4,percentage-system differential (derived),85.35,-0.9229
+winter,STL,1891-07-31,No. 2 red winter,No. 2 red winter,85.0729,6,89.5,2.4,percentage-system differential (derived),87.1,-2.0271
+winter,STL,1891-08-07,No. 2 red winter,No. 2 red winter,85.4583,6,88.75,2.4,percentage-system differential (derived),86.35,-0.8917
+winter,STL,1891-08-14,No. 2 red winter,No. 2 red winter,89.7396,6,94.5,2.4,percentage-system differential (derived),92.1,-2.3604
+winter,STL,1891-08-21,No. 2 red winter,No. 2 red winter,100.0,6,103.625,2.4,percentage-system differential (derived),101.225,-1.225
+winter,STL,1891-08-28,No. 2 red winter,No. 2 red winter,99.25,6,102.5,2.4,percentage-system differential (derived),100.1,-0.85
+winter,STL,1891-09-04,No. 2 red winter,No. 2 red winter,97.0729,6,98.875,2.4,percentage-system differential (derived),96.475,0.5979
+winter,STL,1891-09-11,No. 2 red winter,No. 2 red winter,94.175,5,94.5,2.4,percentage-system differential (derived),92.1,2.075
+winter,STL,1891-09-18,No. 2 red winter,No. 2 red winter,94.4583,6,95.25,2.4,percentage-system differential (derived),92.85,1.6083
+winter,STL,1891-09-25,No. 2 red winter,No. 2 red winter,95.4688,6,96.875,2.4,percentage-system differential (derived),94.475,0.9938
+winter,STL,1891-10-02,No. 2 red winter,No. 2 red winter,94.0729,6,95.125,2.4,percentage-system differential (derived),92.725,1.3479
+winter,STL,1891-10-09,No. 2 red winter,No. 2 red winter,95.3625,5,97.0,2.4,percentage-system differential (derived),94.6,0.7625
+winter,STL,1891-10-16,No. 2 red winter,No. 2 red winter,95.5521,6,98.0,2.4,percentage-system differential (derived),95.6,-0.0479
+winter,STL,1891-10-23,No. 2 red winter,No. 2 red winter,93.1875,6,95.125,2.4,percentage-system differential (derived),92.725,0.4625
+winter,STL,1891-10-30,No. 2 red winter,No. 2 red winter,92.4688,6,94.875,2.4,percentage-system differential (derived),92.475,-0.0062
+winter,STL,1891-11-06,No. 2 red winter,No. 2 red winter,93.1,5,95.625,2.4,percentage-system differential (derived),93.225,-0.125
+winter,STL,1891-11-13,No. 2 red winter,No. 2 red winter,94.3438,6,96.25,2.4,percentage-system differential (derived),93.85,0.4938
+winter,STL,1891-11-20,No. 2 red winter,No. 2 red winter,92.0208,6,93.875,2.4,percentage-system differential (derived),91.475,0.5458
+winter,STL,1891-11-27,No. 2 red winter,No. 2 red winter,93.2875,5,93.625,2.4,percentage-system differential (derived),91.225,2.0625
+winter,STL,1891-12-04,No. 2 red winter,No. 2 red winter,93.4479,6,91.25,2.4,percentage-system differential (derived),88.85,4.5979
+winter,STL,1891-12-11,No. 2 red winter,No. 2 red winter,94.5833,6,91.875,2.4,percentage-system differential (derived),89.475,5.1083
+winter,STL,1891-12-18,No. 2 red winter,No. 2 red winter,93.2917,6,92.125,2.4,percentage-system differential (derived),89.725,3.5667
+winter,STL,1891-12-25,No. 2 red winter,No. 2 red winter,92.875,5,91.125,2.4,percentage-system differential (derived),88.725,4.15
+winter,STL,1892-01-01,No. 2 red winter,No. 2 red winter,91.5938,4,91.125,2.4,percentage-system differential (derived),88.725,2.8688
+winter,STL,1892-01-08,No. 2 red winter,No. 2 red winter,90.0208,6,90.625,2.4,percentage-system differential (derived),88.225,1.7958
+winter,STL,1892-01-15,No. 2 red winter,No. 2 red winter,88.0729,6,88.75,2.4,percentage-system differential (derived),86.35,1.7229
+winter,STL,1892-01-22,No. 2 red winter,No. 2 red winter,89.4583,6,89.5,2.4,percentage-system differential (derived),87.1,2.3583
+winter,STL,1892-01-29,No. 2 red winter,No. 2 red winter,89.0938,6,90.0,2.4,percentage-system differential (derived),87.6,1.4938
+winter,STL,1892-02-05,No. 2 red winter,No. 2 red winter,88.0625,6,89.0,2.4,percentage-system differential (derived),86.6,1.4625
+winter,STL,1892-02-12,No. 2 red winter,No. 2 red winter,89.3333,6,90.5,2.4,percentage-system differential (derived),88.1,1.2333
+winter,STL,1892-02-19,No. 2 red winter,No. 2 red winter,92.3438,6,93.0,2.4,percentage-system differential (derived),90.6,1.7438
+winter,STL,1892-02-26,No. 2 red winter,No. 2 red winter,93.9125,5,94.75,2.4,percentage-system differential (derived),92.35,1.5625
+winter,STL,1892-03-04,No. 2 red winter,No. 2 red winter,92.5417,6,92.75,2.4,percentage-system differential (derived),90.35,2.1917
+winter,STL,1892-03-11,No. 2 red winter,No. 2 red winter,90.8229,6,91.875,2.4,percentage-system differential (derived),89.475,1.3479
+winter,STL,1892-03-18,No. 2 red winter,No. 2 red winter,88.6354,6,87.875,2.4,percentage-system differential (derived),85.475,3.1604
+winter,STL,1892-03-25,No. 2 red winter,No. 2 red winter,86.5521,6,86.75,2.4,percentage-system differential (derived),84.35,2.2021
+winter,STL,1892-04-01,No. 2 red winter,No. 2 red winter,84.3542,6,84.1875,2.4,percentage-system differential (derived),81.7875,2.5667
+winter,STL,1892-04-08,No. 2 red winter,No. 2 red winter,87.1146,6,83.0,2.4,percentage-system differential (derived),80.6,6.5146
+winter,STL,1892-04-15,No. 2 red winter,No. 2 red winter,86.0375,5,86.625,2.4,percentage-system differential (derived),84.225,1.8125
+winter,STL,1892-04-22,No. 2 red winter,No. 2 red winter,85.0729,6,86.0,2.4,percentage-system differential (derived),83.6,1.4729
+winter,STL,1892-04-29,No. 2 red winter,No. 2 red winter,86.0625,6,87.25,2.4,percentage-system differential (derived),84.85,1.2125
+winter,STL,1892-05-06,No. 2 red winter,No. 2 red winter,84.5938,6,86.625,2.4,percentage-system differential (derived),84.225,0.3688
+winter,STL,1892-05-13,No. 2 red winter,No. 2 red winter,86.1354,6,86.0,1.92,percentage-system differential (derived),84.08,2.0554
+winter,STL,1892-05-20,No. 2 red winter,No. 2 red winter,86.8958,6,88.0,1.92,percentage-system differential (derived),86.08,0.8158
+winter,STL,1892-05-27,No. 2 red winter,No. 2 red winter,88.125,6,89.75,1.92,percentage-system differential (derived),87.83,0.295
+winter,STL,1892-06-03,No. 2 red winter,No. 2 red winter,87.1,5,88.5,1.92,percentage-system differential (derived),86.58,0.52
+winter,STL,1892-06-10,No. 2 red winter,No. 2 red winter,86.5417,6,87.5,1.92,percentage-system differential (derived),85.58,0.9617
+winter,STL,1892-06-17,No. 2 red winter,No. 2 red winter,81.1875,6,81.25,2.16,percentage-system differential (derived),79.09,2.0975
+winter,STL,1892-06-24,No. 2 red winter,No. 2 red winter,78.75,6,80.1875,2.16,percentage-system differential (derived),78.0275,0.7225
+winter,STL,1892-07-01,No. 2 red winter,No. 2 red winter,77.25,6,80.5,2.16,percentage-system differential (derived),78.34,-1.09
+winter,STL,1892-07-08,No. 2 red winter,No. 2 red winter,77.125,5,79.5,2.16,percentage-system differential (derived),77.34,-0.215
+winter,STL,1892-07-15,No. 2 red winter,No. 2 red winter,76.6042,6,78.125,2.16,percentage-system differential (derived),75.965,0.6392
+winter,STL,1892-07-22,No. 2 red winter,No. 2 red winter,79.4583,6,79.125,2.16,percentage-system differential (derived),76.965,2.4933
+winter,STL,1892-07-29,No. 2 red winter,No. 2 red winter,78.2917,6,78.375,2.16,percentage-system differential (derived),76.215,2.0767
+winter,STL,1892-08-05,No. 2 red winter,No. 2 red winter,74.375,6,78.0,2.16,percentage-system differential (derived),75.84,-1.465
+winter,STL,1892-08-12,No. 2 red winter,No. 2 red winter,73.8229,6,78.5625,2.16,percentage-system differential (derived),76.4025,-2.5796
+winter,STL,1892-08-19,No. 2 red winter,No. 2 red winter,72.2604,6,76.875,2.16,percentage-system differential (derived),74.715,-2.4546
+winter,STL,1892-08-26,No. 2 red winter,No. 2 red winter,70.5729,6,75.625,2.16,percentage-system differential (derived),73.465,-2.8921
+winter,STL,1892-09-02,No. 2 red winter,No. 2 red winter,70.1042,6,75.25,2.16,percentage-system differential (derived),73.09,-2.9858
+winter,STL,1892-09-09,No. 2 red winter,No. 2 red winter,68.5875,5,73.125,2.16,percentage-system differential (derived),70.965,-2.3775
+winter,STL,1892-09-16,No. 2 red winter,No. 2 red winter,68.7708,6,73.125,2.16,percentage-system differential (derived),70.965,-2.1942
+winter,STL,1892-09-23,No. 2 red winter,No. 2 red winter,68.6562,6,73.0625,2.16,percentage-system differential (derived),70.9025,-2.2463
+winter,STL,1892-09-30,No. 2 red winter,No. 2 red winter,69.7708,6,73.875,2.16,percentage-system differential (derived),71.715,-1.9442
+winter,STL,1892-10-07,No. 2 red winter,No. 2 red winter,69.5125,5,73.625,2.16,percentage-system differential (derived),71.465,-1.9525
+winter,STL,1892-10-14,No. 2 red winter,No. 2 red winter,69.8229,6,73.875,2.4,percentage-system differential (derived),71.475,-1.6521
+winter,STL,1892-10-21,No. 2 red winter,No. 2 red winter,68.7031,4,72.875,2.4,percentage-system differential (derived),70.475,-1.7719
+winter,STL,1892-10-28,No. 2 red winter,No. 2 red winter,66.375,6,71.125,2.4,percentage-system differential (derived),68.725,-2.35
+winter,STL,1892-11-04,No. 2 red winter,No. 2 red winter,65.5417,6,70.5,2.4,percentage-system differential (derived),68.1,-2.5583
+winter,STL,1892-11-11,No. 2 red winter,No. 2 red winter,66.775,5,71.75,2.4,percentage-system differential (derived),69.35,-2.575
+winter,STL,1892-11-18,No. 2 red winter,No. 2 red winter,67.8438,6,72.25,2.4,percentage-system differential (derived),69.85,-2.0062
+winter,STL,1892-11-25,No. 2 red winter,No. 2 red winter,68.2625,5,72.25,2.4,percentage-system differential (derived),69.85,-1.5875
+winter,STL,1892-12-02,No. 2 red winter,No. 2 red winter,68.4688,6,71.75,2.4,percentage-system differential (derived),69.35,-0.8812
+winter,STL,1892-12-09,No. 2 red winter,No. 2 red winter,68.2396,6,71.75,2.4,percentage-system differential (derived),69.35,-1.1104
+winter,STL,1892-12-16,No. 2 red winter,No. 2 red winter,67.2812,6,72.125,2.4,percentage-system differential (derived),69.725,-2.4437
+winter,STL,1892-12-23,No. 2 red winter,No. 2 red winter,65.5938,6,71.0,2.4,percentage-system differential (derived),68.6,-3.0062
+winter,STL,1892-12-30,No. 2 red winter,No. 2 red winter,67.0,4,72.25,2.4,percentage-system differential (derived),69.85,-2.85
+winter,STL,1893-01-06,No. 2 red winter,No. 2 red winter,67.8375,5,72.25,2.4,percentage-system differential (derived),69.85,-2.0125
+winter,STL,1893-01-13,No. 2 red winter,No. 2 red winter,68.6146,6,74.125,2.4,percentage-system differential (derived),71.725,-3.1104
+winter,STL,1893-01-20,No. 2 red winter,No. 2 red winter,69.8646,6,75.625,2.4,percentage-system differential (derived),73.225,-3.3604
+winter,STL,1893-01-27,No. 2 red winter,No. 2 red winter,68.4688,6,73.375,2.4,percentage-system differential (derived),70.975,-2.5062
+winter,STL,1893-02-03,No. 2 red winter,No. 2 red winter,68.25,6,73.5,2.4,percentage-system differential (derived),71.1,-2.85
+winter,STL,1893-02-10,No. 2 red winter,No. 2 red winter,69.2188,6,74.5625,2.4,percentage-system differential (derived),72.1625,-2.9437
+winter,STL,1893-02-17,No. 2 red winter,No. 2 red winter,68.9896,6,74.25,2.4,percentage-system differential (derived),71.85,-2.8604
+winter,STL,1893-02-24,No. 2 red winter,No. 2 red winter,67.5875,5,73.125,2.4,percentage-system differential (derived),70.725,-3.1375
+winter,STL,1893-03-03,No. 2 red winter,No. 2 red winter,67.5729,6,73.625,2.4,percentage-system differential (derived),71.225,-3.6521
+winter,STL,1893-03-10,No. 2 red winter,No. 2 red winter,67.0104,6,73.6875,2.4,percentage-system differential (derived),71.2875,-4.2771
+winter,STL,1893-03-17,No. 2 red winter,No. 2 red winter,64.5625,6,72.875,2.4,percentage-system differential (derived),70.475,-5.9125
+winter,STL,1893-03-24,No. 2 red winter,No. 2 red winter,63.8646,6,73.375,2.4,percentage-system differential (derived),70.975,-7.1104
+winter,STL,1893-03-31,No. 2 red winter,No. 2 red winter,63.9375,5,75.5,2.4,percentage-system differential (derived),73.1,-9.1625
+winter,STL,1893-04-07,No. 2 red winter,No. 2 red winter,66.3125,5,75.5,2.4,percentage-system differential (derived),73.1,-6.7875
+winter,STL,1893-04-14,No. 2 red winter,No. 2 red winter,67.5104,6,81.75,2.4,percentage-system differential (derived),79.35,-11.8396
+winter,STL,1893-04-21,No. 2 red winter,No. 2 red winter,64.4271,6,74.5,2.4,percentage-system differential (derived),72.1,-7.6729
+winter,STL,1893-04-28,No. 2 red winter,No. 2 red winter,65.125,6,71.5,2.4,percentage-system differential (derived),69.1,-3.975
+winter,STL,1893-05-05,No. 2 red winter,No. 2 red winter,66.2083,6,71.5,2.4,percentage-system differential (derived),69.1,-2.8917
+winter,STL,1893-05-12,No. 2 red winter,No. 2 red winter,70.3958,6,74.25,2.4,percentage-system differential (derived),71.85,-1.4542
+winter,STL,1893-05-19,No. 2 red winter,No. 2 red winter,69.375,6,71.1875,2.4,percentage-system differential (derived),68.7875,0.5875
+winter,STL,1893-05-26,No. 2 red winter,No. 2 red winter,67.5104,6,71.0,2.4,percentage-system differential (derived),68.6,-1.0896
+winter,STL,1893-06-02,No. 2 red winter,No. 2 red winter,66.0125,5,68.9375,2.4,percentage-system differential (derived),66.5375,-0.525
+winter,STL,1893-06-09,No. 2 red winter,No. 2 red winter,63.4792,6,64.25,2.4,percentage-system differential (derived),61.85,1.6292
+winter,STL,1893-06-16,No. 2 red winter,No. 2 red winter,63.1146,6,65.375,2.4,percentage-system differential (derived),62.975,0.1396
+winter,STL,1893-06-23,No. 2 red winter,No. 2 red winter,61.5104,6,65.1875,2.4,percentage-system differential (derived),62.7875,-1.2771
+winter,STL,1893-06-30,No. 2 red winter,No. 2 red winter,60.7708,6,64.9375,2.4,percentage-system differential (derived),62.5375,-1.7667
+winter,STL,1893-07-07,No. 2 red winter,No. 2 red winter,62.0469,4,65.0,2.4,percentage-system differential (derived),62.6,-0.5531
+winter,STL,1893-07-14,No. 2 red winter,No. 2 red winter,62.3646,6,65.5625,2.4,percentage-system differential (derived),63.1625,-0.7979
+winter,STL,1893-07-21,No. 2 red winter,No. 2 red winter,58.8438,6,64.375,2.4,percentage-system differential (derived),61.975,-3.1313
+winter,STL,1893-07-28,No. 2 red winter,No. 2 red winter,58.5938,6,62.5,2.4,percentage-system differential (derived),60.1,-1.5063
+winter,STL,1893-08-04,No. 2 red winter,No. 2 red winter,55.1979,6,57.375,2.4,percentage-system differential (derived),54.975,0.2229
+winter,STL,1893-08-11,No. 2 red winter,No. 2 red winter,56.9896,6,59.5,2.4,percentage-system differential (derived),57.1,-0.1104
+winter,STL,1893-08-18,No. 2 red winter,No. 2 red winter,59.0417,6,62.0,2.4,percentage-system differential (derived),59.6,-0.5583
+winter,STL,1893-08-25,No. 2 red winter,No. 2 red winter,58.25,6,61.375,2.4,percentage-system differential (derived),58.975,-0.725
+winter,STL,1893-09-01,No. 2 red winter,No. 2 red winter,58.9583,6,62.4375,2.4,percentage-system differential (derived),60.0375,-1.0792
+winter,STL,1893-09-08,No. 2 red winter,No. 2 red winter,60.55,5,64.5,2.4,percentage-system differential (derived),62.1,-1.55
+winter,STL,1893-09-15,No. 2 red winter,No. 2 red winter,62.6771,6,67.25,2.4,percentage-system differential (derived),64.85,-2.1729
+winter,STL,1893-09-22,No. 2 red winter,No. 2 red winter,62.9479,6,67.875,2.4,percentage-system differential (derived),65.475,-2.5271
+winter,STL,1893-09-29,No. 2 red winter,No. 2 red winter,61.9271,6,66.3125,2.4,percentage-system differential (derived),63.9125,-1.9854
+winter,STL,1893-10-06,No. 2 red winter,No. 2 red winter,62.475,5,65.5,2.4,percentage-system differential (derived),63.1,-0.625
+winter,STL,1893-10-13,No. 2 red winter,No. 2 red winter,60.75,6,63.6875,2.4,percentage-system differential (derived),61.2875,-0.5375
+winter,STL,1893-10-20,No. 2 red winter,No. 2 red winter,58.6771,6,62.125,2.4,percentage-system differential (derived),59.725,-1.0479
+winter,STL,1893-10-27,No. 2 red winter,No. 2 red winter,58.9896,6,62.625,2.4,percentage-system differential (derived),60.225,-1.2354
+winter,STL,1893-11-03,No. 2 red winter,No. 2 red winter,59.3958,6,64.0,2.4,percentage-system differential (derived),61.6,-2.2042
+winter,STL,1893-11-10,No. 2 red winter,No. 2 red winter,57.7,5,61.5,2.4,percentage-system differential (derived),59.1,-1.4
+winter,STL,1893-11-17,No. 2 red winter,No. 2 red winter,56.6875,6,61.5625,2.4,percentage-system differential (derived),59.1625,-2.475
+winter,STL,1893-11-24,No. 2 red winter,No. 2 red winter,56.1771,6,61.0,2.4,percentage-system differential (derived),58.6,-2.4229
+winter,STL,1893-12-01,No. 2 red winter,No. 2 red winter,58.7625,5,62.8125,2.4,percentage-system differential (derived),60.4125,-1.65
+winter,STL,1893-12-08,No. 2 red winter,No. 2 red winter,59.8646,6,63.5625,1.92,percentage-system differential (derived),61.6425,-1.7779
+winter,STL,1893-12-15,No. 2 red winter,No. 2 red winter,59.0208,6,63.0,1.92,percentage-system differential (derived),61.08,-2.0592
+winter,STL,1893-12-22,No. 2 red winter,No. 2 red winter,58.0104,6,61.875,1.68,percentage-system differential (derived),60.195,-2.1846
+winter,STL,1893-12-29,No. 2 red winter,No. 2 red winter,56.9375,4,60.4375,1.44,percentage-system differential (derived),58.9975,-2.06
+winter,STL,1894-01-05,No. 2 red winter,No. 2 red winter,57.775,5,62.0,2.4,percentage-system differential (derived),59.6,-1.825
+winter,STL,1894-01-12,No. 2 red winter,No. 2 red winter,59.0,6,63.0,2.4,percentage-system differential (derived),60.6,-1.6
+winter,STL,1894-01-19,No. 2 red winter,No. 2 red winter,56.6354,6,61.125,2.4,percentage-system differential (derived),58.725,-2.0896
+winter,STL,1894-01-26,No. 2 red winter,No. 2 red winter,56.4375,6,60.125,2.4,percentage-system differential (derived),57.725,-1.2875
+winter,STL,1894-02-02,No. 2 red winter,No. 2 red winter,56.3333,6,60.0625,2.4,percentage-system differential (derived),57.6625,-1.3292
+winter,STL,1894-02-09,No. 2 red winter,No. 2 red winter,55.3125,5,59.5,2.4,percentage-system differential (derived),57.1,-1.7875
+winter,STL,1894-02-16,No. 2 red winter,No. 2 red winter,52.6979,6,56.0,2.4,percentage-system differential (derived),53.6,-0.9021
+winter,STL,1894-02-23,No. 2 red winter,No. 2 red winter,53.975,5,56.625,2.4,percentage-system differential (derived),54.225,-0.25
+winter,STL,1894-03-02,No. 2 red winter,No. 2 red winter,54.7292,6,57.625,1.92,percentage-system differential (derived),55.705,-0.9758
+winter,STL,1894-03-09,No. 2 red winter,No. 2 red winter,54.6042,6,57.875,1.92,percentage-system differential (derived),55.955,-1.3508
+winter,STL,1894-03-16,No. 2 red winter,No. 2 red winter,53.7396,6,57.75,1.92,percentage-system differential (derived),55.83,-2.0904
+winter,STL,1894-03-23,No. 2 red winter,No. 2 red winter,53.325,5,57.0,1.92,percentage-system differential (derived),55.08,-1.755
+winter,STL,1894-03-30,No. 2 red winter,No. 2 red winter,54.5938,6,58.0,1.92,percentage-system differential (derived),56.08,-1.4862
+winter,STL,1894-04-06,No. 2 red winter,No. 2 red winter,57.2812,6,61.5,1.92,percentage-system differential (derived),59.58,-2.2987
+winter,STL,1894-04-13,No. 2 red winter,No. 2 red winter,56.3125,6,60.9375,1.92,percentage-system differential (derived),59.0175,-2.705
+winter,STL,1894-04-20,No. 2 red winter,No. 2 red winter,54.8021,6,59.875,1.92,percentage-system differential (derived),57.955,-3.1529
+winter,STL,1894-04-27,No. 2 red winter,No. 2 red winter,53.7292,6,58.75,1.92,percentage-system differential (derived),56.83,-3.1008
+winter,STL,1894-05-04,No. 2 red winter,No. 2 red winter,53.7917,6,58.125,1.92,percentage-system differential (derived),56.205,-2.4133
+winter,STL,1894-05-11,No. 2 red winter,No. 2 red winter,53.5521,6,57.5,1.92,percentage-system differential (derived),55.58,-2.0279
+winter,STL,1894-05-18,No. 2 red winter,No. 2 red winter,51.6354,6,55.375,1.92,percentage-system differential (derived),53.455,-1.8196
+winter,STL,1894-05-25,No. 2 red winter,No. 2 red winter,51.8125,6,55.75,1.92,percentage-system differential (derived),53.83,-2.0175
+winter,STL,1894-06-01,No. 2 red winter,No. 2 red winter,51.1875,5,54.9375,1.92,percentage-system differential (derived),53.0175,-1.83
+winter,STL,1894-06-08,No. 2 red winter,No. 2 red winter,53.1458,6,56.6875,1.92,percentage-system differential (derived),54.7675,-1.6217
+winter,STL,1894-06-15,No. 2 red winter,No. 2 red winter,55.6667,6,59.0625,1.92,percentage-system differential (derived),57.1425,-1.4758
+winter,STL,1894-06-22,No. 2 red winter,No. 2 red winter,56.2396,6,58.75,1.92,percentage-system differential (derived),56.83,-0.5904
+winter,STL,1894-06-29,No. 2 red winter,No. 2 red winter,56.0312,6,59.0625,1.92,percentage-system differential (derived),57.1425,-1.1112
+winter,STL,1894-07-06,No. 2 red winter,No. 2 red winter,55.0625,4,56.75,1.92,percentage-system differential (derived),54.83,0.2325
+winter,STL,1894-07-13,No. 2 red winter,No. 2 red winter,54.1667,6,55.875,1.92,percentage-system differential (derived),53.955,0.2117
+winter,STL,1894-07-20,No. 2 red winter,No. 2 red winter,51.375,6,55.3125,1.92,percentage-system differential (derived),53.3925,-2.0175
+winter,STL,1894-07-27,No. 2 red winter,No. 2 red winter,48.3438,6,52.625,1.92,percentage-system differential (derived),50.705,-2.3612
+winter,STL,1894-08-03,No. 2 red winter,No. 2 red winter,48.0,6,52.875,1.92,percentage-system differential (derived),50.955,-2.955
+winter,STL,1894-08-10,No. 2 red winter,No. 2 red winter,50.9896,6,54.5,1.92,percentage-system differential (derived),52.58,-1.5904
+winter,STL,1894-08-17,No. 2 red winter,No. 2 red winter,51.3021,6,54.625,1.92,percentage-system differential (derived),52.705,-1.4029
+winter,STL,1894-08-24,No. 2 red winter,No. 2 red winter,51.1771,6,54.125,1.92,percentage-system differential (derived),52.205,-1.0279
+winter,STL,1894-08-31,No. 2 red winter,No. 2 red winter,50.5104,6,53.6875,1.92,percentage-system differential (derived),51.7675,-1.2571
+winter,STL,1894-09-07,No. 2 red winter,No. 2 red winter,50.325,5,54.0,1.92,percentage-system differential (derived),52.08,-1.755
+winter,STL,1894-09-14,No. 2 red winter,No. 2 red winter,50.625,6,54.25,1.92,percentage-system differential (derived),52.33,-1.705
+winter,STL,1894-09-21,No. 2 red winter,No. 2 red winter,49.6771,6,53.125,1.92,percentage-system differential (derived),51.205,-1.5279
+winter,STL,1894-09-28,No. 2 red winter,No. 2 red winter,48.5938,6,51.375,1.92,percentage-system differential (derived),49.455,-0.8612
+winter,STL,1894-10-05,No. 2 red winter,No. 2 red winter,48.6125,5,51.875,1.92,percentage-system differential (derived),49.955,-1.3425
+winter,STL,1894-10-12,No. 2 red winter,No. 2 red winter,48.9167,6,52.375,1.92,percentage-system differential (derived),50.455,-1.5383
+winter,STL,1894-10-19,No. 2 red winter,No. 2 red winter,48.2292,6,52.0,1.92,percentage-system differential (derived),50.08,-1.8508
+winter,STL,1894-10-26,No. 2 red winter,No. 2 red winter,48.7396,6,52.6875,1.92,percentage-system differential (derived),50.7675,-2.0279
+winter,STL,1894-11-02,No. 2 red winter,No. 2 red winter,48.5312,6,52.8125,1.92,percentage-system differential (derived),50.8925,-2.3612
+winter,STL,1894-11-09,No. 2 red winter,No. 2 red winter,50.175,5,54.25,1.92,percentage-system differential (derived),52.33,-2.155
+winter,STL,1894-11-16,No. 2 red winter,No. 2 red winter,51.7396,6,56.0,2.4,percentage-system differential (derived),53.6,-1.8604
+winter,STL,1894-11-23,No. 2 red winter,No. 2 red winter,51.5833,6,55.25,2.4,percentage-system differential (derived),52.85,-1.2667
+winter,STL,1894-11-30,No. 2 red winter,No. 2 red winter,51.2625,5,54.8125,2.4,percentage-system differential (derived),52.4125,-1.15
+winter,STL,1894-12-07,No. 2 red winter,No. 2 red winter,53.0104,6,56.125,2.4,percentage-system differential (derived),53.725,-0.7146
+winter,STL,1894-12-14,No. 2 red winter,No. 2 red winter,52.6875,6,55.25,2.4,percentage-system differential (derived),52.85,-0.1625
+winter,STL,1894-12-21,No. 2 red winter,No. 2 red winter,52.125,6,54.8125,2.4,percentage-system differential (derived),52.4125,-0.2875
+winter,STL,1894-12-28,No. 2 red winter,No. 2 red winter,51.8438,4,54.125,2.4,percentage-system differential (derived),51.725,0.1187
+winter,STL,1895-01-04,No. 2 red winter,No. 2 red winter,51.7625,5,53.75,2.4,percentage-system differential (derived),51.35,0.4125
+winter,STL,1895-01-11,No. 2 red winter,No. 2 red winter,52.4375,6,54.8125,2.4,percentage-system differential (derived),52.4125,0.025
+winter,STL,1895-01-18,No. 2 red winter,No. 2 red winter,53.0417,6,55.125,2.4,percentage-system differential (derived),52.725,0.3167
+winter,STL,1895-01-25,No. 2 red winter,No. 2 red winter,51.0312,6,53.0,2.4,percentage-system differential (derived),50.6,0.4312
+winter,STL,1895-02-01,No. 2 red winter,No. 2 red winter,49.6667,6,50.375,2.4,percentage-system differential (derived),47.975,1.6917
+winter,STL,1895-02-08,No. 2 red winter,No. 2 red winter,51.1979,6,51.375,1.92,percentage-system differential (derived),49.455,1.7429
+winter,STL,1895-02-15,No. 2 red winter,No. 2 red winter,51.9375,6,51.25,1.92,percentage-system differential (derived),49.33,2.6075
+winter,STL,1895-03-01,No. 2 red winter,No. 2 red winter,52.0417,6,52.5,1.92,percentage-system differential (derived),50.58,1.4617
+winter,STL,1895-03-08,No. 2 red winter,No. 2 red winter,52.8646,6,52.6875,1.92,percentage-system differential (derived),50.7675,2.0971
+winter,STL,1895-03-15,No. 2 red winter,No. 2 red winter,54.5833,6,55.0,1.92,percentage-system differential (derived),53.08,1.5033
+winter,STL,1895-03-22,No. 2 red winter,No. 2 red winter,54.9375,6,54.75,1.92,percentage-system differential (derived),52.83,2.1075
+winter,STL,1895-03-29,No. 2 red winter,No. 2 red winter,54.4688,6,54.3125,1.92,percentage-system differential (derived),52.3925,2.0763
+winter,STL,1895-04-05,No. 2 red winter,No. 2 red winter,54.475,5,54.5,1.92,percentage-system differential (derived),52.58,1.895
+winter,STL,1895-04-12,No. 2 red winter,No. 2 red winter,54.8625,5,54.875,1.92,percentage-system differential (derived),52.955,1.9075
+winter,STL,1895-04-19,No. 2 red winter,No. 2 red winter,56.4583,6,56.625,1.92,percentage-system differential (derived),54.705,1.7533
+winter,STL,1895-04-26,No. 2 red winter,No. 2 red winter,61.2708,6,60.5,1.92,percentage-system differential (derived),58.58,2.6908
+winter,STL,1895-05-03,No. 2 red winter,No. 2 red winter,63.9375,6,63.25,1.92,percentage-system differential (derived),61.33,2.6075
+winter,STL,1895-05-10,No. 2 red winter,No. 2 red winter,65.0417,6,63.1875,1.92,percentage-system differential (derived),61.2675,3.7742
+winter,STL,1895-05-17,No. 2 red winter,No. 2 red winter,66.25,6,66.0,1.92,percentage-system differential (derived),64.08,2.17
+winter,STL,1895-05-24,No. 2 red winter,No. 2 red winter,78.6875,6,77.5625,1.92,percentage-system differential (derived),75.6425,3.045
+winter,STL,1895-05-31,No. 2 red winter,No. 2 red winter,83.375,5,77.8125,1.92,percentage-system differential (derived),75.8925,7.4825
+winter,STL,1895-06-07,No. 2 red winter,No. 2 red winter,82.2604,6,78.1875,1.92,percentage-system differential (derived),76.2675,5.9929
+winter,STL,1895-06-14,No. 2 red winter,No. 2 red winter,83.0625,6,79.3125,1.92,percentage-system differential (derived),77.3925,5.67
+winter,STL,1895-06-21,No. 2 red winter,No. 2 red winter,75.9792,6,73.625,1.92,percentage-system differential (derived),71.705,4.2742
+winter,STL,1895-06-28,No. 2 red winter,No. 2 red winter,72.5833,6,71.4375,1.44,percentage-system differential (derived),69.9975,2.5858
+winter,STL,1895-07-05,No. 2 red winter,No. 2 red winter,70.425,5,70.3125,1.44,percentage-system differential (derived),68.8725,1.5525
+winter,STL,1895-07-12,No. 2 red winter,No. 2 red winter,66.0104,6,66.9375,1.92,percentage-system differential (derived),65.0175,0.9929
+winter,STL,1895-07-19,No. 2 red winter,No. 2 red winter,65.2812,6,66.25,1.92,percentage-system differential (derived),64.33,0.9513
+winter,STL,1895-07-26,No. 2 red winter,No. 2 red winter,67.5521,6,69.375,1.92,percentage-system differential (derived),67.455,0.0971
+winter,STL,1895-08-02,No. 2 red winter,No. 2 red winter,69.3333,6,70.0,1.92,percentage-system differential (derived),68.08,1.2533
+winter,STL,1895-08-09,No. 2 red winter,No. 2 red winter,67.8958,6,67.4375,1.92,percentage-system differential (derived),65.5175,2.3783
+winter,STL,1895-08-16,No. 2 red winter,No. 2 red winter,66.9792,6,66.625,1.92,percentage-system differential (derived),64.705,2.2742
+winter,STL,1895-08-23,No. 2 red winter,No. 2 red winter,64.6562,6,64.0,1.92,percentage-system differential (derived),62.08,2.5763
+winter,STL,1895-08-30,No. 2 red winter,No. 2 red winter,62.0104,6,61.5,1.92,percentage-system differential (derived),59.58,2.4304
+winter,STL,1895-09-06,No. 2 red winter,No. 2 red winter,60.4625,5,59.625,1.92,percentage-system differential (derived),57.705,2.7575
+winter,STL,1895-09-13,No. 2 red winter,No. 2 red winter,59.6458,6,56.875,1.92,percentage-system differential (derived),54.955,4.6908
+winter,STL,1895-09-20,No. 2 red winter,No. 2 red winter,60.0625,6,58.5,1.92,percentage-system differential (derived),56.58,3.4825
+winter,STL,1895-09-27,No. 2 red winter,No. 2 red winter,60.3229,6,60.375,1.92,percentage-system differential (derived),58.455,1.8679
+winter,STL,1895-10-04,No. 2 red winter,No. 2 red winter,64.2604,6,61.875,1.92,percentage-system differential (derived),59.955,4.3054
+winter,STL,1895-10-11,No. 2 red winter,No. 2 red winter,62.7875,5,60.6875,1.92,percentage-system differential (derived),58.7675,4.02
+winter,STL,1895-10-18,No. 2 red winter,No. 2 red winter,63.2396,6,62.5,1.92,percentage-system differential (derived),60.58,2.6596
+winter,STL,1895-10-25,No. 2 red winter,No. 2 red winter,62.6042,6,63.125,1.92,percentage-system differential (derived),61.205,1.3992
+winter,STL,1895-11-01,No. 2 red winter,No. 2 red winter,62.7292,6,62.9375,1.92,percentage-system differential (derived),61.0175,1.7117
+winter,STL,1895-11-15,No. 2 red winter,No. 2 red winter,61.9583,6,61.0,1.92,percentage-system differential (derived),59.08,2.8783
+winter,STL,1895-11-22,No. 2 red winter,No. 2 red winter,62.8021,6,62.625,1.92,percentage-system differential (derived),60.705,2.0971
+winter,STL,1895-11-29,No. 2 red winter,No. 2 red winter,62.3375,5,60.0,1.92,percentage-system differential (derived),58.08,4.2575
+winter,STL,1895-12-06,No. 2 red winter,No. 2 red winter,64.0417,6,61.375,1.92,percentage-system differential (derived),59.455,4.5867
+winter,STL,1895-12-13,No. 2 red winter,No. 2 red winter,67.125,6,63.3125,1.92,percentage-system differential (derived),61.3925,5.7325
+winter,STL,1895-12-20,No. 2 red winter,No. 2 red winter,62.875,6,60.25,1.92,percentage-system differential (derived),58.33,4.545
+winter,STL,1895-12-27,No. 2 red winter,No. 2 red winter,62.4375,4,59.375,1.92,percentage-system differential (derived),57.455,4.9825
+winter,STL,1896-01-03,No. 2 red winter,No. 2 red winter,66.1667,3,60.8125,1.92,percentage-system differential (derived),58.8925,7.2742
+spring,MPLS,1898-01-07,No. 1 Northern,No. 1 northern spring,90.225,5,92.5,7.5,published tariff,85.0,5.225
+spring,MPLS,1898-01-14,No. 1 Northern,No. 1 northern spring,90.9792,6,91.875,7.5,published tariff,84.375,6.6042
+spring,MPLS,1898-01-21,No. 1 Northern,No. 1 northern spring,91.7292,6,92.5,7.5,published tariff,85.0,6.7292
+spring,MPLS,1898-01-28,No. 1 Northern,No. 1 northern spring,94.6667,6,101.0,7.5,published tariff,93.5,1.1667
+spring,MPLS,1898-02-04,No. 1 Northern,No. 1 northern spring,95.4167,6,99.0,7.5,published tariff,91.5,3.9167
+spring,MPLS,1898-02-11,No. 1 Northern,No. 1 northern spring,94.8125,6,96.625,7.5,published tariff,89.125,5.6875
+spring,MPLS,1898-02-18,No. 1 Northern,No. 1 northern spring,96.875,5,101.75,7.5,published tariff,94.25,2.625
+spring,MPLS,1898-02-25,No. 1 Northern,No. 1 northern spring,99.45,5,104.0,7.5,published tariff,96.5,2.95
+spring,MPLS,1898-03-04,No. 1 Northern,No. 1 northern spring,98.8542,6,104.875,7.5,published tariff,97.375,1.4792
+spring,MPLS,1898-03-11,No. 1 Northern,No. 1 northern spring,98.1667,6,102.25,7.5,published tariff,94.75,3.4167
+spring,MPLS,1898-03-18,No. 1 Northern,No. 1 northern spring,97.6667,6,101.5,7.5,published tariff,94.0,3.6667
+spring,MPLS,1898-03-25,No. 1 Northern,No. 1 northern spring,96.6667,6,102.875,7.5,published tariff,95.375,1.2917
+spring,MPLS,1898-04-01,No. 1 Northern,No. 1 northern spring,95.4167,6,101.25,7.5,published tariff,93.75,1.6667
+spring,MPLS,1898-04-08,No. 1 Northern,No. 1 northern spring,97.7,5,103.75,7.5,published tariff,96.25,1.45
+spring,MPLS,1898-04-15,No. 1 Northern,No. 1 northern spring,99.6667,6,105.25,7.5,published tariff,97.75,1.9167
+spring,MPLS,1898-04-29,No. 1 Northern,No. 1 northern spring,114.3542,6,116.25,7.5,published tariff,108.75,5.6042
+spring,MPLS,1898-05-06,No. 1 Northern,No. 1 northern spring,121.0,6,131.75,7.5,published tariff,124.25,-3.25
+spring,MPLS,1898-05-13,No. 1 Northern,No. 1 northern spring,151.25,6,164.5,7.5,published tariff,157.0,-5.75
+spring,MPLS,1898-05-20,No. 1 Northern,No. 1 northern spring,146.75,6,142.5,7.5,published tariff,135.0,11.75
+spring,MPLS,1898-05-27,No. 1 Northern,No. 1 northern spring,151.875,6,155.0,7.5,published tariff,147.5,4.375
+spring,MPLS,1898-06-03,No. 1 Northern,No. 1 northern spring,128.15,5,107.0,7.5,published tariff,99.5,28.65
+spring,MPLS,1898-06-10,No. 1 Northern,No. 1 northern spring,127.1667,6,80.5,7.5,published tariff,73.0,54.1667
+spring,MPLS,1898-06-17,No. 1 Northern,No. 1 northern spring,94.1667,6,93.0,7.5,published tariff,85.5,8.6667
+spring,MPLS,1898-06-24,No. 1 Northern,No. 1 northern spring,84.7917,6,85.5,7.5,published tariff,78.0,6.7917
+spring,MPLS,1898-07-01,No. 1 Northern,No. 1 northern spring,84.9167,6,85.0,7.5,published tariff,77.5,7.4167
+spring,MPLS,1898-07-08,No. 1 Northern,No. 1 northern spring,86.5,4,86.5,7.5,published tariff,79.0,7.5
+spring,MPLS,1898-07-15,No. 1 Northern,No. 1 northern spring,88.5833,6,87.0,7.5,published tariff,79.5,9.0833
+spring,MPLS,1898-07-22,No. 1 Northern,No. 1 northern spring,88.6667,6,87.0,7.5,published tariff,79.5,9.1667
+spring,MPLS,1898-07-29,No. 1 Northern,No. 1 northern spring,87.7917,6,74.5,7.5,published tariff,67.0,20.7917
+spring,MPLS,1898-08-12,No. 1 Northern,No. 1 northern spring,88.75,6,75.0,7.5,published tariff,67.5,21.25
+spring,MPLS,1898-09-02,No. 1 Northern,No. 1 northern spring,63.5,6,67.0,7.5,published tariff,59.5,4.0
+spring,MPLS,1898-09-09,No. 1 Northern,No. 1 northern spring,60.45,5,62.75,7.5,published tariff,55.25,5.2
+spring,MPLS,1898-09-16,No. 1 Northern,No. 1 northern spring,63.6667,6,67.0,7.5,published tariff,59.5,4.1667
+spring,MPLS,1898-09-23,No. 1 Northern,No. 1 northern spring,66.1667,6,67.5,7.5,published tariff,60.0,6.1667
+spring,MPLS,1898-09-30,No. 1 Northern,No. 1 northern spring,64.1667,6,65.9375,7.5,published tariff,58.4375,5.7292
+spring,MPLS,1898-10-07,No. 1 Northern,No. 1 northern spring,60.9167,6,62.875,7.5,published tariff,55.375,5.5417
+spring,MPLS,1898-10-21,No. 1 Northern,No. 1 northern spring,65.1667,6,65.25,7.5,published tariff,57.75,7.4167
+spring,MPLS,1898-10-28,No. 1 Northern,No. 1 northern spring,67.125,6,69.0625,7.5,published tariff,61.5625,5.5625
+spring,MPLS,1898-11-04,No. 1 Northern,No. 1 northern spring,64.5,6,66.625,7.5,published tariff,59.125,5.375
+spring,MPLS,1898-11-11,No. 1 Northern,No. 1 northern spring,63.95,5,65.8125,7.5,published tariff,58.3125,5.6375
+spring,MPLS,1898-11-25,No. 1 Northern,No. 1 northern spring,65.1,5,67.0,7.5,published tariff,59.5,5.6
+spring,MPLS,1898-12-09,No. 1 Northern,No. 1 northern spring,62.75,6,65.25,7.5,published tariff,57.75,5.0
+spring,MPLS,1898-12-30,No. 1 Northern,No. 1 northern spring,66.9688,4,68.25,7.5,published tariff,60.75,6.2188
+spring,MPLS,1899-01-13,No. 1 Northern,No. 1 northern spring,67.5833,6,67.5625,7.5,published tariff,60.0625,7.5208
+spring,MPLS,1899-01-20,No. 1 Northern,No. 1 northern spring,67.875,6,68.75,7.5,published tariff,61.25,6.625
+spring,MPLS,1899-01-27,No. 1 Northern,No. 1 northern spring,71.0625,6,71.1875,7.5,published tariff,63.6875,7.375
+spring,MPLS,1899-02-03,No. 1 Northern,No. 1 northern spring,71.75,6,71.5,7.5,published tariff,64.0,7.75
+spring,MPLS,1899-02-10,No. 1 Northern,No. 1 northern spring,69.9792,6,71.75,7.5,published tariff,64.25,5.7292
+spring,MPLS,1899-02-24,No. 1 Northern,No. 1 northern spring,70.35,5,71.375,7.5,published tariff,63.875,6.475
+spring,MPLS,1899-03-03,No. 1 Northern,No. 1 northern spring,70.9167,6,71.875,7.5,published tariff,64.375,6.5417
+spring,MPLS,1899-03-10,No. 1 Northern,No. 1 northern spring,68.75,6,70.25,7.5,published tariff,62.75,6.0
+spring,MPLS,1899-03-17,No. 1 Northern,No. 1 northern spring,66.5208,6,69.5,7.5,published tariff,62.0,4.5208
+spring,MPLS,1899-03-31,No. 1 Northern,No. 1 northern spring,70.6,5,72.0625,7.5,published tariff,64.5625,6.0375
+spring,MPLS,1899-04-07,No. 1 Northern,No. 1 northern spring,69.9167,6,72.0,7.5,published tariff,64.5,5.4167
+spring,MPLS,1899-04-14,No. 1 Northern,No. 1 northern spring,70.3542,6,72.625,7.5,published tariff,65.125,5.2292
+spring,MPLS,1899-04-21,No. 1 Northern,No. 1 northern spring,72.3125,6,73.125,7.5,published tariff,65.625,6.6875
+spring,MPLS,1899-04-28,No. 1 Northern,No. 1 northern spring,70.6875,6,71.75,7.5,published tariff,64.25,6.4375
+spring,MPLS,1899-05-05,No. 1 Northern,No. 1 northern spring,70.7917,6,73.25,7.5,published tariff,65.75,5.0417
+spring,MPLS,1899-06-02,No. 1 Northern,No. 1 northern spring,73.225,5,77.25,7.5,published tariff,69.75,3.475
+spring,MPLS,1899-06-09,No. 1 Northern,No. 1 northern spring,73.2292,6,74.4375,7.5,published tariff,66.9375,6.2917
+spring,MPLS,1899-06-16,No. 1 Northern,No. 1 northern spring,74.125,6,77.0,7.5,published tariff,69.5,4.625
+spring,MPLS,1899-06-30,No. 1 Northern,No. 1 northern spring,71.1458,6,73.25,7.5,published tariff,65.75,5.3958
+spring,MPLS,1899-07-07,No. 1 Northern,No. 1 northern spring,71.8125,4,73.375,7.5,published tariff,65.875,5.9375
+spring,MPLS,1899-07-14,No. 1 Northern,No. 1 northern spring,71.1875,6,73.0,7.5,published tariff,65.5,5.6875
+spring,MPLS,1899-07-28,No. 1 Northern,No. 1 northern spring,68.7292,6,70.6875,7.5,published tariff,63.1875,5.5417
+spring,MPLS,1899-08-25,No. 1 Northern,No. 1 northern spring,70.9583,6,72.1875,7.5,published tariff,64.6875,6.2708
+spring,MPLS,1899-09-01,No. 1 Northern,No. 1 northern spring,69.25,1,72.0,7.5,published tariff,64.5,4.75
+spring,MPLS,1899-10-06,No. 1 Northern,No. 1 northern spring,69.4167,6,72.75,7.5,published tariff,65.25,4.1667
+spring,MPLS,1899-10-13,No. 1 Northern,No. 1 northern spring,68.425,5,71.5,7.5,published tariff,64.0,4.425
+spring,MPLS,1899-10-20,No. 1 Northern,No. 1 northern spring,67.4167,6,70.125,7.5,published tariff,62.625,4.7917
+spring,MPLS,1899-10-27,No. 1 Northern,No. 1 northern spring,67.7083,6,70.5,7.5,published tariff,63.0,4.7083
+spring,MPLS,1899-11-03,No. 1 Northern,No. 1 northern spring,66.2083,6,68.875,7.5,published tariff,61.375,4.8333
+spring,MPLS,1899-11-24,No. 1 Northern,No. 1 northern spring,64.8542,6,68.5,7.5,published tariff,61.0,3.8542
+spring,MPLS,1899-12-08,No. 1 Northern,No. 1 northern spring,63.8333,6,65.4375,7.5,published tariff,57.9375,5.8958
+spring,MPLS,1899-12-15,No. 1 Northern,No. 1 northern spring,64.3125,6,66.0625,7.5,published tariff,58.5625,5.75
+spring,MPLS,1899-12-22,No. 1 Northern,No. 1 northern spring,65.4375,6,66.25,7.5,published tariff,58.75,6.6875
+spring,MPLS,1899-12-29,No. 1 Northern,No. 1 northern spring,65.4062,4,65.8125,7.5,published tariff,58.3125,7.0938
+spring,MPLS,1900-01-26,No. 1 Northern,No. 1 northern spring,64.1667,6,63.8125,7.5,published tariff,56.3125,7.8542
+spring,MPLS,1900-02-02,No. 1 Northern,No. 1 northern spring,65.4583,6,66.9375,7.5,published tariff,59.4375,6.0208
+spring,MPLS,1900-02-09,No. 1 Northern,No. 1 northern spring,65.1042,6,65.4375,7.5,published tariff,57.9375,7.1667
+spring,MPLS,1900-02-16,No. 1 Northern,No. 1 northern spring,65.7,5,66.875,7.5,published tariff,59.375,6.325
+spring,MPLS,1900-03-30,No. 1 Northern,No. 1 northern spring,64.6875,6,66.0,7.5,published tariff,58.5,6.1875
+spring,MPLS,1900-04-13,No. 1 Northern,No. 1 northern spring,65.4,5,70.5,7.5,published tariff,63.0,2.4
+spring,MPLS,1900-06-08,No. 1 Northern,No. 1 northern spring,66.5,6,68.0,7.5,published tariff,60.5,6.0
+spring,MPLS,1900-06-15,No. 1 Northern,No. 1 northern spring,71.8125,6,72.25,7.5,published tariff,64.75,7.0625
+spring,MPLS,1900-08-03,No. 1 Northern,No. 1 northern spring,75.1042,6,73.875,7.5,published tariff,66.375,8.7292
+spring,MPLS,1900-10-05,No. 1 Northern,No. 1 northern spring,79.5833,6,78.0,7.5,published tariff,70.5,9.0833
+spring,MPLS,1898-09-23,No. 2 Northern,No. 2 northern spring,62.0833,6,65.375,7.5,published tariff,57.875,4.2083
+spring,MPLS,1898-09-30,No. 2 Northern,No. 2 northern spring,60.75,6,64.75,7.5,published tariff,57.25,3.5
+spring,MPLS,1898-10-07,No. 2 Northern,No. 2 northern spring,58.125,6,61.75,7.5,published tariff,54.25,3.875
+spring,MPLS,1898-10-14,No. 2 Northern,No. 2 northern spring,61.5833,6,64.0,7.5,published tariff,56.5,5.0833
+spring,MPLS,1898-10-21,No. 2 Northern,No. 2 northern spring,63.25,5,66.0,7.5,published tariff,58.5,4.75
+spring,MPLS,1898-10-28,No. 2 Northern,No. 2 northern spring,65.125,6,66.5,7.5,published tariff,59.0,6.125
+spring,MPLS,1898-11-04,No. 2 Northern,No. 2 northern spring,62.375,6,66.25,7.5,published tariff,58.75,3.625
+spring,MPLS,1898-11-11,No. 2 Northern,No. 2 northern spring,61.9,5,65.125,7.5,published tariff,57.625,4.275
+spring,MPLS,1898-11-18,No. 2 Northern,No. 2 northern spring,62.5417,6,65.5,7.5,published tariff,58.0,4.5417
+spring,MPLS,1898-11-25,No. 2 Northern,No. 2 northern spring,62.65,5,65.625,7.5,published tariff,58.125,4.525
+spring,MPLS,1898-12-02,No. 2 Northern,No. 2 northern spring,61.5833,6,66.0,7.5,published tariff,58.5,3.0833
+spring,MPLS,1898-12-09,No. 2 Northern,No. 2 northern spring,60.75,6,65.0,7.5,published tariff,57.5,3.25
+spring,MPLS,1898-12-16,No. 2 Northern,No. 2 northern spring,61.0,1,64.0,7.5,published tariff,56.5,4.5
+spring,MPLS,1898-12-30,No. 2 Northern,No. 2 northern spring,64.5,1,67.0,7.5,published tariff,59.5,5.0
+spring,MPLS,1899-01-06,No. 2 Northern,No. 2 northern spring,66.5,1,67.25,7.5,published tariff,59.75,6.75
+spring,MPLS,1899-01-20,No. 2 Northern,No. 2 northern spring,65.85,5,67.625,7.5,published tariff,60.125,5.725
+spring,MPLS,1899-01-27,No. 2 Northern,No. 2 northern spring,69.55,5,69.75,7.5,published tariff,62.25,7.3
+spring,MPLS,1899-02-24,No. 2 Northern,No. 2 northern spring,68.35,5,69.5,7.5,published tariff,62.0,6.35
+spring,MPLS,1899-03-03,No. 2 Northern,No. 2 northern spring,68.9167,6,70.5,7.5,published tariff,63.0,5.9167
+spring,MPLS,1899-03-10,No. 2 Northern,No. 2 northern spring,66.75,6,70.0,7.5,published tariff,62.5,4.25
+spring,MPLS,1899-03-17,No. 2 Northern,No. 2 northern spring,64.5208,6,68.3125,7.5,published tariff,60.8125,3.7083
+spring,MPLS,1899-03-31,No. 2 Northern,No. 2 northern spring,69.1,5,70.375,7.5,published tariff,62.875,6.225
+spring,MPLS,1899-04-07,No. 2 Northern,No. 2 northern spring,68.4167,6,70.5,7.5,published tariff,63.0,5.4167
+spring,MPLS,1899-04-14,No. 2 Northern,No. 2 northern spring,68.8542,6,72.625,7.5,published tariff,65.125,3.7292
+spring,MPLS,1899-04-21,No. 2 Northern,No. 2 northern spring,70.8125,6,74.0,7.5,published tariff,66.5,4.3125
+spring,MPLS,1899-05-05,No. 2 Northern,No. 2 northern spring,69.2917,6,71.0,7.5,published tariff,63.5,5.7917
+spring,MPLS,1899-05-26,No. 2 Northern,No. 2 northern spring,71.5417,6,74.375,7.5,published tariff,66.875,4.6667
+spring,MPLS,1899-06-02,No. 2 Northern,No. 2 northern spring,72.275,5,76.5,7.5,published tariff,69.0,3.275
+spring,MPLS,1899-06-09,No. 2 Northern,No. 2 northern spring,72.2083,6,74.125,7.5,published tariff,66.625,5.5833
+spring,MPLS,1899-06-23,No. 2 Northern,No. 2 northern spring,71.6875,6,75.6875,7.5,published tariff,68.1875,3.5
+spring,MPLS,1899-06-30,No. 2 Northern,No. 2 northern spring,69.5208,6,73.0,7.5,published tariff,65.5,4.0208
+spring,MPLS,1899-07-07,No. 2 Northern,No. 2 northern spring,70.375,4,72.4375,7.5,published tariff,64.9375,5.4375
+spring,MPLS,1899-07-14,No. 2 Northern,No. 2 northern spring,69.9375,6,72.25,7.5,published tariff,64.75,5.1875
+spring,MPLS,1899-07-21,No. 2 Northern,No. 2 northern spring,67.4792,6,70.0,7.5,published tariff,62.5,4.9792
+spring,MPLS,1899-07-28,No. 2 Northern,No. 2 northern spring,67.4792,6,70.625,7.5,published tariff,63.125,4.3542
+spring,MPLS,1899-08-04,No. 2 Northern,No. 2 northern spring,66.875,6,69.125,7.5,published tariff,61.625,5.25
+spring,MPLS,1899-08-11,No. 2 Northern,No. 2 northern spring,67.9583,6,68.8125,7.5,published tariff,61.3125,6.6458
+spring,MPLS,1899-09-22,No. 2 Northern,No. 2 northern spring,65.8125,2,72.0,7.5,published tariff,64.5,1.3125
+spring,MPLS,1899-09-29,No. 2 Northern,No. 2 northern spring,66.5,6,73.0,7.5,published tariff,65.5,1.0
+spring,MPLS,1899-10-20,No. 2 Northern,No. 2 northern spring,65.1875,6,69.5,7.5,published tariff,62.0,3.1875
+spring,MPLS,1899-10-27,No. 2 Northern,No. 2 northern spring,65.75,6,69.0,7.5,published tariff,61.5,4.25
+spring,MPLS,1900-02-02,No. 2 Northern,No. 2 northern spring,63.4167,6,67.0,7.5,published tariff,59.5,3.9167
+spring,MPLS,1900-04-06,No. 2 Northern,No. 2 northern spring,63.8542,6,66.625,7.5,published tariff,59.125,4.7292
+spring,MPLS,1900-05-25,No. 2 Northern,No. 2 northern spring,64.6042,6,67.5,7.5,published tariff,60.0,4.6042
+spring,MPLS,1900-08-10,No. 2 Northern,No. 2 northern spring,73.9583,6,75.0,7.5,published tariff,67.5,6.4583
+spring,MPLS,1900-09-07,No. 2 Northern,No. 2 northern spring,72.45,5,72.75,7.5,published tariff,65.25,7.2

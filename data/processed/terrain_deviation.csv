@@ -11628,3 +11628,626 @@ MPLS,1900-12-27,1901-05,73.6875,close range midpoint,72.6875,7.5,published tarif
 MPLS,1900-12-28,1901-05,74.0625,close range midpoint,72.875,7.5,published tariff,65.375,8.6875
 MPLS,1900-12-29,1901-05,75.875,close,74.3125,7.5,published tariff,66.8125,9.0625
 MPLS,1900-12-31,1901-05,76.25,close,76.6875,7.5,published tariff,69.1875,7.0625
+STL,1895-01-02,1895-05,54.625,range midpoint,57.5625,2.4,percentage-system differential (derived),55.1625,-0.5375
+STL,1895-01-03,1895-05,54.625,range midpoint,57.5625,2.4,percentage-system differential (derived),55.1625,-0.5375
+STL,1895-01-04,1895-05,54.625,range midpoint,57.5625,2.4,percentage-system differential (derived),55.1625,-0.5375
+STL,1895-01-05,1895-05,55.0625,range midpoint,58.0625,2.4,percentage-system differential (derived),55.6625,-0.6
+STL,1895-01-07,1895-05,55.25,range midpoint,58.1875,2.4,percentage-system differential (derived),55.7875,-0.5375
+STL,1895-01-08,1895-05,55.25,range midpoint,58.1875,2.4,percentage-system differential (derived),55.7875,-0.5375
+STL,1895-01-08,1895-07,56.0,quote,58.8125,2.4,percentage-system differential (derived),56.4125,-0.4125
+STL,1895-01-09,1895-05,55.125,range midpoint,57.9375,2.4,percentage-system differential (derived),55.5375,-0.4125
+STL,1895-01-09,1895-07,55.375,quote,58.6875,2.4,percentage-system differential (derived),56.2875,-0.9125
+STL,1895-01-10,1895-05,55.625,range midpoint,58.375,2.4,percentage-system differential (derived),55.975,-0.35
+STL,1895-01-10,1895-07,55.75,quote,59.0625,2.4,percentage-system differential (derived),56.6625,-0.9125
+STL,1895-01-11,1895-05,55.75,range midpoint,58.375,2.4,percentage-system differential (derived),55.975,-0.225
+STL,1895-01-11,1895-07,56.0,quote,59.0625,2.4,percentage-system differential (derived),56.6625,-0.6625
+STL,1895-01-12,1895-05,55.9375,range midpoint,58.4375,2.4,percentage-system differential (derived),56.0375,-0.1
+STL,1895-01-12,1895-07,56.75,quote,59.125,2.4,percentage-system differential (derived),56.725,0.025
+STL,1895-01-14,1895-05,55.8125,range midpoint,58.375,2.4,percentage-system differential (derived),55.975,-0.1625
+STL,1895-01-14,1895-07,56.125,quote,59.0,2.4,percentage-system differential (derived),56.6,-0.475
+STL,1895-01-15,1895-05,55.4375,range midpoint,58.0625,2.4,percentage-system differential (derived),55.6625,-0.225
+STL,1895-01-15,1895-07,55.875,quote,58.5625,2.4,percentage-system differential (derived),56.1625,-0.2875
+STL,1895-01-16,1895-05,55.25,range midpoint,57.875,2.4,percentage-system differential (derived),55.475,-0.225
+STL,1895-01-16,1895-07,55.75,range midpoint,58.375,2.4,percentage-system differential (derived),55.975,-0.225
+STL,1895-01-17,1895-05,55.25,range midpoint,57.875,2.4,percentage-system differential (derived),55.475,-0.225
+STL,1895-01-17,1895-07,55.625,quote,58.5,2.4,percentage-system differential (derived),56.1,-0.475
+STL,1895-01-18,1895-05,54.9375,range midpoint,57.625,2.4,percentage-system differential (derived),55.225,-0.2875
+STL,1895-01-18,1895-07,55.5,quote,58.1875,2.4,percentage-system differential (derived),55.7875,-0.2875
+STL,1895-01-19,1895-05,54.875,range midpoint,57.5625,2.4,percentage-system differential (derived),55.1625,-0.2875
+STL,1895-01-19,1895-07,55.375,quote,58.125,2.4,percentage-system differential (derived),55.725,-0.35
+STL,1895-01-21,1895-05,54.25,range midpoint,56.625,2.4,percentage-system differential (derived),54.225,0.025
+STL,1895-01-21,1895-07,54.875,quote,57.25,2.4,percentage-system differential (derived),54.85,0.025
+STL,1895-01-22,1895-05,53.125,range midpoint,55.375,2.4,percentage-system differential (derived),52.975,0.15
+STL,1895-01-22,1895-07,53.5,range midpoint,56.125,2.4,percentage-system differential (derived),53.725,-0.225
+STL,1895-01-23,1895-05,52.625,range midpoint,54.8125,2.4,percentage-system differential (derived),52.4125,0.2125
+STL,1895-01-23,1895-07,53.125,range midpoint,55.625,2.4,percentage-system differential (derived),53.225,-0.1
+STL,1895-01-24,1895-05,52.5,range midpoint,54.6875,2.4,percentage-system differential (derived),52.2875,0.2125
+STL,1895-01-24,1895-07,52.75,range midpoint,55.5625,2.4,percentage-system differential (derived),53.1625,-0.4125
+STL,1895-01-25,1895-05,51.8125,range midpoint,53.8125,2.4,percentage-system differential (derived),51.4125,0.4
+STL,1895-01-25,1895-07,52.1875,range midpoint,54.6875,2.4,percentage-system differential (derived),52.2875,-0.1
+STL,1895-01-26,1895-05,51.375,range midpoint,53.625,2.4,percentage-system differential (derived),51.225,0.15
+STL,1895-01-26,1895-07,51.75,quote,54.4375,2.4,percentage-system differential (derived),52.0375,-0.2875
+STL,1895-01-28,1895-05,50.9375,range midpoint,53.125,2.4,percentage-system differential (derived),50.725,0.2125
+STL,1895-01-28,1895-07,51.5,range midpoint,54.0,2.4,percentage-system differential (derived),51.6,-0.1
+STL,1895-01-29,1895-05,50.5625,range midpoint,52.5,2.4,percentage-system differential (derived),50.1,0.4625
+STL,1895-01-29,1895-07,51.0625,range midpoint,53.375,2.4,percentage-system differential (derived),50.975,0.0875
+STL,1895-01-30,1895-05,51.125,range midpoint,53.0,2.4,percentage-system differential (derived),50.6,0.525
+STL,1895-01-30,1895-07,51.625,range midpoint,53.875,2.4,percentage-system differential (derived),51.475,0.15
+STL,1895-01-31,1895-05,51.3125,range midpoint,53.125,2.4,percentage-system differential (derived),50.725,0.5875
+STL,1895-01-31,1895-07,51.6875,range midpoint,54.0625,2.4,percentage-system differential (derived),51.6625,0.025
+STL,1895-02-01,1895-05,51.5,range midpoint,52.8125,2.4,percentage-system differential (derived),50.4125,1.0875
+STL,1895-02-01,1895-07,51.375,range midpoint,53.75,2.4,percentage-system differential (derived),51.35,0.025
+STL,1895-02-02,1895-05,51.6875,range midpoint,52.8125,2.4,percentage-system differential (derived),50.4125,1.275
+STL,1895-02-02,1895-07,51.4375,range midpoint,53.75,2.4,percentage-system differential (derived),51.35,0.0875
+STL,1895-02-04,1895-05,51.75,range midpoint,52.875,1.92,percentage-system differential (derived),50.955,0.795
+STL,1895-02-04,1895-07,51.625,range midpoint,53.75,1.92,percentage-system differential (derived),51.83,-0.205
+STL,1895-02-05,1895-05,52.0625,range midpoint,53.3125,1.92,percentage-system differential (derived),51.3925,0.67
+STL,1895-02-05,1895-07,51.75,quote,54.25,1.92,percentage-system differential (derived),52.33,-0.58
+STL,1895-02-06,1895-05,52.375,range midpoint,53.75,1.92,percentage-system differential (derived),51.83,0.545
+STL,1895-02-06,1895-07,52.3125,range midpoint,54.625,1.92,percentage-system differential (derived),52.705,-0.3925
+STL,1895-02-07,1895-05,52.6875,range midpoint,54.0,1.92,percentage-system differential (derived),52.08,0.6075
+STL,1895-02-07,1895-07,52.125,quote,54.875,1.92,percentage-system differential (derived),52.955,-0.83
+STL,1895-02-08,1895-05,52.6875,range midpoint,53.875,1.92,percentage-system differential (derived),51.955,0.7325
+STL,1895-02-08,1895-07,52.75,quote,54.8125,1.92,percentage-system differential (derived),52.8925,-0.1425
+STL,1895-02-09,1895-05,52.4375,range midpoint,53.6875,1.92,percentage-system differential (derived),51.7675,0.67
+STL,1895-02-09,1895-07,52.375,quote,54.5,1.92,percentage-system differential (derived),52.58,-0.205
+STL,1895-02-11,1895-05,52.6875,range midpoint,53.5625,1.92,percentage-system differential (derived),51.6425,1.045
+STL,1895-02-11,1895-07,52.0,range midpoint,54.4375,1.92,percentage-system differential (derived),52.5175,-0.5175
+STL,1895-02-13,1895-05,52.5625,range midpoint,53.5625,1.92,percentage-system differential (derived),51.6425,0.92
+STL,1895-02-13,1895-07,52.0,range midpoint,54.375,1.92,percentage-system differential (derived),52.455,-0.455
+STL,1895-02-14,1895-05,52.625,range midpoint,53.375,1.92,percentage-system differential (derived),51.455,1.17
+STL,1895-02-14,1895-07,52.0,quote,54.375,1.92,percentage-system differential (derived),52.455,-0.455
+STL,1895-02-15,1895-05,52.5,range midpoint,53.4375,1.92,percentage-system differential (derived),51.5175,0.9825
+STL,1895-02-15,1895-07,52.0,quote,54.3125,1.92,percentage-system differential (derived),52.3925,-0.3925
+STL,1895-02-16,1895-05,51.75,range midpoint,52.8125,1.92,percentage-system differential (derived),50.8925,0.8575
+STL,1895-02-16,1895-07,51.4375,range midpoint,53.6875,1.92,percentage-system differential (derived),51.7675,-0.33
+STL,1895-02-18,1895-05,51.375,range midpoint,52.375,1.92,percentage-system differential (derived),50.455,0.92
+STL,1895-02-18,1895-07,51.125,range midpoint,53.25,1.92,percentage-system differential (derived),51.33,-0.205
+STL,1895-02-19,1895-05,51.75,range midpoint,52.75,1.92,percentage-system differential (derived),50.83,0.92
+STL,1895-02-19,1895-07,51.6875,range midpoint,53.75,1.92,percentage-system differential (derived),51.83,-0.1425
+STL,1895-02-20,1895-05,51.6875,range midpoint,52.8125,1.92,percentage-system differential (derived),50.8925,0.795
+STL,1895-02-20,1895-07,51.75,range midpoint,53.8125,1.92,percentage-system differential (derived),51.8925,-0.1425
+STL,1895-02-21,1895-05,52.1875,range midpoint,53.25,1.92,percentage-system differential (derived),51.33,0.8575
+STL,1895-02-21,1895-07,52.0625,range midpoint,54.1875,1.92,percentage-system differential (derived),52.2675,-0.205
+STL,1895-02-23,1895-05,52.125,range midpoint,53.0625,1.92,percentage-system differential (derived),51.1425,0.9825
+STL,1895-02-23,1895-07,51.9375,range midpoint,54.125,1.92,percentage-system differential (derived),52.205,-0.2675
+STL,1895-02-25,1895-05,52.0,range midpoint,52.875,1.92,percentage-system differential (derived),50.955,1.045
+STL,1895-02-25,1895-07,51.875,range midpoint,54.0,1.92,percentage-system differential (derived),52.08,-0.205
+STL,1895-02-26,1895-05,52.8125,range midpoint,53.8125,1.92,percentage-system differential (derived),51.8925,0.92
+STL,1895-02-26,1895-07,52.5,quote,54.875,1.92,percentage-system differential (derived),52.955,-0.455
+STL,1895-02-27,1895-05,53.0625,range midpoint,54.25,1.92,percentage-system differential (derived),52.33,0.7325
+STL,1895-02-27,1895-07,53.0,quote,55.1875,1.92,percentage-system differential (derived),53.2675,-0.2675
+STL,1895-02-28,1895-05,52.875,range midpoint,54.0,1.92,percentage-system differential (derived),52.08,0.795
+STL,1895-02-28,1895-07,52.875,quote,54.9375,1.92,percentage-system differential (derived),53.0175,-0.1425
+STL,1895-03-01,1895-05,53.25,range midpoint,54.4375,1.92,percentage-system differential (derived),52.5175,0.7325
+STL,1895-03-01,1895-07,53.375,range midpoint,55.375,1.92,percentage-system differential (derived),53.455,-0.08
+STL,1895-03-02,1895-05,53.125,range midpoint,54.1875,1.92,percentage-system differential (derived),52.2675,0.8575
+STL,1895-03-02,1895-07,53.25,quote,55.1875,1.92,percentage-system differential (derived),53.2675,-0.0175
+STL,1895-03-04,1895-05,53.625,range midpoint,54.6875,1.92,percentage-system differential (derived),52.7675,0.8575
+STL,1895-03-04,1895-07,53.5625,range midpoint,55.6875,1.92,percentage-system differential (derived),53.7675,-0.205
+STL,1895-03-05,1895-05,53.5,range midpoint,54.4375,1.92,percentage-system differential (derived),52.5175,0.9825
+STL,1895-03-05,1895-07,53.25,quote,55.4375,1.92,percentage-system differential (derived),53.5175,-0.2675
+STL,1895-03-06,1895-05,53.1875,range midpoint,54.1875,1.92,percentage-system differential (derived),52.2675,0.92
+STL,1895-03-06,1895-07,52.9375,range midpoint,55.125,1.92,percentage-system differential (derived),53.205,-0.2675
+STL,1895-03-07,1895-05,52.875,range midpoint,53.8125,1.92,percentage-system differential (derived),51.8925,0.9825
+STL,1895-03-07,1895-07,52.625,quote,54.8125,1.92,percentage-system differential (derived),52.8925,-0.2675
+STL,1895-03-08,1895-05,53.0625,range midpoint,54.1875,1.92,percentage-system differential (derived),52.2675,0.795
+STL,1895-03-08,1895-07,52.875,range midpoint,55.1875,1.92,percentage-system differential (derived),53.2675,-0.3925
+STL,1895-03-09,1895-05,53.5,range midpoint,54.625,1.92,percentage-system differential (derived),52.705,0.795
+STL,1895-03-09,1895-07,53.1875,range midpoint,55.6875,1.92,percentage-system differential (derived),53.7675,-0.58
+STL,1895-03-11,1895-05,53.8125,range midpoint,54.9375,1.92,percentage-system differential (derived),53.0175,0.795
+STL,1895-03-11,1895-07,53.75,range midpoint,55.9375,1.92,percentage-system differential (derived),54.0175,-0.2675
+STL,1895-03-12,1895-05,55.3125,range midpoint,56.8125,1.92,percentage-system differential (derived),54.8925,0.42
+STL,1895-03-12,1895-07,55.125,range midpoint,57.6875,1.92,percentage-system differential (derived),55.7675,-0.6425
+STL,1895-03-13,1895-05,55.3125,range midpoint,56.5,1.92,percentage-system differential (derived),54.58,0.7325
+STL,1895-03-13,1895-07,55.0,range midpoint,57.5,1.92,percentage-system differential (derived),55.58,-0.58
+STL,1895-03-14,1895-05,55.375,range midpoint,56.6875,1.92,percentage-system differential (derived),54.7675,0.6075
+STL,1895-03-14,1895-07,55.375,range midpoint,57.625,1.92,percentage-system differential (derived),55.705,-0.33
+STL,1895-03-15,1895-05,56.1875,range midpoint,57.5625,1.92,percentage-system differential (derived),55.6425,0.545
+STL,1895-03-15,1895-07,56.0625,range midpoint,58.375,1.92,percentage-system differential (derived),56.455,-0.3925
+STL,1895-03-16,1895-05,55.625,range midpoint,56.9375,1.92,percentage-system differential (derived),55.0175,0.6075
+STL,1895-03-16,1895-07,55.5625,range midpoint,57.8125,1.92,percentage-system differential (derived),55.8925,-0.33
+STL,1895-03-18,1895-05,55.125,range midpoint,56.3125,1.92,percentage-system differential (derived),54.3925,0.7325
+STL,1895-03-18,1895-07,55.0625,range midpoint,57.25,1.92,percentage-system differential (derived),55.33,-0.2675
+STL,1895-03-19,1895-05,55.0,range midpoint,55.8125,1.92,percentage-system differential (derived),53.8925,1.1075
+STL,1895-03-19,1895-07,54.6875,range midpoint,56.8125,1.92,percentage-system differential (derived),54.8925,-0.205
+STL,1895-03-20,1895-05,54.9375,range midpoint,55.9375,1.92,percentage-system differential (derived),54.0175,0.92
+STL,1895-03-20,1895-07,54.6875,range midpoint,56.9375,1.92,percentage-system differential (derived),55.0175,-0.33
+STL,1895-03-21,1895-05,54.25,range midpoint,55.3125,1.92,percentage-system differential (derived),53.3925,0.8575
+STL,1895-03-21,1895-07,54.0625,range midpoint,56.3125,1.92,percentage-system differential (derived),54.3925,-0.33
+STL,1895-03-22,1895-05,53.5625,range midpoint,54.375,1.92,percentage-system differential (derived),52.455,1.1075
+STL,1895-03-22,1895-07,53.4375,range midpoint,55.375,1.92,percentage-system differential (derived),53.455,-0.0175
+STL,1895-03-23,1895-05,53.8125,range midpoint,54.875,1.92,percentage-system differential (derived),52.955,0.8575
+STL,1895-03-23,1895-07,53.8125,range midpoint,55.9375,1.92,percentage-system differential (derived),54.0175,-0.205
+STL,1895-03-25,1895-05,54.75,range midpoint,55.6875,1.92,percentage-system differential (derived),53.7675,0.9825
+STL,1895-03-25,1895-07,54.6875,range midpoint,56.9375,1.92,percentage-system differential (derived),55.0175,-0.33
+STL,1895-03-26,1895-05,54.75,range midpoint,55.5625,1.92,percentage-system differential (derived),53.6425,1.1075
+STL,1895-03-26,1895-07,54.625,range midpoint,56.75,1.92,percentage-system differential (derived),54.83,-0.205
+STL,1895-03-27,1895-05,54.5625,range midpoint,55.3125,1.92,percentage-system differential (derived),53.3925,1.17
+STL,1895-03-27,1895-07,54.4375,range midpoint,56.5,1.92,percentage-system differential (derived),54.58,-0.1425
+STL,1895-03-28,1895-05,54.5,range midpoint,55.25,1.92,percentage-system differential (derived),53.33,1.17
+STL,1895-03-28,1895-07,54.4375,range midpoint,56.5625,1.92,percentage-system differential (derived),54.6425,-0.205
+STL,1895-03-29,1895-05,54.8125,range midpoint,55.625,1.92,percentage-system differential (derived),53.705,1.1075
+STL,1895-03-29,1895-07,54.8125,range midpoint,57.0,1.92,percentage-system differential (derived),55.08,-0.2675
+STL,1895-03-30,1895-05,54.875,range midpoint,55.625,1.92,percentage-system differential (derived),53.705,1.17
+STL,1895-03-30,1895-07,54.9375,range midpoint,57.0,1.92,percentage-system differential (derived),55.08,-0.1425
+STL,1895-04-01,1895-05,54.3125,range midpoint,54.9375,1.92,percentage-system differential (derived),53.0175,1.295
+STL,1895-04-01,1895-07,54.375,range midpoint,56.3125,1.92,percentage-system differential (derived),54.3925,-0.0175
+STL,1895-04-03,1895-05,54.4375,range midpoint,55.0,1.92,percentage-system differential (derived),53.08,1.3575
+STL,1895-04-03,1895-07,54.4375,range midpoint,56.375,1.92,percentage-system differential (derived),54.455,-0.0175
+STL,1895-04-04,1895-05,54.25,range midpoint,54.75,1.92,percentage-system differential (derived),52.83,1.42
+STL,1895-04-04,1895-07,54.375,range midpoint,56.25,1.92,percentage-system differential (derived),54.33,0.045
+STL,1895-04-05,1895-05,54.6875,range midpoint,55.3125,1.92,percentage-system differential (derived),53.3925,1.295
+STL,1895-04-05,1895-07,55.0625,range midpoint,56.75,1.92,percentage-system differential (derived),54.83,0.2325
+STL,1895-04-06,1895-05,54.625,range midpoint,55.1875,1.92,percentage-system differential (derived),53.2675,1.3575
+STL,1895-04-06,1895-07,54.875,range midpoint,56.5,1.92,percentage-system differential (derived),54.58,0.295
+STL,1895-04-08,1895-05,54.6875,range midpoint,55.0625,1.92,percentage-system differential (derived),53.1425,1.545
+STL,1895-04-08,1895-07,54.9375,range midpoint,56.3125,1.92,percentage-system differential (derived),54.3925,0.545
+STL,1895-04-09,1895-05,54.4375,range midpoint,54.875,1.92,percentage-system differential (derived),52.955,1.4825
+STL,1895-04-09,1895-07,54.4375,range midpoint,56.125,1.92,percentage-system differential (derived),54.205,0.2325
+STL,1895-04-10,1895-05,54.4375,range midpoint,55.0,1.92,percentage-system differential (derived),53.08,1.3575
+STL,1895-04-10,1895-07,54.3125,range midpoint,56.5,1.92,percentage-system differential (derived),54.58,-0.2675
+STL,1895-04-11,1895-05,54.5,range midpoint,55.0625,1.92,percentage-system differential (derived),53.1425,1.3575
+STL,1895-04-11,1895-07,54.0625,range midpoint,56.25,1.92,percentage-system differential (derived),54.33,-0.2675
+STL,1895-04-13,1895-05,54.4375,range midpoint,54.9375,1.92,percentage-system differential (derived),53.0175,1.42
+STL,1895-04-13,1895-07,54.125,range midpoint,56.125,1.92,percentage-system differential (derived),54.205,-0.08
+STL,1895-04-15,1895-05,55.375,range midpoint,56.1875,1.92,percentage-system differential (derived),54.2675,1.1075
+STL,1895-04-15,1895-07,54.875,range midpoint,57.25,1.92,percentage-system differential (derived),55.33,-0.455
+STL,1895-04-16,1895-05,56.125,range midpoint,56.875,1.92,percentage-system differential (derived),54.955,1.17
+STL,1895-04-16,1895-07,55.4375,range midpoint,57.8125,1.92,percentage-system differential (derived),55.8925,-0.455
+STL,1895-04-17,1895-05,56.0,range midpoint,56.6875,1.92,percentage-system differential (derived),54.7675,1.2325
+STL,1895-04-17,1895-07,55.4375,range midpoint,57.6875,1.92,percentage-system differential (derived),55.7675,-0.33
+STL,1895-04-18,1895-05,57.0625,range midpoint,58.125,1.92,percentage-system differential (derived),56.205,0.8575
+STL,1895-04-18,1895-07,56.6875,range midpoint,59.125,1.92,percentage-system differential (derived),57.205,-0.5175
+STL,1895-04-19,1895-05,58.3125,range midpoint,58.8125,1.92,percentage-system differential (derived),56.8925,1.42
+STL,1895-04-19,1895-07,57.4375,range midpoint,59.625,1.92,percentage-system differential (derived),57.705,-0.2675
+STL,1895-04-20,1895-05,58.9375,range midpoint,59.25,1.92,percentage-system differential (derived),57.33,1.6075
+STL,1895-04-20,1895-07,57.875,range midpoint,60.25,1.92,percentage-system differential (derived),58.33,-0.455
+STL,1895-04-22,1895-05,60.6875,range midpoint,61.25,1.92,percentage-system differential (derived),59.33,1.3575
+STL,1895-04-22,1895-07,59.8125,range midpoint,62.3125,1.92,percentage-system differential (derived),60.3925,-0.58
+STL,1895-04-23,1895-05,61.5,range midpoint,60.1875,1.92,percentage-system differential (derived),58.2675,3.2325
+STL,1895-04-23,1895-07,59.1875,range midpoint,61.375,1.92,percentage-system differential (derived),59.455,-0.2675
+STL,1895-04-24,1895-05,61.875,range midpoint,59.75,1.92,percentage-system differential (derived),57.83,4.045
+STL,1895-04-24,1895-07,59.1875,range midpoint,60.875,1.92,percentage-system differential (derived),58.955,0.2325
+STL,1895-04-25,1895-05,62.0,range midpoint,60.125,1.92,percentage-system differential (derived),58.205,3.795
+STL,1895-04-25,1895-07,59.5625,range midpoint,61.375,1.92,percentage-system differential (derived),59.455,0.1075
+STL,1895-04-26,1895-05,62.0625,range midpoint,60.5625,1.92,percentage-system differential (derived),58.6425,3.42
+STL,1895-04-26,1895-07,59.875,range midpoint,61.8125,1.92,percentage-system differential (derived),59.8925,-0.0175
+STL,1895-04-27,1895-05,62.625,range midpoint,62.3125,1.92,percentage-system differential (derived),60.3925,2.2325
+STL,1895-04-27,1895-07,61.375,range midpoint,63.75,1.92,percentage-system differential (derived),61.83,-0.455
+STL,1895-04-29,1895-05,63.5625,range midpoint,63.5,1.92,percentage-system differential (derived),61.58,1.9825
+STL,1895-04-29,1895-07,62.75,range midpoint,64.6875,1.92,percentage-system differential (derived),62.7675,-0.0175
+STL,1895-04-30,1895-05,63.875,range midpoint,62.6875,1.92,percentage-system differential (derived),60.7675,3.1075
+STL,1895-04-30,1895-07,61.6875,range midpoint,63.75,1.92,percentage-system differential (derived),61.83,-0.1425
+STL,1895-05-01,1895-07,62.25,range midpoint,64.125,1.92,percentage-system differential (derived),62.205,0.045
+STL,1895-05-01,1895-09,61.25,quote,64.1875,1.92,percentage-system differential (derived),62.2675,-1.0175
+STL,1895-05-02,1895-07,62.6875,range midpoint,65.375,1.92,percentage-system differential (derived),63.455,-0.7675
+STL,1895-05-02,1895-09,62.75,quote,64.875,1.92,percentage-system differential (derived),62.955,-0.205
+STL,1895-05-03,1895-07,62.625,range midpoint,64.4375,1.92,percentage-system differential (derived),62.5175,0.1075
+STL,1895-05-03,1895-09,62.5,quote,64.625,1.92,percentage-system differential (derived),62.705,-0.205
+STL,1895-05-04,1895-07,62.75,range midpoint,64.5625,1.92,percentage-system differential (derived),62.6425,0.1075
+STL,1895-05-04,1895-09,62.3125,range midpoint,64.8125,1.92,percentage-system differential (derived),62.8925,-0.58
+STL,1895-05-06,1895-07,61.625,range midpoint,62.9375,1.92,percentage-system differential (derived),61.0175,0.6075
+STL,1895-05-06,1895-09,61.4375,range midpoint,63.125,1.92,percentage-system differential (derived),61.205,0.2325
+STL,1895-05-07,1895-07,61.125,range midpoint,62.4375,1.92,percentage-system differential (derived),60.5175,0.6075
+STL,1895-05-07,1895-09,60.625,range midpoint,62.625,1.92,percentage-system differential (derived),60.705,-0.08
+STL,1895-05-08,1895-07,61.75,range midpoint,62.8125,1.92,percentage-system differential (derived),60.8925,0.8575
+STL,1895-05-08,1895-09,61.25,range midpoint,62.9375,1.92,percentage-system differential (derived),61.0175,0.2325
+STL,1895-05-09,1895-07,62.8125,range midpoint,63.875,1.92,percentage-system differential (derived),61.955,0.8575
+STL,1895-05-09,1895-09,62.4375,range midpoint,64.5625,1.92,percentage-system differential (derived),62.6425,-0.205
+STL,1895-05-10,1895-07,63.0625,range midpoint,64.1875,1.92,percentage-system differential (derived),62.2675,0.795
+STL,1895-05-10,1895-09,62.8125,range midpoint,64.375,1.92,percentage-system differential (derived),62.455,0.3575
+STL,1895-05-11,1895-07,62.5625,range midpoint,63.5625,1.92,percentage-system differential (derived),61.6425,0.92
+STL,1895-05-11,1895-09,61.75,quote,63.75,1.92,percentage-system differential (derived),61.83,-0.08
+STL,1895-05-13,1895-07,63.5625,range midpoint,64.6875,1.92,percentage-system differential (derived),62.7675,0.795
+STL,1895-05-13,1895-09,62.75,range midpoint,64.8125,1.92,percentage-system differential (derived),62.8925,-0.1425
+STL,1895-05-14,1895-07,64.0,range midpoint,65.3125,1.92,percentage-system differential (derived),63.3925,0.6075
+STL,1895-05-14,1895-09,63.875,range midpoint,65.5,1.92,percentage-system differential (derived),63.58,0.295
+STL,1895-05-15,1895-07,64.3125,range midpoint,65.625,1.92,percentage-system differential (derived),63.705,0.6075
+STL,1895-05-15,1895-09,63.75,range midpoint,65.75,1.92,percentage-system differential (derived),63.83,-0.08
+STL,1895-05-16,1895-07,65.875,range midpoint,67.1875,1.92,percentage-system differential (derived),65.2675,0.6075
+STL,1895-05-16,1895-09,65.5,range midpoint,67.3125,1.92,percentage-system differential (derived),65.3925,0.1075
+STL,1895-05-17,1895-07,68.5625,range midpoint,69.4375,1.92,percentage-system differential (derived),67.5175,1.045
+STL,1895-05-17,1895-09,67.9375,range midpoint,69.375,1.92,percentage-system differential (derived),67.455,0.4825
+STL,1895-05-18,1895-07,70.0625,range midpoint,71.0,1.92,percentage-system differential (derived),69.08,0.9825
+STL,1895-05-18,1895-09,69.875,range midpoint,70.875,1.92,percentage-system differential (derived),68.955,0.92
+STL,1895-05-20,1895-07,74.0,range midpoint,73.3125,1.92,percentage-system differential (derived),71.3925,2.6075
+STL,1895-05-20,1895-09,73.375,range midpoint,73.375,1.92,percentage-system differential (derived),71.455,1.92
+STL,1895-05-21,1895-07,74.0,range midpoint,72.8125,1.92,percentage-system differential (derived),70.8925,3.1075
+STL,1895-05-21,1895-09,72.875,range midpoint,72.875,1.92,percentage-system differential (derived),70.955,1.92
+STL,1895-05-22,1895-07,76.6875,range midpoint,75.8125,1.92,percentage-system differential (derived),73.8925,2.795
+STL,1895-05-22,1895-09,75.75,range midpoint,75.9375,1.92,percentage-system differential (derived),74.0175,1.7325
+STL,1895-05-23,1895-07,81.4375,range midpoint,80.125,1.92,percentage-system differential (derived),78.205,3.2325
+STL,1895-05-23,1895-09,80.5625,range midpoint,80.3125,1.92,percentage-system differential (derived),78.3925,2.17
+STL,1895-05-24,1895-07,79.25,range midpoint,77.75,1.92,percentage-system differential (derived),75.83,3.42
+STL,1895-05-24,1895-09,78.1875,range midpoint,78.0,1.92,percentage-system differential (derived),76.08,2.1075
+STL,1895-05-25,1895-07,78.4375,range midpoint,77.25,1.92,percentage-system differential (derived),75.33,3.1075
+STL,1895-05-25,1895-09,77.5625,range midpoint,77.625,1.92,percentage-system differential (derived),75.705,1.8575
+STL,1895-05-27,1895-07,81.3125,range midpoint,79.9375,1.92,percentage-system differential (derived),78.0175,3.295
+STL,1895-05-27,1895-09,80.4375,range midpoint,80.5625,1.92,percentage-system differential (derived),78.6425,1.795
+STL,1895-05-28,1895-07,81.0625,range midpoint,80.0,1.92,percentage-system differential (derived),78.08,2.9825
+STL,1895-05-28,1895-09,80.0625,range midpoint,80.375,1.92,percentage-system differential (derived),78.455,1.6075
+STL,1895-05-29,1895-07,81.8125,range midpoint,81.25,1.92,percentage-system differential (derived),79.33,2.4825
+STL,1895-05-29,1895-09,80.8125,range midpoint,81.6875,1.92,percentage-system differential (derived),79.7675,1.045
+STL,1895-05-31,1895-07,79.5,range midpoint,79.1875,1.92,percentage-system differential (derived),77.2675,2.2325
+STL,1895-05-31,1895-09,78.4375,range midpoint,79.75,1.92,percentage-system differential (derived),77.83,0.6075
+STL,1895-06-01,1895-07,79.875,range midpoint,79.0625,1.92,percentage-system differential (derived),77.1425,2.7325
+STL,1895-06-01,1895-09,78.6875,range midpoint,79.8125,1.92,percentage-system differential (derived),77.8925,0.795
+STL,1895-06-03,1895-07,79.1875,range midpoint,78.0,1.92,percentage-system differential (derived),76.08,3.1075
+STL,1895-06-03,1895-09,78.125,range midpoint,78.8125,1.92,percentage-system differential (derived),76.8925,1.2325
+STL,1895-06-04,1895-07,78.625,range midpoint,77.75,1.92,percentage-system differential (derived),75.83,2.795
+STL,1895-06-04,1895-09,78.1875,range midpoint,78.8125,1.92,percentage-system differential (derived),76.8925,1.295
+STL,1895-06-05,1895-07,77.625,range midpoint,76.6875,1.92,percentage-system differential (derived),74.7675,2.8575
+STL,1895-06-05,1895-09,76.8125,range midpoint,77.625,1.92,percentage-system differential (derived),75.705,1.1075
+STL,1895-06-06,1895-07,79.0625,range midpoint,78.5,1.92,percentage-system differential (derived),76.58,2.4825
+STL,1895-06-06,1895-09,78.25,range midpoint,79.4375,1.92,percentage-system differential (derived),77.5175,0.7325
+STL,1895-06-07,1895-07,81.375,range midpoint,80.5625,1.92,percentage-system differential (derived),78.6425,2.7325
+STL,1895-06-07,1895-09,80.75,range midpoint,81.5625,1.92,percentage-system differential (derived),79.6425,1.1075
+STL,1895-06-08,1895-07,81.625,range midpoint,80.75,1.92,percentage-system differential (derived),78.83,2.795
+STL,1895-06-08,1895-09,80.875,range midpoint,81.75,1.92,percentage-system differential (derived),79.83,1.045
+STL,1895-06-10,1895-07,81.3125,range midpoint,80.3125,1.92,percentage-system differential (derived),78.3925,2.92
+STL,1895-06-10,1895-09,80.4375,range midpoint,81.3125,1.92,percentage-system differential (derived),79.3925,1.045
+STL,1895-06-11,1895-07,81.3125,range midpoint,80.625,1.92,percentage-system differential (derived),78.705,2.6075
+STL,1895-06-11,1895-09,80.625,range midpoint,81.5625,1.92,percentage-system differential (derived),79.6425,0.9825
+STL,1895-06-12,1895-07,80.0625,range midpoint,79.125,1.92,percentage-system differential (derived),77.205,2.8575
+STL,1895-06-12,1895-09,79.125,range midpoint,80.0,1.92,percentage-system differential (derived),78.08,1.045
+STL,1895-06-13,1895-07,79.75,range midpoint,78.25,1.92,percentage-system differential (derived),76.33,3.42
+STL,1895-06-13,1895-09,78.25,range midpoint,79.3125,1.92,percentage-system differential (derived),77.3925,0.8575
+STL,1895-06-14,1895-07,79.0,range midpoint,77.875,1.92,percentage-system differential (derived),75.955,3.045
+STL,1895-06-14,1895-09,78.0,range midpoint,78.875,1.92,percentage-system differential (derived),76.955,1.045
+STL,1895-06-15,1895-07,77.0625,range midpoint,75.625,1.92,percentage-system differential (derived),73.705,3.3575
+STL,1895-06-15,1895-09,76.125,range midpoint,76.6875,1.92,percentage-system differential (derived),74.7675,1.3575
+STL,1895-06-17,1895-07,74.3125,range midpoint,73.4375,1.92,percentage-system differential (derived),71.5175,2.795
+STL,1895-06-17,1895-09,73.6875,range midpoint,74.8125,1.92,percentage-system differential (derived),72.8925,0.795
+STL,1895-06-18,1895-07,75.3125,range midpoint,74.1875,1.92,percentage-system differential (derived),72.2675,3.045
+STL,1895-06-18,1895-09,74.5,range midpoint,75.75,1.92,percentage-system differential (derived),73.83,0.67
+STL,1895-06-19,1895-07,74.4375,range midpoint,73.1875,1.92,percentage-system differential (derived),71.2675,3.17
+STL,1895-06-19,1895-09,74.0,range midpoint,74.75,1.92,percentage-system differential (derived),72.83,1.17
+STL,1895-06-20,1895-07,73.125,range midpoint,71.8125,1.92,percentage-system differential (derived),69.8925,3.2325
+STL,1895-06-20,1895-09,72.625,range midpoint,73.3125,1.92,percentage-system differential (derived),71.3925,1.2325
+STL,1895-06-21,1895-07,70.1875,range midpoint,70.3125,1.92,percentage-system differential (derived),68.3925,1.795
+STL,1895-06-21,1895-09,70.75,range midpoint,71.8125,1.92,percentage-system differential (derived),69.8925,0.8575
+STL,1895-06-22,1895-07,70.25,range midpoint,70.875,1.92,percentage-system differential (derived),68.955,1.295
+STL,1895-06-22,1895-09,71.0625,range midpoint,72.4375,1.92,percentage-system differential (derived),70.5175,0.545
+STL,1895-06-24,1895-07,70.125,range midpoint,69.875,1.92,percentage-system differential (derived),67.955,2.17
+STL,1895-06-24,1895-09,70.1875,range midpoint,71.6875,1.92,percentage-system differential (derived),69.7675,0.42
+STL,1895-06-25,1895-07,71.1875,range midpoint,70.625,1.44,percentage-system differential (derived),69.185,2.0025
+STL,1895-06-25,1895-09,71.25,range midpoint,72.4375,1.44,percentage-system differential (derived),70.9975,0.2525
+STL,1895-06-26,1895-07,73.5625,range midpoint,71.9375,1.44,percentage-system differential (derived),70.4975,3.065
+STL,1895-06-26,1895-09,73.375,range midpoint,74.125,1.44,percentage-system differential (derived),72.685,0.69
+STL,1895-06-27,1895-07,72.125,range midpoint,71.1875,1.44,percentage-system differential (derived),69.7475,2.3775
+STL,1895-06-27,1895-09,72.125,range midpoint,73.125,1.44,percentage-system differential (derived),71.685,0.44
+STL,1895-06-28,1895-07,71.625,range midpoint,70.0,1.44,percentage-system differential (derived),68.56,3.065
+STL,1895-06-28,1895-09,72.25,range midpoint,72.125,1.44,percentage-system differential (derived),70.685,1.565
+STL,1895-06-29,1895-07,71.5625,range midpoint,69.75,1.44,percentage-system differential (derived),68.31,3.2525
+STL,1895-06-29,1895-09,71.125,range midpoint,72.0,1.44,percentage-system differential (derived),70.56,0.565
+STL,1895-07-01,1895-08,70.875,quote,70.375,1.44,percentage-system differential (derived),68.935,1.94
+STL,1895-07-01,1895-09,71.25,range midpoint,72.1875,1.44,percentage-system differential (derived),70.7475,0.5025
+STL,1895-07-01,1895-12,71.5,quote,74.5625,1.44,percentage-system differential (derived),73.1225,-1.6225
+STL,1895-07-02,1895-08,70.0,quote,70.875,1.44,percentage-system differential (derived),69.435,0.565
+STL,1895-07-02,1895-09,70.25,range midpoint,71.1875,1.44,percentage-system differential (derived),69.7475,0.5025
+STL,1895-07-02,1895-12,72.25,quote,73.5,1.44,percentage-system differential (derived),72.06,0.19
+STL,1895-07-03,1895-08,69.25,range midpoint,70.3125,1.44,percentage-system differential (derived),68.8725,0.3775
+STL,1895-07-03,1895-09,70.1875,range midpoint,71.25,1.44,percentage-system differential (derived),69.81,0.3775
+STL,1895-07-03,1895-12,71.75,quote,73.5,1.44,percentage-system differential (derived),72.06,-0.31
+STL,1895-07-05,1895-08,69.75,range midpoint,69.625,1.44,percentage-system differential (derived),68.185,1.565
+STL,1895-07-05,1895-09,70.25,range midpoint,71.1875,1.44,percentage-system differential (derived),69.7475,0.5025
+STL,1895-07-05,1895-12,72.25,quote,72.75,1.44,percentage-system differential (derived),71.31,0.94
+STL,1895-07-06,1895-08,69.5,quote,70.125,1.44,percentage-system differential (derived),68.685,0.815
+STL,1895-07-06,1895-09,70.3125,range midpoint,71.0,1.44,percentage-system differential (derived),69.56,0.7525
+STL,1895-07-06,1895-12,72.25,quote,73.3125,1.44,percentage-system differential (derived),71.8725,0.3775
+STL,1895-07-08,1895-08,67.6875,range midpoint,67.3125,1.92,percentage-system differential (derived),65.3925,2.295
+STL,1895-07-08,1895-09,68.5,range midpoint,69.3125,1.92,percentage-system differential (derived),67.3925,1.1075
+STL,1895-07-08,1895-12,70.25,quote,71.1875,1.92,percentage-system differential (derived),69.2675,0.9825
+STL,1895-07-09,1895-08,63.625,range midpoint,63.625,1.92,percentage-system differential (derived),61.705,1.92
+STL,1895-07-09,1895-09,64.1875,range midpoint,65.0625,1.92,percentage-system differential (derived),63.1425,1.045
+STL,1895-07-09,1895-12,67.5,quote,67.0,1.92,percentage-system differential (derived),65.08,2.42
+STL,1895-07-10,1895-08,64.125,quote,64.5,1.92,percentage-system differential (derived),62.58,1.545
+STL,1895-07-10,1895-09,63.9375,range midpoint,65.0,1.92,percentage-system differential (derived),63.08,0.8575
+STL,1895-07-10,1895-12,67.5,quote,67.25,1.92,percentage-system differential (derived),65.33,2.17
+STL,1895-07-11,1895-08,63.25,quote,66.25,1.92,percentage-system differential (derived),64.33,-1.08
+STL,1895-07-11,1895-09,65.0625,range midpoint,65.875,1.92,percentage-system differential (derived),63.955,1.1075
+STL,1895-07-11,1895-12,68.75,quote,68.25,1.92,percentage-system differential (derived),66.33,2.42
+STL,1895-07-12,1895-08,68.0,range midpoint,67.25,1.92,percentage-system differential (derived),65.33,2.67
+STL,1895-07-12,1895-09,67.3125,range midpoint,68.125,1.92,percentage-system differential (derived),66.205,1.1075
+STL,1895-07-12,1895-12,69.0,quote,70.5625,1.92,percentage-system differential (derived),68.6425,0.3575
+STL,1895-07-13,1895-08,65.375,range midpoint,65.5,1.92,percentage-system differential (derived),63.58,1.795
+STL,1895-07-13,1895-09,66.0625,range midpoint,67.25,1.92,percentage-system differential (derived),65.33,0.7325
+STL,1895-07-13,1895-12,68.625,range midpoint,69.625,1.92,percentage-system differential (derived),67.705,0.92
+STL,1895-07-15,1895-08,65.1875,range midpoint,66.875,1.92,percentage-system differential (derived),64.955,0.2325
+STL,1895-07-15,1895-09,65.75,range midpoint,66.875,1.92,percentage-system differential (derived),64.955,0.795
+STL,1895-07-15,1895-12,68.0,range midpoint,69.25,1.92,percentage-system differential (derived),67.33,0.67
+STL,1895-07-16,1895-08,66.3125,range midpoint,67.0,1.92,percentage-system differential (derived),65.08,1.2325
+STL,1895-07-16,1895-09,66.6875,range midpoint,67.8125,1.92,percentage-system differential (derived),65.8925,0.795
+STL,1895-07-16,1895-12,69.4375,range midpoint,70.1875,1.92,percentage-system differential (derived),68.2675,1.17
+STL,1895-07-17,1895-08,65.9375,range midpoint,66.25,1.92,percentage-system differential (derived),64.33,1.6075
+STL,1895-07-17,1895-09,67.0625,range midpoint,67.9375,1.92,percentage-system differential (derived),66.0175,1.045
+STL,1895-07-17,1895-12,69.8125,range midpoint,70.25,1.92,percentage-system differential (derived),68.33,1.4825
+STL,1895-07-18,1895-08,65.0,quote,65.125,1.92,percentage-system differential (derived),63.205,1.795
+STL,1895-07-18,1895-09,65.375,range midpoint,66.25,1.92,percentage-system differential (derived),64.33,1.045
+STL,1895-07-18,1895-12,67.75,range midpoint,68.6875,1.92,percentage-system differential (derived),66.7675,0.9825
+STL,1895-07-19,1895-08,64.6875,range midpoint,64.9375,1.92,percentage-system differential (derived),63.0175,1.67
+STL,1895-07-19,1895-09,65.0,range midpoint,66.0,1.92,percentage-system differential (derived),64.08,0.92
+STL,1895-07-19,1895-12,67.375,range midpoint,68.25,1.92,percentage-system differential (derived),66.33,1.045
+STL,1895-07-20,1895-08,65.8125,range midpoint,65.25,1.92,percentage-system differential (derived),63.33,2.4825
+STL,1895-07-20,1895-09,65.875,range midpoint,66.75,1.92,percentage-system differential (derived),64.83,1.045
+STL,1895-07-20,1895-12,68.3125,range midpoint,69.0625,1.92,percentage-system differential (derived),67.1425,1.17
+STL,1895-07-22,1895-08,66.625,range midpoint,67.625,1.92,percentage-system differential (derived),65.705,0.92
+STL,1895-07-22,1895-09,67.25,range midpoint,68.125,1.92,percentage-system differential (derived),66.205,1.045
+STL,1895-07-22,1895-12,69.6875,range midpoint,70.1875,1.92,percentage-system differential (derived),68.2675,1.42
+STL,1895-07-23,1895-08,66.5,quote,66.5,1.92,percentage-system differential (derived),64.58,1.92
+STL,1895-07-23,1895-09,66.9375,range midpoint,68.0,1.92,percentage-system differential (derived),66.08,0.8575
+STL,1895-07-23,1895-12,69.625,range midpoint,70.125,1.92,percentage-system differential (derived),68.205,1.42
+STL,1895-07-24,1895-08,70.0,quote,71.25,1.92,percentage-system differential (derived),69.33,0.67
+STL,1895-07-24,1895-09,69.5,range midpoint,70.375,1.92,percentage-system differential (derived),68.455,1.045
+STL,1895-07-24,1895-12,71.5,range midpoint,72.4375,1.92,percentage-system differential (derived),70.5175,0.9825
+STL,1895-07-25,1895-08,70.0,quote,69.875,1.92,percentage-system differential (derived),67.955,2.045
+STL,1895-07-25,1895-09,70.3125,range midpoint,71.5,1.92,percentage-system differential (derived),69.58,0.7325
+STL,1895-07-25,1895-12,72.75,range midpoint,73.375,1.92,percentage-system differential (derived),71.455,1.295
+STL,1895-07-26,1895-09,69.1875,range midpoint,70.1875,1.92,percentage-system differential (derived),68.2675,0.92
+STL,1895-07-26,1895-12,71.625,range midpoint,72.1875,1.92,percentage-system differential (derived),70.2675,1.3575
+STL,1895-07-27,1895-08,69.75,quote,70.625,1.92,percentage-system differential (derived),68.705,1.045
+STL,1895-07-27,1895-09,70.25,range midpoint,71.4375,1.92,percentage-system differential (derived),69.5175,0.7325
+STL,1895-07-27,1895-12,73.0,quote,73.375,1.92,percentage-system differential (derived),71.455,1.545
+STL,1895-07-29,1895-08,71.0,quote,71.5,1.92,percentage-system differential (derived),69.58,1.42
+STL,1895-07-29,1895-09,71.5,range midpoint,71.9375,1.92,percentage-system differential (derived),70.0175,1.4825
+STL,1895-07-29,1895-12,73.8125,range midpoint,73.875,1.92,percentage-system differential (derived),71.955,1.8575
+STL,1895-07-30,1895-08,70.0,quote,70.1875,1.92,percentage-system differential (derived),68.2675,1.7325
+STL,1895-07-30,1895-09,71.1875,range midpoint,71.0625,1.92,percentage-system differential (derived),69.1425,2.045
+STL,1895-07-30,1895-12,73.25,range midpoint,73.125,1.92,percentage-system differential (derived),71.205,2.045
+STL,1895-07-31,1895-08,68.875,quote,68.875,1.92,percentage-system differential (derived),66.955,1.92
+STL,1895-07-31,1895-09,69.9375,range midpoint,70.0,1.92,percentage-system differential (derived),68.08,1.8575
+STL,1895-07-31,1895-12,72.1875,range midpoint,72.0625,1.92,percentage-system differential (derived),70.1425,2.045
+STL,1895-08-01,1895-09,69.375,range midpoint,69.125,1.92,percentage-system differential (derived),67.205,2.17
+STL,1895-08-01,1895-12,71.8125,range midpoint,71.1875,1.92,percentage-system differential (derived),69.2675,2.545
+STL,1895-08-01,1896-05,75.25,quote,74.6875,1.92,percentage-system differential (derived),72.7675,2.4825
+STL,1895-08-02,1895-09,69.3125,range midpoint,69.0625,1.92,percentage-system differential (derived),67.1425,2.17
+STL,1895-08-02,1895-12,71.6875,range midpoint,71.25,1.92,percentage-system differential (derived),69.33,2.3575
+STL,1895-08-02,1896-05,75.0,quote,74.75,1.92,percentage-system differential (derived),72.83,2.17
+STL,1895-08-03,1895-09,69.0,range midpoint,68.375,1.92,percentage-system differential (derived),66.455,2.545
+STL,1895-08-03,1895-12,71.375,range midpoint,70.625,1.92,percentage-system differential (derived),68.705,2.67
+STL,1895-08-03,1896-05,75.0,quote,74.375,1.92,percentage-system differential (derived),72.455,2.545
+STL,1895-08-05,1895-09,69.125,range midpoint,68.5625,1.92,percentage-system differential (derived),66.6425,2.4825
+STL,1895-08-05,1895-12,71.6875,range midpoint,70.875,1.92,percentage-system differential (derived),68.955,2.7325
+STL,1895-08-05,1896-05,75.0,quote,74.75,1.92,percentage-system differential (derived),72.83,2.17
+STL,1895-08-06,1895-09,68.6875,range midpoint,68.375,1.92,percentage-system differential (derived),66.455,2.2325
+STL,1895-08-06,1895-12,71.0,range midpoint,70.75,1.92,percentage-system differential (derived),68.83,2.17
+STL,1895-08-06,1896-05,75.125,quote,74.75,1.92,percentage-system differential (derived),72.83,2.295
+STL,1895-08-07,1895-09,68.125,range midpoint,67.3125,1.92,percentage-system differential (derived),65.3925,2.7325
+STL,1895-08-07,1895-12,70.4375,range midpoint,69.8125,1.92,percentage-system differential (derived),67.8925,2.545
+STL,1895-08-07,1896-05,74.0,quote,73.625,1.92,percentage-system differential (derived),71.705,2.295
+STL,1895-08-08,1895-09,68.625,range midpoint,67.5,1.92,percentage-system differential (derived),65.58,3.045
+STL,1895-08-08,1895-12,70.875,range midpoint,70.1875,1.92,percentage-system differential (derived),68.2675,2.6075
+STL,1895-08-08,1896-05,74.5,quote,74.25,1.92,percentage-system differential (derived),72.33,2.17
+STL,1895-08-09,1895-09,68.875,range midpoint,67.9375,1.92,percentage-system differential (derived),66.0175,2.8575
+STL,1895-08-09,1895-12,71.125,range midpoint,70.625,1.92,percentage-system differential (derived),68.705,2.42
+STL,1895-08-09,1896-05,74.75,quote,74.8125,1.92,percentage-system differential (derived),72.8925,1.8575
+STL,1895-08-10,1895-09,68.5625,range midpoint,67.75,1.92,percentage-system differential (derived),65.83,2.7325
+STL,1895-08-10,1895-12,70.5,range midpoint,70.4375,1.92,percentage-system differential (derived),68.5175,1.9825
+STL,1895-08-10,1896-05,75.125,range midpoint,74.875,1.92,percentage-system differential (derived),72.955,2.17
+STL,1895-08-12,1895-09,67.625,range midpoint,66.875,1.92,percentage-system differential (derived),64.955,2.67
+STL,1895-08-12,1895-12,69.6875,range midpoint,69.5,1.92,percentage-system differential (derived),67.58,2.1075
+STL,1895-08-12,1896-05,74.0,quote,73.8125,1.92,percentage-system differential (derived),71.8925,2.1075
+STL,1895-08-13,1895-09,66.9375,range midpoint,66.0625,1.92,percentage-system differential (derived),64.1425,2.795
+STL,1895-08-13,1895-12,69.125,range midpoint,68.75,1.92,percentage-system differential (derived),66.83,2.295
+STL,1895-08-13,1896-05,73.25,quote,73.125,1.92,percentage-system differential (derived),71.205,2.045
+STL,1895-08-14,1895-09,67.3125,range midpoint,66.375,1.92,percentage-system differential (derived),64.455,2.8575
+STL,1895-08-14,1895-12,69.5625,range midpoint,69.1875,1.92,percentage-system differential (derived),67.2675,2.295
+STL,1895-08-14,1896-05,74.0,quote,73.5625,1.92,percentage-system differential (derived),71.6425,2.3575
+STL,1895-08-15,1895-09,67.0,range midpoint,66.0625,1.92,percentage-system differential (derived),64.1425,2.8575
+STL,1895-08-15,1895-12,69.3125,range midpoint,68.6875,1.92,percentage-system differential (derived),66.7675,2.545
+STL,1895-08-15,1896-05,73.5,quote,73.0625,1.92,percentage-system differential (derived),71.1425,2.3575
+STL,1895-08-16,1895-09,67.125,range midpoint,66.6875,1.92,percentage-system differential (derived),64.7675,2.3575
+STL,1895-08-16,1895-12,69.3125,range midpoint,69.125,1.92,percentage-system differential (derived),67.205,2.1075
+STL,1895-08-16,1896-05,73.875,quote,73.25,1.92,percentage-system differential (derived),71.33,2.545
+STL,1895-08-17,1895-09,66.625,range midpoint,66.0625,1.92,percentage-system differential (derived),64.1425,2.4825
+STL,1895-08-17,1895-12,68.75,range midpoint,68.375,1.92,percentage-system differential (derived),66.455,2.295
+STL,1895-08-17,1896-05,73.375,quote,72.8125,1.92,percentage-system differential (derived),70.8925,2.4825
+STL,1895-08-19,1895-09,66.375,range midpoint,65.75,1.92,percentage-system differential (derived),63.83,2.545
+STL,1895-08-19,1895-12,68.5,range midpoint,68.0625,1.92,percentage-system differential (derived),66.1425,2.3575
+STL,1895-08-19,1896-05,73.125,range midpoint,72.125,1.92,percentage-system differential (derived),70.205,2.92
+STL,1895-08-20,1895-09,65.1875,range midpoint,63.9375,1.92,percentage-system differential (derived),62.0175,3.17
+STL,1895-08-20,1895-12,67.1875,range midpoint,66.375,1.92,percentage-system differential (derived),64.455,2.7325
+STL,1895-08-20,1896-05,72.0,range midpoint,70.625,1.92,percentage-system differential (derived),68.705,3.295
+STL,1895-08-21,1895-09,64.6875,range midpoint,63.25,1.92,percentage-system differential (derived),61.33,3.3575
+STL,1895-08-21,1895-12,66.3125,range midpoint,65.5625,1.92,percentage-system differential (derived),63.6425,2.67
+STL,1895-08-21,1896-05,70.75,range midpoint,69.9375,1.92,percentage-system differential (derived),68.0175,2.7325
+STL,1895-08-22,1895-09,63.9375,range midpoint,62.5,1.92,percentage-system differential (derived),60.58,3.3575
+STL,1895-08-22,1895-12,65.4375,range midpoint,64.9375,1.92,percentage-system differential (derived),63.0175,2.42
+STL,1895-08-22,1896-05,69.75,range midpoint,69.375,1.92,percentage-system differential (derived),67.455,2.295
+STL,1895-08-23,1895-09,63.125,range midpoint,62.125,1.92,percentage-system differential (derived),60.205,2.92
+STL,1895-08-23,1895-12,64.8125,range midpoint,64.5,1.92,percentage-system differential (derived),62.58,2.2325
+STL,1895-08-23,1896-05,69.3125,range midpoint,68.8125,1.92,percentage-system differential (derived),66.8925,2.42
+STL,1895-08-24,1895-09,63.25,range midpoint,62.25,1.92,percentage-system differential (derived),60.33,2.92
+STL,1895-08-24,1895-12,65.0,range midpoint,64.625,1.92,percentage-system differential (derived),62.705,2.295
+STL,1895-08-24,1896-05,69.6875,range midpoint,69.25,1.92,percentage-system differential (derived),67.33,2.3575
+STL,1895-08-26,1895-09,62.1875,range midpoint,61.0625,1.92,percentage-system differential (derived),59.1425,3.045
+STL,1895-08-26,1895-12,65.0,range midpoint,63.4375,1.92,percentage-system differential (derived),61.5175,3.4825
+STL,1895-08-26,1896-05,68.75,range midpoint,67.9375,1.92,percentage-system differential (derived),66.0175,2.7325
+STL,1895-08-27,1895-09,61.375,range midpoint,60.6875,1.92,percentage-system differential (derived),58.7675,2.6075
+STL,1895-08-27,1895-12,63.375,range midpoint,63.0,1.92,percentage-system differential (derived),61.08,2.295
+STL,1895-08-27,1896-05,68.25,range midpoint,67.375,1.92,percentage-system differential (derived),65.455,2.795
+STL,1895-08-28,1895-09,60.75,range midpoint,59.5625,1.92,percentage-system differential (derived),57.6425,3.1075
+STL,1895-08-28,1895-12,62.75,range midpoint,62.0,1.92,percentage-system differential (derived),60.08,2.67
+STL,1895-08-28,1896-05,67.375,range midpoint,66.4375,1.92,percentage-system differential (derived),64.5175,2.8575
+STL,1895-08-29,1895-09,62.0625,range midpoint,60.6875,1.92,percentage-system differential (derived),58.7675,3.295
+STL,1895-08-29,1895-12,63.625,range midpoint,62.9375,1.92,percentage-system differential (derived),61.0175,2.6075
+STL,1895-08-29,1896-05,68.125,range midpoint,67.5,1.92,percentage-system differential (derived),65.58,2.545
+STL,1895-08-30,1895-09,63.625,range midpoint,61.875,1.92,percentage-system differential (derived),59.955,3.67
+STL,1895-08-30,1895-12,64.875,range midpoint,64.0625,1.92,percentage-system differential (derived),62.1425,2.7325
+STL,1895-08-30,1896-05,69.5625,range midpoint,68.5625,1.92,percentage-system differential (derived),66.6425,2.92
+STL,1895-08-31,1895-09,62.8125,range midpoint,61.0,1.92,percentage-system differential (derived),59.08,3.7325
+STL,1895-08-31,1895-12,64.0625,range midpoint,63.25,1.92,percentage-system differential (derived),61.33,2.7325
+STL,1895-08-31,1896-05,68.5625,range midpoint,67.8125,1.92,percentage-system differential (derived),65.8925,2.67
+STL,1895-09-03,1895-12,63.1875,range midpoint,62.6875,1.92,percentage-system differential (derived),60.7675,2.42
+STL,1895-09-03,1896-05,67.9375,range midpoint,67.0,1.92,percentage-system differential (derived),65.08,2.8575
+STL,1895-09-04,1895-12,61.4375,range midpoint,60.875,1.92,percentage-system differential (derived),58.955,2.4825
+STL,1895-09-04,1896-05,65.625,range midpoint,64.875,1.92,percentage-system differential (derived),62.955,2.67
+STL,1895-09-05,1895-12,60.875,range midpoint,60.0,1.92,percentage-system differential (derived),58.08,2.795
+STL,1895-09-05,1896-05,64.9375,range midpoint,63.9375,1.92,percentage-system differential (derived),62.0175,2.92
+STL,1895-09-06,1895-12,61.125,range midpoint,60.125,1.92,percentage-system differential (derived),58.205,2.92
+STL,1895-09-06,1896-05,65.25,range midpoint,64.125,1.92,percentage-system differential (derived),62.205,3.045
+STL,1895-09-07,1895-12,60.5,range midpoint,59.5,1.92,percentage-system differential (derived),57.58,2.92
+STL,1895-09-07,1896-05,64.625,range midpoint,63.5625,1.92,percentage-system differential (derived),61.6425,2.9825
+STL,1895-09-09,1895-12,60.8125,range midpoint,59.1875,1.92,percentage-system differential (derived),57.2675,3.545
+STL,1895-09-09,1896-05,64.875,range midpoint,62.9375,1.92,percentage-system differential (derived),61.0175,3.8575
+STL,1895-09-10,1895-12,60.4375,range midpoint,58.8125,1.92,percentage-system differential (derived),56.8925,3.545
+STL,1895-09-10,1896-05,64.3125,range midpoint,62.75,1.92,percentage-system differential (derived),60.83,3.4825
+STL,1895-09-11,1895-12,59.4375,range midpoint,58.1875,1.92,percentage-system differential (derived),56.2675,3.17
+STL,1895-09-11,1896-05,63.25,range midpoint,62.0625,1.92,percentage-system differential (derived),60.1425,3.1075
+STL,1895-09-12,1895-12,58.875,range midpoint,57.6875,1.92,percentage-system differential (derived),55.7675,3.1075
+STL,1895-09-12,1896-05,62.4375,range midpoint,61.5625,1.92,percentage-system differential (derived),59.6425,2.795
+STL,1895-09-13,1895-12,59.875,range midpoint,58.625,1.92,percentage-system differential (derived),56.705,3.17
+STL,1895-09-13,1896-05,63.75,range midpoint,62.5625,1.92,percentage-system differential (derived),60.6425,3.1075
+STL,1895-09-14,1895-12,59.625,range midpoint,58.3125,1.92,percentage-system differential (derived),56.3925,3.2325
+STL,1895-09-14,1896-05,63.5625,range midpoint,62.3125,1.92,percentage-system differential (derived),60.3925,3.17
+STL,1895-09-16,1895-12,59.1875,range midpoint,57.6875,1.92,percentage-system differential (derived),55.7675,3.42
+STL,1895-09-16,1896-05,62.75,range midpoint,61.8125,1.92,percentage-system differential (derived),59.8925,2.8575
+STL,1895-09-17,1895-12,59.875,range midpoint,58.4375,1.92,percentage-system differential (derived),56.5175,3.3575
+STL,1895-09-17,1896-05,64.25,range midpoint,62.4375,1.92,percentage-system differential (derived),60.5175,3.7325
+STL,1895-09-18,1895-12,61.375,range midpoint,60.0,1.92,percentage-system differential (derived),58.08,3.295
+STL,1895-09-18,1896-05,65.1875,range midpoint,64.1875,1.92,percentage-system differential (derived),62.2675,2.92
+STL,1895-09-19,1895-12,61.6875,range midpoint,60.375,1.92,percentage-system differential (derived),58.455,3.2325
+STL,1895-09-19,1896-05,65.5625,range midpoint,64.25,1.92,percentage-system differential (derived),62.33,3.2325
+STL,1895-09-20,1895-12,60.5625,range midpoint,59.25,1.92,percentage-system differential (derived),57.33,3.2325
+STL,1895-09-20,1896-05,64.3125,range midpoint,63.25,1.92,percentage-system differential (derived),61.33,2.9825
+STL,1895-09-21,1895-12,59.8125,range midpoint,58.1875,1.92,percentage-system differential (derived),56.2675,3.545
+STL,1895-09-21,1896-05,63.625,range midpoint,62.25,1.92,percentage-system differential (derived),60.33,3.295
+STL,1895-09-23,1895-12,59.6875,range midpoint,58.125,1.92,percentage-system differential (derived),56.205,3.4825
+STL,1895-09-23,1896-05,63.375,range midpoint,62.1875,1.92,percentage-system differential (derived),60.2675,3.1075
+STL,1895-09-24,1895-12,60.5,range midpoint,59.25,1.92,percentage-system differential (derived),57.33,3.17
+STL,1895-09-24,1896-05,64.4375,range midpoint,63.125,1.92,percentage-system differential (derived),61.205,3.2325
+STL,1895-09-25,1895-12,61.125,range midpoint,60.0625,1.92,percentage-system differential (derived),58.1425,2.9825
+STL,1895-09-25,1896-05,65.0625,range midpoint,63.8125,1.92,percentage-system differential (derived),61.8925,3.17
+STL,1895-09-26,1895-12,61.375,range midpoint,60.1875,1.92,percentage-system differential (derived),58.2675,3.1075
+STL,1895-09-26,1896-05,65.1875,range midpoint,63.875,1.92,percentage-system differential (derived),61.955,3.2325
+STL,1895-09-27,1895-12,62.125,range midpoint,61.125,1.92,percentage-system differential (derived),59.205,2.92
+STL,1895-09-27,1896-05,65.9375,range midpoint,64.75,1.92,percentage-system differential (derived),62.83,3.1075
+STL,1895-09-28,1895-12,63.3125,range midpoint,62.0625,1.92,percentage-system differential (derived),60.1425,3.17
+STL,1895-09-28,1896-05,66.875,range midpoint,65.6875,1.92,percentage-system differential (derived),63.7675,3.1075
+STL,1895-09-30,1895-12,64.8125,range midpoint,63.0625,1.92,percentage-system differential (derived),61.1425,3.67
+STL,1895-09-30,1896-05,68.4375,range midpoint,66.6875,1.92,percentage-system differential (derived),64.7675,3.67
+STL,1895-10-01,1895-12,64.3125,range midpoint,61.8125,1.92,percentage-system differential (derived),59.8925,4.42
+STL,1895-10-01,1896-05,67.8125,range midpoint,65.5625,1.92,percentage-system differential (derived),63.6425,4.17
+STL,1895-10-02,1895-12,64.0625,range midpoint,61.375,1.92,percentage-system differential (derived),59.455,4.6075
+STL,1895-10-02,1896-05,67.375,range midpoint,65.25,1.92,percentage-system differential (derived),63.33,4.045
+STL,1895-10-03,1895-12,64.25,range midpoint,61.25,1.92,percentage-system differential (derived),59.33,4.92
+STL,1895-10-03,1896-05,67.5,range midpoint,65.125,1.92,percentage-system differential (derived),63.205,4.295
+STL,1895-10-04,1895-12,63.5,range midpoint,60.5625,1.92,percentage-system differential (derived),58.6425,4.8575
+STL,1895-10-04,1896-05,67.0625,range midpoint,64.5625,1.92,percentage-system differential (derived),62.6425,4.42
+STL,1895-10-05,1895-12,63.0625,range midpoint,60.0625,1.92,percentage-system differential (derived),58.1425,4.92
+STL,1895-10-05,1896-05,66.75,range midpoint,64.125,1.92,percentage-system differential (derived),62.205,4.545
+STL,1895-10-07,1895-12,62.0,range midpoint,59.0625,1.92,percentage-system differential (derived),57.1425,4.8575
+STL,1895-10-07,1896-05,65.8125,range midpoint,63.125,1.92,percentage-system differential (derived),61.205,4.6075
+STL,1895-10-08,1895-12,62.75,range midpoint,59.9375,1.92,percentage-system differential (derived),58.0175,4.7325
+STL,1895-10-08,1896-05,66.75,range midpoint,64.125,1.92,percentage-system differential (derived),62.205,4.545
+STL,1895-10-09,1895-12,62.9375,range midpoint,60.1875,1.92,percentage-system differential (derived),58.2675,4.67
+STL,1895-10-09,1896-05,66.8125,range midpoint,64.375,1.92,percentage-system differential (derived),62.455,4.3575
+STL,1895-10-11,1895-12,63.3125,range midpoint,60.375,1.92,percentage-system differential (derived),58.455,4.8575
+STL,1895-10-11,1896-05,67.1875,range midpoint,64.1875,1.92,percentage-system differential (derived),62.2675,4.92
+STL,1895-10-12,1895-12,63.5,range midpoint,60.875,1.92,percentage-system differential (derived),58.955,4.545
+STL,1895-10-12,1896-05,67.3125,range midpoint,64.9375,1.92,percentage-system differential (derived),63.0175,4.295
+STL,1895-10-14,1895-12,62.625,range midpoint,60.3125,1.92,percentage-system differential (derived),58.3925,4.2325
+STL,1895-10-14,1896-05,66.6875,range midpoint,64.3125,1.92,percentage-system differential (derived),62.3925,4.295
+STL,1895-10-15,1895-12,63.4375,range midpoint,60.8125,1.92,percentage-system differential (derived),58.8925,4.545
+STL,1895-10-15,1896-05,67.375,range midpoint,64.875,1.92,percentage-system differential (derived),62.955,4.42
+STL,1895-10-16,1895-12,63.5,range midpoint,60.8125,1.92,percentage-system differential (derived),58.8925,4.6075
+STL,1895-10-16,1896-05,67.25,range midpoint,64.875,1.92,percentage-system differential (derived),62.955,4.295
+STL,1895-10-17,1895-12,63.0,range midpoint,60.625,1.92,percentage-system differential (derived),58.705,4.295
+STL,1895-10-17,1896-05,66.875,range midpoint,64.75,1.92,percentage-system differential (derived),62.83,4.045
+STL,1895-10-18,1895-12,62.5625,range midpoint,60.5625,1.92,percentage-system differential (derived),58.6425,3.92
+STL,1895-10-18,1896-05,66.5625,range midpoint,64.6875,1.92,percentage-system differential (derived),62.7675,3.795
+STL,1895-10-19,1895-12,62.5,range midpoint,60.375,1.92,percentage-system differential (derived),58.455,4.045
+STL,1895-10-19,1896-05,66.0,range midpoint,64.375,1.92,percentage-system differential (derived),62.455,3.545
+STL,1895-10-21,1895-12,61.0625,range midpoint,59.875,1.92,percentage-system differential (derived),57.955,3.1075
+STL,1895-10-21,1896-05,65.8125,range midpoint,64.0625,1.92,percentage-system differential (derived),62.1425,3.67
+STL,1895-10-22,1895-12,61.8125,range midpoint,60.25,1.92,percentage-system differential (derived),58.33,3.4825
+STL,1895-10-22,1896-05,66.0625,range midpoint,64.375,1.92,percentage-system differential (derived),62.455,3.6075
+STL,1895-10-23,1895-12,61.5,range midpoint,60.25,1.92,percentage-system differential (derived),58.33,3.17
+STL,1895-10-23,1896-05,66.375,range midpoint,64.375,1.92,percentage-system differential (derived),62.455,3.92
+STL,1895-10-24,1895-12,61.9375,range midpoint,60.6875,1.92,percentage-system differential (derived),58.7675,3.17
+STL,1895-10-24,1896-05,66.6875,range midpoint,64.8125,1.92,percentage-system differential (derived),62.8925,3.795
+STL,1895-10-25,1895-12,62.0625,range midpoint,60.9375,1.92,percentage-system differential (derived),59.0175,3.045
+STL,1895-10-25,1896-05,66.5625,range midpoint,65.0,1.92,percentage-system differential (derived),63.08,3.4825
+STL,1895-10-26,1895-12,62.0,range midpoint,60.875,1.92,percentage-system differential (derived),58.955,3.045
+STL,1895-10-26,1896-05,66.4375,range midpoint,64.9375,1.92,percentage-system differential (derived),63.0175,3.42
+STL,1895-10-28,1895-12,61.625,range midpoint,60.4375,1.92,percentage-system differential (derived),58.5175,3.1075
+STL,1895-10-28,1896-05,66.125,range midpoint,64.5625,1.92,percentage-system differential (derived),62.6425,3.4825
+STL,1895-10-29,1895-12,61.0,range midpoint,60.0625,1.92,percentage-system differential (derived),58.1425,2.8575
+STL,1895-10-29,1896-05,65.75,range midpoint,64.1875,1.92,percentage-system differential (derived),62.2675,3.4825
+STL,1895-10-30,1895-12,60.125,range midpoint,59.1875,1.92,percentage-system differential (derived),57.2675,2.8575
+STL,1895-10-30,1896-05,64.875,range midpoint,63.375,1.92,percentage-system differential (derived),61.455,3.42
+STL,1895-10-31,1895-12,60.4375,range midpoint,59.25,1.92,percentage-system differential (derived),57.33,3.1075
+STL,1895-10-31,1896-05,65.1875,range midpoint,63.5625,1.92,percentage-system differential (derived),61.6425,3.545
+STL,1895-11-01,1895-12,59.75,range midpoint,59.0,1.92,percentage-system differential (derived),57.08,2.67
+STL,1895-11-01,1896-05,64.75,range midpoint,63.375,1.92,percentage-system differential (derived),61.455,3.295
+STL,1895-11-02,1895-12,59.25,range midpoint,58.875,1.92,percentage-system differential (derived),56.955,2.295
+STL,1895-11-02,1896-05,64.5,range midpoint,63.125,1.92,percentage-system differential (derived),61.205,3.295
+STL,1895-11-04,1895-12,58.8125,range midpoint,58.625,1.92,percentage-system differential (derived),56.705,2.1075
+STL,1895-11-04,1896-05,64.125,range midpoint,63.125,1.92,percentage-system differential (derived),61.205,2.92
+STL,1895-11-06,1895-12,58.5,range midpoint,58.25,1.92,percentage-system differential (derived),56.33,2.17
+STL,1895-11-06,1896-05,63.75,range midpoint,62.75,1.92,percentage-system differential (derived),60.83,2.92
+STL,1895-11-07,1895-12,58.5,range midpoint,58.3125,1.92,percentage-system differential (derived),56.3925,2.1075
+STL,1895-11-07,1896-05,63.75,range midpoint,62.625,1.92,percentage-system differential (derived),60.705,3.045
+STL,1895-11-08,1895-12,58.625,range midpoint,58.4375,1.92,percentage-system differential (derived),56.5175,2.1075
+STL,1895-11-08,1896-05,63.875,range midpoint,62.8125,1.92,percentage-system differential (derived),60.8925,2.9825
+STL,1895-11-09,1895-12,58.375,range midpoint,58.375,1.92,percentage-system differential (derived),56.455,1.92
+STL,1895-11-09,1896-05,63.6875,range midpoint,62.75,1.92,percentage-system differential (derived),60.83,2.8575
+STL,1895-11-11,1895-12,57.4375,range midpoint,57.5625,1.92,percentage-system differential (derived),55.6425,1.795
+STL,1895-11-11,1896-05,62.875,range midpoint,61.875,1.92,percentage-system differential (derived),59.955,2.92
+STL,1895-11-12,1895-12,56.8125,range midpoint,57.3125,1.92,percentage-system differential (derived),55.3925,1.42
+STL,1895-11-12,1896-05,62.125,range midpoint,61.4375,1.92,percentage-system differential (derived),59.5175,2.6075
+STL,1895-11-13,1895-12,57.6875,range midpoint,57.6875,1.92,percentage-system differential (derived),55.7675,1.92
+STL,1895-11-13,1896-05,62.75,range midpoint,62.0,1.92,percentage-system differential (derived),60.08,2.67
+STL,1895-11-14,1895-12,58.625,range midpoint,57.9375,1.92,percentage-system differential (derived),56.0175,2.6075
+STL,1895-11-14,1896-05,63.0625,range midpoint,62.25,1.92,percentage-system differential (derived),60.33,2.7325
+STL,1895-11-15,1895-12,58.3125,range midpoint,57.4375,1.92,percentage-system differential (derived),55.5175,2.795
+STL,1895-11-15,1896-05,62.375,range midpoint,61.75,1.92,percentage-system differential (derived),59.83,2.545
+STL,1895-11-16,1895-12,58.125,range midpoint,57.375,1.92,percentage-system differential (derived),55.455,2.67
+STL,1895-11-16,1896-05,62.375,range midpoint,61.6875,1.92,percentage-system differential (derived),59.7675,2.6075
+STL,1895-11-18,1895-12,58.5625,range midpoint,57.4375,1.92,percentage-system differential (derived),55.5175,3.045
+STL,1895-11-18,1896-05,62.5,range midpoint,61.75,1.92,percentage-system differential (derived),59.83,2.67
+STL,1895-11-19,1895-12,57.875,range midpoint,57.125,1.92,percentage-system differential (derived),55.205,2.67
+STL,1895-11-19,1896-05,62.0,range midpoint,61.3125,1.92,percentage-system differential (derived),59.3925,2.6075
+STL,1895-11-20,1895-12,58.1875,range midpoint,57.375,1.92,percentage-system differential (derived),55.455,2.7325
+STL,1895-11-20,1896-05,62.1875,range midpoint,61.5625,1.92,percentage-system differential (derived),59.6425,2.545
+STL,1895-11-21,1895-12,57.0,range midpoint,56.625,1.92,percentage-system differential (derived),54.705,2.295
+STL,1895-11-21,1896-05,61.625,range midpoint,60.8125,1.92,percentage-system differential (derived),58.8925,2.7325
+STL,1895-11-22,1895-12,55.75,range midpoint,56.0,1.92,percentage-system differential (derived),54.08,1.67
+STL,1895-11-22,1896-05,60.875,range midpoint,60.3125,1.92,percentage-system differential (derived),58.3925,2.4825
+STL,1895-11-23,1895-12,55.75,range midpoint,56.1875,1.92,percentage-system differential (derived),54.2675,1.4825
+STL,1895-11-23,1896-05,60.875,range midpoint,60.4375,1.92,percentage-system differential (derived),58.5175,2.3575
+STL,1895-11-25,1895-12,55.75,range midpoint,56.625,1.92,percentage-system differential (derived),54.705,1.045
+STL,1895-11-25,1896-05,60.8125,range midpoint,60.875,1.92,percentage-system differential (derived),58.955,1.8575
+STL,1895-11-26,1895-12,55.8125,range midpoint,57.0625,1.92,percentage-system differential (derived),55.1425,0.67
+STL,1895-11-26,1896-05,61.125,range midpoint,61.0625,1.92,percentage-system differential (derived),59.1425,1.9825
+STL,1895-11-27,1895-12,55.5,range midpoint,56.3125,1.92,percentage-system differential (derived),54.3925,1.1075
+STL,1895-11-27,1896-05,60.875,range midpoint,60.4375,1.92,percentage-system differential (derived),58.5175,2.3575
+STL,1895-11-29,1895-12,56.1875,range midpoint,56.1875,1.92,percentage-system differential (derived),54.2675,1.92
+STL,1895-11-29,1896-05,61.375,range midpoint,60.4375,1.92,percentage-system differential (derived),58.5175,2.8575
+STL,1895-11-30,1895-12,56.75,range midpoint,56.125,1.92,percentage-system differential (derived),54.205,2.545
+STL,1895-11-30,1896-05,61.625,range midpoint,60.625,1.92,percentage-system differential (derived),58.705,2.92
+STL,1895-12-02,1896-05,62.25,range midpoint,61.0,1.92,percentage-system differential (derived),59.08,3.17
+STL,1895-12-03,1896-05,62.0625,range midpoint,60.875,1.92,percentage-system differential (derived),58.955,3.1075
+STL,1895-12-04,1896-05,61.3125,range midpoint,60.3125,1.92,percentage-system differential (derived),58.3925,2.92
+STL,1895-12-05,1896-05,61.8125,range midpoint,60.8125,1.92,percentage-system differential (derived),58.8925,2.92
+STL,1895-12-06,1896-05,62.5,range midpoint,61.3125,1.92,percentage-system differential (derived),59.3925,3.1075
+STL,1895-12-07,1896-05,62.9375,range midpoint,61.75,1.92,percentage-system differential (derived),59.83,3.1075
+STL,1895-12-09,1896-05,63.375,range midpoint,62.25,1.92,percentage-system differential (derived),60.33,3.045
+STL,1895-12-10,1896-05,63.375,range midpoint,62.25,1.92,percentage-system differential (derived),60.33,3.045
+STL,1895-12-11,1896-05,62.625,range midpoint,61.5,1.92,percentage-system differential (derived),59.58,3.045
+STL,1895-12-12,1896-05,62.3125,range midpoint,61.25,1.92,percentage-system differential (derived),59.33,2.9825
+STL,1895-12-13,1896-05,61.6875,range midpoint,60.8125,1.92,percentage-system differential (derived),58.8925,2.795
+STL,1895-12-14,1896-05,60.75,range midpoint,60.1875,1.92,percentage-system differential (derived),58.2675,2.4825
+STL,1895-12-16,1896-05,59.9375,range midpoint,59.625,1.92,percentage-system differential (derived),57.705,2.2325
+STL,1895-12-17,1896-05,60.25,range midpoint,59.75,1.92,percentage-system differential (derived),57.83,2.42
+STL,1895-12-18,1896-05,59.9375,range midpoint,60.125,1.92,percentage-system differential (derived),58.205,1.7325
+STL,1895-12-19,1896-05,59.25,range midpoint,59.3125,1.92,percentage-system differential (derived),57.3925,1.8575
+STL,1895-12-20,1896-05,58.0,range midpoint,57.9375,1.92,percentage-system differential (derived),56.0175,1.9825
+STL,1895-12-21,1896-05,57.375,range midpoint,57.0625,1.92,percentage-system differential (derived),55.1425,2.2325
+STL,1895-12-23,1896-05,58.0,range midpoint,57.75,1.92,percentage-system differential (derived),55.83,2.17
+STL,1895-12-26,1896-05,57.9375,range midpoint,57.8125,1.92,percentage-system differential (derived),55.8925,2.045
+STL,1895-12-27,1896-05,57.4375,range midpoint,57.375,1.92,percentage-system differential (derived),55.455,1.9825
+STL,1895-12-28,1896-05,58.25,range midpoint,58.25,1.92,percentage-system differential (derived),56.33,1.92
+STL,1895-12-30,1896-05,58.875,range midpoint,58.9375,1.92,percentage-system differential (derived),57.0175,1.8575
+STL,1895-12-31,1896-05,59.5,range midpoint,59.5,1.92,percentage-system differential (derived),57.58,1.92

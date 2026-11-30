@@ -20,7 +20,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from build_terrain import HERE, OUT_DIR, P, freight_for
+from build_terrain import HERE, OUT_DIR, P, freight_for, load_cfg
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -35,7 +35,7 @@ def cash_one(d):
 
 
 def main():
-    cfg = json.loads((HERE / "hubs.json").read_text())
+    cfg, SUF = load_cfg()
     hubs_cfg = {h["code"]: h for h in cfg["hubs"]}
     allp = pd.concat([pd.read_csv(f, dtype={"contract_month": str}) for f in sorted(P.glob("daily_prices_*.csv"))])
     cash = cash_one(allp[(allp.market == "cash") & (allp.commodity == "wheat") & (allp.exchange != "CBOT")]
@@ -104,13 +104,13 @@ def main():
                "datum_grade": "cash " + " / ".join(cg) + " (weekly range midpoint)",
                "chicago_years": [str(y) for y in range(1886, 1901)],
                "hubs": hubs, "freight_bases": bases, "dates": dates, "series": series, "basemap": basemap}
-        (OUT_DIR / f"par_{layer}.json").write_text(json.dumps(out, separators=(",", ":")))
+        (OUT_DIR / f"par_{layer}{SUF}.json").write_text(json.dumps(out, separators=(",", ":")))
         print(f"{layer}: {len(dates)} weeks; hubs {list(series)}")
         for code in series:
             s = tl[tl.hub == code]
             print(code, s.groupby(s.date.str[:4]).deviation.agg(["count", "mean", "min", "max"]).round(2).to_string())
     if out_rows:
-        pd.concat(out_rows).round(4).to_csv(P / "terrain_par_deviation.csv", index=False)
+        pd.concat(out_rows).round(4).to_csv(P / f"terrain_par_deviation{SUF}.csv", index=False)
 
 
 if __name__ == "__main__":

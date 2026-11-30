@@ -70,6 +70,16 @@ def chicago_price(d, grades):
 
 
 def freight_for(dates, spec):
+    """Freight in force on each date. A spec with "sources" tries each {file, rate_types, ...} in order."""
+    if "sources" in spec:
+        rate, kind = {}, {}
+        for src in spec["sources"]:
+            left = [x for x in pd.Series(dates).unique() if x not in rate]
+            if not left:
+                break
+            r, k = freight_for(left, src)
+            rate.update(r); kind.update(k)
+        return rate, kind
     fr = pd.read_csv(P / spec["file"])
     fr = fr[fr.rate_cents_per_bushel.notna()]
     dts = pd.to_datetime(pd.Series(dates).unique())
@@ -92,8 +102,20 @@ def freight_for(dates, spec):
     return rate, kind
 
 
-def main():
+def load_cfg():
+    """hubs.json; with --route duluth, hubs that list "freight_duluth_route" use it instead of "freight"."""
+    import sys
     cfg = json.loads((HERE / "hubs.json").read_text())
+    alt = "--route" in sys.argv and sys.argv[sys.argv.index("--route") + 1] == "duluth"
+    if alt:
+        for h in cfg["hubs"]:
+            if "freight_duluth_route" in h:
+                h["freight"] = h["freight_duluth_route"]
+    return cfg, ("_duluthroute" if alt else "")
+
+
+def main():
+    cfg, SUF = load_cfg()
     d = load_all()
     chi = chicago_price(d, cfg["datum"]["futures_grade"])
     rows = []
@@ -118,7 +140,7 @@ def main():
     t = t.rename(columns={"price": "local"})
     t = t[["hub", "date", "contract_month", "local", "price_basis", "chicago", "freight", "freight_basis",
            "implied", "deviation"]]
-    t.round(4).to_csv(P / "terrain_deviation.csv", index=False)
+    t.round(4).to_csv(P / f"terrain_deviation{SUF}.csv", index=False)
 
     # nearest delivery month: the earliest contract not before the trading month
     t["ym"] = t.date.str[:7]
@@ -159,7 +181,7 @@ def main():
            "chicago_years": sorted(d[d.exchange == "CBOT"].date.str[:4].unique().tolist()),
            "hubs": hubs, "freight_bases": bases, "dates": dates, "series": series, "basemap": basemap}
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    (OUT_DIR / "terrain_data.json").write_text(json.dumps(out, separators=(",", ":")))
+    (OUT_DIR / f"terrain_data{SUF}.json").write_text(json.dumps(out, separators=(",", ":")))
     print(f"{len(t)} hub x day x contract rows, {len(dates)} days, hubs with data: {list(series)}")
     for code in series:
         s = t[t.hub == code]

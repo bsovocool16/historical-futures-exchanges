@@ -93,6 +93,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 <section class="band" style="padding-top:12px"><div class="wrap">
   <div class="ctl" style="margin-bottom:10px">
     <span class="seg" role="group" aria-label="Comparison"><button type="button" data-layer="" aria-pressed="true">Futures, Chicago contract grade</button><button type="button" data-layer="winter" aria-pressed="false">At par: winter No. 2 Red</button><button type="button" data-layer="spring" aria-pressed="false">At par: spring Northern</button></span>
+    <span class="seg" role="group" aria-label="Minneapolis freight" id="routeseg"><button type="button" data-route="" aria-pressed="true">Minneapolis freight: all-rail tariff</button><button type="button" data-route="duluth" aria-pressed="false">Duluth route in lake season</button></span>
   </div>
   <div class="ctl">
     <button class="play" id="play" type="button">Play</button>
@@ -127,7 +128,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
     </ul>
     <ul id="futnotes">
       <li>Grades differ: Minneapolis is No. 1 Northern, Chicago is Regular No. 2. The Northern premium lifts the Minneapolis ground, so part of every hill is grade, not dislocation.</li>
-      <li>Minneapolis freight is the published all-rail tariff, which railroads often cut, and the lake route via Duluth is not in yet. A lower actual rate would lower the implied level and raise the hills.</li>
+      <li>Minneapolis freight is the published all-rail tariff by default, which overstates the effective cost: North Dakota and Northern Pacific points paid the same rate to Duluth as to Minneapolis, so Minneapolis wheat could go east by lake. The "Duluth route" button uses the Duluth–Chicago lake differential in the navigation season instead (1890–92, 1894–95, where lake rates are extracted; the tariff otherwise), and most of the Minneapolis hill flattens (docs/minneapolis_freight.md).</li>
       <li>Milwaukee freight is the difference between the Milwaukee and Chicago lake rates to Buffalo, usually a fraction of a cent. In weeks with no lake quote (winter), the season's median difference is used; that fill-in is an assumption: the legend flags it, and magenta ticks along the top of the timeline mark every day on an assumed or reported (not published) rate.</li>
       <li>Duluth freight is the Duluth-to-Buffalo lake rate minus the Chicago-to-Buffalo rate, since Duluth wheat went east, not to Chicago. Winter days use the season median (assumed); 1893 has no weekly rates, so Duluth is absent that year. Duluth is No. 1 Northern, a grade above Chicago, so its ground includes a grade premium.</li>
       <li>Chicago's futures contract changed on 1 October 1897: before, No. 2 spring or No. 2 red; after, "contract wheat" (No. 1 red, No. 2 red or No. 1 Northern). Sea level in this layer has a break there, and from October 1897 Chicago futures traded at about the cash No. 1 Northern price.</li>
@@ -158,8 +159,9 @@ const resolve = n => { const p = document.createElement('i'); p.style.color = `v
 const st = { i: 0, mode: 'mean', sm: 1, playing: false, exag: 1, speed: 12, band: true };
 
 const LAYER = (location.hash.match(/layer=(\w+)/) || [])[1] || '';
-addEventListener('hashchange', () => { if (((location.hash.match(/layer=(\w+)/) || [])[1] || '') !== LAYER) location.reload(); });
-fetch(LAYER ? `par_${LAYER}.json` : 'terrain_data.json').then(r => r.json()).then(start).catch(e => { $('stage').innerHTML = '<p class="err">Could not load the data file. Serve this folder over http (python3 -m http.server) and reload.</p>'; console.error(e); });
+addEventListener('hashchange', () => location.reload());
+const ROUTE = /route=duluth/.test(location.hash) && !LAYER ? '_duluthroute' : '';
+fetch(LAYER ? `par_${LAYER}.json` : `terrain_data${ROUTE}.json`).then(r => r.json()).then(start).catch(e => { $('stage').innerHTML = '<p class="err">Could not load the data file. Serve this folder over http (python3 -m http.server) and reload.</p>'; console.error(e); });
 
 function start(D) {
   const bm = D.basemap, [lon0, lat0, lon1, lat1] = bm.bbox;
@@ -460,8 +462,11 @@ function start(D) {
   document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { st.mode = b.dataset.mode; document.querySelectorAll('[data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
   document.querySelectorAll('[data-sm]').forEach(b => b.onclick = () => { st.sm = +b.dataset.sm; document.querySelectorAll('[data-sm]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
   $('band').onclick = () => { st.band = !st.band; $('band').setAttribute('aria-pressed', st.band); drawTl(); readout(); dirty = true; };
+  if (LAYER) $('routeseg').style.display = 'none';
+  document.querySelectorAll('[data-route]').forEach(b => { b.setAttribute('aria-pressed', ('_' + b.dataset.route + 'route') === ROUTE || (!b.dataset.route && !ROUTE));
+    b.onclick = () => { location.hash = b.dataset.route ? 'route=' + b.dataset.route : ''; }; });
   document.querySelectorAll('[data-layer]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.layer === LAYER);
-    b.onclick = () => { if (b.dataset.layer === LAYER) return; location.hash = b.dataset.layer ? 'layer=' + b.dataset.layer : ''; location.reload(); }; });
+    b.onclick = () => { if (b.dataset.layer === LAYER) return; location.hash = b.dataset.layer ? 'layer=' + b.dataset.layer : ''; }; });
   $('speed').oninput = e => { st.speed = +e.target.value; };
   $('exag').oninput = e => { st.exag = +e.target.value; dirty = true; };
   const near = d => { const t = Date.parse(d); let b = -1, bd = 11 * 864e5; tms.forEach((x, i) => { if (Math.abs(x - t) < bd) { bd = Math.abs(x - t); b = i; } }); return b; };

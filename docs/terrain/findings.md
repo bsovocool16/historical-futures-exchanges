@@ -13,6 +13,8 @@ The gap mean-reverts within about a week (AR(1) ρ ≈ 0.4 on consecutive weeks)
 
 A test: compare against Duluth cash plus the lake rate, and against "ruling" (actual) rail rates where the Minneapolis reports print them.
 
+**Update (PR #16):** Minneapolis and Duluth were common points for country wheat, so the map now has a "Duluth route" freight option for Minneapolis: the Duluth–Chicago lake differential in the navigation season, the tariff otherwise. On that basis the Minneapolis futures hill mostly flattens: the yearly mean deviation is −0.1¢ (1890), +0.2¢ (1891), −0.8¢ (1892), +2.7¢ (1894) and +2.6¢ (1895), against +4 to +6¢ on the tariff. Minneapolis is above Chicago less freight on 80% of days, not 98%. The remaining 1894–95 premium is about the size of the 1–3¢ Minnesota grade step.
+
 ## 2. Cincinnati No. 2 Red tracks Chicago closely, with slow year-level drifts
 
 Over 633 weeks (1886–1900), Cincinnati cash No. 2 Red minus Chicago cash No. 2 Red has a **median of 0.1¢**. The median absolute deviation from Chicago less the percentage-system differential is 1.6–5.6¢ by year.
