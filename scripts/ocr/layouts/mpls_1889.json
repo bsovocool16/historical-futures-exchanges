@@ -22,7 +22,7 @@
  "dot_is_dash": true,
  "merge_fractions_with_model": true,
  "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
- "glyph_model": "scripts/ocr/models/mpls1890_glyphs.npz",
+ "glyph_model": "scripts/ocr/models/mpls1889_glyphs.npz",
  "glyph_overrides": "scripts/ocr/models/coo_31924096326123_overrides.csv",
  "cell_overrides": "scripts/ocr/models/coo_31924096326123_cell_overrides.csv",
  "checks_reviewed": "scripts/ocr/models/coo_31924096326123_checks_reviewed.csv",

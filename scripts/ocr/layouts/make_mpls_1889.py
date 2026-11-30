@@ -93,7 +93,7 @@ def main():
         "dot_is_dash": True,
         "merge_fractions_with_model": True,
         "merge_model": "scripts/ocr/models/mpls1893_glyphs.npz",
-        "glyph_model": "scripts/ocr/models/mpls1890_glyphs.npz",
+        "glyph_model": "scripts/ocr/models/mpls1889_glyphs.npz",  # mpls1890 + 223 labelled 1889 outliers (models/labels/mpls1889/)
         "glyph_overrides": "scripts/ocr/models/coo_31924096326123_overrides.csv",
         "cell_overrides": "scripts/ocr/models/coo_31924096326123_cell_overrides.csv",
         "checks_reviewed": "scripts/ocr/models/coo_31924096326123_checks_reviewed.csv",
