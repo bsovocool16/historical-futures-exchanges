@@ -385,6 +385,63 @@ Sixteenth annual report, HathiTrust coo.31924096326198 (Cornell copy). Page imag
   the row on July 4, so the date cell is overridden. Nine other broken date figures are placed correctly by
   the calendar and checked by eye.
 
+## Minneapolis 1895 (`coo_31924096326164`)
+
+Thirteenth annual report (https://hdl.handle.net/2027/coo.31924096326164), "Opening, highest, lowest and closing
+price of Minneapolis wheat market", printed pp. 51–62 (PDF pp. 58–69), same design as 1893/1894 (one future
+with open/high/low/close, other futures and track grades at close; August–November add old/new-crop track grades
+and a May future). The page images come from branch `raw/mpls-table-pages` (lossless extracts of the HathiTrust
+PDFs); they are gitignored at `data/raw/hathi/coo_31924096326164/`. Layout: `layouts/make_mpls_1895.py`
+(writes `mpls_1895.json` and `mpls_1896.json`), with hand-set `grid_x` per page except May (`scale` 1.16).
+
+- Result: 3836 prices, 79 checks, all reviewed by eye against the page (0 unresolved). Every value carries `page`
+  (printed) and `pdf_page`.
+- Segmentation: the 1894 fixed-pitch settings plus two opt-in `glyph_params` (other layouts unchanged):
+  `LINE_AT_CY` 1 places the text line from the row centre (+1 px) when fewer than two full-height pieces fix
+  it, so range dashes are recognised in cells holding only a fraction after the dash; `FRAC_DESC` 2 treats a
+  segment after a dash that reaches 2 px below the line and is at most `FRAC_MAX_W` wide as one fraction glyph
+  ("-⅛") instead of cutting it as digits.
+- Model: `models/mpls1895_glyphs.npz`, the 1894 model augmented with 1895 clusters (k=140) and outlier labels
+  (`models/labels/mpls1895/`). The type is badly broken: a ½ whose 2 is an open hook reads as ⅛, the 3 of ⅜ breaks
+  to a 1, 5 sometimes reads 6 or 2. So every cell read with ⅛ or ⅜ (687), every low-confidence cell (715) and every
+  flagged cell, 1464 cells in all, was read against the page; 477 overrides in
+  `coo_31924096326164_cell_overrides.csv` (mostly ½ and ⅜ read as ⅛, 19 date cells, Jan 1 holiday row of dots).
+  `models/labels/mpls1895/review_wip.txt` is the raw review list (sheet number, value).
+- Spot check: 150 random price cells (seed 1895) read by eye on the crop sheets: 150 agree
+  (`data/interim/ocr/coo_31924096326164/spot_check_sample.csv`).
+- Kept as printed (in `coo_31924096326164_checks_reviewed.csv`): descending ranges (Mar 22, Apr 2, Apr 9 58¾–½,
+  Aug 17 63⅝–¼); about 15 opens or closes outside the printed high–low (e.g. Jul 26 September close 65⅞ under a
+  low of 66⅞; Sep 30 high printed 55⅜ under an open of 57⅞); price jumps that are clear in print (May 25 July
+  open 76¼, Jul 29 December close 69¾–⅞, Jul 30 September low 67–67⅛); spreads where both cells read as printed.
+
+## Minneapolis 1896 (`coo_31924096326172`)
+
+Fourteenth annual report (https://hdl.handle.net/2027/coo.31924096326172), same table, printed pp. 53–64
+(PDF pp. 58–69); images from branch `raw/mpls-table-pages`, as for 1895. Layout from `make_mpls_1895.py` with
+`grid_x` for every page.
+
+- Result: 3829 prices, 57 checks, all reviewed by eye against the page (0 unresolved). Every value carries `page`
+  (printed) and `pdf_page`.
+- Segmentation: as 1895 but `LINE_AT_CY` 0 and `LINE_TALL` 4 (opt-in): pieces more than 4 px taller than
+  `LINE_H` (bold fractions run into the next row) do not place the text line.
+- Model: `models/mpls1896_glyphs.npz`, the 1895 model augmented with 1896 clusters (k=140) and 64 outlier labels
+  (`models/labels/mpls1896/`). The type is bold and heavy: fractions touch the rows above and below, a dash
+  touching the next digit reads "-6" or "-(", ⅜ and ½ read as ⅛, and from October (lighter, broken type) ⅜ and ⅝
+  are often read as ⅛ or ⅞.
+- Review: every cell read with ⅛ or ⅜ (709), every low-confidence cell (753) and every flagged cell, 1500 cells
+  in all, was read against the page; 341 overrides in `coo_31924096326172_cell_overrides.csv` (including 10 date
+  cells). `models/labels/mpls1896/review_list.csv` and `review_wip.txt` are the review list and raw readings.
+  Aug 17 track New No. 2 Northern prints 49 with an unreadable broken fraction and is left out (dots).
+- Spot check: 150 random price cells (seed 1896) read by eye on the crop sheets: 149 agree. The miss (Jan 2
+  No. 2 Northern January close, a smeared 53¾ read as 63¾) is corrected by an override; the scored sample
+  (`spot_check_sample.csv`) records it as drawn.
+- Kept as printed (in `coo_31924096326172_checks_reviewed.csv`): June 22 low 53⅜–¼ (descending range); opens or
+  closes outside the printed high–low (e.g. Oct 21 December open 75¾, high 73, low 75¾, close 73); price jumps
+  that are clear in print (June 3/6 July high, Oct 19/20 and Nov 4/5/11 December); spreads where both cells read
+  as printed. April prints day numbers 24, 25, 26, 27, 28, 29 with no 30 (Apr 26 was a Sunday): rows are kept
+  under their printed day numbers and the row printed 26 is not placed (calendar check), so one late-April day may
+  be off by one.
+
 ## Minneapolis 1891 (`coo_31924096326131`)
 
 Ninth annual report, HathiTrust coo.31924096326131, read from the supplied PDF. Printed pp. 61–72 (PDF pp. 68–79),

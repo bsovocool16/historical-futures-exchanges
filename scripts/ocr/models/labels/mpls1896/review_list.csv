@@ -1,0 +1,1501 @@
+n,month,row,col,date,column,value,why
+0,1896-01,5,2,1896-01-02,future|No. 1 Northern|January.|close,541/4,low
+1,1896-01,5,3,1896-01-02,future|No. 1 Northern|May.|open,653/8,frac+ohlc
+2,1896-01,5,4,1896-01-02,future|No. 1 Northern|May.|high,551/2,low
+3,1896-01,5,6,1896-01-02,future|No. 1 Northern|May.|close,547/8-55,low
+4,1896-01,5,9,1896-01-02,track|No. 1 Hard|close,551/2,low
+5,1896-01,5,11,1896-01-02,track|No. 2 Northern|close,461/4,low
+6,1896-01,6,4,1896-01-03,future|No. 1 Northern|May.|high,551/2,low
+7,1896-01,6,6,1896-01-03,future|No. 1 Northern|May.|close,553/8,frac
+8,1896-01,7,3,1896-01-04,future|No. 1 Northern|May.|open,56-561/8,frac
+9,1896-01,7,4,1896-01-04,future|No. 1 Northern|May.|high,563/8-1/2,frac+low
+10,1896-01,7,6,1896-01-04,future|No. 1 Northern|May.|close,365/8,low+ohlc+price_jump
+11,1896-01,7,8,1896-01-04,future|No. 2 Northern|January.|close,541/2,low
+12,1896-01,7,9,1896-01-04,track|No. 1 Hard|close,663/4,low+price_jump
+13,1896-01,7,10,1896-01-04,track|No. 1 Northern|close,651/2,low+price_jump
+14,1896-01,7,11,1896-01-04,track|No. 2 Northern|close,647/8,low
+15,1896-01,8,1,1896-01-06,future|No. 1 Hard|January.|close,56,low
+16,1896-01,8,4,1896-01-06,future|No. 1 Northern|May.|high,561/8-1/4,frac
+17,1896-01,8,9,1896-01-06,track|No. 1 Hard|close,56,low
+18,1896-01,8,11,1896-01-06,track|No. 2 Northern|close,633/4,low
+19,1896-01,9,3,1896-01-07,future|No. 1 Northern|May.|open,551/8,frac
+20,1896-01,9,5,1896-01-07,future|No. 1 Northern|May.|low,551/8,frac
+21,1896-01,9,6,1896-01-07,future|No. 1 Northern|May.|close,565/8,low
+22,1896-01,9,11,1896-01-07,track|No. 2 Northern|close,545/8,price_jump
+23,1896-01,10,5,1896-01-08,future|No. 1 Northern|May.|low,561/8-1/4,frac
+24,1896-01,10,11,1896-01-08,track|No. 2 Northern|close,641/4,low
+25,1896-01,11,1,1896-01-09,future|No. 1 Hard|January.|close,561/2,low
+26,1896-01,11,3,1896-01-09,future|No. 1 Northern|May.|open,561/8,frac
+27,1896-01,11,4,1896-01-09,future|No. 1 Northern|May.|high,661/2,low+price_jump
+28,1896-01,11,6,1896-01-09,future|No. 1 Northern|May.|close,563/8,frac
+29,1896-01,11,9,1896-01-09,track|No. 1 Hard|close,661/2,low+price_jump
+30,1896-01,11,11,1896-01-09,track|No. 2 Northern|close,641/4,low
+31,1896-01,12,2,1896-01-10,future|No. 1 Northern|January.|close,54/8,low+unreadable
+32,1896-01,12,5,1896-01-10,future|No. 1 Northern|May.|low,555/8,low
+33,1896-01,12,6,1896-01-10,future|No. 1 Northern|May.|close,553/4-7/8,low
+34,1896-01,12,9,1896-01-10,track|No. 1 Hard|close,555/8,low
+35,1896-01,13,1,1896-01-11,future|No. 1 Hard|January.|close,551/2,low
+36,1896-01,13,2,1896-01-11,future|No. 1 Northern|January.|close,541/2,low
+37,1896-01,13,3,1896-01-11,future|No. 1 Northern|May.|open,66,low+ohlc+price_jump
+38,1896-01,13,6,1896-01-11,future|No. 1 Northern|May.|close,551/2,low
+39,1896-01,14,1,1896-01-13,future|No. 1 Hard|January.|close,551/8,frac
+40,1896-01,14,2,1896-01-13,future|No. 1 Northern|January.|close,541/8,frac
+41,1896-01,14,3,1896-01-13,future|No. 1 Northern|May.|open,553/8-1/2,frac+low
+42,1896-01,14,5,1896-01-13,future|No. 1 Northern|May.|low,551/8,frac+low
+43,1896-01,14,6,1896-01-13,future|No. 1 Northern|May.|close,551/8,frac
+44,1896-01,14,8,1896-01-13,future|No. 2 Northern|January.|close,531/2,low
+45,1896-01,14,11,1896-01-13,track|No. 2 Northern|close,523/4,low
+46,1896-01,15,5,1896-01-14,future|No. 1 Northern|May.|low,55-551/8,frac
+47,1896-01,15,6,1896-01-14,future|No. 1 Northern|May.|close,551/2,low
+48,1896-01,15,10,1896-01-14,track|No. 1 Northern|close,537/8,low
+49,1896-01,16,4,1896-01-15,future|No. 1 Northern|May.|high,56-561/8,frac
+50,1896-01,16,5,1896-01-15,future|No. 1 Northern|May.|low,551/2,low
+51,1896-01,16,9,1896-01-15,track|No. 1 Hard|close,555/8,low
+52,1896-01,16,10,1896-01-15,track|No. 1 Northern|close,543/8,frac
+53,1896-01,16,11,1896-01-15,track|No. 2 Northern|close,533/8,frac
+54,1896-01,17,1,1896-01-16,future|No. 1 Hard|January.|close,551/2,low
+55,1896-01,17,3,1896-01-16,future|No. 1 Northern|May.|open,561/8-1/4,frac
+56,1896-01,17,10,1896-01-16,track|No. 1 Northern|close,54,low
+57,1896-01,17,11,1896-01-16,track|No. 2 Northern|close,53,low
+58,1896-01,18,2,1896-01-17,future|No. 1 Northern|January.|close,545/8,low
+59,1896-01,18,4,1896-01-17,future|No. 1 Northern|May.|high,561/8-1/4,frac
+60,1896-01,18,5,1896-01-17,future|No. 1 Northern|May.|low,551/2-5/8,low
+61,1896-01,18,6,1896-01-17,future|No. 1 Northern|May.|close,561/8,frac
+62,1896-01,18,8,1896-01-17,future|No. 2 Northern|January.|close,535/8,low
+63,1896-01,18,10,1896-01-17,track|No. 1 Northern|close,545/8,low
+64,1896-01,18,11,1896-01-17,track|No. 2 Northern|close,535/8,low
+65,1896-01,19,1,1896-01-18,future|No. 1 Hard|January.|close,561/2,low
+66,1896-01,19,6,1896-01-18,future|No. 1 Northern|May.|close,663/4,low+ohlc+price_jump
+67,1896-01,19,9,1896-01-18,track|No. 1 Hard|close,661/4,price_jump
+68,1896-01,20,2,1896-01-20,future|No. 1 Northern|January.|close,555/8,low
+69,1896-01,20,3,1896-01-20,future|No. 1 Northern|May.|open,561/2,low
+70,1896-01,20,5,1896-01-20,future|No. 1 Northern|May.|low,563/8-1/8,frac+low+range
+71,1896-01,20,6,1896-01-20,future|No. 1 Northern|May.|close,573/8,frac+low
+72,1896-01,21,7,1896-01-21,future|No. 1 Northern|July.|close,583/8,frac
+73,1896-01,22,6,1896-01-22,future|No. 1 Northern|May.|close,583/4,ohlc
+74,1896-01,22,8,1896-01-22,future|No. 2 Northern|January.|close,563/8,frac
+75,1896-01,22,9,1896-01-22,track|No. 1 Hard|close,575/8,low
+76,1896-01,22,11,1896-01-22,track|No. 2 Northern|close,553/8,frac+low
+77,1896-01,23,3,1896-01-23,future|No. 1 Northern|May.|open,581/8,frac+low
+78,1896-01,23,4,1896-01-23,future|No. 1 Northern|May.|high,585/8,low
+79,1896-01,23,6,1896-01-23,future|No. 1 Northern|May.|close,581/4,low
+80,1896-01,24,6,1896-01-24,future|No. 1 Northern|May.|close,591/8-1/4,frac
+81,1896-01,25,1,1896-01-25,future|No. 1 Hard|January.|close,591/2,low
+82,1896-01,25,2,1896-01-25,future|No. 1 Northern|January.|close,581/2,low
+83,1896-01,25,7,1896-01-25,future|No. 1 Northern|July.|close,621/8,frac
+84,1896-01,25,9,1896-01-25,track|No. 1 Hard|close,591/2,low
+85,1896-01,25,10,1896-01-25,track|No. 1 Northern|close,581/2,low
+86,1896-01,25,11,1896-01-25,track|No. 2 Northern|close,571/2,low
+87,1896-01,26,1,1896-01-27,future|No. 1 Hard|January.|close,581/2,low
+88,1896-01,26,2,1896-01-27,future|No. 1 Northern|January.|close,571/2,low
+89,1896-01,26,4,1896-01-27,future|No. 1 Northern|May.|high,611/2,low
+90,1896-01,26,6,1896-01-27,future|No. 1 Northern|May.|close,591/2,ohlc
+91,1896-01,27,7,1896-01-28,future|No. 1 Northern|July.|close,603/8,frac
+92,1896-01,27,9,1896-01-28,track|No. 1 Hard|close,673/8,frac+low+price_jump
+93,1896-01,28,1,1896-01-29,future|No. 1 Hard|January.|close,581/2,low
+94,1896-01,28,5,1896-01-29,future|No. 1 Northern|May.|low,581/2,low
+95,1896-01,28,9,1896-01-29,track|No. 1 Hard|close,581/2,low
+96,1896-01,28,10,1896-01-29,track|No. 1 Northern|close,571/2,low
+97,1896-01,28,11,1896-01-29,track|No. 2 Northern|close,561/2,low
+98,1896-01,29,1,1896-01-30,future|No. 1 Hard|January.|close,591/2,low
+99,1896-01,29,4,1896-01-30,future|No. 1 Northern|May.|high,611/8,frac
+100,1896-01,29,5,1896-01-30,future|No. 1 Northern|May.|low,591/2-5/8,low
+101,1896-01,29,6,1896-01-30,future|No. 1 Northern|May.|close,605/8,low
+102,1896-01,29,9,1896-01-30,track|No. 1 Hard|close,593/8,frac
+103,1896-01,29,10,1896-01-30,track|No. 1 Northern|close,583/8,frac
+104,1896-01,29,11,1896-01-30,track|No. 2 Northern|close,573/8,frac
+105,1896-01,30,3,1896-01-31,future|No. 1 Northern|May.|open,603/8,frac
+106,1896-01,30,8,1896-01-31,future|No. 2 Northern|January.|close,571/2,low
+107,1896-02,5,3,1896-02-01,future|No. 1 Northern|May.|open,611/8,frac
+108,1896-02,5,7,1896-02-01,future|No. 1 Northern|July.|close,633/8,frac
+109,1896-02,6,4,1896-02-03,future|No. 1 Northern|May.|high,631/8,frac+low
+110,1896-02,6,5,1896-02-03,future|No. 1 Northern|May.|low,611/8,frac
+111,1896-02,6,6,1896-02-03,future|No. 1 Northern|May.|close,631/8,frac
+112,1896-02,7,4,1896-02-04,future|No. 1 Northern|May.|high,627/8,low
+113,1896-02,7,9,1896-02-04,track|No. 1 Hard|close,603/8,frac
+114,1896-02,7,10,1896-02-04,track|No. 1 Northern|close,593/8,frac+low
+115,1896-02,7,11,1896-02-04,track|No. 2 Northern|close,583/8,frac+low
+116,1896-02,8,4,1896-02-05,future|No. 1 Northern|May.|high,631/8,frac
+117,1896-02,8,6,1896-02-05,future|No. 1 Northern|May.|close,621/8,frac
+118,1896-02,9,3,1896-02-06,future|No. 1 Northern|May.|open,627/8,low
+119,1896-02,9,4,1896-02-06,future|No. 1 Northern|May.|high,631/8,frac
+120,1896-02,9,6,1896-02-06,future|No. 1 Northern|May.|close,621/8-1/2,frac
+121,1896-02,10,5,1896-02-07,future|No. 1 Northern|May.|low,611/2-5/8,low
+122,1896-02,10,6,1896-02-07,future|No. 1 Northern|May.|close,627/8843,low+unreadable
+123,1896-02,10,7,1896-02-07,future|No. 1 Northern|July.|close,641/8,frac
+124,1896-02,11,3,1896-02-08,future|No. 1 Northern|May.|open,621/2-5/8,low
+125,1896-02,11,4,1896-02-08,future|No. 1 Northern|May.|high,627/882,low+unreadable
+126,1896-02,11,6,1896-02-08,future|No. 1 Northern|May.|close,62-621/8,frac
+127,1896-02,11,7,1896-02-08,future|No. 1 Northern|July.|close,631/8,frac
+128,1896-02,11,8,1896-02-08,future|No. 2 Northern|February.|close,591/2,low
+129,1896-02,12,4,1896-02-10,future|No. 1 Northern|May.|high,615/8,low
+130,1896-02,12,5,1896-02-10,future|No. 1 Northern|May.|low,607/8,low
+131,1896-02,12,6,1896-02-10,future|No. 1 Northern|May.|close,611/4-3/8,frac+low
+132,1896-02,12,7,1896-02-10,future|No. 1 Northern|July.|close,625/8,low
+133,1896-02,12,9,1896-02-10,track|No. 1 Hard|close,601/2,low
+134,1896-02,13,3,1896-02-11,future|No. 1 Northern|May.|open,613/8,frac+low
+135,1896-02,13,4,1896-02-11,future|No. 1 Northern|May.|high,611/8-1/2,frac
+136,1896-02,13,7,1896-02-11,future|No. 1 Northern|July.|close,621/8,frac
+137,1896-02,13,9,1896-02-11,track|No. 1 Hard|close,601/2,low
+138,1896-02,14,2,1896-02-13,future|No. 1 Northern|February.|close,601/4,low
+139,1896-02,14,3,1896-02-13,future|No. 1 Northern|May.|open,601/4-.,unreadable
+140,1896-02,14,4,1896-02-13,future|No. 1 Northern|May.|high,615/8,low
+141,1896-02,14,5,1896-02-13,future|No. 1 Northern|May.|low,601/8-1/4,frac+low
+142,1896-02,14,6,1896-02-13,future|No. 1 Northern|May.|close,611/4-1/8,frac+range
+143,1896-02,15,3,1896-02-14,future|No. 1 Northern|May.|open,611/4,low
+144,1896-02,15,5,1896-02-14,future|No. 1 Northern|May.|low,611/8,frac+low
+145,1896-02,15,6,1896-02-14,future|No. 1 Northern|May.|close,611/8-1/4,frac
+146,1896-02,16,4,1896-02-15,future|No. 1 Northern|May.|high,613/4-7/8,low
+147,1896-02,16,5,1896-02-15,future|No. 1 Northern|May.|low,607/8,low
+148,1896-02,16,6,1896-02-15,future|No. 1 Northern|May.|close,605/8,low+ohlc
+149,1896-02,16,8,1896-02-15,future|No. 2 Northern|February.|close,591/2,low
+150,1896-02,17,4,1896-02-17,future|No. 1 Northern|May.|high,611/8,frac+low
+151,1896-02,17,5,1896-02-17,future|No. 1 Northern|May.|low,601/8,frac
+152,1896-02,17,6,1896-02-17,future|No. 1 Northern|May.|close,603/8,frac
+153,1896-02,18,10,1896-02-18,track|No. 1 Northern|close,591/2,low
+154,1896-02,18,11,1896-02-18,track|No. 2 Northern|close,581/2,low
+155,1896-02,19,5,1896-02-19,future|No. 1 Northern|May.|low,591/8-1/2,frac
+156,1896-02,19,6,1896-02-19,future|No. 1 Northern|May.|close,601/2,low
+157,1896-02,19,8,1896-02-19,future|No. 2 Northern|February.|close,591/2,low
+158,1896-02,20,2,1896-02-20,future|No. 1 Northern|February.|close,591/4,low
+159,1896-02,20,3,1896-02-20,future|No. 1 Northern|May.|open,605/8,ohlc
+160,1896-02,20,4,1896-02-20,future|No. 1 Northern|May.|high,601/8,frac+low
+161,1896-02,20,5,1896-02-20,future|No. 1 Northern|May.|low,(0601/8,frac+low
+162,1896-02,20,6,1896-02-20,future|No. 1 Northern|May.|close,68601/8,frac+low+unreadable
+163,1896-02,20,7,1896-02-20,future|No. 1 Northern|July.|close,611/8,frac
+164,1896-02,21,4,1896-02-21,future|No. 1 Northern|May.|high,601/8,frac
+165,1896-02,22,5,1896-02-24,future|No. 1 Northern|May.|low,601/8,frac
+166,1896-02,23,3,1896-02-25,future|No. 1 Northern|May.|open,611/8,frac
+167,1896-02,23,4,1896-02-25,future|No. 1 Northern|May.|high,621/4-3/8,frac+low
+168,1896-02,23,5,1896-02-25,future|No. 1 Northern|May.|low,607/8,low
+169,1896-02,23,6,1896-02-25,future|No. 1 Northern|May.|close,621/4-3/8,frac+low
+170,1896-02,23,7,1896-02-25,future|No. 1 Northern|July.|close,635/8,low
+171,1896-02,24,4,1896-02-26,future|No. 1 Northern|May.|high,621/4-3/8,frac
+172,1896-02,24,5,1896-02-26,future|No. 1 Northern|May.|low,615/8-3/4,low
+173,1896-02,24,6,1896-02-26,future|No. 1 Northern|May.|close,615/8-3/4,low
+174,1896-02,25,3,1896-02-27,future|No. 1 Northern|May.|open,621/8,frac+low
+175,1896-02,25,5,1896-02-27,future|No. 1 Northern|May.|low,615/8,low
+176,1896-02,25,6,1896-02-27,future|No. 1 Northern|May.|close,62-621/8,frac
+177,1896-02,25,7,1896-02-27,future|No. 1 Northern|July.|close,633/8,frac+low
+178,1896-02,26,2,1896-02-28,future|No. 1 Northern|February.|close,62,low
+179,1896-02,26,3,1896-02-28,future|No. 1 Northern|May.|open,621/8-1/4,frac
+180,1896-02,26,4,1896-02-28,future|No. 1 Northern|May.|high,627/8,low
+181,1896-03,5,4,1896-03-02,future|No. 1 Northern|May.|high,633/8,frac+low
+182,1896-03,5,5,1896-03-02,future|No. 1 Northern|May.|low,621/4-3/8,frac
+183,1896-03,5,6,1896-03-02,future|No. 1 Northern|May.|close,621/4-3/8,frac+low
+184,1896-03,6,4,1896-03-03,future|No. 1 Northern|May.|high,625/8-3/4,low
+185,1896-03,6,5,1896-03-03,future|No. 1 Northern|May.|low,615/8,low
+186,1896-03,7,1,1896-03-04,future|No. 1 Hard|March.|close,621/8,frac+low
+187,1896-03,7,2,1896-03-04,future|No. 1 Northern|March.|close,61.,low
+188,1896-03,7,5,1896-03-04,future|No. 1 Northern|May.|low,611/2-5/8,low
+189,1896-03,7,9,1896-03-04,track|No. 1 Hard|close,621/8,frac
+190,1896-03,7,10,1896-03-04,track|No. 1 Northern|close,611/8,frac+low
+191,1896-03,7,11,1896-03-04,track|No. 2 Northern|close,601/8,frac+low
+192,1896-03,8,4,1896-03-05,future|No. 1 Northern|May.|high,621/8,frac+low
+193,1896-03,8,6,1896-03-05,future|No. 1 Northern|May.|close,621/8,frac
+194,1896-03,8,9,1896-03-05,track|No. 1 Hard|close,621/8,frac
+195,1896-03,8,10,1896-03-05,track|No. 1 Northern|close,611/8,frac
+196,1896-03,9,5,1896-03-06,future|No. 1 Northern|May.|low,611/8,frac
+197,1896-03,9,6,1896-03-06,future|No. 1 Northern|May.|close,611/8,frac
+198,1896-03,10,5,1896-03-07,future|No. 1 Northern|May.|low,601/4-3/8,frac+low
+199,1896-03,10,8,1896-03-07,future|No. 2 Northern|March.|close,593/4,low
+200,1896-03,10,10,1896-03-07,track|No. 1 Northern|close,601/4,low
+201,1896-03,11,3,1896-03-09,future|No. 1 Northern|May.|open,?603/4,low
+202,1896-03,11,5,1896-03-09,future|No. 1 Northern|May.|low,601/4,low
+203,1896-03,11,7,1896-03-09,future|No. 1 Northern|July.|close,621/8,frac+low
+204,1896-03,12,5,1896-03-10,future|No. 1 Northern|May.|low,-60,unreadable
+205,1896-03,12,6,1896-03-10,future|No. 1 Northern|May.|close,601/4-1/8,frac+range
+206,1896-03,13,4,1896-03-11,future|No. 1 Northern|May.|high,601/4-3/8,frac+low
+207,1896-03,13,5,1896-03-11,future|No. 1 Northern|May.|low,591/2-5/8,low
+208,1896-03,13,7,1896-03-11,future|No. 1 Northern|July.|close,615/8,low
+209,1896-03,14,3,1896-03-12,future|No. 1 Northern|May.|open,601/8,frac
+210,1896-03,14,11,1896-03-12,track|No. 2 Northern|close,581/8,frac+low
+211,1896-03,15,1,1896-03-13,future|No. 1 Hard|March.|close,591/2,low
+212,1896-03,15,2,1896-03-13,future|No. 1 Northern|March.|close,581/8,frac
+213,1896-03,15,4,1896-03-13,future|No. 1 Northern|May.|high,591/8-1/2,frac
+214,1896-03,15,5,1896-03-13,future|No. 1 Northern|May.|low,581/8,frac+low
+215,1896-03,15,6,1896-03-13,future|No. 1 Northern|May.|close,581/2,low
+216,1896-03,15,8,1896-03-13,future|No. 2 Northern|March.|close,575/8,low
+217,1896-03,15,9,1896-03-13,track|No. 1 Hard|close,591/8,frac+low
+218,1896-03,15,10,1896-03-13,track|No. 1 Northern|close,581/8,frac
+219,1896-03,15,11,1896-03-13,track|No. 2 Northern|close,57?,low
+220,1896-03,16,3,1896-03-14,future|No. 1 Northern|May.|open,585/8,low
+221,1896-03,16,5,1896-03-14,future|No. 1 Northern|May.|low,581/4-3/?,low+unreadable
+222,1896-03,16,7,1896-03-14,future|No. 1 Northern|July.|close,601/8,frac
+223,1896-03,16,8,1896-03-14,future|No. 2 Northern|March.|close,581/4,low
+224,1896-03,17,3,1896-03-16,future|No. 1 Northern|May.|open,583/8,frac+low+ohlc
+225,1896-03,17,4,1896-03-16,future|No. 1 Northern|May.|high,581/8,frac+low
+226,1896-03,17,5,1896-03-16,future|No. 1 Northern|May.|low,575/8,low
+227,1896-03,17,6,1896-03-16,future|No. 1 Northern|May.|close,58,low
+228,1896-03,17,7,1896-03-16,future|No. 1 Northern|July.|close,593/8,frac+low
+229,1896-03,17,9,1896-03-16,track|No. 1 Hard|close,59,low
+230,1896-03,17,10,1896-03-16,track|No. 1 Northern|close,58,low
+231,1896-03,18,1,1896-03-17,future|No. 1 Hard|March.|close,595/8,low
+232,1896-03,18,2,1896-03-17,future|No. 1 Northern|March.|close,585/8,low
+233,1896-03,18,3,1896-03-17,future|No. 1 Northern|May.|open,581/8,frac+low
+234,1896-03,18,4,1896-03-17,future|No. 1 Northern|May.|high,585/8-3/4,low
+235,1896-03,18,6,1896-03-17,future|No. 1 Northern|May.|close,583/8,frac+low
+236,1896-03,18,8,1896-03-17,future|No. 2 Northern|March.|close,581/8,frac+low
+237,1896-03,18,9,1896-03-17,track|No. 1 Hard|close,595/8,low
+238,1896-03,18,10,1896-03-17,track|No. 1 Northern|close,585/8,low
+239,1896-03,19,3,1896-03-18,future|No. 1 Northern|May.|open,587/8,low
+240,1896-03,19,5,1896-03-18,future|No. 1 Northern|May.|low,585/8,low
+241,1896-03,19,8,1896-03-18,future|No. 2 Northern|March.|close,581/8,frac
+242,1896-03,19,11,1896-03-18,track|No. 2 Northern|close,581/8,frac
+243,1896-03,20,6,1896-03-19,future|No. 1 Northern|May.|close,58-581/8,frac
+244,1896-03,20,7,1896-03-19,future|No. 1 Northern|July.|close,591/8-1/2,frac
+245,1896-03,20,10,1896-03-19,track|No. 1 Northern|close,587/8,low
+246,1896-03,20,11,1896-03-19,track|No. 2 Northern|close,581/8,frac
+247,1896-03,21,1,1896-03-20,future|No. 1 Hard|March.|close,587/?,low+unreadable
+248,1896-03,21,2,1896-03-20,future|No. 1 Northern|March.|close,577/?,low+unreadable
+249,1896-03,21,3,1896-03-20,future|No. 1 Northern|May.|open,573/4,low
+250,1896-03,21,4,1896-03-20,future|No. 1 Northern|May.|high,571/7-58,low+unreadable
+251,1896-03,21,5,1896-03-20,future|No. 1 Northern|May.|low,571/4,low
+252,1896-03,21,6,1896-03-20,future|No. 1 Northern|May.|close,577/?,low+unreadable
+253,1896-03,21,7,1896-03-20,future|No. 1 Northern|July.|close,5((1/?-3/8,frac+low+unreadable
+254,1896-03,21,8,1896-03-20,future|No. 2 Northern|March.|close,571/8,frac+low
+255,1896-03,21,10,1896-03-20,track|No. 1 Northern|close,577/8,low
+256,1896-03,21,11,1896-03-20,track|No. 2 Northern|close,5(1/(,low+unreadable
+257,1896-03,22,1,1896-03-21,future|No. 1 Hard|March.|close,591/8,frac+low
+258,1896-03,22,2,1896-03-21,future|No. 1 Northern|March.|close,581/8,frac+low
+259,1896-03,22,3,1896-03-21,future|No. 1 Northern|May.|open,573/4,low
+260,1896-03,22,4,1896-03-21,future|No. 1 Northern|May.|high,581/2,low
+261,1896-03,22,5,1896-03-21,future|No. 1 Northern|May.|low,573/4,low
+262,1896-03,22,6,1896-03-21,future|No. 1 Northern|May.|close,581/8,frac+low
+263,1896-03,22,7,1896-03-21,future|No. 1 Northern|July.|close,591/2-3/?,low+unreadable
+264,1896-03,22,8,1896-03-21,future|No. 2 Northern|March.|close,577(,low+price_jump
+265,1896-03,22,9,1896-03-21,track|No. 1 Hard|close,591/?,low+unreadable
+266,1896-03,22,10,1896-03-21,track|No. 1 Northern|close,581/8,frac+low
+267,1896-03,22,11,1896-03-21,track|No. 2 Northern|close,5(1/8,frac+low+unreadable
+268,1896-03,23,1,1896-03-23,future|No. 1 Hard|March.|close,583/4,low
+269,1896-03,23,2,1896-03-23,future|No. 1 Northern|March.|close,573/4,low
+270,1896-03,23,4,1896-03-23,future|No. 1 Northern|May.|high,587/8,low
+271,1896-03,23,5,1896-03-23,future|No. 1 Northern|May.|low,571/0-3/4,low+unreadable
+272,1896-03,23,6,1896-03-23,future|No. 1 Northern|May.|close,573/--3/1,low+unreadable
+273,1896-03,23,7,1896-03-23,future|No. 1 Northern|July.|close,591/0-1/1,low+unreadable
+274,1896-03,23,8,1896-03-23,future|No. 2 Northern|March.|close,571/?,low+unreadable
+275,1896-03,23,9,1896-03-23,track|No. 1 Hard|close,583/1,low+unreadable
+276,1896-03,23,10,1896-03-23,track|No. 1 Northern|close,573/4,low
+277,1896-03,24,1,1896-03-24,future|No. 1 Hard|March.|close,591/8,frac+low
+278,1896-03,24,2,1896-03-24,future|No. 1 Northern|March.|close,581/8,frac+low
+279,1896-03,24,4,1896-03-24,future|No. 1 Northern|May.|high,581/8,frac
+280,1896-03,24,5,1896-03-24,future|No. 1 Northern|May.|low,571/2,low
+281,1896-03,24,6,1896-03-24,future|No. 1 Northern|May.|close,581/8,frac+low
+282,1896-03,24,8,1896-03-24,future|No. 2 Northern|March.|close,575/8,low
+283,1896-03,24,9,1896-03-24,track|No. 1 Hard|close,591/8,frac+low
+284,1896-03,24,10,1896-03-24,track|No. 1 Northern|close,581/8,frac
+285,1896-03,24,11,1896-03-24,track|No. 2 Northern|close,571/8,frac+low
+286,1896-03,25,3,1896-03-25,future|No. 1 Northern|May.|open,581/8,frac
+287,1896-03,25,4,1896-03-25,future|No. 1 Northern|May.|high,581/2-5/8,low
+288,1896-03,25,7,1896-03-25,future|No. 1 Northern|July.|close,601/8,frac+low
+289,1896-03,26,2,1896-03-26,future|No. 1 Northern|March.|close,587/8,low
+290,1896-03,26,3,1896-03-26,future|No. 1 Northern|May.|open,581/8,frac+ohlc
+291,1896-03,26,4,1896-03-26,future|No. 1 Northern|May.|high,59,low
+292,1896-03,26,5,1896-03-26,future|No. 1 Northern|May.|low,581/4,low
+293,1896-03,26,6,1896-03-26,future|No. 1 Northern|May.|close,587/8,low
+294,1896-03,26,7,1896-03-26,future|No. 1 Northern|July.|close,607/8,low+spread
+295,1896-03,26,8,1896-03-26,future|No. 2 Northern|March.|close,573/8,frac+low+spread
+296,1896-03,26,9,1896-03-26,track|No. 1 Hard|close,597/8,low+spread
+297,1896-03,26,10,1896-03-26,track|No. 1 Northern|close,587/8,low
+298,1896-03,26,11,1896-03-26,track|No. 2 Northern|close,581/8,frac+low
+299,1896-03,27,1,1896-03-27,future|No. 1 Hard|March.|close,593/4,low
+300,1896-03,27,3,1896-03-27,future|No. 1 Northern|May.|open,583/1,low+unreadable
+301,1896-03,27,4,1896-03-27,future|No. 1 Northern|May.|high,591/4-3/5,low+unreadable
+302,1896-03,27,5,1896-03-27,future|No. 1 Northern|May.|low,58?(,low
+303,1896-03,27,6,1896-03-27,future|No. 1 Northern|May.|close,-(83/4,low+unreadable
+304,1896-03,27,7,1896-03-27,future|No. 1 Northern|July.|close,601/8,frac+low
+305,1896-03,27,8,1896-03-27,future|No. 2 Northern|March.|close,081/?,low+unreadable
+306,1896-03,27,9,1896-03-27,track|No. 1 Hard|close,591/4,low
+307,1896-03,27,10,1896-03-27,track|No. 1 Northern|close,583/4,low
+308,1896-03,27,11,1896-03-27,track|No. 2 Northern|close,58,low
+309,1896-03,28,2,1896-03-28,future|No. 1 Northern|March.|close,591/4,low
+310,1896-03,28,4,1896-03-28,future|No. 1 Northern|May.|high,591/4,low
+311,1896-03,28,6,1896-03-28,future|No. 1 Northern|May.|close,591/4,low
+312,1896-03,28,7,1896-03-28,future|No. 1 Northern|July.|close,601/4-7/8,low
+313,1896-03,28,9,1896-03-28,track|No. 1 Hard|close,601/2,low
+314,1896-03,28,10,1896-03-28,track|No. 1 Northern|close,591/4,low
+315,1896-03,28,11,1896-03-28,track|No. 2 Northern|close,581/2,low
+316,1896-03,29,3,1896-03-30,future|No. 1 Northern|May.|open,591/8,frac+low
+317,1896-03,29,7,1896-03-30,future|No. 1 Northern|July.|close,601/8-1/4,frac+low
+318,1896-03,30,3,1896-03-31,future|No. 1 Northern|May.|open,583/4-7/8,low
+319,1896-03,30,4,1896-03-31,future|No. 1 Northern|May.|high,59-591/8,frac
+320,1896-03,30,7,1896-03-31,future|No. 1 Northern|July.|close,601/8,frac
+321,1896-03,30,8,1896-03-31,future|No. 2 Northern|March.|close,581/4,low
+322,1896-03,30,10,1896-03-31,track|No. 1 Northern|close,583/4?,low
+323,1896-03,30,11,1896-03-31,track|No. 2 Northern|close,58,low
+324,1896-04,5,3,1896-04-01,future|No. 1 Northern|May.|open,591/8,frac
+325,1896-04,5,8,1896-04-01,future|No. 1 Northern|July.|close,605/8-3/4,low
+326,1896-04,5,10,1896-04-01,track|No. 1 Hard|close,601/2,low
+327,1896-04,6,3,1896-04-02,future|No. 1 Northern|May.|open,595/8,low
+328,1896-04,6,5,1896-04-02,future|No. 1 Northern|May.|low,59-591/4,low
+329,1896-04,6,6,1896-04-02,future|No. 1 Northern|May.|close,59-591/8,frac
+330,1896-04,6,9,1896-04-02,future|No. 2 Northern|April.|close,591/8,frac
+331,1896-04,6,12,1896-04-02,track|No. 2 Northern|close,587/8,low
+332,1896-04,7,1,1896-04-04,future|No. 1 Hard|April.|close,611/2,low
+333,1896-04,7,2,1896-04-04,future|No. 1 Northern|April.|close,601/2,low
+334,1896-04,7,5,1896-04-04,future|No. 1 Northern|May.|low,591/8,frac
+335,1896-04,7,6,1896-04-04,future|No. 1 Northern|May.|close,597/889),low+unreadable
+336,1896-04,7,8,1896-04-04,future|No. 1 Northern|July.|close,613/8,frac+low
+337,1896-04,7,9,1896-04-04,future|No. 2 Northern|April.|close,60,low
+338,1896-04,7,11,1896-04-04,track|No. 1 Northern|close,601/2,low
+339,1896-04,8,3,1896-04-06,future|No. 1 Northern|May.|open,603/8,frac
+340,1896-04,8,4,1896-04-06,future|No. 1 Northern|May.|high,621/8,frac+low
+341,1896-04,8,5,1896-04-06,future|No. 1 Northern|May.|low,603/8,frac
+342,1896-04,8,6,1896-04-06,future|No. 1 Northern|May.|close,62-621/8,frac+low
+343,1896-04,8,8,1896-04-06,future|No. 1 Northern|July.|close,631/2-5/8,low
+344,1896-04,8,9,1896-04-06,future|No. 2 Northern|April.|close,621/8,frac
+345,1896-04,9,1,1896-04-07,future|No. 1 Hard|April.|close,641/8,frac
+346,1896-04,9,2,1896-04-07,future|No. 1 Northern|April.|close,631/8,frac
+347,1896-04,9,3,1896-04-07,future|No. 1 Northern|May.|open,621/8,frac
+348,1896-04,9,5,1896-04-07,future|No. 1 Northern|May.|low,621/8,frac
+349,1896-04,9,6,1896-04-07,future|No. 1 Northern|May.|close,621/2-5/8,low
+350,1896-04,9,8,1896-04-07,future|No. 1 Northern|July.|close,6?641/8,frac+low+unreadable
+351,1896-04,9,9,1896-04-07,future|No. 2 Northern|April.|close,687/8,low+price_jump
+352,1896-04,9,10,1896-04-07,track|No. 1 Hard|close,571/4,low+price_jump
+353,1896-04,9,11,1896-04-07,track|No. 1 Northern|close,631/2,low
+354,1896-04,9,12,1896-04-07,track|No. 2 Northern|close,623/8,frac
+355,1896-04,10,1,1896-04-08,future|No. 1 Hard|April.|close,633/8,frac
+356,1896-04,10,2,1896-04-08,future|No. 1 Northern|April.|close,623/8,frac
+357,1896-04,10,3,1896-04-08,future|No. 1 Northern|May.|open,621/8,frac
+358,1896-04,10,4,1896-04-08,future|No. 1 Northern|May.|high,633/8,frac
+359,1896-04,10,5,1896-04-08,future|No. 1 Northern|May.|low,615/8,low
+360,1896-04,10,6,1896-04-08,future|No. 1 Northern|May.|close,61)41/,low+unreadable
+361,1896-04,10,8,1896-04-08,future|No. 1 Northern|July.|close,631/8,frac
+362,1896-04,10,9,1896-04-08,future|No. 2 Northern|April.|close,613/4,low
+363,1896-04,10,10,1896-04-08,track|No. 1 Hard|close,633/8,frac
+364,1896-04,10,11,1896-04-08,track|No. 1 Northern|close,623/8,frac
+365,1896-04,11,4,1896-04-09,future|No. 1 Northern|May.|high,621/8-1/4,frac+low
+366,1896-04,11,5,1896-04-09,future|No. 1 Northern|May.|low,611/8,frac
+367,1896-04,11,6,1896-04-09,future|No. 1 Northern|May.|close,611/8,frac
+368,1896-04,11,8,1896-04-09,future|No. 1 Northern|July.|close,625/8,low
+369,1896-04,11,9,1896-04-09,future|No. 2 Northern|April.|close,613/4,low
+370,1896-04,11,10,1896-04-09,track|No. 1 Hard|close,627/8,low
+371,1896-04,11,12,1896-04-09,track|No. 2 Northern|close,611/87,frac+low+unreadable
+372,1896-04,12,3,1896-04-10,future|No. 1 Northern|May.|open,611/2,low
+373,1896-04,12,9,1896-04-10,future|No. 2 Northern|April.|close,611/2,low
+374,1896-04,13,1,1896-04-11,future|No. 1 Hard|April.|close,621/8,frac
+375,1896-04,13,2,1896-04-11,future|No. 1 Northern|April.|close,611/8,frac
+376,1896-04,13,6,1896-04-11,future|No. 1 Northern|May.|close,603/8,frac
+377,1896-04,13,9,1896-04-11,future|No. 2 Northern|April.|close,665/8,low+price_jump
+378,1896-04,13,10,1896-04-11,track|No. 1 Hard|close,621/8,frac+low
+379,1896-04,13,11,1896-04-11,track|No. 1 Northern|close,611/4,low
+380,1896-04,13,12,1896-04-11,track|No. 2 Northern|close,603/8,frac
+381,1896-04,14,3,1896-04-13,future|No. 1 Northern|May.|open,601/2,low
+382,1896-04,14,8,1896-04-13,future|No. 1 Northern|July.|close,621/2-5/8,low
+383,1896-04,15,1,1896-04-14,future|No. 1 Hard|April.|close,623/8,frac+low
+384,1896-04,15,2,1896-04-14,future|No. 1 Northern|April.|close,613/4,low
+385,1896-04,15,4,1896-04-14,future|No. 1 Northern|May.|high,613/8-1/2,frac
+386,1896-04,15,6,1896-04-14,future|No. 1 Northern|May.|close,661/2?3/4,low+unreadable
+387,1896-04,15,8,1896-04-14,future|No. 1 Northern|July.|close,621/?-1/4,low+unreadable
+388,1896-04,15,10,1896-04-14,track|No. 1 Hard|close,623/8,frac+low
+389,1896-04,15,11,1896-04-14,track|No. 1 Northern|close,613/8,frac
+390,1896-04,16,1,1896-04-15,future|No. 1 Hard|April.|close,631/4,spread
+391,1896-04,16,2,1896-04-15,future|No. 1 Northern|April.|close,621/4,spread
+392,1896-04,16,4,1896-04-15,future|No. 1 Northern|May.|high,617,low+price_jump
+393,1896-04,16,5,1896-04-15,future|No. 1 Northern|May.|low,601/4-3/8,frac
+394,1896-04,16,6,1896-04-15,future|No. 1 Northern|May.|close,601/4-61,low+spread
+395,1896-04,16,7,1896-04-15,future|No. 1 Northern|Sept.|close,621/2,low
+396,1896-04,16,8,1896-04-15,future|No. 1 Northern|July.|close,625/8,low
+397,1896-04,16,12,1896-04-15,track|No. 2 Northern|close,611/2,low
+398,1896-04,17,1,1896-04-16,future|No. 1 Hard|April.|close,633/4?,low
+399,1896-04,17,2,1896-04-16,future|No. 1 Northern|April.|close,623/4,low
+400,1896-04,17,3,1896-04-16,future|No. 1 Northern|May.|open,61-,unreadable
+401,1896-04,17,4,1896-04-16,future|No. 1 Northern|May.|high,613/8-1/2,frac
+402,1896-04,17,5,1896-04-16,future|No. 1 Northern|May.|low,607/8-61,low
+403,1896-04,17,6,1896-04-16,future|No. 1 Northern|May.|close,613/8-1/2,frac
+404,1896-04,17,8,1896-04-16,future|No. 1 Northern|July.|close,631/4-3/8,frac
+405,1896-04,18,3,1896-04-17,future|No. 1 Northern|May.|open,611/2,low
+406,1896-04,18,5,1896-04-17,future|No. 1 Northern|May.|low,611/8-1/4,frac
+407,1896-04,18,6,1896-04-17,future|No. 1 Northern|May.|close,617/842,low+unreadable
+408,1896-04,19,1,1896-04-18,future|No. 1 Hard|April.|close,637/8,spread
+409,1896-04,19,2,1896-04-18,future|No. 1 Northern|April.|close,627/8,low+spread
+410,1896-04,19,3,1896-04-18,future|No. 1 Northern|May.|open,615/8,low
+411,1896-04,19,4,1896-04-18,future|No. 1 Northern|May.|high,621/8,frac
+412,1896-04,19,5,1896-04-18,future|No. 1 Northern|May.|low,611/4-3/8,frac
+413,1896-04,19,6,1896-04-18,future|No. 1 Northern|May.|close,611/2-5/8,low
+414,1896-04,19,7,1896-04-18,future|No. 1 Northern|Sept.|close,631/8,frac+spread
+415,1896-04,19,8,1896-04-18,future|No. 1 Northern|July.|close,661/4,low+spread
+416,1896-04,19,9,1896-04-18,future|No. 2 Northern|April.|close,623/8,frac
+417,1896-04,19,10,1896-04-18,track|No. 1 Hard|close,637/8,low
+418,1896-04,19,12,1896-04-18,track|No. 2 Northern|close,621/8,frac
+419,1896-04,20,3,1896-04-20,future|No. 1 Northern|May.|open,611/8,frac
+420,1896-04,20,4,1896-04-20,future|No. 1 Northern|May.|high,611/8,frac+low
+421,1896-04,20,5,1896-04-20,future|No. 1 Northern|May.|low,601/2,low
+422,1896-04,20,6,1896-04-20,future|No. 1 Northern|May.|close,601/2,low
+423,1896-04,20,8,1896-04-20,future|No. 1 Northern|July.|close,621/4-3/8,frac
+424,1896-04,21,4,1896-04-21,future|No. 1 Northern|May.|high,601/2,low
+425,1896-04,22,1,1896-04-22,future|No. 1 Hard|April.|close,611/8,frac
+426,1896-04,22,2,1896-04-22,future|No. 1 Northern|April.|close,601/8,frac
+427,1896-04,22,4,1896-04-22,future|No. 1 Northern|May.|high,591/8,frac
+428,1896-04,22,6,1896-04-22,future|No. 1 Northern|May.|close,583/4-7/8,low
+429,1896-04,22,7,1896-04-22,future|No. 1 Northern|Sept.|close,605/8,low
+430,1896-04,22,8,1896-04-22,future|No. 1 Northern|July.|close,605/8-3/4,low
+431,1896-04,22,9,1896-04-22,future|No. 2 Northern|April.|close,595/8,low
+432,1896-04,22,10,1896-04-22,track|No. 1 Hard|close,611/8,frac
+433,1896-04,22,11,1896-04-22,track|No. 1 Northern|close,601/2,low
+434,1896-04,22,12,1896-04-22,track|No. 2 Northern|close,593/8,frac
+435,1896-04,23,1,1896-04-23,future|No. 1 Hard|April.|close,623/8,frac
+436,1896-04,23,2,1896-04-23,future|No. 1 Northern|April.|close,613/8,frac
+437,1896-04,23,6,1896-04-23,future|No. 1 Northern|May.|close,595/8,low
+438,1896-04,23,8,1896-04-23,future|No. 1 Northern|July.|close,613/8,frac+low
+439,1896-04,23,10,1896-04-23,track|No. 1 Hard|close,623/8,frac+low
+440,1896-04,23,11,1896-04-23,track|No. 1 Northern|close,613/8,frac
+441,1896-04,23,12,1896-04-23,track|No. 2 Northern|close,605/8,low
+442,1896-04,24,2,1896-04-24,future|No. 1 Northern|April.|close,611/2,low
+443,1896-04,24,6,1896-04-24,future|No. 1 Northern|May.|close,595/8-3/4,low
+444,1896-04,24,7,1896-04-24,future|No. 1 Northern|Sept.|close,613/8,frac
+445,1896-04,24,10,1896-04-24,track|No. 1 Hard|close,621/2,low
+446,1896-04,24,11,1896-04-24,track|No. 1 Northern|close,611/2,low
+447,1896-04,25,1,1896-04-25,future|No. 1 Hard|April.|close,621/8,frac
+448,1896-04,25,2,1896-04-25,future|No. 1 Northern|April.|close,611/8,frac
+449,1896-04,25,3,1896-04-25,future|No. 1 Northern|May.|open,595/8,low
+450,1896-04,25,4,1896-04-25,future|No. 1 Northern|May.|high,597/883/41,low+unreadable
+451,1896-04,25,6,1896-04-25,future|No. 1 Northern|May.|close,593/8,frac
+452,1896-04,25,8,1896-04-25,future|No. 1 Northern|July.|close,611/8,frac
+453,1896-04,25,9,1896-04-25,future|No. 2 Northern|April.|close,605/8,low
+454,1896-04,25,10,1896-04-25,track|No. 1 Hard|close,621/8,frac+low
+455,1896-04,25,11,1896-04-25,track|No. 1 Northern|close,611/8,frac
+456,1896-04,25,12,1896-04-25,track|No. 2 Northern|close,603/8,frac
+457,1896-04,27,3,1896-04-27,future|No. 1 Northern|May.|open,587/8,low
+458,1896-04,27,5,1896-04-27,future|No. 1 Northern|May.|low,583/8-1/2,frac+low
+459,1896-04,27,6,1896-04-27,future|No. 1 Northern|May.|close,585/8,low
+460,1896-04,27,7,1896-04-27,future|No. 1 Northern|Sept.|close,603/8,frac
+461,1896-04,27,8,1896-04-27,future|No. 1 Northern|July.|close,601/2,low
+462,1896-04,27,9,1896-04-27,future|No. 2 Northern|April.|close,593/8,frac
+463,1896-04,27,10,1896-04-27,track|No. 1 Hard|close,607/8,low
+464,1896-04,27,12,1896-04-27,track|No. 2 Northern|close,591/8,frac
+465,1896-04,28,7,1896-04-28,future|No. 1 Northern|Sept.|close,661/4,low+price_jump+spread
+466,1896-04,28,8,1896-04-28,future|No. 1 Northern|July.|close,603/8,frac+spread
+467,1896-04,28,9,1896-04-28,future|No. 2 Northern|April.|close,593/8,frac
+468,1896-04,28,12,1896-04-28,track|No. 2 Northern|close,591/8,frac
+469,1896-04,29,3,1896-04-29,future|No. 1 Northern|May.|open,583/4-7/8,low
+470,1896-04,29,5,1896-04-29,future|No. 1 Northern|May.|low,085/8,low
+471,1896-04,29,6,1896-04-29,future|No. 1 Northern|May.|close,595/8,low
+472,1896-04,29,8,1896-04-29,future|No. 1 Northern|July.|close,613/8,frac
+473,1896-04,29,9,1896-04-29,future|No. 2 Northern|April.|close,603/8,frac
+474,1896-04,29,12,1896-04-29,track|No. 2 Northern|close,601/8,frac
+475,1896-05,5,1,1896-05-01,future|No. 1 Hard|May.|close,593/8,frac
+476,1896-05,5,2,1896-05-01,future|No. 1 Northern|May.|close,581/4-3/8,frac
+477,1896-05,5,3,1896-05-01,future|No. 1 Northern|July.|open,613/8,frac
+478,1896-05,5,4,1896-05-01,future|No. 1 Northern|July.|high,613/8,frac
+479,1896-05,5,6,1896-05-01,future|No. 1 Northern|July.|close,601/4-3/8,frac+low
+480,1896-05,5,7,1896-05-01,future|No. 1 Northern|Sept.|close,601/8,frac
+481,1896-05,6,6,1896-05-02,future|No. 1 Northern|July.|close,591/4-3/8,frac
+482,1896-05,6,8,1896-05-02,future|No. 2 Northern|May.|close,573/8,frac
+483,1896-05,7,3,1896-05-04,future|No. 1 Northern|July.|open,591/8,frac
+484,1896-05,7,4,1896-05-04,future|No. 1 Northern|July.|high,591/2-5/8,low
+485,1896-05,7,6,1896-05-04,future|No. 1 Northern|July.|close,591/4-3/8,frac
+486,1896-05,7,9,1896-05-04,track|No. 1 Hard|close,60,low
+487,1896-05,7,11,1896-05-04,track|No. 2 Northern|close,581/4,low
+488,1896-05,8,2,1896-05-05,future|No. 1 Northern|May.|close,583/8,frac+low
+489,1896-05,8,4,1896-05-05,future|No. 1 Northern|July.|high,601/2,low
+490,1896-05,8,5,1896-05-05,future|No. 1 Northern|July.|low,591/8-1/4,frac
+491,1896-05,9,5,1896-05-06,future|No. 1 Northern|July.|low,591/2-5/8,low
+492,1896-05,9,6,1896-05-06,future|No. 1 Northern|July.|close,601/8,frac
+493,1896-05,9,8,1896-05-06,future|No. 2 Northern|May.|close,581/2,low
+494,1896-05,10,2,1896-05-07,future|No. 1 Northern|May.|close,601/2,low
+495,1896-05,10,6,1896-05-07,future|No. 1 Northern|July.|close,613/8-1/2,frac+low+ohlc
+496,1896-05,10,7,1896-05-07,future|No. 1 Northern|Sept.|close,613/8-1/2,frac+low
+497,1896-05,10,11,1896-05-07,track|No. 2 Northern|close,601/2,low
+498,1896-05,11,2,1896-05-08,future|No. 1 Northern|May.|close,60,low
+499,1896-05,11,10,1896-05-08,track|No. 1 Northern|close,601/2,low
+500,1896-05,12,2,1896-05-09,future|No. 1 Northern|May.|close,601/2,low
+501,1896-05,12,4,1896-05-09,future|No. 1 Northern|July.|high,617/842,unreadable
+502,1896-05,12,6,1896-05-09,future|No. 1 Northern|July.|close,611/4-3/8,frac
+503,1896-05,12,7,1896-05-09,future|No. 1 Northern|Sept.|close,613/8,frac
+504,1896-05,12,9,1896-05-09,track|No. 1 Hard|close,621/8,frac
+505,1896-05,12,10,1896-05-09,track|No. 1 Northern|close,611/8,frac
+506,1896-05,12,11,1896-05-09,track|No. 2 Northern|close,603/8,frac
+507,1896-05,13,3,1896-05-11,future|No. 1 Northern|July.|open,615/8-,low+unreadable
+508,1896-05,13,4,1896-05-11,future|No. 1 Northern|July.|high,615/8,low
+509,1896-05,13,5,1896-05-11,future|No. 1 Northern|July.|low,601/2-5/8,low
+510,1896-05,13,9,1896-05-11,track|No. 1 Hard|close,611/2,low
+511,1896-05,14,3,1896-05-12,future|No. 1 Northern|July.|open,607/8,low
+512,1896-05,14,6,1896-05-12,future|No. 1 Northern|July.|close,611/8,frac+low
+513,1896-05,14,7,1896-05-12,future|No. 1 Northern|Sept.|close,615/8-3/4,low
+514,1896-05,14,8,1896-05-12,future|No. 2 Northern|May.|close,601/2,low
+515,1896-05,14,11,1896-05-12,track|No. 2 Northern|close,601/2,low
+516,1896-05,15,1,1896-05-13,future|No. 1 Hard|May.|close,613/8,frac
+517,1896-05,15,2,1896-05-13,future|No. 1 Northern|May.|close,603/8,frac
+518,1896-05,15,3,1896-05-13,future|No. 1 Northern|July.|open,615/8,low
+519,1896-05,15,9,1896-05-13,track|No. 1 Hard|close,615/8,low
+520,1896-05,16,1,1896-05-14,future|No. 1 Hard|May.|close,611/2,low
+521,1896-05,16,5,1896-05-14,future|No. 1 Northern|July.|low,603/8-1/2,frac
+522,1896-05,16,7,1896-05-14,future|No. 1 Northern|Sept.|close,607/8-61,low
+523,1896-05,16,9,1896-05-14,track|No. 1 Hard|close,615/8,low
+524,1896-05,17,1,1896-05-15,future|No. 1 Hard|May.|close,601/2,low
+525,1896-05,17,3,1896-05-15,future|No. 1 Northern|July.|open,611/8,frac
+526,1896-05,17,4,1896-05-15,future|No. 1 Northern|July.|high,611/8,frac
+527,1896-05,17,5,1896-05-15,future|No. 1 Northern|July.|low,593/4,low
+528,1896-05,17,7,1896-05-15,future|No. 1 Northern|Sept.|close,597/889,low+unreadable
+529,1896-05,17,10,1896-05-15,track|No. 1 Northern|close,591/2,low
+530,1896-05,17,11,1896-05-15,track|No. 2 Northern|close,583/4,low
+531,1896-05,18,5,1896-05-16,future|No. 1 Northern|July.|low,593/8-1/2,frac+low
+532,1896-05,18,7,1896-05-16,future|No. 1 Northern|Sept.|close,601/8,frac
+533,1896-05,19,4,1896-05-18,future|No. 1 Northern|July.|high,601/8-1/4,frac
+534,1896-05,19,7,1896-05-18,future|No. 1 Northern|Sept.|close,591/8-1/4,frac
+535,1896-05,19,8,1896-05-18,future|No. 2 Northern|May.|close,581/2,low
+536,1896-05,19,11,1896-05-18,track|No. 2 Northern|close,581/2,low
+537,1896-05,20,1,1896-05-19,future|No. 1 Hard|May.|close,603/8,frac
+538,1896-05,20,2,1896-05-19,future|No. 1 Northern|May.|close,593/8,frac
+539,1896-05,20,4,1896-05-19,future|No. 1 Northern|July.|high,593/8,frac
+540,1896-05,20,5,1896-05-19,future|No. 1 Northern|July.|low,583/4,low
+541,1896-05,20,6,1896-05-19,future|No. 1 Northern|July.|close,593/8,frac
+542,1896-05,20,7,1896-05-19,future|No. 1 Northern|Sept.|close,591/2-5/8,low
+543,1896-05,20,9,1896-05-19,track|No. 1 Hard|close,603/8,frac
+544,1896-05,20,10,1896-05-19,track|No. 1 Northern|close,595/8,low
+545,1896-05,20,11,1896-05-19,track|No. 2 Northern|close,587/8,low
+546,1896-05,21,3,1896-05-20,future|No. 1 Northern|July.|open,591/8,frac
+547,1896-05,21,4,1896-05-20,future|No. 1 Northern|July.|high,67/2601/8,frac+low+unreadable
+548,1896-05,21,5,1896-05-20,future|No. 1 Northern|July.|low,591/8,frac
+549,1896-05,21,7,1896-05-20,future|No. 1 Northern|Sept.|close,601/8,frac
+550,1896-05,21,8,1896-05-20,future|No. 2 Northern|May.|close,593/8,frac
+551,1896-05,21,9,1896-05-20,track|No. 1 Hard|close,611/8,frac
+552,1896-05,21,10,1896-05-20,track|No. 1 Northern|close,601/8,frac
+553,1896-05,21,11,1896-05-20,track|No. 2 Northern|close,593/8,frac
+554,1896-05,22,4,1896-05-21,future|No. 1 Northern|July.|high,601/2-5/8,low
+555,1896-05,22,5,1896-05-21,future|No. 1 Northern|July.|low,585/8-3/4,low
+556,1896-05,22,6,1896-05-21,future|No. 1 Northern|July.|close,585/8-)(,low+unreadable
+557,1896-05,22,7,1896-05-21,future|No. 1 Northern|Sept.|close,59-591/8,frac
+558,1896-05,23,4,1896-05-22,future|No. 1 Northern|July.|high,591/8-1/4,frac
+559,1896-05,23,5,1896-05-22,future|No. 1 Northern|July.|low,581/2,low
+560,1896-05,23,8,1896-05-22,future|No. 2 Northern|May.|close,583/8,frac
+561,1896-05,23,11,1896-05-22,track|No. 2 Northern|close,581/8,frac
+562,1896-05,24,1,1896-05-23,future|No. 1 Hard|May.|close,601/8,frac
+563,1896-05,24,2,1896-05-23,future|No. 1 Northern|May.|close,591/8,frac
+564,1896-05,24,3,1896-05-23,future|No. 1 Northern|July.|open,587/8,low
+565,1896-05,24,4,1896-05-23,future|No. 1 Northern|July.|high,591/8,frac
+566,1896-05,24,5,1896-05-23,future|No. 1 Northern|July.|low,585/8,low
+567,1896-05,24,6,1896-05-23,future|No. 1 Northern|July.|close,59-591/8,frac
+568,1896-05,24,9,1896-05-23,track|No. 1 Hard|close,603/8,frac
+569,1896-05,24,10,1896-05-23,track|No. 1 Northern|close,593/8,frac
+570,1896-05,24,11,1896-05-23,track|No. 2 Northern|close,585/8,low
+571,1896-05,25,3,1896-05-25,future|No. 1 Northern|July.|open,591/8,frac
+572,1896-05,25,4,1896-05-25,future|No. 1 Northern|July.|high,591/4-3/8,frac
+573,1896-05,25,5,1896-05-25,future|No. 1 Northern|July.|low,581/8,frac
+574,1896-05,25,6,1896-05-25,future|No. 1 Northern|July.|close,581/8-1/4,frac+low
+575,1896-05,26,5,1896-05-26,future|No. 1 Northern|July.|low,573/8-1/2,frac+low
+576,1896-05,26,7,1896-05-26,future|No. 1 Northern|Sept.|close,581/2,low
+577,1896-05,27,1,1896-05-27,future|No. 1 Hard|May.|close,585/8,low
+578,1896-05,27,2,1896-05-27,future|No. 1 Northern|May.|close,573/8,frac+low
+579,1896-05,27,4,1896-05-27,future|No. 1 Northern|July.|high,581/8-1/4,frac
+580,1896-05,27,6,1896-05-27,future|No. 1 Northern|July.|close,573/8,frac
+581,1896-05,27,8,1896-05-27,future|No. 2 Northern|May.|close,571/8,frac
+582,1896-05,28,1,1896-05-28,future|No. 1 Hard|May.|close,581/8,frac
+583,1896-05,28,2,1896-05-28,future|No. 1 Northern|May.|close,571/8,frac
+584,1896-05,28,4,1896-05-28,future|No. 1 Northern|July.|high,573/8,frac
+585,1896-05,28,9,1896-05-28,track|No. 1 Hard|close,581/8,frac
+586,1896-05,28,10,1896-05-28,track|No. 1 Northern|close,571/8,frac
+587,1896-05,28,11,1896-05-28,track|No. 2 Northern|close,563/8,frac
+588,1896-05,29,1,1896-05-29,future|No. 1 Hard|May.|close,573/8,frac
+589,1896-05,29,2,1896-05-29,future|No. 1 Northern|May.|close,563/8,frac
+590,1896-05,29,5,1896-05-29,future|No. 1 Northern|July.|low,561/8,frac
+591,1896-05,29,6,1896-05-29,future|No. 1 Northern|July.|close,561/8-1/4,frac
+592,1896-05,29,7,1896-05-29,future|No. 1 Northern|Sept.|close,565/8,low
+593,1896-05,29,9,1896-05-29,track|No. 1 Hard|close,571/2,low
+594,1896-05,29,10,1896-05-29,track|No. 1 Northern|close,561/2,low
+595,1896-06,5,3,1896-06-01,future|No. 1 Northern|July.|open,561/8,frac
+596,1896-06,5,7,1896-06-01,future|No. 1 Northern|Sept.|close,543/8,frac
+597,1896-06,5,8,1896-06-01,future|No. 2 Northern|June.|close,533/8,frac
+598,1896-06,5,10,1896-06-01,track|No. 1 Northern|close,541/8,frac
+599,1896-06,5,11,1896-06-01,track|No. 2 Northern|close,533/8,frac
+600,1896-06,6,7,1896-06-02,future|No. 1 Northern|Sept.|close,541/4-3/8,frac
+601,1896-06,6,11,1896-06-02,track|No. 2 Northern|close,531/2,low
+602,1896-06,7,4,1896-06-03,future|No. 1 Northern|July.|high,54)?-3/4,low+unreadable
+603,1896-06,7,6,1896-06-03,future|No. 1 Northern|July.|close,545/8-3/4,low
+604,1896-06,8,1,1896-06-04,future|No. 1 Hard|June.|close,563/8,frac
+605,1896-06,8,2,1896-06-04,future|No. 1 Northern|June.|close,553/8,frac
+606,1896-06,8,6,1896-06-04,future|No. 1 Northern|July.|close,551/8,frac
+607,1896-06,8,7,1896-06-04,future|No. 1 Northern|Sept.|close,551/2,low
+608,1896-06,8,9,1896-06-04,track|No. 1 Hard|close,563/8,frac
+609,1896-06,8,10,1896-06-04,track|No. 1 Northern|close,553/8,frac
+610,1896-06,9,3,1896-06-05,future|No. 1 Northern|July.|open,551/2,low
+611,1896-06,9,8,1896-06-05,future|No. 2 Northern|June.|close,563/8,frac
+612,1896-06,9,11,1896-06-05,track|No. 2 Northern|close,561/8,frac
+613,1896-06,10,8,1896-06-06,future|No. 2 Northern|June.|close,581/8,frac+low
+614,1896-06,11,4,1896-06-08,future|No. 1 Northern|July.|high,603/8,frac
+615,1896-06,11,8,1896-06-08,future|No. 2 Northern|June.|close,571/2,low
+616,1896-06,12,2,1896-06-09,future|No. 1 Northern|June.|close,557/8,low
+617,1896-06,12,4,1896-06-09,future|No. 1 Northern|July.|high,573/8,frac
+618,1896-06,12,5,1896-06-09,future|No. 1 Northern|July.|low,551/2,low
+619,1896-06,12,6,1896-06-09,future|No. 1 Northern|July.|close,551/2-5/8,low
+620,1896-06,12,7,1896-06-09,future|No. 1 Northern|Sept.|close,551/2-5/8,low
+621,1896-06,12,8,1896-06-09,future|No. 2 Northern|June.|close,553/8,frac
+622,1896-06,12,11,1896-06-09,track|No. 2 Northern|close,551/8,frac
+623,1896-06,13,4,1896-06-10,future|No. 1 Northern|July.|high,551/2-5/8,low
+624,1896-06,14,5,1896-06-11,future|No. 1 Northern|July.|low,531/8,frac
+625,1896-06,14,7,1896-06-11,future|No. 1 Northern|Sept.|close,551/8-1/4,frac
+626,1896-06,14,9,1896-06-11,track|No. 1 Hard|close,561/2,low
+627,1896-06,15,2,1896-06-12,future|No. 1 Northern|June.|close,551/2,low
+628,1896-06,15,4,1896-06-12,future|No. 1 Northern|July.|high,553/8,frac
+629,1896-06,15,7,1896-06-12,future|No. 1 Northern|Sept.|close,551/8,frac
+630,1896-06,15,10,1896-06-12,track|No. 1 Northern|close,551/2,low
+631,1896-06,16,6,1896-06-13,future|No. 1 Northern|July.|close,541/8-1/4,frac+low
+632,1896-06,16,7,1896-06-13,future|No. 1 Northern|Sept.|close,545/8,low
+633,1896-06,16,8,1896-06-13,future|No. 2 Northern|June.|close,541/2,low
+634,1896-06,17,1,1896-06-15,future|No. 1 Hard|June.|close,551/2,low
+635,1896-06,17,3,1896-06-15,future|No. 1 Northern|July.|open,531/2,low
+636,1896-06,17,4,1896-06-15,future|No. 1 Northern|July.|high,54-541/8,frac
+637,1896-06,17,5,1896-06-15,future|No. 1 Northern|July.|low,53,low
+638,1896-06,17,7,1896-06-15,future|No. 1 Northern|Sept.|close,543/8,frac
+639,1896-06,17,9,1896-06-15,track|No. 1 Hard|close,551/2,low
+640,1896-06,18,6,1896-06-16,future|No. 1 Northern|July.|close,541/8,frac
+641,1896-06,18,8,1896-06-16,future|No. 2 Northern|June.|close,543/8,frac
+642,1896-06,18,10,1896-06-16,track|No. 1 Northern|close,547/8,low
+643,1896-06,18,11,1896-06-16,track|No. 2 Northern|close,541/8,frac
+644,1896-06,19,4,1896-06-17,future|No. 1 Northern|July.|high,551/2,low
+645,1896-06,19,5,1896-06-17,future|No. 1 Northern|July.|low,543/8-1/2,frac+low
+646,1896-06,19,6,1896-06-17,future|No. 1 Northern|July.|close,551/2,low
+647,1896-06,19,7,1896-06-17,future|No. 1 Northern|Sept.|close,561/8-1/4,frac
+648,1896-06,20,6,1896-06-18,future|No. 1 Northern|July.|close,545/8-3/4,ohlc
+649,1896-06,20,9,1896-06-18,track|No. 1 Hard|close,561/2,low
+650,1896-06,21,2,1896-06-19,future|No. 1 Northern|June.|close,551/2,low
+651,1896-06,21,5,1896-06-19,future|No. 1 Northern|July.|low,54-541/8,frac
+652,1896-06,21,6,1896-06-19,future|No. 1 Northern|July.|close,541/?-3/4,low+unreadable
+653,1896-06,21,7,1896-06-19,future|No. 1 Northern|Sept.|close,553/8-1/2,frac
+654,1896-06,22,2,1896-06-20,future|No. 1 Northern|June.|close,551/4,low
+655,1896-06,22,6,1896-06-20,future|No. 1 Northern|July.|close,541/2,low
+656,1896-06,22,7,1896-06-20,future|No. 1 Northern|Sept.|close,551/8-1/4,frac
+657,1896-06,22,9,1896-06-20,track|No. 1 Hard|close,061/4,low+price_jump
+658,1896-06,22,10,1896-06-20,track|No. 1 Northern|close,541/(,low+unreadable
+659,1896-06,23,4,1896-06-22,future|No. 1 Northern|July.|high,541/8,frac
+660,1896-06,23,5,1896-06-22,future|No. 1 Northern|July.|low,533/8-1/4,frac+low+range
+661,1896-06,23,6,1896-06-22,future|No. 1 Northern|July.|close,531/2,low
+662,1896-06,23,7,1896-06-22,future|No. 1 Northern|Sept.|close,541/8-1/4,frac
+663,1896-06,24,3,1896-06-23,future|No. 1 Northern|July.|open,533/8,frac
+664,1896-06,24,4,1896-06-23,future|No. 1 Northern|July.|high,535/8,low
+665,1896-06,24,5,1896-06-23,future|No. 1 Northern|July.|low,531/8,frac
+666,1896-06,24,7,1896-06-23,future|No. 1 Northern|Sept.|close,543/8,frac
+667,1896-06,24,9,1896-06-23,track|No. 1 Hard|close,553/8,frac
+668,1896-06,24,10,1896-06-23,track|No. 1 Northern|close,541/8,frac
+669,1896-06,24,11,1896-06-23,track|No. 2 Northern|close,535/8,low
+670,1896-06,25,3,1896-06-24,future|No. 1 Northern|July.|open,533/8,frac
+671,1896-06,25,4,1896-06-24,future|No. 1 Northern|July.|high,531/2-3/4,low
+672,1896-06,25,6,1896-06-24,future|No. 1 Northern|July.|close,533/8-1/2,frac+low
+673,1896-06,25,7,1896-06-24,future|No. 1 Northern|Sept.|close,541/4-3/8,frac
+674,1896-06,25,11,1896-06-24,track|No. 2 Northern|close,531/2,low
+675,1896-06,26,2,1896-06-25,future|No. 1 Northern|June.|close,535/8,low
+676,1896-06,26,4,1896-06-25,future|No. 1 Northern|July.|high,531/8,frac
+677,1896-06,26,8,1896-06-25,future|No. 2 Northern|June.|close,531/8,frac
+678,1896-06,27,3,1896-06-26,future|No. 1 Northern|July.|open,525/8,low
+679,1896-06,27,5,1896-06-26,future|No. 1 Northern|July.|low,521/2,low
+680,1896-06,27,6,1896-06-26,future|No. 1 Northern|July.|close,521/2,low
+681,1896-06,27,7,1896-06-26,future|No. 1 Northern|Sept.|close,531/4,low
+682,1896-06,28,1,1896-06-27,future|No. 1 Hard|June.|close,541/8,frac
+683,1896-06,28,2,1896-06-27,future|No. 1 Northern|June.|close,531/8,frac
+684,1896-06,28,3,1896-06-27,future|No. 1 Northern|July.|open,521/2,low
+685,1896-06,28,4,1896-06-27,future|No. 1 Northern|July.|high,521/2,low
+686,1896-06,28,7,1896-06-27,future|No. 1 Northern|Sept.|close,521/2-5/8,low
+687,1896-06,28,8,1896-06-27,future|No. 2 Northern|June.|close,525/8,low
+688,1896-06,28,9,1896-06-27,track|No. 1 Hard|close,541/8,frac+low
+689,1896-06,28,10,1896-06-27,track|No. 1 Northern|close,531/8,frac
+690,1896-06,28,11,1896-06-27,track|No. 2 Northern|close,523/8,frac+low
+691,1896-06,29,1,1896-06-29,future|No. 1 Hard|June.|close,531/8,frac
+692,1896-06,29,2,1896-06-29,future|No. 1 Northern|June.|close,521/8,frac
+693,1896-06,29,3,1896-06-29,future|No. 1 Northern|July.|open,513/8,frac+low
+694,1896-06,29,4,1896-06-29,future|No. 1 Northern|July.|high,511/2,low
+695,1896-06,29,7,1896-06-29,future|No. 1 Northern|Sept.|close,517/8,low
+696,1896-06,29,9,1896-06-29,track|No. 1 Hard|close,531/8,frac
+697,1896-06,29,10,1896-06-29,track|No. 1 Northern|close,521/8,frac+low
+698,1896-06,29,11,1896-06-29,track|No. 2 Northern|close,513/8,frac
+699,1896-06,30,2,1896-06-30,future|No. 1 Northern|June.|close,535/8,low
+700,1896-06,30,6,1896-06-30,future|No. 1 Northern|July.|close,521/8,frac
+701,1896-06,30,7,1896-06-30,future|No. 1 Northern|Sept.|close,531/8-(/4,frac+low+unreadable
+702,1896-06,30,8,1896-06-30,future|No. 2 Northern|June.|close,531/8,frac
+703,1896-06,30,9,1896-06-30,track|No. 1 Hard|close,545/8,low
+704,1896-06,30,10,1896-06-30,track|No. 1 Northern|close,535/8,low
+705,1896-07,5,2,1896-07-01,future|No. 1 Northern|July.|close,525/8,low
+706,1896-07,5,6,1896-07-01,future|No. 1 Northern|September.|close,531/8,frac
+707,1896-07,5,8,1896-07-01,future|No. 2 Northern|July.|close,521/8,frac
+708,1896-07,5,9,1896-07-01,track|No. 1 Hard|close,545/8,low
+709,1896-07,6,4,1896-07-02,future|No. 1 Northern|September.|high,537/8,low
+710,1896-07,6,6,1896-07-02,future|No. 1 Northern|September.|close,535/8-3/4,low
+711,1896-07,7,4,1896-07-03,future|No. 1 Northern|September.|high,537/8,low
+712,1896-07,7,5,1896-07-03,future|No. 1 Northern|September.|low,531/4,low
+713,1896-07,8,4,1896-07-06,future|No. 1 Northern|September.|high,531/8,frac
+714,1896-07,8,9,1896-07-06,track|No. 1 Hard|close,541/2,low
+715,1896-07,9,3,1896-07-07,future|No. 1 Northern|September.|open,527/8,ohlc
+716,1896-07,9,5,1896-07-07,future|No. 1 Northern|September.|low,53-531/8,frac
+717,1896-07,9,7,1896-07-07,future|No. 1 Northern|Dec.|close,551/2,low
+718,1896-07,10,3,1896-07-08,future|No. 1 Northern|September.|open,531/2,low
+719,1896-07,10,9,1896-07-08,track|No. 1 Hard|close,551/2,low
+720,1896-07,10,10,1896-07-08,track|No. 1 Northern|close,541/8,frac+low
+721,1896-07,11,5,1896-07-09,future|No. 1 Northern|September.|low,533/8,frac
+722,1896-07,11,6,1896-07-09,future|No. 1 Northern|September.|close,533/8-1/2,frac+low
+723,1896-07,12,1,1896-07-10,future|No. 1 Hard|July.|close,55,spread
+724,1896-07,12,3,1896-07-10,future|No. 1 Northern|September.|open,533/8,frac
+725,1896-07,12,4,1896-07-10,future|No. 1 Northern|September.|high,533/8,frac
+726,1896-07,12,6,1896-07-10,future|No. 1 Northern|September.|close,531/8-1/4,frac+spread
+727,1896-07,12,7,1896-07-10,future|No. 1 Northern|Dec.|close,55,spread
+728,1896-07,12,8,1896-07-10,future|No. 2 Northern|July.|close,523/4,spread
+729,1896-07,12,9,1896-07-10,track|No. 1 Hard|close,543/4,spread
+730,1896-07,12,10,1896-07-10,track|No. 1 Northern|close,533/4,spread
+731,1896-07,13,3,1896-07-11,future|No. 1 Northern|September.|open,531/8,frac
+732,1896-07,13,6,1896-07-11,future|No. 1 Northern|September.|close,531/2-1/4,low+ohlc+range
+733,1896-07,14,2,1896-07-13,future|No. 1 Northern|July.|close,683/4,low+price_jump
+734,1896-07,14,8,1896-07-13,future|No. 2 Northern|July.|close,521/8,frac+low
+735,1896-07,14,9,1896-07-13,track|No. 1 Hard|close,543/8,frac
+736,1896-07,14,10,1896-07-13,track|No. 1 Northern|close,533/8,frac+low
+737,1896-07,15,2,1896-07-14,future|No. 1 Northern|July.|close,523/8,frac+low
+738,1896-07,15,8,1896-07-14,future|No. 2 Northern|July.|close,533/8,frac
+739,1896-07,15,9,1896-07-14,track|No. 1 Hard|close,553/8,frac
+740,1896-07,15,10,1896-07-14,track|No. 1 Northern|close,543/8,frac+low
+741,1896-07,15,11,1896-07-14,track|No. 2 Northern|close,535/8,low
+742,1896-07,16,6,1896-07-15,future|No. 1 Northern|September.|close,531/2,low
+743,1896-07,16,7,1896-07-15,future|No. 1 Northern|Dec.|close,555/8,low
+744,1896-07,17,4,1896-07-16,future|No. 1 Northern|September.|high,535/8-3/4,low
+745,1896-07,17,5,1896-07-16,future|No. 1 Northern|September.|low,53-531/8,frac
+746,1896-07,17,6,1896-07-16,future|No. 1 Northern|September.|close,531/2-5/8,low
+747,1896-07,17,9,1896-07-16,track|No. 1 Hard|close,551/8,frac
+748,1896-07,17,10,1896-07-16,track|No. 1 Northern|close,541/8,frac
+749,1896-07,17,11,1896-07-16,track|No. 2 Northern|close,533/8,frac
+750,1896-07,18,5,1896-07-17,future|No. 1 Northern|September.|low,535/8,low
+751,1896-07,18,6,1896-07-17,future|No. 1 Northern|September.|close,541/8-1/4,frac
+752,1896-07,18,7,1896-07-17,future|No. 1 Northern|Dec.|close,561/8-1/4,frac
+753,1896-07,19,5,1896-07-18,future|No. 1 Northern|September.|low,535/8,low
+754,1896-07,20,1,1896-07-20,future|No. 1 Hard|July.|close,543/8,frac
+755,1896-07,20,2,1896-07-20,future|No. 1 Northern|July.|close,533/8,frac+low
+756,1896-07,20,4,1896-07-20,future|No. 1 Northern|September.|high,531/2-5/8,low
+757,1896-07,20,6,1896-07-20,future|No. 1 Northern|September.|close,531/4-3/8,frac+low
+758,1896-07,20,7,1896-07-20,future|No. 1 Northern|Dec.|close,551/8,frac
+759,1896-07,20,8,1896-07-20,future|No. 2 Northern|July.|close,531/8,frac
+760,1896-07,20,9,1896-07-20,track|No. 1 Hard|close,551/8,frac
+761,1896-07,20,10,1896-07-20,track|No. 1 Northern|close,541/8,frac
+762,1896-07,20,11,1896-07-20,track|No. 2 Northern|close,533/8,frac
+763,1896-07,21,2,1896-07-21,future|No. 1 Northern|July.|close,533/4,low
+764,1896-07,21,3,1896-07-21,future|No. 1 Northern|September.|open,531/2,low
+765,1896-07,21,5,1896-07-21,future|No. 1 Northern|September.|low,533/8,frac
+766,1896-07,21,8,1896-07-21,future|No. 2 Northern|July.|close,531/2,low
+767,1896-07,21,10,1896-07-21,track|No. 1 Northern|close,541/4,low
+768,1896-07,21,11,1896-07-21,track|No. 2 Northern|close,667/8,low+price_jump
+769,1896-07,22,6,1896-07-22,future|No. 1 Northern|September.|close,533/8,frac
+770,1896-07,22,7,1896-07-22,future|No. 1 Northern|Dec.|close,551/4-3/8,frac+low
+771,1896-07,22,9,1896-07-22,track|No. 1 Hard|close,551/8,frac
+772,1896-07,22,10,1896-07-22,track|No. 1 Northern|close,541/8,frac
+773,1896-07,22,11,1896-07-22,track|No. 2 Northern|close,669/8,low+unreadable
+774,1896-07,23,1,1896-07-23,future|No. 1 Hard|July.|close,553/8,frac
+775,1896-07,23,2,1896-07-23,future|No. 1 Northern|July.|close,543/8,frac
+776,1896-07,23,4,1896-07-23,future|No. 1 Northern|September.|high,543/8,frac
+777,1896-07,23,5,1896-07-23,future|No. 1 Northern|September.|low,531/?3/4,low+unreadable
+778,1896-07,23,6,1896-07-23,future|No. 1 Northern|September.|close,543/8,frac+low
+779,1896-07,23,7,1896-07-23,future|No. 1 Northern|Dec.|close,561/4-3/8,frac
+780,1896-07,23,8,1896-07-23,future|No. 2 Northern|July.|close,541/8,frac
+781,1896-07,23,11,1896-07-23,track|No. 2 Northern|close,543/8,frac+low
+782,1896-07,24,3,1896-07-24,future|No. 1 Northern|September.|open,541/8,frac
+783,1896-07,24,4,1896-07-24,future|No. 1 Northern|September.|high,545/8,low
+784,1896-07,24,6,1896-07-24,future|No. 1 Northern|September.|close,541/8-1/4,frac
+785,1896-07,25,1,1896-07-25,future|No. 1 Hard|July.|close,561/8,frac+low
+786,1896-07,25,2,1896-07-25,future|No. 1 Northern|July.|close,551/2,low
+787,1896-07,25,4,1896-07-25,future|No. 1 Northern|September.|high,551/2,low
+788,1896-07,25,6,1896-07-25,future|No. 1 Northern|September.|close,553/8-1/2,frac+low
+789,1896-07,25,7,1896-07-25,future|No. 1 Northern|Dec.|close,571/44/8,low+unreadable
+790,1896-07,25,11,1896-07-25,track|No. 2 Northern|close,551/2,low
+791,1896-07,26,2,1896-07-27,future|No. 1 Northern|July.|close,555/8,low
+792,1896-07,26,5,1896-07-27,future|No. 1 Northern|September.|low,551/8,frac
+793,1896-07,26,6,1896-07-27,future|No. 1 Northern|September.|close,555/8,low
+794,1896-07,26,8,1896-07-27,future|No. 2 Northern|July.|close,553/8,frac+low
+795,1896-07,26,9,1896-07-27,track|No. 1 Hard|close,573/8,frac
+796,1896-07,26,10,1896-07-27,track|No. 1 Northern|close,563/8,frac+low
+797,1896-07,27,3,1896-07-28,future|No. 1 Northern|September.|open,553/8,frac+low
+798,1896-07,27,4,1896-07-28,future|No. 1 Northern|September.|high,553/8,frac+low
+799,1896-07,27,7,1896-07-28,future|No. 1 Northern|Dec.|close,561/2,low
+800,1896-07,28,3,1896-07-29,future|No. 1 Northern|September.|open,543/8,frac
+801,1896-07,28,4,1896-07-29,future|No. 1 Northern|September.|high,553/8-1/2,frac+low
+802,1896-07,28,5,1896-07-29,future|No. 1 Northern|September.|low,543/8,frac+low
+803,1896-07,28,6,1896-07-29,future|No. 1 Northern|September.|close,553/8-1/2,frac+low
+804,1896-07,28,11,1896-07-29,track|No. 2 Northern|close,551/2,low
+805,1896-07,29,5,1896-07-30,future|No. 1 Northern|September.|low,541/2-5/8,low
+806,1896-07,29,10,1896-07-30,track|No. 1 Northern|close,565/8,low
+807,1896-07,29,11,1896-07-30,track|No. 2 Northern|close,547/8,low
+808,1896-07,30,1,1896-07-31,future|No. 1 Hard|July.|close,561/8,frac
+809,1896-07,30,2,1896-07-31,future|No. 1 Northern|July.|close,551/8,frac
+810,1896-07,30,4,1896-07-31,future|No. 1 Northern|September.|high,551/8-1/4,frac
+811,1896-07,30,6,1896-07-31,future|No. 1 Northern|September.|close,551/8,frac+low
+812,1896-07,30,7,1896-07-31,future|No. 1 Northern|Dec.|close,575/8,low
+813,1896-07,30,10,1896-07-31,track|No. 1 Northern|close,557/8,low
+814,1896-07,30,11,1896-07-31,track|No. 2 Northern|close,551/4,low
+815,1896-08,5,4,1896-08-01,future|No. 1 Northern|September.|high,553/8,frac
+816,1896-08,5,5,1896-08-01,future|No. 1 Northern|September.|low,543/4-7/8,low
+817,1896-08,5,6,1896-08-01,future|No. 1 Northern|September.|close,543/4-7/8,low
+818,1896-08,5,7,1896-08-01,future|No. 1 Northern|Dec.|close,573/8,frac
+819,1896-08,5,11,1896-08-01,track|Old No. 2 Northern|close,547/8,low
+820,1896-08,6,5,1896-08-03,future|No. 1 Northern|September.|low,541/2,low
+821,1896-08,6,7,1896-08-03,future|No. 1 Northern|Dec.|close,573/8-1/2,frac+low
+822,1896-08,7,3,1896-08-04,future|No. 1 Northern|September.|open,543/8,frac
+823,1896-08,7,5,1896-08-04,future|No. 1 Northern|September.|low,541/8,frac
+824,1896-08,7,11,1896-08-04,track|Old No. 2 Northern|close,8(1/4,low+unreadable
+825,1896-08,8,1,1896-08-05,future|No. 1 Hard|August.|close,555/8,low
+826,1896-08,8,3,1896-08-05,future|No. 1 Northern|September.|open,551/8,frac+ohlc
+827,1896-08,8,4,1896-08-05,future|No. 1 Northern|September.|high,201/4-1/4,low+price_jump
+828,1896-08,8,5,1896-08-05,future|No. 1 Northern|September.|low,541/2-5/8,low
+829,1896-08,8,7,1896-08-05,future|No. 1 Northern|Dec.|close,573/8,frac
+830,1896-08,8,8,1896-08-05,future|No. 2 Northern|August.|close,543/8,frac
+831,1896-08,8,9,1896-08-05,track|Old No. 1 Hard|close,565/8,low
+832,1896-08,8,11,1896-08-05,track|Old No. 2 Northern|close,543/4,low
+833,1896-08,9,3,1896-08-06,future|No. 1 Northern|September.|open,543/8-1/2,frac+low
+834,1896-08,9,4,1896-08-06,future|No. 1 Northern|September.|high,513/8-?/8,frac+low+unreadable
+835,1896-08,9,8,1896-08-06,future|No. 2 Northern|August.|close,663/4,low
+836,1896-08,9,9,1896-08-06,track|Old No. 1 Hard|close,-83/4,low+unreadable
+837,1896-08,10,3,1896-08-07,future|No. 1 Northern|September.|open,521/2,low
+838,1896-08,10,4,1896-08-07,future|No. 1 Northern|September.|high,53-531/8,frac
+839,1896-08,10,5,1896-08-07,future|No. 1 Northern|September.|low,521/2-1/4,low+range
+840,1896-08,10,7,1896-08-07,future|No. 1 Northern|Dec.|close,555/88/4,low+unreadable
+841,1896-08,10,8,1896-08-07,future|No. 2 Northern|August.|close,583/4,low
+842,1896-08,11,1,1896-08-08,future|No. 1 Hard|August.|close,541/2,low
+843,1896-08,11,2,1896-08-08,future|No. 1 Northern|August.|close,531/2,low
+844,1896-08,11,3,1896-08-08,future|No. 1 Northern|September.|open,531/8,frac
+845,1896-08,11,4,1896-08-08,future|No. 1 Northern|September.|high,533/8,frac
+846,1896-08,11,5,1896-08-08,future|No. 1 Northern|September.|low,527/8,low
+847,1896-08,11,6,1896-08-08,future|No. 1 Northern|September.|close,531/4-3/8,frac
+848,1896-08,11,7,1896-08-08,future|No. 1 Northern|Dec.|close,561/8-1/,frac+low+unreadable
+849,1896-08,11,8,1896-08-08,future|No. 2 Northern|August.|close,551/4,low
+850,1896-08,11,9,1896-08-08,track|Old No. 1 Hard|close,553/8,frac
+851,1896-08,11,10,1896-08-08,track|Old No. 1 Northern|close,543/8,frac
+852,1896-08,12,4,1896-08-10,future|No. 1 Northern|September.|high,533/8-1/2,frac+low
+853,1896-08,12,5,1896-08-10,future|No. 1 Northern|September.|low,521/2-5/8,low
+854,1896-08,12,7,1896-08-10,future|No. 1 Northern|Dec.|close,563/8,frac+low
+855,1896-08,12,8,1896-08-10,future|No. 2 Northern|August.|close,521/2,low
+856,1896-08,12,12,1896-08-10,track|New No. 1 Hard|close,563/4,low
+857,1896-08,12,13,1896-08-10,track|New No. 1 Northern|close,583/4,low
+858,1896-08,13,2,1896-08-11,future|No. 1 Northern|August.|close,583/4,low
+859,1896-08,13,5,1896-08-11,future|No. 1 Northern|September.|low,523/8-1/2,frac+low
+860,1896-08,13,6,1896-08-11,future|No. 1 Northern|September.|close,521/2,low
+861,1896-08,13,9,1896-08-11,track|Old No. 1 Hard|close,541/2,low
+862,1896-08,13,10,1896-08-11,track|Old No. 1 Northern|close,531/2,low
+863,1896-08,13,11,1896-08-11,track|Old No. 2 Northern|close,53/4/4,low+unreadable
+864,1896-08,13,12,1896-08-11,track|New No. 1 Hard|close,551/4,low
+865,1896-08,14,1,1896-08-12,future|No. 1 Hard|August.|close,515/8,low
+866,1896-08,14,2,1896-08-12,future|No. 1 Northern|August.|close,567/8,low
+867,1896-08,14,3,1896-08-12,future|No. 1 Northern|September.|open,521/8,frac
+868,1896-08,14,4,1896-08-12,future|No. 1 Northern|September.|high,521/8,frac
+869,1896-08,14,7,1896-08-12,future|No. 1 Northern|Dec.|close,543/8,frac+low
+870,1896-08,14,9,1896-08-12,track|Old No. 1 Hard|close,683/4,low+price_jump
+871,1896-08,14,10,1896-08-12,track|Old No. 1 Northern|close,513/8,frac+low
+872,1896-08,14,12,1896-08-12,track|New No. 1 Hard|close,511/8,frac
+873,1896-08,14,13,1896-08-12,track|New No. 1 Northern|close,501/2,low
+874,1896-08,14,14,1896-08-12,track|New No. 2 Northern|close,481/8,frac
+875,1896-08,15,1,1896-08-13,future|No. 1 Hard|August.|close,521/2,low
+876,1896-08,15,2,1896-08-13,future|No. 1 Northern|August.|close,511/2,low
+877,1896-08,15,5,1896-08-13,future|No. 1 Northern|September.|low,493/8,frac+low
+878,1896-08,15,10,1896-08-13,track|Old No. 1 Northern|close,521/4,low
+879,1896-08,15,11,1896-08-13,track|Old No. 2 Northern|close,511/2,low
+880,1896-08,16,3,1896-08-14,future|No. 1 Northern|September.|open,511/8,frac
+881,1896-08,16,4,1896-08-14,future|No. 1 Northern|September.|high,511/4-3/8,frac+low
+882,1896-08,16,5,1896-08-14,future|No. 1 Northern|September.|low,501/2,low
+883,1896-08,16,6,1896-08-14,future|No. 1 Northern|September.|close,83/4-7/8,low+unreadable
+884,1896-08,16,8,1896-08-14,future|No. 2 Northern|August.|close,563/4,low+price_jump
+885,1896-08,16,11,1896-08-14,track|Old No. 2 Northern|close,511/2,low
+886,1896-08,16,12,1896-08-14,track|New No. 1 Hard|close,515/8,low
+887,1896-08,17,1,1896-08-15,future|No. 1 Hard|August.|close,521/2,low
+888,1896-08,17,2,1896-08-15,future|No. 1 Northern|August.|close,511/2,low
+889,1896-08,17,3,1896-08-15,future|No. 1 Northern|September.|open,503/4,low
+890,1896-08,17,5,1896-08-15,future|No. 1 Northern|September.|low,503/4,low
+891,1896-08,17,11,1896-08-15,track|Old No. 2 Northern|close,511/2,low
+892,1896-08,18,1,1896-08-17,future|No. 1 Hard|August.|close,523/8,frac+low
+893,1896-08,18,2,1896-08-17,future|No. 1 Northern|August.|close,513/8,frac
+894,1896-08,18,4,1896-08-17,future|No. 1 Northern|September.|high,511/2,low
+895,1896-08,18,5,1896-08-17,future|No. 1 Northern|September.|low,505/8-3/4,low
+896,1896-08,18,6,1896-08-17,future|No. 1 Northern|September.|close,511/8,frac
+897,1896-08,18,7,1896-08-17,future|No. 1 Northern|Dec.|close,543/4-3/4,low
+898,1896-08,18,9,1896-08-17,track|Old No. 1 Hard|close,531/8,frac
+899,1896-08,18,10,1896-08-17,track|Old No. 1 Northern|close,521/8,frac
+900,1896-08,18,11,1896-08-17,track|Old No. 2 Northern|close,513/8,frac
+901,1896-08,18,14,1896-08-17,track|New No. 2 Northern|close,491/,low+unreadable
+902,1896-08,19,4,1896-08-18,future|No. 1 Northern|September.|high,513/8-1/2,frac+low
+903,1896-08,19,5,1896-08-18,future|No. 1 Northern|September.|low,511/8,frac
+904,1896-08,19,6,1896-08-18,future|No. 1 Northern|September.|close,513/8,frac
+905,1896-08,19,7,1896-08-18,future|No. 1 Northern|Dec.|close,55-551/8,frac
+906,1896-08,19,8,1896-08-18,future|No. 2 Northern|August.|close,513/8,frac
+907,1896-08,19,9,1896-08-18,track|Old No. 1 Hard|close,535/8,low
+908,1896-08,19,12,1896-08-18,track|New No. 1 Hard|close,523/8,frac
+909,1896-08,19,13,1896-08-18,track|New No. 1 Northern|close,513/8,frac
+910,1896-08,19,14,1896-08-18,track|New No. 2 Northern|close,493/8,frac
+911,1896-08,20,1,1896-08-19,future|No. 1 Hard|August.|close,531/8,frac+low
+912,1896-08,20,2,1896-08-19,future|No. 1 Northern|August.|close,521/8,frac
+913,1896-08,20,8,1896-08-19,future|No. 2 Northern|August.|close,515/8,low
+914,1896-08,20,9,1896-08-19,track|Old No. 1 Hard|close,545/8,low
+915,1896-08,20,10,1896-08-19,track|Old No. 1 Northern|close,535/8,low
+916,1896-08,21,1,1896-08-20,future|No. 1 Hard|August.|close,531/8,frac
+917,1896-08,21,2,1896-08-20,future|No. 1 Northern|August.|close,523/8,frac
+918,1896-08,21,3,1896-08-20,future|No. 1 Northern|September.|open,521/8,frac
+919,1896-08,21,4,1896-08-20,future|No. 1 Northern|September.|high,523/8,frac
+920,1896-08,21,5,1896-08-20,future|No. 1 Northern|September.|low,52-521/8,frac
+921,1896-08,21,6,1896-08-20,future|No. 1 Northern|September.|close,521/8,frac
+922,1896-08,21,7,1896-08-20,future|No. 1 Northern|Dec.|close,553/8,frac
+923,1896-08,21,8,1896-08-20,future|No. 2 Northern|August.|close,517/8,low
+924,1896-08,21,13,1896-08-20,track|New No. 1 Northern|close,525/8,low
+925,1896-08,21,14,1896-08-20,track|New No. 2 Northern|close,505/8,low
+926,1896-08,22,8,1896-08-21,future|No. 2 Northern|August.|close,521/2,low
+927,1896-08,22,12,1896-08-21,track|New No. 1 Hard|close,543/8,frac+low
+928,1896-08,22,13,1896-08-21,track|New No. 1 Northern|close,531/2,low
+929,1896-08,22,14,1896-08-21,track|New No. 2 Northern|close,521/2,low
+930,1896-08,23,1,1896-08-22,future|No. 1 Hard|August.|close,551/2,low
+931,1896-08,23,2,1896-08-22,future|No. 1 Northern|August.|close,541/2,low
+932,1896-08,23,3,1896-08-22,future|No. 1 Northern|September.|open,533/8,frac
+933,1896-08,24,4,1896-08-24,future|No. 1 Northern|September.|high,541/2,low
+934,1896-08,24,7,1896-08-24,future|No. 1 Northern|Dec.|close,571/4-3/8,frac
+935,1896-08,24,13,1896-08-24,track|New No. 1 Northern|close,543/4,low
+936,1896-08,25,1,1896-08-25,future|No. 1 Hard|August.|close,543/8,frac
+937,1896-08,25,2,1896-08-25,future|No. 1 Northern|August.|close,533/8,frac
+938,1896-08,25,6,1896-08-25,future|No. 1 Northern|September.|close,531/8,frac
+939,1896-08,25,11,1896-08-25,track|Old No. 2 Northern|close,541/8,frac
+940,1896-08,25,12,1896-08-25,track|New No. 1 Hard|close,545/8,low
+941,1896-08,26,6,1896-08-26,future|No. 1 Northern|September.|close,1/523/4,low+unreadable
+942,1896-08,26,7,1896-08-26,future|No. 1 Northern|Dec.|close,561/8-1/4,frac
+943,1896-08,26,9,1896-08-26,track|Old No. 1 Hard|close,551/2,low
+944,1896-08,26,10,1896-08-26,track|Old No. 1 Northern|close,541/2,low
+945,1896-08,26,12,1896-08-26,track|New No. 1 Hard|close,541/2,low
+946,1896-08,26,13,1896-08-26,track|New No. 1 Northern|close,531/2,low
+947,1896-08,26,14,1896-08-26,track|New No. 2 Northern|close,521/2,low
+948,1896-08,27,2,1896-08-27,future|No. 1 Northern|August.|close,525/8,low
+949,1896-08,27,5,1896-08-27,future|No. 1 Northern|September.|low,521/8-1/4,frac
+950,1896-08,27,6,1896-08-27,future|No. 1 Northern|September.|close,523/8-1/2,frac+low
+951,1896-08,27,8,1896-08-27,future|No. 2 Northern|August.|close,521/8,frac
+952,1896-08,27,10,1896-08-27,track|Old No. 1 Northern|close,541/4,low
+953,1896-08,28,2,1896-08-28,future|No. 1 Northern|August.|close,541/4,low
+954,1896-08,28,8,1896-08-28,future|No. 2 Northern|August.|close,533/4,low
+955,1896-08,28,12,1896-08-28,track|New No. 1 Hard|close,8/8/4/2,low+unreadable
+956,1896-08,28,14,1896-08-28,track|New No. 2 Northern|close,563/4,low+price_jump
+957,1896-08,29,5,1896-08-29,future|No. 1 Northern|September.|low,531/2,low
+958,1896-08,29,7,1896-08-29,future|No. 1 Northern|Dec.|close,561/8,frac+low
+959,1896-08,29,8,1896-08-29,future|No. 2 Northern|August.|close,533/8,frac
+960,1896-08,29,9,1896-08-29,track|Old No. 1 Hard|close,563/8,frac
+961,1896-08,29,10,1896-08-29,track|Old No. 1 Northern|close,553/8,frac
+962,1896-08,29,12,1896-08-29,track|New No. 1 Hard|close,553/4,low
+963,1896-08,29,13,1896-08-29,track|New No. 1 Northern|close,543/8,frac
+964,1896-08,29,14,1896-08-29,track|New No. 2 Northern|close,531/2,low
+965,1896-08,30,1,1896-08-31,future|No. 1 Hard|August.|close,541/8,frac
+966,1896-08,30,2,1896-08-31,future|No. 1 Northern|August.|close,531/8,frac
+967,1896-08,30,3,1896-08-31,future|No. 1 Northern|September.|open,533/8,frac
+968,1896-08,30,4,1896-08-31,future|No. 1 Northern|September.|high,531/2,low
+969,1896-08,30,7,1896-08-31,future|No. 1 Northern|Dec.|close,561/8-1/4,frac
+970,1896-08,30,9,1896-08-31,track|Old No. 1 Hard|close,551/2,low
+971,1896-08,30,10,1896-08-31,track|Old No. 1 Northern|close,541/2,low
+972,1896-08,30,11,1896-08-31,track|Old No. 2 Northern|close,531/8-54,frac+low
+973,1896-08,30,12,1896-08-31,track|New No. 1 Hard|close,541/2,low
+974,1896-08,30,13,1896-08-31,track|New No. 1 Northern|close,531/2,low
+975,1896-08,30,14,1896-08-31,track|New No. 2 Northern|close,52-521/21,low+unreadable
+976,1896-09,5,1,1896-09-01,future|No. 1 Hard|Sept.|close,531/8,frac
+977,1896-09,5,2,1896-09-01,future|No. 1 Northern|Sept.|close,521/8,frac
+978,1896-09,5,3,1896-09-01,future|No. 1 Northern|December.|open,561/8,frac
+979,1896-09,5,4,1896-09-01,future|No. 1 Northern|December.|high,561/8,frac
+980,1896-09,5,5,1896-09-01,future|No. 1 Northern|December.|low,551/8,frac
+981,1896-09,5,6,1896-09-01,future|No. 1 Northern|December.|close,551/8,frac
+982,1896-09,5,8,1896-09-01,future|No. 2 Northern|Sept.|close,515/8,low
+983,1896-09,5,11,1896-09-01,track|Old No. 2 Northern|close,531/2,low
+984,1896-09,5,14,1896-09-01,track|New No. 2 Northern|close,661/4-1/2.,low
+985,1896-09,6,3,1896-09-02,future|No. 1 Northern|December.|open,551/4-3/8,frac+low
+986,1896-09,6,4,1896-09-02,future|No. 1 Northern|December.|high,551/4-3/8,frac
+987,1896-09,6,5,1896-09-02,future|No. 1 Northern|December.|low,541/2-5/8,low
+988,1896-09,6,6,1896-09-02,future|No. 1 Northern|December.|close,545/8,low
+989,1896-09,6,9,1896-09-02,track|Old No. 1 Hard|close,543/8,frac
+990,1896-09,6,10,1896-09-02,track|Old No. 1 Northern|close,533/8,frac
+991,1896-09,6,12,1896-09-02,track|New No. 1 Hard|close,533/8,frac
+992,1896-09,6,13,1896-09-02,track|New No. 1 Northern|close,523/8,frac
+993,1896-09,6,14,1896-09-02,track|New No. 2 Northern|close,501/8-513/8,frac+low
+994,1896-09,7,6,1896-09-03,future|No. 1 Northern|December.|close,557/8,ohlc
+995,1896-09,7,8,1896-09-03,future|No. 2 Northern|Sept.|close,521/2,low
+996,1896-09,7,11,1896-09-03,track|Old No. 2 Northern|close,541/2,low
+997,1896-09,7,12,1896-09-03,track|New No. 1 Hard|close,543/8,frac+low
+998,1896-09,7,13,1896-09-03,track|New No. 1 Northern|close,533/8,frac+low
+999,1896-09,7,14,1896-09-03,track|New No. 2 Northern|close,51-521/8,frac
+1000,1896-09,8,1,1896-09-04,future|No. 1 Hard|Sept.|close,561/2,low
+1001,1896-09,8,2,1896-09-04,future|No. 1 Northern|Sept.|close,521/2,low
+1002,1896-09,8,3,1896-09-04,future|No. 1 Northern|December.|open,553/8,frac+low
+1003,1896-09,8,4,1896-09-04,future|No. 1 Northern|December.|high,553/8-1/2,frac+low
+1004,1896-09,8,6,1896-09-04,future|No. 1 Northern|December.|close,501/8..,frac+low+ohlc
+1005,1896-09,8,9,1896-09-04,track|Old No. 1 Hard|close,553/8,frac+low
+1006,1896-09,8,10,1896-09-04,track|Old No. 1 Northern|close,541/4,low
+1007,1896-09,8,11,1896-09-04,track|Old No. 2 Northern|close,551/4,low
+1008,1896-09,8,12,1896-09-04,track|New No. 1 Hard|close,641/8,frac+low+price_jump
+1009,1896-09,8,13,1896-09-04,track|New No. 1 Northern|close,531/2,low
+1010,1896-09,9,4,1896-09-05,future|No. 1 Northern|December.|high,555/8-?,low+unreadable
+1011,1896-09,9,11,1896-09-05,track|Old No. 2 Northern|close,531/2,low
+1012,1896-09,9,12,1896-09-05,track|New No. 1 Hard|close,533/4,low
+1013,1896-09,9,14,1896-09-05,track|New No. 2 Northern|close,3)415/4,low+unreadable
+1014,1896-09,10,1,1896-09-08,future|No. 1 Hard|Sept.|close,662/8,low+unreadable
+1015,1896-09,10,3,1896-09-08,future|No. 1 Northern|December.|open,545/8,ohlc
+1016,1896-09,10,4,1896-09-08,future|No. 1 Northern|December.|high,647/8..,low+price_jump
+1017,1896-09,10,5,1896-09-08,future|No. 1 Northern|December.|low,641/8,frac+low+price_jump
+1018,1896-09,10,6,1896-09-08,future|No. 1 Northern|December.|close,643/8,frac+low
+1019,1896-09,10,8,1896-09-08,future|No. 2 Northern|Sept.|close,521/8,frac
+1020,1896-09,10,9,1896-09-08,track|Old No. 1 Hard|close,551/4,low
+1021,1896-09,10,10,1896-09-08,track|Old No. 1 Northern|close,541/8,frac+low
+1022,1896-09,11,1,1896-09-09,future|No. 1 Hard|Sept.|close,543/8,frac+low
+1023,1896-09,11,2,1896-09-09,future|No. 1 Northern|Sept.|close,533/4,low
+1024,1896-09,11,4,1896-09-09,future|No. 1 Northern|December.|high,553/8-1/4,frac+low+range
+1025,1896-09,11,6,1896-09-09,future|No. 1 Northern|December.|close,553/8,frac+low
+1026,1896-09,11,8,1896-09-09,future|No. 2 Northern|Sept.|close,523/,low+unreadable
+1027,1896-09,11,11,1896-09-09,track|Old No. 2 Northern|close,541/4,low
+1028,1896-09,11,13,1896-09-09,track|New No. 1 Northern|close,533/8,frac+low
+1029,1896-09,11,14,1896-09-09,track|New No. 2 Northern|close,515/8525/8,low+unreadable
+1030,1896-09,12,2,1896-09-10,future|No. 1 Northern|Sept.|close,563/4,low+spread
+1031,1896-09,12,3,1896-09-10,future|No. 1 Northern|December.|open,553/8,frac+low
+1032,1896-09,12,4,1896-09-10,future|No. 1 Northern|December.|high,553/8.?/8,frac+low+unreadable
+1033,1896-09,12,5,1896-09-10,future|No. 1 Northern|December.|low,551/8,frac+low
+1034,1896-09,12,6,1896-09-10,future|No. 1 Northern|December.|close,55?7/-5/4,low+unreadable
+1035,1896-09,12,8,1896-09-10,future|No. 2 Northern|Sept.|close,53,spread
+1036,1896-09,12,10,1896-09-10,track|Old No. 1 Northern|close,543/4,low
+1037,1896-09,12,12,1896-09-10,track|New No. 1 Hard|close,543/4,low
+1038,1896-09,13,3,1896-09-11,future|No. 1 Northern|December.|open,553/8,frac+low
+1039,1896-09,13,4,1896-09-11,future|No. 1 Northern|December.|high,561/2,low
+1040,1896-09,13,6,1896-09-11,future|No. 1 Northern|December.|close,561/4-3/8,frac+low
+1041,1896-09,13,8,1896-09-11,future|No. 2 Northern|Sept.|close,541/4,low
+1042,1896-09,13,9,1896-09-11,track|Old No. 1 Hard|close,571/8,frac+low
+1043,1896-09,13,10,1896-09-11,track|Old No. 1 Northern|close,561/8,frac+low
+1044,1896-09,13,11,1896-09-11,track|Old No. 2 Northern|close,553/8,frac+low
+1045,1896-09,13,12,1896-09-11,track|New No. 1 Hard|close,563/8,frac+low
+1046,1896-09,13,13,1896-09-11,track|New No. 1 Northern|close,551/8,frac+low
+1047,1896-09,13,14,1896-09-11,track|New No. 2 Northern|close,531/?541/8,frac+low+unreadable
+1048,1896-09,14,1,1896-09-12,future|No. 1 Hard|Sept.|close,563/4,low
+1049,1896-09,14,2,1896-09-12,future|No. 1 Northern|Sept.|close,553/4,low
+1050,1896-09,14,3,1896-09-12,future|No. 1 Northern|December.|open,563/8,frac+low
+1051,1896-09,14,4,1896-09-12,future|No. 1 Northern|December.|high,573/8,frac+low
+1052,1896-09,14,5,1896-09-12,future|No. 1 Northern|December.|low,563/8,frac+low
+1053,1896-09,14,9,1896-09-12,track|Old No. 1 Hard|close,571/2,low
+1054,1896-09,14,10,1896-09-12,track|Old No. 1 Northern|close,561/4,low
+1055,1896-09,14,11,1896-09-12,track|Old No. 2 Northern|close,553/4,low
+1056,1896-09,14,13,1896-09-12,track|New No. 1 Northern|close,551/4,low
+1057,1896-09,14,14,1896-09-12,track|New No. 2 Northern|close,531/2-541/2,low
+1058,1896-09,15,1,1896-09-14,future|No. 1 Hard|Sept.|close,563/4,low
+1059,1896-09,15,3,1896-09-14,future|No. 1 Northern|December.|open,561/2-5/8,low
+1060,1896-09,15,4,1896-09-14,future|No. 1 Northern|December.|high,573/4-7/8,low
+1061,1896-09,15,5,1896-09-14,future|No. 1 Northern|December.|low,561/2,low
+1062,1896-09,15,11,1896-09-14,track|Old No. 2 Northern|close,561/4.,low
+1063,1896-09,15,13,1896-09-14,track|New No. 1 Northern|close,561/4,low
+1064,1896-09,15,14,1896-09-14,track|New No. 2 Northern|close,541/4-551/4,low
+1065,1896-09,16,1,1896-09-15,future|No. 1 Hard|Sept.|close,563/4,spread
+1066,1896-09,16,3,1896-09-15,future|No. 1 Northern|December.|open,571/8,frac+low
+1067,1896-09,16,4,1896-09-15,future|No. 1 Northern|December.|high,571/8,frac+low
+1068,1896-09,16,5,1896-09-15,future|No. 1 Northern|December.|low,561/2,low
+1069,1896-09,16,6,1896-09-15,future|No. 1 Northern|December.|close,563/4,low
+1070,1896-09,16,8,1896-09-15,future|No. 2 Northern|Sept.|close,543/4,low+spread
+1071,1896-09,16,9,1896-09-15,track|Old No. 1 Hard|close,561/4,low+spread
+1072,1896-09,16,10,1896-09-15,track|Old No. 1 Northern|close,563/4,low
+1073,1896-09,16,11,1896-09-15,track|Old No. 2 Northern|close,5(-56?/4,low+unreadable
+1074,1896-09,16,12,1896-09-15,track|New No. 1 Hard|close,571/4,low
+1075,1896-09,16,13,1896-09-15,track|New No. 1 Northern|close,553/4,low
+1076,1896-09,17,1,1896-09-16,future|No. 1 Hard|Sept.|close,575/8,low
+1077,1896-09,17,2,1896-09-16,future|No. 1 Northern|Sept.|close,563/8,frac+low
+1078,1896-09,17,3,1896-09-16,future|No. 1 Northern|December.|open,565/8,low
+1079,1896-09,17,4,1896-09-16,future|No. 1 Northern|December.|high,575/8,low
+1080,1896-09,17,5,1896-09-16,future|No. 1 Northern|December.|low,22-37/46,low+unreadable
+1081,1896-09,17,6,1896-09-16,future|No. 1 Northern|December.|close,571/2,low
+1082,1896-09,17,8,1896-09-16,future|No. 2 Northern|Sept.|close,551/4,low
+1083,1896-09,17,9,1896-09-16,track|Old No. 1 Hard|close,581/4,low
+1084,1896-09,17,10,1896-09-16,track|Old No. 1 Northern|close,571/2,low
+1085,1896-09,17,14,1896-09-16,track|New No. 2 Northern|close,551/4,low
+1086,1896-09,18,1,1896-09-17,future|No. 1 Hard|Sept.|close,585/8,low
+1087,1896-09,18,2,1896-09-17,future|No. 1 Northern|Sept.|close,571/8,frac
+1088,1896-09,18,6,1896-09-17,future|No. 1 Northern|December.|close,561/8-1/4,frac+low+ohlc
+1089,1896-09,18,8,1896-09-17,future|No. 2 Northern|Sept.|close,06./2,low+unreadable
+1090,1896-09,18,10,1896-09-17,track|Old No. 1 Northern|close,581/4,low
+1091,1896-09,18,11,1896-09-17,track|Old No. 2 Northern|close,571/2,low
+1092,1896-09,18,13,1896-09-17,track|New No. 1 Northern|close,571/2,low
+1093,1896-09,19,1,1896-09-18,future|No. 1 Hard|Sept.|close,591/8,frac
+1094,1896-09,19,4,1896-09-18,future|No. 1 Northern|December.|high,593/8,frac+low
+1095,1896-09,19,5,1896-09-18,future|No. 1 Northern|December.|low,581/8-1/4,frac+low
+1096,1896-09,19,6,1896-09-18,future|No. 1 Northern|December.|close,563/4..,low+ohlc
+1097,1896-09,19,8,1896-09-18,future|No. 2 Northern|Sept.|close,571/2,low
+1098,1896-09,19,12,1896-09-18,track|New No. 1 Hard|close,593/4,low
+1099,1896-09,19,14,1896-09-18,track|New No. 2 Northern|close,561/8,frac+low
+1100,1896-09,20,1,1896-09-19,future|No. 1 Hard|Sept.|close,591/2,low
+1101,1896-09,20,3,1896-09-19,future|No. 1 Northern|December.|open,591/8,frac+low
+1102,1896-09,20,5,1896-09-19,future|No. 1 Northern|December.|low,585/?5/4,low+unreadable
+1103,1896-09,20,6,1896-09-19,future|No. 1 Northern|December.|close,553/1/?-,low+unreadable
+1104,1896-09,20,8,1896-09-19,future|No. 2 Northern|Sept.|close,571/2,low
+1105,1896-09,20,10,1896-09-19,track|Old No. 1 Northern|close,581/2,low
+1106,1896-09,20,12,1896-09-19,track|New No. 1 Hard|close,591/2,low
+1107,1896-09,20,14,1896-09-19,track|New No. 2 Northern|close,561/8,frac+low
+1108,1896-09,21,1,1896-09-21,future|No. 1 Hard|Sept.|close,601/2,low
+1109,1896-09,21,3,1896-09-21,future|No. 1 Northern|December.|open,581/8,frac+low
+1110,1896-09,21,5,1896-09-21,future|No. 1 Northern|December.|low,58-581/8,frac+low
+1111,1896-09,21,8,1896-09-21,future|No. 2 Northern|Sept.|close,581/2,low
+1112,1896-09,21,10,1896-09-21,track|Old No. 1 Northern|close,60,low
+1113,1896-09,21,13,1896-09-21,track|New No. 1 Northern|close,591/2,low
+1114,1896-09,22,1,1896-09-22,future|No. 1 Hard|Sept.|close,611/4,low
+1115,1896-09,22,3,1896-09-22,future|No. 1 Northern|December.|open,601/4,low+ohlc
+1116,1896-09,22,4,1896-09-22,future|No. 1 Northern|December.|high,613/8,frac+low
+1117,1896-09,22,5,1896-09-22,future|No. 1 Northern|December.|low,603/8-1/2,frac+low
+1118,1896-09,22,6,1896-09-22,future|No. 1 Northern|December.|close,603/8-1/8,frac+low+range
+1119,1896-09,22,7,1896-09-22,future|No. 1 Northern|May.|close,667/8,low
+1120,1896-09,22,8,1896-09-22,future|No. 2 Northern|Sept.|close,591/2,low
+1121,1896-09,22,9,1896-09-22,track|Old No. 1 Hard|close,623/4,low
+1122,1896-09,22,13,1896-09-22,track|New No. 1 Northern|close,69/4,low+unreadable
+1123,1896-09,23,1,1896-09-23,future|No. 1 Hard|Sept.|close,631/2,low
+1124,1896-09,23,3,1896-09-23,future|No. 1 Northern|December.|open,661/4,low
+1125,1896-09,23,4,1896-09-23,future|No. 1 Northern|December.|high,623/8.?/4,frac+low+unreadable
+1126,1896-09,23,5,1896-09-23,future|No. 1 Northern|December.|low,601/2,low
+1127,1896-09,23,6,1896-09-23,future|No. 1 Northern|December.|close,62/8/8.?/8,low+unreadable
+1128,1896-09,23,7,1896-09-23,future|No. 1 Northern|May.|close,627/8,low+price_jump
+1129,1896-09,23,8,1896-09-23,future|No. 2 Northern|Sept.|close,611/2,low
+1130,1896-09,23,14,1896-09-23,track|New No. 2 Northern|close,603/4,low
+1131,1896-09,24,3,1896-09-24,future|No. 1 Northern|December.|open,631/2,low
+1132,1896-09,24,4,1896-09-24,future|No. 1 Northern|December.|high,641/2,low
+1133,1896-09,24,5,1896-09-24,future|No. 1 Northern|December.|low,621/2,low
+1134,1896-09,24,7,1896-09-24,future|No. 1 Northern|May.|close,661/2,low
+1135,1896-09,24,11,1896-09-24,track|Old No. 2 Northern|close,621/2,low
+1136,1896-09,25,1,1896-09-25,future|No. 1 Hard|Sept.|close,651/4,low
+1137,1896-09,25,3,1896-09-25,future|No. 1 Northern|December.|open,683/4,low+ohlc+price_jump
+1138,1896-09,25,4,1896-09-25,future|No. 1 Northern|December.|high,643/8,frac+low
+1139,1896-09,25,6,1896-09-25,future|No. 1 Northern|December.|close,641/4-3/8,frac+low
+1140,1896-09,25,8,1896-09-25,future|No. 2 Northern|Sept.|close,631/2,low
+1141,1896-09,25,12,1896-09-25,track|New No. 1 Hard|close,653/4,low
+1142,1896-09,25,13,1896-09-25,track|New No. 1 Northern|close,641/8,frac+low
+1143,1896-09,25,14,1896-09-25,track|New No. 2 Northern|close,663/4,low+price_jump
+1144,1896-09,26,1,1896-09-26,future|No. 1 Hard|Sept.|close,5/1/-4,low+unreadable
+1145,1896-09,26,2,1896-09-26,future|No. 1 Northern|Sept.|close,93/,low+unreadable
+1146,1896-09,26,3,1896-09-26,future|No. 1 Northern|December.|open,91/?4,low+unreadable
+1147,1896-09,26,4,1896-09-26,future|No. 1 Northern|December.|high,5/1/747-8,low+unreadable
+1148,1896-09,26,5,1896-09-26,future|No. 1 Northern|December.|low,631/21/4,low+unreadable
+1149,1896-09,26,6,1896-09-26,future|No. 1 Northern|December.|close,64-4,low
+1150,1896-09,26,7,1896-09-26,future|No. 1 Northern|May.|close,66?/86,low+unreadable
+1151,1896-09,26,8,1896-09-26,future|No. 2 Northern|Sept.|close,661/2,low+spread
+1152,1896-09,26,9,1896-09-26,track|Old No. 1 Hard|close,63/-/8,low+unreadable
+1153,1896-09,26,10,1896-09-26,track|Old No. 1 Northern|close,66-/8,low+unreadable
+1154,1896-09,26,11,1896-09-26,track|Old No. 2 Northern|close,66,low+spread
+1155,1896-09,26,12,1896-09-26,track|New No. 1 Hard|close,5/1/-9,low+unreadable
+1156,1896-09,26,13,1896-09-26,track|New No. 1 Northern|close,61/46,low+unreadable
+1157,1896-09,26,14,1896-09-26,track|New No. 2 Northern|close,613/4,low
+1158,1896-09,27,2,1896-09-28,future|No. 1 Northern|Sept.|close,641/2,low
+1159,1896-09,27,5,1896-09-28,future|No. 1 Northern|December.|low,621/2,low
+1160,1896-09,27,7,1896-09-28,future|No. 1 Northern|May.|close,661/2,low
+1161,1896-09,27,9,1896-09-28,track|Old No. 1 Hard|close,661/2,low
+1162,1896-09,28,2,1896-09-29,future|No. 1 Northern|Sept.|close,621/2,low
+1163,1896-09,28,4,1896-09-29,future|No. 1 Northern|December.|high,641/2,low
+1164,1896-09,28,5,1896-09-29,future|No. 1 Northern|December.|low,633/8,frac+low
+1165,1896-09,28,6,1896-09-29,future|No. 1 Northern|December.|close,633/8-1/2,frac+low
+1166,1896-09,28,7,1896-09-29,future|No. 1 Northern|May.|close,665/8,low
+1167,1896-09,28,12,1896-09-29,track|New No. 1 Hard|close,643/4,low
+1168,1896-09,29,2,1896-09-30,future|No. 1 Northern|Sept.|close,641/2,low
+1169,1896-09,29,4,1896-09-30,future|No. 1 Northern|December.|high,651/8,frac+low
+1170,1896-09,29,5,1896-09-30,future|No. 1 Northern|December.|low,631/2,low
+1171,1896-09,29,7,1896-09-30,future|No. 1 Northern|May.|close,68681/86,frac+low+unreadable
+1172,1896-09,29,11,1896-09-30,track|Old No. 2 Northern|close,641/4,low
+1173,1896-09,29,12,1896-09-30,track|New No. 1 Hard|close,661/4,low
+1174,1896-09,29,13,1896-09-30,track|New No. 1 Northern|close,645/8,low
+1175,1896-09,29,14,1896-09-30,track|New No. 2 Northern|close,625/8-631/8/2,frac+low+unreadable
+1176,1896-10,5,1,1896-10-01,future|No. 1 Hard|October.|close,671/8,frac
+1177,1896-10,5,3,1896-10-01,future|No. 1 Northern|December.|open,651/8,frac
+1178,1896-10,5,5,1896-10-01,future|No. 1 Northern|December.|low,651/8,frac
+1179,1896-10,5,6,1896-10-01,future|No. 1 Northern|December.|close,661/8,frac+low
+1180,1896-10,5,7,1896-10-01,future|No. 1 Northern|May.|close,697/8-3/4,low+range
+1181,1896-10,5,8,1896-10-01,future|No. 2 Northern|October.|close,651/8,frac+low
+1182,1896-10,5,14,1896-10-01,track|New No. 2 Northern|close,63(1/2-64,low+unreadable
+1183,1896-10,6,1,1896-10-02,future|No. 1 Hard|October.|close,667/8,low
+1184,1896-10,6,2,1896-10-02,future|No. 1 Northern|October.|close,651/8,frac
+1185,1896-10,6,3,1896-10-02,future|No. 1 Northern|December.|open,657/8,low
+1186,1896-10,6,10,1896-10-02,track|Old No. 1 Northern|close,661/8,frac
+1187,1896-10,6,13,1896-10-02,track|New No. 1 Northern|close,651/8,frac
+1188,1896-10,6,14,1896-10-02,track|New No. 2 Northern|close,631/8-5/8,frac+low
+1189,1896-10,7,2,1896-10-03,future|No. 1 Northern|October.|close,61,low+spread
+1190,1896-10,7,3,1896-10-03,future|No. 1 Northern|December.|open,651/8,frac+low
+1191,1896-10,7,4,1896-10-03,future|No. 1 Northern|December.|high,651/4,low
+1192,1896-10,7,6,1896-10-03,future|No. 1 Northern|December.|close,641/2-5/8,low
+1193,1896-10,7,7,1896-10-03,future|No. 1 Northern|May.|close,671/8,frac+low
+1194,1896-10,7,8,1896-10-03,future|No. 2 Northern|October.|close,631/2,spread
+1195,1896-10,7,9,1896-10-03,track|Old No. 1 Hard|close,661/2,low
+1196,1896-10,7,11,1896-10-03,track|Old No. 2 Northern|close,641/4,low
+1197,1896-10,7,12,1896-10-03,track|New No. 1 Hard|close,651/8,frac
+1198,1896-10,7,14,1896-10-03,track|New No. 2 Northern|close,623/8,frac
+1199,1896-10,8,14,1896-10-05,track|New No. 2 Northern|close,611/282-/4,low+unreadable
+1200,1896-10,9,2,1896-10-06,future|No. 1 Northern|October.|close,651/8,frac+low
+1201,1896-10,9,6,1896-10-06,future|No. 1 Northern|December.|close,657/8-3/4,range
+1202,1896-10,9,7,1896-10-06,future|No. 1 Northern|May.|close,691/4,low
+1203,1896-10,9,8,1896-10-06,future|No. 2 Northern|October.|close,647/8,low
+1204,1896-10,9,14,1896-10-06,track|New No. 2 Northern|close,628/48131/4,low+unreadable
+1205,1896-10,10,1,1896-10-07,future|No. 1 Hard|October.|close,657/8,low
+1206,1896-10,10,2,1896-10-07,future|No. 1 Northern|October.|close,641/8,frac
+1207,1896-10,10,3,1896-10-07,future|No. 1 Northern|December.|open,651/2,ohlc
+1208,1896-10,10,7,1896-10-07,future|No. 1 Northern|May.|close,681/8-1/4,frac+low
+1209,1896-10,10,13,1896-10-07,track|New No. 1 Northern|close,637/8,low
+1210,1896-10,10,14,1896-10-07,track|New No. 2 Northern|close,615/8821/8,frac+low+unreadable
+1211,1896-10,11,1,1896-10-08,future|No. 1 Hard|October.|close,667/8,low
+1212,1896-10,11,2,1896-10-08,future|No. 1 Northern|October.|close,651/8,frac
+1213,1896-10,11,5,1896-10-08,future|No. 1 Northern|December.|low,641/2-1/4,low+range
+1214,1896-10,11,6,1896-10-08,future|No. 1 Northern|December.|close,651/2-5/8,ohlc
+1215,1896-10,11,7,1896-10-08,future|No. 1 Northern|May.|close,691/4-1/8,frac+low+range
+1216,1896-10,11,9,1896-10-08,track|Old No. 1 Hard|close,671/8,frac
+1217,1896-10,11,10,1896-10-08,track|Old No. 1 Northern|close,657/8,low
+1218,1896-10,11,11,1896-10-08,track|Old No. 2 Northern|close,651/8,frac
+1219,1896-10,11,12,1896-10-08,track|New No. 1 Hard|close,657/8,low
+1220,1896-10,11,13,1896-10-08,track|New No. 1 Northern|close,643/8,frac
+1221,1896-10,11,14,1896-10-08,track|New No. 2 Northern|close,621/8,frac
+1222,1896-10,12,1,1896-10-09,future|No. 1 Hard|October.|close,061/2,low+price_jump
+1223,1896-10,12,6,1896-10-09,future|No. 1 Northern|December.|close,65-/43/?,low+unreadable
+1224,1896-10,12,7,1896-10-09,future|No. 1 Northern|May.|close,691/4-1/8,frac+low+range
+1225,1896-10,12,9,1896-10-09,track|Old No. 1 Hard|close,671/8,frac
+1226,1896-10,12,10,1896-10-09,track|Old No. 1 Northern|close,657/8,low
+1227,1896-10,12,11,1896-10-09,track|Old No. 2 Northern|close,651/8,frac
+1228,1896-10,12,12,1896-10-09,track|New No. 1 Hard|close,657/8,low
+1229,1896-10,12,13,1896-10-09,track|New No. 1 Northern|close,641/8,frac
+1230,1896-10,12,14,1896-10-09,track|New No. 2 Northern|close,621/8,frac
+1231,1896-10,13,2,1896-10-10,future|No. 1 Northern|October.|close,651/8,frac
+1232,1896-10,13,3,1896-10-10,future|No. 1 Northern|December.|open,651/2-5/8,low
+1233,1896-10,13,4,1896-10-10,future|No. 1 Northern|December.|high,661/8-1/2,frac
+1234,1896-10,13,5,1896-10-10,future|No. 1 Northern|December.|low,651/8-1/4,frac+low
+1235,1896-10,13,6,1896-10-10,future|No. 1 Northern|December.|close,657/8,low
+1236,1896-10,13,9,1896-10-10,track|Old No. 1 Hard|close,671/8,frac
+1237,1896-10,13,10,1896-10-10,track|Old No. 1 Northern|close,661/8,frac
+1238,1896-10,13,11,1896-10-10,track|Old No. 2 Northern|close,653/8,frac+low
+1239,1896-10,13,13,1896-10-10,track|New No. 1 Northern|close,643/8,frac+low
+1240,1896-10,13,14,1896-10-10,track|New No. 2 Northern|close,621/8,frac
+1241,1896-10,14,3,1896-10-12,future|No. 1 Northern|December.|open,651/4,low
+1242,1896-10,14,9,1896-10-12,track|Old No. 1 Hard|close,671/4,low
+1243,1896-10,15,3,1896-10-13,future|No. 1 Northern|December.|open,671/4,low+ohlc
+1244,1896-10,15,4,1896-10-13,future|No. 1 Northern|December.|high,671/8,frac
+1245,1896-10,15,7,1896-10-13,future|No. 1 Northern|May.|close,707/8-3/4,low+range
+1246,1896-10,16,1,1896-10-14,future|No. 1 Hard|October.|close,671/4,low
+1247,1896-10,16,4,1896-10-14,future|No. 1 Northern|December.|high,675/8-1/4,low+range
+1248,1896-10,16,5,1896-10-14,future|No. 1 Northern|December.|low,661/4,low
+1249,1896-10,17,3,1896-10-15,future|No. 1 Northern|December.|open,667/8-3/4,low+range
+1250,1896-10,18,1,1896-10-16,future|No. 1 Hard|October.|close,697/8,low
+1251,1896-10,18,2,1896-10-16,future|No. 1 Northern|October.|close,685/8,low
+1252,1896-10,18,4,1896-10-16,future|No. 1 Northern|December.|high,691/2,low
+1253,1896-10,18,6,1896-10-16,future|No. 1 Northern|December.|close,691/8,frac+low
+1254,1896-10,18,8,1896-10-16,future|No. 2 Northern|October.|close,681/8,frac
+1255,1896-10,18,11,1896-10-16,track|Old No. 2 Northern|close,655/8,low
+1256,1896-10,19,1,1896-10-17,future|No. 1 Hard|October.|close,741/8,frac+low
+1257,1896-10,19,2,1896-10-17,future|No. 1 Northern|October.|close,737/8,low+spread
+1258,1896-10,19,4,1896-10-17,future|No. 1 Northern|December.|high,737/8-3/4,low+range
+1259,1896-10,19,6,1896-10-17,future|No. 1 Northern|December.|close,731/8,frac
+1260,1896-10,19,7,1896-10-17,future|No. 1 Northern|May.|close,781/8,frac
+1261,1896-10,19,8,1896-10-17,future|No. 2 Northern|October.|close,721/8,frac+low+spread
+1262,1896-10,19,9,1896-10-17,track|Old No. 1 Hard|close,721/4,low
+1263,1896-10,20,3,1896-10-19,future|No. 1 Northern|December.|open,765/8,low
+1264,1896-10,20,6,1896-10-19,future|No. 1 Northern|December.|close,757/8-76,price_jump
+1265,1896-10,20,7,1896-10-19,future|No. 1 Northern|May.|close,805/8,low
+1266,1896-10,21,3,1896-10-20,future|No. 1 Northern|December.|open,757/8,low
+1267,1896-10,21,6,1896-10-20,future|No. 1 Northern|December.|close,761/2,price_jump
+1268,1896-10,22,1,1896-10-21,future|No. 1 Hard|October.|close,781/2,low
+1269,1896-10,22,2,1896-10-21,future|No. 1 Northern|October.|close,72,low
+1270,1896-10,22,3,1896-10-21,future|No. 1 Northern|December.|open,751/4,low+ohlc
+1271,1896-10,22,7,1896-10-21,future|No. 1 Northern|May.|close,775/8,low
+1272,1896-10,23,1,1896-10-22,future|No. 1 Hard|October.|close,671/4,low
+1273,1896-10,23,2,1896-10-22,future|No. 1 Northern|October.|close,651/4,low
+1274,1896-10,23,3,1896-10-22,future|No. 1 Northern|December.|open,715/8,low
+1275,1896-10,23,4,1896-10-22,future|No. 1 Northern|December.|high,717/8-3/4,low+range
+1276,1896-10,23,5,1896-10-22,future|No. 1 Northern|December.|low,681/4,low
+1277,1896-10,24,1,1896-10-23,future|No. 1 Hard|October.|close,685/8,low
+1278,1896-10,24,2,1896-10-23,future|No. 1 Northern|October.|close,671/8,frac
+1279,1896-10,24,6,1896-10-23,future|No. 1 Northern|December.|close,707/8,low
+1280,1896-10,24,9,1896-10-23,track|Old No. 1 Hard|close,681/8,frac
+1281,1896-10,24,10,1896-10-23,track|Old No. 1 Northern|close,671/8,frac
+1282,1896-10,24,11,1896-10-23,track|Old No. 2 Northern|close,641/8,frac
+1283,1896-10,25,1,1896-10-24,future|No. 1 Hard|October.|close,661/4,low
+1284,1896-10,25,10,1896-10-24,track|Old No. 1 Northern|close,641/8,frac
+1285,1896-10,26,5,1896-10-26,future|No. 1 Northern|December.|low,671/8,frac
+1286,1896-10,26,7,1896-10-26,future|No. 1 Northern|May.|close,731/8,frac
+1287,1896-10,26,10,1896-10-26,track|Old No. 1 Northern|close,651/4,low
+1288,1896-10,26,11,1896-10-26,track|Old No. 2 Northern|close,635/8,low
+1289,1896-10,27,7,1896-10-27,future|No. 1 Northern|May.|close,715/8,low
+1290,1896-10,27,9,1896-10-27,track|Old No. 1 Hard|close,665/8,low
+1291,1896-10,27,10,1896-10-27,track|Old No. 1 Northern|close,651/8,frac
+1292,1896-10,27,11,1896-10-27,track|Old No. 2 Northern|close,621/8,frac
+1293,1896-10,28,1,1896-10-28,future|No. 1 Hard|October.|close,697/8,low
+1294,1896-10,28,2,1896-10-28,future|No. 1 Northern|October.|close,681/8-,frac+low+unreadable
+1295,1896-10,28,3,1896-10-28,future|No. 1 Northern|December.|open,671/8,frac+low+ohlc
+1296,1896-10,28,7,1896-10-28,future|No. 1 Northern|May.|close,735/8,low
+1297,1896-10,28,9,1896-10-28,track|Old No. 1 Hard|close,695/8,low
+1298,1896-10,28,10,1896-10-28,track|Old No. 1 Northern|close,681/8,frac
+1299,1896-10,28,11,1896-10-28,track|Old No. 2 Northern|close,751/8,frac
+1300,1896-10,29,2,1896-10-29,future|No. 1 Northern|October.|close,701/4,low
+1301,1896-10,29,3,1896-10-29,future|No. 1 Northern|December.|open,707/8,low
+1302,1896-10,29,5,1896-10-29,future|No. 1 Northern|December.|low,707/8,low
+1303,1896-10,29,7,1896-10-29,future|No. 1 Northern|May.|close,751/8-1/4,frac+low
+1304,1896-10,31,5,1896-10-31,future|No. 1 Northern|December.|low,713/47/8,low+unreadable
+1305,1896-11,5,2,1896-11-02,future|No. 1 Northern|November.|close,731/2,low
+1306,1896-11,5,5,1896-11-02,future|No. 1 Northern|December.|low,721/4,low
+1307,1896-11,6,1,1896-11-04,future|No. 1 Hard|November.|close,761/2,low
+1308,1896-11,6,4,1896-11-04,future|No. 1 Northern|December.|high,773/4,price_jump
+1309,1896-11,6,8,1896-11-04,future|No. 2 Northern|November.|close,741/2,low
+1310,1896-11,7,4,1896-11-05,future|No. 1 Northern|December.|high,741/2,price_jump
+1311,1896-11,7,6,1896-11-05,future|No. 1 Northern|December.|close,731/4,ohlc
+1312,1896-11,8,3,1896-11-06,future|No. 1 Northern|December.|open,741/8,frac
+1313,1896-11,8,4,1896-11-06,future|No. 1 Northern|December.|high,78-781/8,frac+low
+1314,1896-11,8,5,1896-11-06,future|No. 1 Northern|December.|low,741/8,frac
+1315,1896-11,8,6,1896-11-06,future|No. 1 Northern|December.|close,771/2-5/8,low
+1316,1896-11,8,7,1896-11-06,future|No. 1 Northern|May.|close,813/8,frac+low
+1317,1896-11,8,8,1896-11-06,future|No. 2 Northern|November.|close,761/8,frac
+1318,1896-11,8,9,1896-11-06,track|No. 1 Hard|close,791/2,low
+1319,1896-11,8,10,1896-11-06,track|No. 1 Northern|close,781/4,low
+1320,1896-11,8,11,1896-11-06,track|No. 2 Northern|close,761/4,low
+1321,1896-11,9,1,1896-11-07,future|No. 1 Hard|November.|close,791/8,frac
+1322,1896-11,9,3,1896-11-07,future|No. 1 Northern|December.|open,781/4,low
+1323,1896-11,9,6,1896-11-07,future|No. 1 Northern|December.|close,783/8,frac
+1324,1896-11,9,8,1896-11-07,future|No. 2 Northern|November.|close,773/8,frac
+1325,1896-11,9,9,1896-11-07,track|No. 1 Hard|close,803/8,frac
+1326,1896-11,9,10,1896-11-07,track|No. 1 Northern|close,791/8,frac+low
+1327,1896-11,9,11,1896-11-07,track|No. 2 Northern|close,771/8,frac
+1328,1896-11,10,1,1896-11-09,future|No. 1 Hard|November.|close,801/2,low
+1329,1896-11,10,2,1896-11-09,future|No. 1 Northern|November.|close,791/8,frac
+1330,1896-11,10,7,1896-11-09,future|No. 1 Northern|May.|close,821/8,frac
+1331,1896-11,11,1,1896-11-10,future|No. 1 Hard|November.|close,817/8,low
+1332,1896-11,11,2,1896-11-10,future|No. 1 Northern|November.|close,83/1/2,low+unreadable
+1333,1896-11,11,6,1896-11-10,future|No. 1 Northern|December.|close,811/8,frac
+1334,1896-11,11,7,1896-11-10,future|No. 1 Northern|May.|close,843/8,frac+low
+1335,1896-11,11,8,1896-11-10,future|No. 2 Northern|November.|close,801/8,frac
+1336,1896-11,11,9,1896-11-10,track|No. 1 Hard|close,827/8,low
+1337,1896-11,11,10,1896-11-10,track|No. 1 Northern|close,817/8,low
+1338,1896-11,12,2,1896-11-11,future|No. 1 Northern|November.|close,791/4,low
+1339,1896-11,12,3,1896-11-11,future|No. 1 Northern|December.|open,803/8,frac+low
+1340,1896-11,12,4,1896-11-11,future|No. 1 Northern|December.|high,811/4-3/8,frac+low+price_jump
+1341,1896-11,12,5,1896-11-11,future|No. 1 Northern|December.|low,791/8,frac
+1342,1896-11,13,3,1896-11-12,future|No. 1 Northern|December.|open,791/8,frac+low
+1343,1896-11,13,5,1896-11-12,future|No. 1 Northern|December.|low,781/4,low
+1344,1896-11,15,5,1896-11-14,future|No. 1 Northern|December.|low,785/8,low
+1345,1896-11,15,10,1896-11-14,track|No. 1 Northern|close,791/2,low
+1346,1896-11,16,1,1896-11-16,future|No. 1 Hard|November.|close,795/8,low
+1347,1896-11,16,2,1896-11-16,future|No. 1 Northern|November.|close,781/8,frac
+1348,1896-11,16,4,1896-11-16,future|No. 1 Northern|December.|high,781/8-1/4,frac
+1349,1896-11,16,5,1896-11-16,future|No. 1 Northern|December.|low,771/8,frac
+1350,1896-11,16,6,1896-11-16,future|No. 1 Northern|December.|close,78-781/8,frac
+1351,1896-11,16,7,1896-11-16,future|No. 1 Northern|May.|close,81-811/8,frac
+1352,1896-11,16,10,1896-11-16,track|No. 1 Northern|close,787/8,low
+1353,1896-11,17,1,1896-11-17,future|No. 1 Hard|November.|close,781/4,spread
+1354,1896-11,17,2,1896-11-17,future|No. 1 Northern|November.|close,763/4,spread
+1355,1896-11,17,6,1896-11-17,future|No. 1 Northern|December.|close,763/4-7/8,spread
+1356,1896-11,17,8,1896-11-17,future|No. 2 Northern|November.|close,761/4,spread
+1357,1896-11,17,10,1896-11-17,track|No. 1 Northern|close,777/8,low
+1358,1896-11,17,11,1896-11-17,track|No. 2 Northern|close,767/8,spread
+1359,1896-11,18,3,1896-11-18,future|No. 1 Northern|December.|open,761/8,frac
+1360,1896-11,18,4,1896-11-18,future|No. 1 Northern|December.|high,783/8-1/2,frac+low
+1361,1896-11,18,6,1896-11-18,future|No. 1 Northern|December.|close,783/8-1/2,frac+low
+1362,1896-11,18,10,1896-11-18,track|No. 1 Northern|close,791/2,low
+1363,1896-11,19,4,1896-11-19,future|No. 1 Northern|December.|high,783/4-7/8,low
+1364,1896-11,20,4,1896-11-20,future|No. 1 Northern|December.|high,?631/?,low+unreadable
+1365,1896-11,20,5,1896-11-20,future|No. 1 Northern|December.|low,751/4,low
+1366,1896-11,20,6,1896-11-20,future|No. 1 Northern|December.|close,751/2,low
+1367,1896-11,20,7,1896-11-20,future|No. 1 Northern|May.|close,781/4-3/8,frac
+1368,1896-11,21,7,1896-11-21,future|No. 1 Northern|May.|close,781/2,low
+1369,1896-11,22,7,1896-11-23,future|No. 1 Northern|May.|close,793/8-1/2,frac+low
+1370,1896-11,22,8,1896-11-23,future|No. 2 Northern|November.|close,761/8,frac
+1371,1896-11,23,1,1896-11-24,future|No. 1 Hard|November.|close,791/8,frac
+1372,1896-11,23,2,1896-11-24,future|No. 1 Northern|November.|close,777/8,low
+1373,1896-11,23,4,1896-11-24,future|No. 1 Northern|December.|high,781/8-1/4,frac
+1374,1896-11,23,6,1896-11-24,future|No. 1 Northern|December.|close,777/83/78,low+unreadable
+1375,1896-11,23,7,1896-11-24,future|No. 1 Northern|May.|close,805/8-3/4,low
+1376,1896-11,23,8,1896-11-24,future|No. 2 Northern|November.|close,771/8,frac
+1377,1896-11,23,11,1896-11-24,track|No. 2 Northern|close,771/4,low
+1378,1896-11,24,3,1896-11-25,future|No. 1 Northern|December.|open,793/8,frac
+1379,1896-11,24,6,1896-11-25,future|No. 1 Northern|December.|close,791/2,low
+1380,1896-11,24,7,1896-11-25,future|No. 1 Northern|May.|close,821/8,frac
+1381,1896-11,24,10,1896-11-25,track|No. 1 Northern|close,801/4,low
+1382,1896-11,25,2,1896-11-27,future|No. 1 Northern|November.|close,811/8,frac
+1383,1896-11,25,3,1896-11-27,future|No. 1 Northern|December.|open,801/8,frac
+1384,1896-11,25,5,1896-11-27,future|No. 1 Northern|December.|low,801/8,frac
+1385,1896-11,25,7,1896-11-27,future|No. 1 Northern|May.|close,833/8,frac+low
+1386,1896-11,25,8,1896-11-27,future|No. 2 Northern|November.|close,1/813/41/8,frac+low+unreadable
+1387,1896-11,25,9,1896-11-27,track|No. 1 Hard|close,835/8,low
+1388,1896-11,25,10,1896-11-27,track|No. 1 Northern|close,821/8,frac
+1389,1896-11,26,1,1896-11-28,future|No. 1 Hard|November.|close,815/8,low
+1390,1896-11,26,2,1896-11-28,future|No. 1 Northern|November.|close,803/8,frac+low
+1391,1896-11,26,3,1896-11-28,future|No. 1 Northern|December.|open,823/4,low
+1392,1896-11,26,5,1896-11-28,future|No. 1 Northern|December.|low,801/8,frac
+1393,1896-11,26,6,1896-11-28,future|No. 1 Northern|December.|close,803/8,frac
+1394,1896-11,26,7,1896-11-28,future|No. 1 Northern|May.|close,823/8,frac+low
+1395,1896-11,26,9,1896-11-28,track|No. 1 Hard|close,821/8,frac
+1396,1896-11,26,10,1896-11-28,track|No. 1 Northern|close,811/8,frac
+1397,1896-11,26,11,1896-11-28,track|No. 2 Northern|close,795/8,low
+1398,1896-11,27,4,1896-11-30,future|No. 1 Northern|December.|high,821/8,frac
+1399,1896-12,5,1,1896-12-01,future|No. 1 Hard|December.|close,821/8,frac
+1400,1896-12,5,2,1896-12-01,future|No. 1 Northern|December.|close,811/8,frac+low
+1401,1896-12,5,3,1896-12-01,future|No. 1 Northern|May.|open,831/8,frac
+1402,1896-12,5,4,1896-12-01,future|No. 1 Northern|May.|high,833/4,low
+1403,1896-12,5,5,1896-12-01,future|No. 1 Northern|May.|low,823/8,frac+low
+1404,1896-12,5,6,1896-12-01,future|No. 1 Northern|May.|close,823/8,frac
+1405,1896-12,5,9,1896-12-01,track|No. 1 Hard|close,823/4,low
+1406,1896-12,5,10,1896-12-01,track|No. 1 Northern|close,811/2,low
+1407,1896-12,6,5,1896-12-02,future|No. 1 Northern|May.|low,807/8,low
+1408,1896-12,6,8,1896-12-02,future|No. 2 Northern|December.|close,791/2,low
+1409,1896-12,6,10,1896-12-02,track|No. 1 Northern|close,801/4,low
+1410,1896-12,7,1,1896-12-03,future|No. 1 Hard|December.|close,823/8,frac
+1411,1896-12,7,2,1896-12-03,future|No. 1 Northern|December.|close,811/8,frac
+1412,1896-12,7,4,1896-12-03,future|No. 1 Northern|May.|high,821/4-3/8,frac
+1413,1896-12,7,5,1896-12-03,future|No. 1 Northern|May.|low,801/8,frac+low
+1414,1896-12,7,6,1896-12-03,future|No. 1 Northern|May.|close,821/4-3/8,frac
+1415,1896-12,7,10,1896-12-03,track|No. 1 Northern|close,811/2,low
+1416,1896-12,8,2,1896-12-04,future|No. 1 Northern|December.|close,783/8-1/2,frac+low
+1417,1896-12,8,6,1896-12-04,future|No. 1 Northern|May.|close,797/880,low+unreadable
+1418,1896-12,9,1,1896-12-05,future|No. 1 Hard|December.|close,801/2,low
+1419,1896-12,9,3,1896-12-05,future|No. 1 Northern|May.|open,801/2,low
+1420,1896-12,9,4,1896-12-05,future|No. 1 Northern|May.|high,811/8,frac
+1421,1896-12,9,6,1896-12-05,future|No. 1 Northern|May.|close,803/4-78,ohlc+range
+1422,1896-12,9,9,1896-12-05,track|No. 1 Hard|close,807/8,low
+1423,1896-12,9,11,1896-12-05,track|No. 2 Northern|close,781/8,frac
+1424,1896-12,10,2,1896-12-07,future|No. 1 Northern|December.|close,771/2,low
+1425,1896-12,10,3,1896-12-07,future|No. 1 Northern|May.|open,80,low
+1426,1896-12,10,4,1896-12-07,future|No. 1 Northern|May.|high,80,low
+1427,1896-12,10,6,1896-12-07,future|No. 1 Northern|May.|close,793/8-1/2,frac+low
+1428,1896-12,11,4,1896-12-08,future|No. 1 Northern|May.|high,793/8-1/2,frac+low
+1429,1896-12,11,5,1896-12-08,future|No. 1 Northern|May.|low,783/8,frac+low
+1430,1896-12,11,6,1896-12-08,future|No. 1 Northern|May.|close,793/8-1/2,frac+low
+1431,1896-12,12,2,1896-12-09,future|No. 1 Northern|December.|close,?6,low+unreadable
+1432,1896-12,12,8,1896-12-09,future|No. 2 Northern|December.|close,751/2,low
+1433,1896-12,12,9,1896-12-09,track|No. 1 Hard|close,773/8,frac
+1434,1896-12,12,10,1896-12-09,track|No. 1 Northern|close,761/8,frac
+1435,1896-12,12,11,1896-12-09,track|No. 2 Northern|close,745/8,low
+1436,1896-12,13,2,1896-12-10,future|No. 1 Northern|December.|close,753/8,frac
+1437,1896-12,13,4,1896-12-10,future|No. 1 Northern|May.|high,783/8,frac
+1438,1896-12,13,5,1896-12-10,future|No. 1 Northern|May.|low,773/8,frac
+1439,1896-12,13,6,1896-12-10,future|No. 1 Northern|May.|close,773/8,frac+low
+1440,1896-12,13,10,1896-12-10,track|No. 1 Northern|close,755/8,low
+1441,1896-12,13,11,1896-12-10,track|No. 2 Northern|close,741/8,frac
+1442,1896-12,14,2,1896-12-11,future|No. 1 Northern|December.|close,761/2,low
+1443,1896-12,14,3,1896-12-11,future|No. 1 Northern|May.|open,775/8,low
+1444,1896-12,14,5,1896-12-11,future|No. 1 Northern|May.|low,773/8,frac
+1445,1896-12,14,6,1896-12-11,future|No. 1 Northern|May.|close,781/2,low
+1446,1896-12,16,5,1896-12-14,future|No. 1 Northern|May.|low,791/8,frac
+1447,1896-12,16,6,1896-12-14,future|No. 1 Northern|May.|close,805/8,low
+1448,1896-12,16,8,1896-12-14,future|No. 2 Northern|December.|close,771/2,low
+1449,1896-12,16,11,1896-12-14,track|No. 2 Northern|close,771/8,frac
+1450,1896-12,17,3,1896-12-15,future|No. 1 Northern|May.|open,803/4,low
+1451,1896-12,17,6,1896-12-15,future|No. 1 Northern|May.|close,791/2-44?,low+ohlc+price_jump+range
+1452,1896-12,17,8,1896-12-15,future|No. 2 Northern|December.|close,761/2,low
+1453,1896-12,17,11,1896-12-15,track|No. 2 Northern|close,761/8,frac
+1454,1896-12,18,5,1896-12-16,future|No. 1 Northern|May.|low,78-1/8,frac
+1455,1896-12,18,6,1896-12-16,future|No. 1 Northern|May.|close,781/8-1/4,frac
+1456,1896-12,18,8,1896-12-16,future|No. 2 Northern|December.|close,751/2,low
+1457,1896-12,19,9,1896-12-17,track|No. 1 Hard|close,781/8,frac
+1458,1896-12,19,11,1896-12-17,track|No. 2 Northern|close,753/8,frac
+1459,1896-12,20,4,1896-12-18,future|No. 1 Northern|May.|high,79-1/8,frac
+1460,1896-12,20,11,1896-12-18,track|No. 2 Northern|close,741/2,low
+1461,1896-12,21,3,1896-12-19,future|No. 1 Northern|May.|open,781/2,low
+1462,1896-12,21,4,1896-12-19,future|No. 1 Northern|May.|high,783/4-7/8,low
+1463,1896-12,21,6,1896-12-19,future|No. 1 Northern|May.|close,783/8,frac
+1464,1896-12,21,7,1896-12-19,future|No. 1 Northern|September.|close,713/8,frac
+1465,1896-12,21,9,1896-12-19,track|No. 1 Hard|close,775/8,low
+1466,1896-12,21,10,1896-12-19,track|No. 1 Northern|close,763/8,frac
+1467,1896-12,22,2,1896-12-21,future|No. 1 Northern|December.|close,753/8,frac+low
+1468,1896-12,22,3,1896-12-21,future|No. 1 Northern|May.|open,771/2,low
+1469,1896-12,22,4,1896-12-21,future|No. 1 Northern|May.|high,781/2,low
+1470,1896-12,22,5,1896-12-21,future|No. 1 Northern|May.|low,771/2,low
+1471,1896-12,22,6,1896-12-21,future|No. 1 Northern|May.|close,78-781/8,frac+low
+1472,1896-12,22,7,1896-12-21,future|No. 1 Northern|September.|close,711/8,frac
+1473,1896-12,22,9,1896-12-21,track|No. 1 Hard|close,773/8,frac
+1474,1896-12,22,10,1896-12-21,track|No. 1 Northern|close,761/8,frac
+1475,1896-12,23,8,1896-12-22,future|No. 2 Northern|December.|close,751/2,low
+1476,1896-12,24,5,1896-12-23,future|No. 1 Northern|May.|low,791/8,frac
+1477,1896-12,24,6,1896-12-23,future|No. 1 Northern|May.|close,791/2-5/8,low
+1478,1896-12,24,7,1896-12-23,future|No. 1 Northern|September.|close,721/2,low
+1479,1896-12,24,9,1896-12-23,track|No. 1 Hard|close,7791/8,frac+low+price_jump
+1480,1896-12,24,11,1896-12-23,track|No. 2 Northern|close,763/8,frac
+1481,1896-12,25,5,1896-12-24,future|No. 1 Northern|May.|low,79-1/8,frac
+1482,1896-12,25,6,1896-12-24,future|No. 1 Northern|May.|close,793/8-1/2,frac
+1483,1896-12,25,7,1896-12-24,future|No. 1 Northern|September.|close,721/2,low
+1484,1896-12,25,10,1896-12-24,track|No. 1 Northern|close,771/8,frac+low
+1485,1896-12,27,1,1896-12-28,future|No. 1 Hard|December.|close,781/2,low
+1486,1896-12,27,5,1896-12-28,future|No. 1 Northern|May.|low,791/2,low
+1487,1896-12,27,6,1896-12-28,future|No. 1 Northern|May.|close,793/4-3/4,low
+1488,1896-12,27,11,1896-12-28,track|No. 2 Northern|close,761/8,frac
+1489,1896-12,28,4,1896-12-29,future|No. 1 Northern|May.|high,815/8,low
+1490,1896-12,28,6,1896-12-29,future|No. 1 Northern|May.|close,813/8,frac+low
+1491,1896-12,28,7,1896-12-29,future|No. 1 Northern|September.|close,743/8,frac
+1492,1896-12,28,8,1896-12-29,future|No. 2 Northern|December.|close,781/8,frac
+1493,1896-12,28,10,1896-12-29,track|No. 1 Northern|close,793/8,frac
+1494,1896-12,28,11,1896-12-29,track|No. 2 Northern|close,777/8,low
+1495,1896-12,29,2,1896-12-30,future|No. 1 Northern|December.|close,79,low
+1496,1896-12,29,5,1896-12-30,future|No. 1 Northern|May.|low,80,low
+1497,1896-12,29,6,1896-12-30,future|No. 1 Northern|May.|close,801/2,low
+1498,1896-12,30,1,1896-12-31,future|No. 1 Hard|December.|close,791/2,low
+1499,1896-12,30,3,1896-12-31,future|No. 1 Northern|May.|open,803/8,frac+ohlc
