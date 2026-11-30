@@ -122,10 +122,11 @@ def parse(path):
             for i, (cell, (cm, clabel)) in enumerate(zip(cells, cols), 1):
                 if cell in ("-", ""):
                     continue
-                val, _, fl = cell.partition(":")
                 printed = None
-                if ">" in val:
-                    printed, val = val.split(">")
+                if ">" in cell:
+                    printed, cell = cell.split(">")
+                    printed = printed.partition(":")[0]
+                val, _, fl = cell.partition(":")
                 applies = note_col in (None, i)
                 rows.append(dict(date=month.replace(day=day), val=val, printed=printed,
                                  flags=[FLAGS[x] for x in fl], note=note.strip() if applies else "",
