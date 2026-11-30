@@ -410,6 +410,12 @@ columns (not read). No track prices and no flax in this year.
   base model read as "0(") with `augment_model.py`. Glyph overrides (`models/coo_31924096326107_overrides.csv`)
   hold fraction pieces stuck to a figure ("81^", "^4").
 
+## Milwaukee 1886, 1891, 1895, 1897
+
+Read by eye rather than with the glyph model (new typeface, stacked-fraction ranges, about 1,600 cells), with
+row-traced transcriptions, automatic calendar/range/jump/Chicago checks and a blind 120-cell spot check (119 of 120
+agree). Method, coverage, contract grade and the Buffalo-differential freight are in `docs/milwaukee.md`.
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`). For a PDF, record the PDF page with
