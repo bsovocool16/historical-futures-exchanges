@@ -87,7 +87,25 @@
       "name": "St. Louis",
       "lat": 38.63,
       "lon": -90.2,
-      "freight_sign": -1
+      "freight_sign": -1,
+      "cash_grade": [
+        "No. 2 red winter"
+      ],
+      "futures_grade": [
+        "No. 2 red winter"
+      ],
+      "market": "cash",
+      "frequency": "daily (1891-1900)",
+      "freight": {
+        "file": "freight_rates_stlouis_chicago.csv",
+        "route": "St. Louis and Chicago to New York, all rail (percentage-system differential)",
+        "rate_types": [
+          "percentage-system differential (derived)"
+        ]
+      },
+      "band": false,
+      "band_why": "freight is 16% of the Chicago-New York rate (St. Louis 116% basis), a seaboard differential, not the cost of shipping St. Louis to Chicago",
+      "_note": "Merchants' Exchange reports print daily cash No. 2 red winter 1891-1900 and daily futures from 1895; 1886-90 weekly only (docs/stlouis.md). In late 1895 the futures tracked the No. 2 hard column, so hard winter may have been deliverable: treat futures-at-par with care."
     },
     {
       "code": "KC",
