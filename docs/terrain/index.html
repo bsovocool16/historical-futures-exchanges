@@ -1,0 +1,447 @@
+<title>Wheat Price Terrain</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research figure for a finance-history paper, shown to colleagues
+   IDEA a survey relief map where Chicago-less-freight is sea level and each hub's price is ground height
+   PICTURE a 3D relief of the upper Midwest, hills and basins rising from the hubs, scrubbed through time
+   COLOUR land #fbfbf2, sea #bfe3ee, contour brown #a8551b, ink #13242e, route magenta #d6127e; night #0d1c24
+   TYPE Overpass 800 + Overpass
+   LAYOUT title and key figures across the top, relief full width with a legend panel in its corner, timeline strip under it; phone stacks title, relief, timeline, legend */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--panel:light-dark(#ffffff,#132a35);--ink:light-dark(#13242e,#e6eef0);--soft:light-dark(#4f6168,#9db2b8);--rule:light-dark(#d9dccd,#26424e);--sea:light-dark(#bfe3ee,#173a4a);--brown:light-dark(#a8551b,#e0965a);--mag:light-dark(#d6127e,#ff5fb0);--off:light-dark(#ebebdf,#10232c);--land:light-dark(#fbfbf2,#1b3340);--deep:light-dark(#1f5f8b,#5fb3e0);--h2:light-dark(#2f6b4f,#79c9a0);--h3:light-dark(#6a4c93,#b9a2e0)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4.2vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;max-width:20em}
+.lede{color:var(--soft);max-width:62em;margin:0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px 28px;margin-top:20px}
+.figs div{border-top:1px solid var(--rule);padding-top:8px}
+.figs b{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.figs span{color:var(--soft);font-size:14px}
+.stage{position:relative;height:min(68svh,720px);min-height:380px;background:var(--off);border-block:1px solid var(--rule)}
+.view{position:absolute;inset:0}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+.labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lab{position:absolute;left:0;top:0;transform:translate(-50%,-100%);white-space:nowrap;font-size:13px;line-height:1.2;text-align:center;padding:3px 7px;border-radius:3px;background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--rule)}
+.lab b{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
+.lab.pending{color:var(--soft);background:none;border:none;font-size:13px;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
+.lab.route{color:var(--mag);background:none;border:none;font-size:13px;font-weight:600;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
+.legend{position:absolute;top:16px;left:max(16px,env(safe-area-inset-left,0px));width:300px;max-height:calc(100% - 32px);overflow:auto;background:color-mix(in srgb,var(--panel) 94%,transparent);border:1px solid var(--rule);border-radius:4px;padding:14px 16px;font-size:14px}
+.legend .date{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.legend .gap{color:var(--soft);font-size:13px;min-height:1.2em}
+.hubrow{border-top:1px solid var(--rule);margin-top:10px;padding-top:8px}
+.hubrow .v{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.sum{display:grid;grid-template-columns:auto auto;gap:0 12px;font-variant-numeric:tabular-nums;color:var(--soft);font-size:13px;margin-top:4px}
+.sum span:nth-child(even){text-align:right;color:var(--ink)}
+.ramp{height:10px;border-radius:2px;margin-top:12px;background:linear-gradient(90deg,var(--deep),#8fcbe0,var(--land),#e9d3a0,#c98a4b,#7a3a12)}
+.rampl{display:flex;justify-content:space-between;color:var(--soft);font-size:13px}
+.hint{position:absolute;right:16px;bottom:12px;color:var(--soft);font-size:13px;text-shadow:0 0 3px var(--bg)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:14px}
+.ctl label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--soft)}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:var(--panel);color:var(--ink);padding:8px 12px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.play{font:inherit;font-weight:800;font-size:15px;min-height:44px;min-width:96px;border-radius:4px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+.play:focus-visible,.seg button:focus-visible,.jump:focus-visible{outline:2px solid var(--mag);outline-offset:2px}
+input[type=range]{accent-color:var(--brown);width:120px}
+.tl{position:relative;height:150px;margin-top:6px;cursor:crosshair;touch-action:none}
+.tl svg{position:absolute;inset:0;width:100%;height:100%}
+.tl text{font:13px Overpass,system-ui,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.jump{font:inherit;font-size:14px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:4px;padding:8px 12px;min-height:40px;cursor:pointer}
+.jump:hover,.seg button:hover{border-color:var(--brown)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px}
+.cols h2{font-size:20px;font-weight:800;letter-spacing:-.01em;margin:0 0 6px;line-height:1.2}
+.cols p,.cols li{margin:0 0 10px;max-width:64ch}
+.cols ul{padding-left:1.1em;margin:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;width:100%}
+th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--soft);font-weight:600}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.src{color:var(--soft);font-size:13px}
+.err{padding:24px;color:var(--brown)}
+@media(max-width:760px){.legend{position:static;width:auto;margin:0;border-radius:0;border-inline:0;border-bottom:0}.stage{height:auto;min-height:0;display:flex;flex-direction:column}.view{position:relative;inset:auto;height:62svh;min-height:360px;order:-1}.cols{grid-template-columns:minmax(0,1fr)}.hint{display:none}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 6px 6px 0}}
+</style>
+
+<header class="band"><div class="wrap">
+  <h1 id="headline">Wheat price terrain: hubs against Chicago less freight</h1>
+  <p class="lede" id="lede">Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the cost of shipping the wheat there. Where a hub traded above that level the ground rises; where it traded below, it sinks.</p>
+  <div class="figs" id="figs"></div>
+</div></header>
+
+<section class="stage" id="stage" aria-label="3D relief map of price dislocations">
+  <div class="view" id="view"><canvas id="gl"></canvas>
+  <div class="labels" id="labels"></div>
+  <div class="hint">Drag to turn, scroll or pinch to zoom</div></div>
+  <div class="legend" id="legend">
+    <div class="date" id="date">Loading</div>
+    <div class="gap" id="gapnote"></div>
+    <div id="hubrows"></div>
+    <div class="ramp" aria-hidden="true"></div>
+    <div class="rampl"><span>below</span><span>Chicago less freight</span><span>above</span></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:12px"><div class="wrap">
+  <div class="ctl">
+    <button class="play" id="play" type="button">Play</button>
+    <span class="seg" role="group" aria-label="Contracts"><button type="button" data-mode="mean" aria-pressed="true">All matched months</button><button type="button" data-mode="front" aria-pressed="false">Nearest delivery</button></span>
+    <span class="seg" role="group" aria-label="Smoothing"><button type="button" data-sm="1" aria-pressed="true">Daily</button><button type="button" data-sm="10" aria-pressed="false">10-day mean</button></span>
+    <label for="speed">Speed <input type="range" id="speed" min="2" max="60" value="12"></label>
+    <label for="exag">Relief <input type="range" id="exag" min="0.4" max="3" step="0.1" value="1"></label>
+  </div>
+  <div class="tl" id="tl" role="slider" tabindex="0" aria-label="Trading day" aria-valuemin="0"></div>
+  <div class="jumps" id="jumps"></div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--rule)"><div class="wrap cols">
+  <div>
+    <h2>How the ground is built</h2>
+    <p>For every trading day and delivery month quoted at both a hub and Chicago, elevation is the hub's price minus Chicago's price less freight, in cents per bushel. The page shows either the mean over all matched delivery months or only the nearest one.</p>
+    <p>Between hubs the surface is a smooth interpolation through the hub values with Chicago pinned at zero, fading back to sea level away from any hub. Only the hub points are data; the slopes between them are drawing.</p>
+    <p class="src" id="srcline"></p>
+  </div>
+  <div>
+    <h2>Read the heights with these in mind</h2>
+    <ul>
+      <li>Grades differ: Minneapolis is No. 1 Northern, Chicago is Regular No. 2. The Northern premium lifts the Minneapolis ground, so part of every hill is grade, not dislocation.</li>
+      <li>Minneapolis freight is the published all-rail tariff, which railroads often cut, and the lake route via Duluth is not in yet. A lower actual rate would lower the implied level and raise the hills.</li>
+      <li>Milwaukee freight is the difference between the Milwaukee and Chicago lake rates to Buffalo, usually a fraction of a cent. In weeks with no lake quote (winter), the season's median difference is used; that fill-in is an assumption: the legend flags it, and magenta ticks along the top of the timeline mark every day on an assumed or reported (not published) rate.</li>
+      <li>Duluth freight is the Duluth-to-Buffalo lake rate minus the Chicago-to-Buffalo rate, since Duluth wheat went east, not to Chicago. Winter days use the season median (assumed); 1893 has no weekly rates, so Duluth is absent that year. Duluth is No. 1 Northern, a grade above Chicago, so its ground includes a grade premium.</li>
+      <li>Milwaukee is No. 2 spring until November 1897 and No. 1 Northern after, so its grade gap to Chicago changes at that date.</li>
+      <li>From 20 July 1886 the tariff table prints no wheat rate, so the rest of 1886 uses the 4½¢/bu the Minneapolis report says "ruled". That switch drops sea level by 6¢ overnight; the legend says which rate is in use.</li>
+      <li>Chicago is the midpoint of the printed daily low and high; Minneapolis is the close or single quote. OCR error is about 1 cell in 150 at most.</li>
+    </ul>
+  </div>
+  <div style="grid-column:1/-1">
+    <h2>Hubs on the map</h2>
+    <div class="scroll"><table id="hubtable"><thead><tr><th>Hub</th><th>Status</th><th>Years</th><th>Grade</th><th>Freight to Chicago</th><th>Mean elevation</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const NX = 220, NZ = 160, WD = 100;
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmtDate = s => { const [y,m,d] = s.split('-'); return `${+d} ${MONTHS[m-1]} ${y}`; };
+const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '¢';
+const c2 = v => v == null ? '–' : v.toFixed(2) + '¢';
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const resolve = n => { const p = document.createElement('i'); p.style.color = `var(${n})`; document.body.appendChild(p); const c = getComputedStyle(p).color; p.remove(); return c; };
+const st = { i: 0, mode: 'mean', sm: 1, playing: false, exag: 1, speed: 12 };
+
+fetch('terrain_data.json').then(r => r.json()).then(start).catch(e => { $('stage').innerHTML = '<p class="err">Could not load terrain_data.json. Serve this folder over http (python3 -m http.server) and reload.</p>'; console.error(e); });
+
+function start(D) {
+  const bm = D.basemap, [lon0, lat0, lon1, lat1] = bm.bbox;
+  const DD = WD * (lat1 - lat0) / ((lon1 - lon0) * Math.cos((lat0 + lat1) / 2 * Math.PI / 180));
+  const wx = lon => ((lon - lon0) / (lon1 - lon0) - .5) * WD;
+  const wz = lat => -((lat - lat0) / (lat1 - lat0) - .5) * DD;
+  const live = D.hubs.filter(h => h.has_data);
+  const HUBC = ['--brown', '--h2', '--h3', '--ink'];
+  live.forEach((h, i) => { h.col = HUBC[i % HUBC.length]; });
+  const N = D.dates.length;
+  const tms = D.dates.map(s => Date.parse(s));
+
+  // smoothed series per hub, mode, window; centred, never across a gap of more than 10 days
+  const cache = {};
+  const series = (code, mode, w) => {
+    const k = code + mode + w; if (cache[k]) return cache[k];
+    const raw = D.series[code][mode];
+    if (w === 1) return cache[k] = raw;
+    const h = Math.floor(w / 2), out = raw.map((v, i) => {
+      if (v == null) return null; let s = 0, n = 0;
+      for (let j = i - h; j <= i + h; j++) if (j >= 0 && j < N && raw[j] != null && Math.abs(tms[j] - tms[i]) < (h + 10) * 864e5) { s += raw[j]; n++; }
+      return s / n; });
+    return cache[k] = out;
+  };
+
+  // headline and key figures, from the data
+  const lead = live[0];
+  if (lead) {
+    const m = D.series[lead.code].mean.filter(v => v != null), fr = D.series[lead.code].front;
+    const pos = m.filter(v => v > 0).length / m.length;
+    let lo = 0; fr.forEach((v, i) => { if (v != null && (fr[lo] == null || v < fr[lo])) lo = i; });
+    const med = a => { const b = [...a].sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
+    const others = live.slice(1).map(h => { const v = D.series[h.code].mean.filter(q => q != null); return { h, v, near: med(v.map(Math.abs)) }; }).sort((a, b) => a.near - b.near);
+    const h2 = others[0]?.h, m2 = others[0]?.v || [], near2 = others[0]?.near || 0;
+    $('headline').textContent = `${lead.name} wheat stood above Chicago less freight on ${Math.round(pos * 100)}% of trading days` + (h2 ? `; ${h2.name} sat almost at sea level` : '');
+    $('lede').textContent = `Sea level is the price the law of one price implies at each hub: Chicago's futures price for the same delivery month, less the cost of shipping the wheat there. ${lead.name} ground rises above it in nearly every year extracted so far, with its highest peaks in early 1889 and the May 1898 Leiter squeeze` + (h2 ? `, while ${others.map(o => o.h.name).join(' and ')} ${others.length > 1 ? 'stay' : 'stays'} close to it: ${others.map(o => `${o.h.name} within about ${o.near.toFixed(1)}¢`).join(', ')} on a typical day. The deepest basin is spring 1893, when Chicago's May contract ran away from every other market.` : '.');
+    const avg = m.reduce((a, b) => a + b, 0) / m.length, avg2 = h2 ? m2.reduce((a, b) => a + b, 0) / m2.length : null;
+    $('figs').innerHTML = [
+      [sgn(avg), `mean ${lead.name} elevation, all matched months`],
+      [Math.round(pos * 100) + '%', `of ${lead.name} days above Chicago less freight`],
+      ...(h2 ? [[sgn(avg2), `mean ${h2.name} elevation, ${h2.years.length} years`]] : []),
+      [sgn(fr[lo]), `deepest point, ${lead.name}, ${fmtDate(D.dates[lo])}`]
+    ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+  }
+  function yearRuns(ys) { const n = ys.map(Number), out = []; for (let i = 0; i < n.length; ) { let j = i; while (j + 1 < n.length && n[j + 1] === n[j] + 1) j++; out.push(j - i >= 2 ? `${n[i]}–${n[j]}` : n.slice(i, j + 1).join(', ')); i = j + 1; } return out.join(', '); }
+  $('srcline').textContent = `Source: annual reports of the Chicago Board of Trade (${D.chicago_years[0]}–${D.chicago_years.at(-1)}) the Minneapolis and Milwaukee Chambers of Commerce and the Duluth Board of Trade; ICC, Railways in the United States in 1902, Table LVI (St. Paul rail tariff); Milwaukee, Duluth and Chicago lake rates to Buffalo from the same annual reports. State lines: ${bm.source}. Built by scripts/terrain/build_terrain.py.`;
+
+  // hub table
+  $('hubtable').querySelector('tbody').innerHTML = [{ ...D.datum, datum: true }, ...D.hubs].map(h => {
+    const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+    if (h.datum) return `<tr><td>${esc(h.name)}</td><td>Datum (sea level)</td><td class="n">${D.chicago_years[0]}–${D.chicago_years.at(-1)}</td><td>${esc(D.datum_grade)}</td><td>–</td><td class="n">0</td></tr>`;
+    if (!h.has_data) return `<tr><td>${esc(h.name)}</td><td>Awaiting daily tables</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>`;
+    const m = D.series[h.code].mean.filter(v => v != null);
+    return `<tr><td>${esc(h.name)}</td><td>On the map</td><td class="n">${esc(yearRuns(h.years))}</td><td>${esc(h.grade)}</td><td>${esc(h.route)}</td><td class="n">${sgn(m.reduce((a, b) => a + b, 0) / m.length)}</td></tr>`;
+  }).join('');
+
+  // ---------- three.js scene ----------
+  const canvas = $('gl'), stage = $('view');
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(38, 1, 0.5, 2000);
+  const narrow = stage.clientWidth < stage.clientHeight * 1.1;
+  camera.position.set(wx(narrow ? -86.4 : -84.6), narrow ? 92 : 58, wz(narrow ? 27 : 33.6));
+  const controls = new THREE.OrbitControls(camera, canvas);
+  controls.target.set(wx(-90.6), 0, wz(43.4));
+  controls.enableDamping = true; controls.maxPolarAngle = 1.38; controls.minDistance = 25; controls.maxDistance = 220;
+  controls.update();
+
+  // basemap texture
+  const tex = new THREE.CanvasTexture(document.createElement('canvas'));
+  const paintMap = () => {
+    const cv = tex.image, W = 2048, H = Math.round(W * DD / WD); cv.width = W; cv.height = H;
+    const g = cv.getContext('2d');
+    g.fillStyle = resolve('--off'); g.fillRect(0, 0, W, H);
+    const px = (lon, lat) => [(lon - lon0) / (lon1 - lon0) * W, (1 - (lat - lat0) / (lat1 - lat0)) * H];
+    g.beginPath();
+    bm.states.forEach(s => s.rings.forEach(r => { r.forEach(([x, y], k) => { const [a, b] = px(x, y); k ? g.lineTo(a, b) : g.moveTo(a, b); }); g.closePath(); }));
+    g.fillStyle = resolve('--land'); g.fill('evenodd');
+    g.strokeStyle = resolve('--soft'); g.globalAlpha = .55; g.lineWidth = 2; g.stroke(); g.globalAlpha = 1;
+    g.font = 'italic 600 26px Overpass, sans-serif'; g.fillStyle = resolve('--soft'); g.textAlign = 'center';
+    [['Lake Superior', -88.2, 47.55], ['Lake Michigan', -87.1, 44.2], ['Lake Huron', -82.4, 44.8], ['Lake Erie', -81.4, 42.25]].forEach(([t, x, y]) => { const [a, b] = px(x, y); g.fillText(t, a, b); });
+    g.font = '600 30px Overpass, sans-serif'; g.globalAlpha = .7;
+    [['MINNESOTA', -94.6, 46.2], ['WISCONSIN', -89.9, 44.6], ['IOWA', -93.4, 42.0], ['ILLINOIS', -89.2, 40.0], ['MISSOURI', -92.5, 38.4], ['INDIANA', -86.3, 39.9], ['OHIO', -82.8, 40.3], ['MICHIGAN', -84.8, 43.4], ['DAKOTA', -98.0, 45.6], ['KANSAS', -98.0, 38.6], ['NEBRASKA', -98.0, 41.5], ['KENTUCKY', -85.0, 37.5]].forEach(([t, x, y]) => { const [a, b] = px(x, y); g.fillText(t, a, b); });
+    g.globalAlpha = 1; tex.needsUpdate = true;
+  };
+  paintMap();
+  tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+
+  const geo = new THREE.BufferGeometry();
+  const pos = new Float32Array(NX * NZ * 3), uv = new Float32Array(NX * NZ * 2), hraw = new Float32Array(NX * NZ);
+  for (let j = 0; j < NZ; j++) for (let i = 0; i < NX; i++) {
+    const k = j * NX + i, u = i / (NX - 1), v = 1 - j / (NZ - 1);
+    pos[k * 3] = (u - .5) * WD; pos[k * 3 + 2] = -(v - .5) * DD; uv[k * 2] = u; uv[k * 2 + 1] = v;
+  }
+  const idx = [];
+  for (let j = 0; j < NZ - 1; j++) for (let i = 0; i < NX - 1; i++) { const a = j * NX + i; idx.push(a, a + NX, a + 1, a + 1, a + NX, a + NX + 1); }
+  geo.setIndex(idx);
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  geo.setAttribute('h', new THREE.BufferAttribute(hraw, 1));
+  const uni = { map: { value: tex }, uScale: { value: 10 }, uLight: { value: new THREE.Vector3(-.5, .8, .35).normalize() }, uContour: { value: new THREE.Color() },
+    cDeep: { value: new THREE.Color() }, cShal: { value: new THREE.Color('#8fcbe0') }, cTan: { value: new THREE.Color('#e9d3a0') }, cMid: { value: new THREE.Color('#c98a4b') }, cHigh: { value: new THREE.Color('#7a3a12') } };
+  const mat = new THREE.ShaderMaterial({
+    uniforms: uni, extensions: { derivatives: true },
+    vertexShader: `attribute float h; varying float vH; varying vec2 vUv; varying vec3 vN;
+      void main(){ vH=h; vUv=uv; vN=normal; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }`,
+    fragmentShader: `uniform sampler2D map; uniform float uScale; uniform vec3 uLight; uniform vec3 uContour;
+      uniform vec3 cDeep, cShal, cTan, cMid, cHigh;
+      varying float vH; varying vec2 vUv; varying vec3 vN;
+      void main(){
+        vec3 base = texture2D(map, vUv).rgb;
+        float t = clamp(vH / uScale, -1.0, 1.0);
+        vec3 ramp = t >= 0.0 ? (t < .5 ? mix(base, cTan, t/.5) : (t < .8 ? mix(cTan, cMid, (t-.5)/.3) : mix(cMid, cHigh, (t-.8)/.2)))
+                              : (t > -.5 ? mix(base, cShal, -t/.5) : mix(cShal, cDeep, (-t-.5)/.5));
+        float a = smoothstep(0.0, 0.08, abs(t));
+        vec3 col = mix(base, mix(base, ramp, .9), a);
+        float diff = max(dot(normalize(vN), uLight), 0.0);
+        col *= 0.7 + 0.38 * diff;
+        float f = vH; float w = fwidth(f);
+        float d = abs(fract(f + .5) - .5);
+        float line = (1.0 - smoothstep(0.0, w * 1.3, d)) * step(.5, abs(vH));
+        float f5 = vH / 5.0; float w5 = fwidth(f5); float d5 = abs(fract(f5 + .5) - .5);
+        float major = (1.0 - smoothstep(0.0, w5 * 2.2, d5)) * step(2.5, abs(vH));
+        col = mix(col, uContour, max(line * .45, major * .85));
+        gl_FragColor = vec4(col, 1.0);
+      }`
+  });
+  const setColours = () => {
+    uni.cDeep.value.set(resolve('--deep')); uni.uContour.value.set(resolve('--brown'));
+  };
+  setColours();
+  scene.add(new THREE.Mesh(geo, mat));
+
+  // hub markers and route lines
+  const points = [{ ...D.datum, datum: true }, ...D.hubs].map(h => ({ ...h, x: wx(h.lon), z: wz(h.lat), y: 0, shown: 0 }));
+  const labels = $('labels');
+  points.forEach(p => {
+    p.el = document.createElement('div');
+    p.el.className = 'lab' + (p.datum || p.has_data ? '' : ' pending');
+    labels.appendChild(p.el);
+    const live = p.datum || p.has_data;
+    const m = new THREE.Mesh(new THREE.SphereGeometry(live ? .75 : .45, 16, 12), new THREE.MeshBasicMaterial({ color: live ? resolve('--ink') : resolve('--soft') }));
+    p.mesh = m; scene.add(m);
+  });
+  const datum = points[0];
+  const routes = points.filter(p => p.has_data).map(p => {
+    const n = 64, g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+    const line = new THREE.Line(g, new THREE.LineDashedMaterial({ color: resolve('--mag'), dashSize: 1.2, gapSize: .7 }));
+    scene.add(line);
+    const el = document.createElement('div'); el.className = 'lab route'; labels.appendChild(el);
+    return { p, line, n, el };
+  });
+
+  // Surface: inverse-distance weighting through the hub values, with Chicago as a fixed 0 node and a
+  // constant background weight that pulls the ground back to sea level away from every hub. No overshoot.
+  const DELTA = 6, BG = 1 / 15 ** 4;
+  let cur = {}; // displayed values, eased toward target
+  const heightAt = (ctr, vals, x, z) => { let s = 0, w = BG; ctr.forEach((c, k) => { const q = 1 / ((x - c.x) ** 2 + (z - c.z) ** 2 + DELTA) ** 2; s += q * vals[k]; w += q; }); return s / w; };
+  let ctr = [], wts = [];
+  const rebuild = () => {
+    ctr = [datum, ...points.filter(p => p.has_data && cur[p.code] != null)];
+    const vals = ctr.map(c => c.datum ? 0 : cur[c.code]);
+    wts = vals;
+    const ys = st.exag * 2.2;
+    for (let k = 0; k < NX * NZ; k++) { const h = heightAt(ctr, wts, pos[k * 3], pos[k * 3 + 2]); hraw[k] = h; pos[k * 3 + 1] = h * ys; }
+    geo.attributes.position.needsUpdate = true; geo.attributes.h.needsUpdate = true; geo.computeVertexNormals();
+    points.forEach(p => { p.y = heightAt(ctr, wts, p.x, p.z) * ys; p.mesh.position.set(p.x, p.y + .5, p.z); });
+    routes.forEach(r => { const a = r.line.geometry.attributes.position;
+      for (let k = 0; k < r.n; k++) { const t = k / (r.n - 1), x = r.p.x + (datum.x - r.p.x) * t, z = r.p.z + (datum.z - r.p.z) * t;
+        a.setXYZ(k, x, heightAt(ctr, wts, x, z) * ys + .35, z); }
+      a.needsUpdate = true; r.line.computeLineDistances(); r.line.visible = cur[r.p.code] != null; });
+  };
+
+  // ---------- state -> view ----------
+  const target = () => { const o = {}; live.forEach(h => { o[h.code] = series(h.code, st.mode, st.sm)[st.i]; }); return o; };
+  const yscale = () => { let m = 4; live.forEach(h => series(h.code, st.mode, st.sm).forEach(v => { if (v != null) m = Math.max(m, Math.abs(v)); })); return m; };
+  let p98v = null;
+  const p98 = () => { if (p98v != null) return p98v; const a = []; live.forEach(h => D.series[h.code].mean.forEach(v => { if (v != null) a.push(Math.abs(v)); })); a.sort((x, y) => x - y); return p98v = a.length ? a[Math.floor(a.length * .98)] : 6; };
+  const readout = () => {
+    const i = st.i, d = D.dates[i];
+    $('date').textContent = fmtDate(d);
+    const prev = i ? (tms[i] - tms[i - 1]) / 864e5 : 0;
+    $('gapnote').textContent = prev > 40 ? `Jumped ${Math.round(prev / 30)} months: no matched data in between` : (st.sm > 1 ? `${st.sm}-trading-day centred mean` : (st.mode === 'front' ? 'Nearest delivery month only' : 'Mean over all matched delivery months'));
+    $('hubrows').innerHTML = '';
+    live.forEach(h => {
+      const S = D.series[h.code], v = series(h.code, st.mode, st.sm)[i];
+      const row = document.createElement('div'); row.className = 'hubrow';
+      const name = document.createElement('div'); name.textContent = h.name; name.style.fontWeight = 600; name.style.color = `var(${h.col})`;
+      const val = document.createElement('div'); val.className = 'v'; val.textContent = v == null ? 'no quote' : sgn(v);
+      const sum = document.createElement('div'); sum.className = 'sum';
+      const fb = S.fbasis[i] == null ? '' : D.freight_bases[S.fbasis[i]];
+      const items = [[`${h.name}${st.mode === 'front' && S.front_month[i] ? ' ' + S.front_month[i] : ''}`, c2(S.local[i])], ['Chicago, same months', c2(S.chicago[i])], [`Freight${fb === 'published tariff' ? ', tariff' : /weekly/.test(fb) ? ', weekly lake' : /median/.test(fb) ? ', season median (assumed)' : fb ? ', reported rate' : ''}`, S.freight[i] == null ? '–' : (h.freight_sign * S.freight[i] < 0 ? '−' : '+') + Math.abs(S.freight[i]).toFixed(2) + '¢'], ['Months matched', String(S.n[i])]];
+      if (st.mode === 'mean' && st.sm === 1) items.splice(3, 0, ['Implied level', S.chicago[i] == null ? '–' : c2(S.chicago[i] + h.freight_sign * S.freight[i])]);
+      items.forEach(([a, b]) => { const x = document.createElement('span'); x.textContent = a; const y = document.createElement('span'); y.textContent = b; sum.append(x, y); });
+      if (st.mode === 'front' || st.sm > 1) { const x = document.createElement('span'); x.textContent = 'Prices shown are the all-months daily means'; x.style.gridColumn = '1/-1'; sum.append(x); }
+      if (v == null) { name.textContent = `${h.name}: no quote this day`; row.append(name); $('hubrows').append(row); return; }
+      row.append(name, val, sum); $('hubrows').append(row);
+    });
+    $('tl').setAttribute('aria-valuemax', N - 1); $('tl').setAttribute('aria-valuenow', i); $('tl').setAttribute('aria-valuetext', fmtDate(d));
+    drawCursor();
+  };
+  const setI = i => { st.i = Math.max(0, Math.min(N - 1, i)); readout(); };
+
+  // ---------- timeline ----------
+  const tl = $('tl');
+  const y0 = Date.UTC(+D.dates[0].slice(0, 4), 0, 1), y1 = Date.UTC(+D.chicago_years.at(-1) + 1, 0, 1);
+  let tlx = () => 0, cursorEl = null;
+  const drawTl = () => {
+    const W = tl.clientWidth, H = tl.clientHeight, L = 40, R = 8, T = 10, B = 24, M = yscale();
+    const x = t => L + (t - y0) / (y1 - y0) * (W - L - R), y = v => T + (1 - (v + M) / (2 * M)) * (H - T - B);
+    tlx = x;
+    const yrs = []; for (let yy = +D.dates[0].slice(0, 4); yy <= +D.chicago_years.at(-1); yy++) yrs.push(yy);
+    const have = new Set(live.flatMap(h => h.years.map(Number)));
+    let s = yrs.map(yy => { const a = x(Date.UTC(yy, 0, 1)), b = x(Date.UTC(yy + 1, 0, 1));
+      return (have.has(yy) ? '' : `<rect x="${a}" y="${T}" width="${b - a}" height="${H - T - B}" fill="var(--off)"/>`) +
+        `<line x1="${a}" x2="${a}" y1="${T}" y2="${H - B}" stroke="var(--rule)"/>` +
+        ((W < 560 && yy % 2) ? '' : `<text x="${(a + b) / 2}" y="${H - 6}" text-anchor="middle">${W < 560 ? "'" + String(yy).slice(2) : yy}</text>`); }).join('');
+    const gapYears = yrs.filter(yy => !have.has(yy));
+    // label the longest run of years without hub data
+    let run = [], best = [];
+    yrs.forEach(yy => { if (!have.has(yy)) { run.push(yy); if (run.length > best.length) best = [...run]; } else run = []; });
+    if (best.length >= 2) { const a = x(Date.UTC(best[0], 0, 1)), b = x(Date.UTC(best.at(-1) + 1, 0, 1)); s += `<text x="${(a + b) / 2}" y="${H - B - 8}" text-anchor="middle" dy="0">${W < 560 ? 'not extracted' : 'hub data not extracted yet'}</text>`; }
+    // tariff-basis shading
+    live.forEach(h => { const S = D.series[h.code]; let a = null;
+      S.fbasis.forEach((b, i) => { const rep = b != null && /reported|median/.test(D.freight_bases[b]);
+        if (rep && a == null) a = i; if ((!rep || i === N - 1) && a != null) { s += `<rect x="${x(tms[a])}" y="${T}" width="${Math.max(2, x(tms[i - 1]) - x(tms[a]))}" height="4" fill="var(--mag)" opacity=".6"/>`; a = null; } }); });
+    s += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink)" stroke-width="1"/>`;
+    const tick = M > 10 ? 10 : 5;
+    for (let v = -Math.floor(M / tick) * tick; v <= M; v += tick) s += `<text x="${L - 6}" y="${y(v) + 4}" text-anchor="end">${v > 0 ? '+' : ''}${v}</text>`;
+    live.forEach(h => { const v = series(h.code, st.mode, st.sm); let d = '';
+      v.forEach((q, i) => { if (q == null) return; const brk = i === 0 || v[i - 1] == null || tms[i] - tms[i - 1] > 20 * 864e5; d += (brk ? 'M' : 'L') + x(tms[i]).toFixed(1) + ',' + y(q).toFixed(1); });
+      s += `<path d="${d}" fill="none" stroke="var(${h.col})" stroke-width="1.4"/>`; });
+    s += `<text x="${L + 4}" y="${T + 12}" text-anchor="start">¢/bu above Chicago less freight</text>`;
+    live.forEach((h, i) => { s += `<text x="${W - R - 4}" y="${T + 12 + i * 16}" text-anchor="end" style="fill:var(${h.col});font-weight:600">${h.name}</text>`; });
+    s += `<line id="cur" y1="${T}" y2="${H - B}" stroke="var(--mag)" stroke-width="2"/>`;
+    tl.innerHTML = `<svg>${s}</svg>`; cursorEl = tl.querySelector('#cur'); drawCursor();
+  };
+  function drawCursor() { if (!cursorEl) return; const X = tlx(tms[st.i]); cursorEl.setAttribute('x1', X); cursorEl.setAttribute('x2', X); }
+  const ro = new ResizeObserver(drawTl); ro.observe(tl);
+  const pick = e => { const r = tl.getBoundingClientRect(), t = y0 + (e.clientX - r.left - 40) / (r.width - 48) * (y1 - y0);
+    let best = 0, bd = Infinity; for (let i = 0; i < N; i++) { const dd = Math.abs(tms[i] - t); if (dd < bd) { bd = dd; best = i; } } setI(best); };
+  let drag = false;
+  tl.addEventListener('pointerdown', e => { drag = true; tl.setPointerCapture(e.pointerId); stop(); pick(e); });
+  tl.addEventListener('pointermove', e => { if (drag) pick(e); });
+  tl.addEventListener('pointerup', () => { drag = false; });
+  tl.addEventListener('keydown', e => { const k = { ArrowLeft: -1, ArrowRight: 1, PageDown: -20, PageUp: 20 }[e.key]; if (k) { e.preventDefault(); stop(); setI(st.i + k); } });
+
+  // ---------- controls ----------
+  const stop = () => { st.playing = false; $('play').textContent = 'Play'; };
+  $('play').onclick = () => { st.playing = !st.playing; $('play').textContent = st.playing ? 'Pause' : 'Play'; if (st.playing && st.i >= N - 1) setI(0); };
+  document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => { st.mode = b.dataset.mode; document.querySelectorAll('[data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
+  document.querySelectorAll('[data-sm]').forEach(b => b.onclick = () => { st.sm = +b.dataset.sm; document.querySelectorAll('[data-sm]').forEach(x => x.setAttribute('aria-pressed', x === b)); drawTl(); readout(); });
+  $('speed').oninput = e => { st.speed = +e.target.value; };
+  $('exag').oninput = e => { st.exag = +e.target.value; dirty = true; };
+  const jumps = [['Chicago May 1893 run-up', '1893-04-12'], ['Leiter squeeze, May 1898', '1898-05-09'], ['Early 1889', '1889-03-08'], ['Spring 1891', '1891-05-20'], ['Early 1886', '1886-02-04'], ['Panic summer 1893', '1893-07-26'], ['Late 1894', '1894-11-15']]
+    .filter(([, d]) => D.dates.includes(d));
+  $('jumps').innerHTML = jumps.map(([t, d]) => `<button class="jump" type="button" data-d="${d}">${t}</button>`).join('');
+  $('jumps').onclick = e => { const d = e.target.dataset?.d; if (d) { stop(); setI(D.dates.indexOf(d)); } };
+
+  // ---------- loop ----------
+  let dirty = true, acc = 0, last = performance.now();
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const v3 = new THREE.Vector3();
+  const resize = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
+  const ro2 = new ResizeObserver(resize); ro2.observe(stage);
+  const frame = now => {
+    const dt = Math.min(.1, (now - last) / 1000); last = now;
+    if (st.playing) { acc += dt * st.speed; while (acc >= 1) { acc -= 1; if (st.i < N - 1) setI(st.i + 1); else { stop(); break; } } }
+    const tg = target(); let moved = false;
+    live.forEach(h => { const t = tg[h.code];
+      if (t == null) { if (cur[h.code] != null) { cur[h.code] = null; moved = true; } return; }
+      const c = cur[h.code] == null ? 0 : cur[h.code], n = reduce ? t : c + (t - c) * Math.min(1, dt * 9);
+      if (Math.abs(n - (cur[h.code] ?? NaN)) > 1e-3 || cur[h.code] == null) { cur[h.code] = Math.abs(n - t) < 1e-3 ? t : n; moved = true; } });
+    if (moved || dirty) { uni.uScale.value = Math.max(6, p98() * .8); rebuild(); dirty = false; }
+    controls.update();
+    renderer.render(scene, camera);
+    const w = stage.clientWidth, h = stage.clientHeight;
+    points.forEach(p => { v3.set(p.x, p.y + 1.6, p.z).project(camera);
+      const vis = v3.z < 1 && Math.abs(v3.x) < 1.1 && Math.abs(v3.y) < 1.1; p.el.hidden = !vis;
+      if (!vis) return; p.el.style.transform = `translate(${(v3.x + 1) / 2 * w}px,${(1 - v3.y) / 2 * h}px) translate(-50%,-100%)`;
+      const txt = p.datum ? [p.name, 'sea level'] : p.has_data ? [p.name, cur[p.code] == null ? 'no quote' : sgn(cur[p.code])] : [p.name + ', no data yet'];
+      if (p.el.dataset.t !== txt.join('|')) { p.el.dataset.t = txt.join('|'); p.el.textContent = '';
+        const a = document.createElement('div'); a.textContent = txt[0]; p.el.append(a);
+        if (txt[1]) { const b = document.createElement('b'); b.textContent = txt[1]; p.el.append(b); } } });
+    routes.forEach(r => { const S = D.series[r.p.code], f = S.freight[st.i];
+      const mid = r.line.geometry.attributes.position; const k = Math.floor(r.n * .45);
+      v3.set(mid.getX(k), mid.getY(k) + 1, mid.getZ(k)).project(camera);
+      r.el.hidden = f == null || v3.z > 1 || Math.hypot(r.p.x - datum.x, r.p.z - datum.z) < 14; if (r.el.hidden) return;
+      r.el.style.transform = `translate(${(v3.x + 1) / 2 * w}px,${(1 - v3.y) / 2 * h}px) translate(-50%,-100%)`;
+      r.el.textContent = `freight ${f.toFixed(1)}¢/bu`; });
+    requestAnimationFrame(frame);
+  };
+  const theme = () => { paintMap(); setColours(); points.forEach(p => p.mesh.material.color.set(p.datum || p.has_data ? resolve('--ink') : resolve('--soft'))); routes.forEach(r => r.line.material.color.set(resolve('--mag'))); };
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', theme);
+  new MutationObserver(theme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  document.fonts?.ready.then(paintMap);
+  const i0 = D.dates.findIndex(d => d >= '1894-11-15');
+  setI(i0 >= 0 ? i0 : 0);
+  requestAnimationFrame(frame);
+}
+}
+</script>

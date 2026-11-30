@@ -1,0 +1,151 @@
+n,file,month,row,col,column,hand,read_by_eye
+0,dlth_1895.txt,1895-01,10,1,cash|No. 1 Hard|close,61,61
+1,dlth_1895.txt,1895-01,11,4,cash|No. 1 Northern|close,59½,59½
+2,dlth_1895.txt,1895-01,15,6,future|No. 1 Northern|May|open,62⅜,62⅜
+3,dlth_1895.txt,1895-01,16,4,cash|No. 1 Northern|close,60⅛,60⅛
+4,dlth_1895.txt,1895-01,20,2,future|No. 1 Hard|Jan.|close,61½,61½
+5,dlth_1895.txt,1895-01,23,10,future|No. 1 Northern|July|close,62⅞,62⅞
+6,dlth_1895.txt,1895-01,27,8,future|No. 1 Northern|May|low,59⅛,59⅛
+7,dlth_1895.txt,1895-01,30,1,cash|No. 1 Hard|close,57,57
+8,dlth_1895.txt,1895-01,31,2,future|No. 1 Hard|Jan.|close,57½,57½
+9,dlth_1895.txt,1895-01,31,10,future|No. 1 Northern|July|close,58⅜,58⅜
+10,dlth_1895.txt,1895-02,8,2,future|No. 1 Hard|Feb.|close,57⅜,57⅜
+11,dlth_1895.txt,1895-02,10,7,future|No. 1 Northern|May|high,57¼,57¼
+12,dlth_1895.txt,1895-02,14,2,future|No. 1 Hard|Feb.|close,58,58
+13,dlth_1895.txt,1895-02,14,9,future|No. 1 Northern|May|close,58,58
+14,dlth_1895.txt,1895-02,15,8,future|No. 1 Northern|May|low,57⅞,57⅞
+15,dlth_1895.txt,1895-02,15,9,future|No. 1 Northern|May|close,58⅛,58⅛
+16,dlth_1895.txt,1895-02,15,10,future|No. 1 Northern|July|close,59,59
+17,dlth_1895.txt,1895-02,19,11,future|No. 1 Northern|Feb.|close,56⅝,56⅝
+18,dlth_1895.txt,1895-02,22,2,future|No. 1 Hard|Feb.|close,57⅝,57⅝
+19,dlth_1895.txt,1895-02,22,10,future|No. 1 Northern|July|close,58½,58½
+20,dlth_1895.txt,1895-02,22,11,future|No. 1 Northern|Feb.|close,56⅛,56⅛
+21,dlth_1895.txt,1895-02,23,8,future|No. 1 Northern|May|low,57⅜,57⅜
+22,dlth_1895.txt,1895-02,23,10,future|No. 1 Northern|July|close,58¼,58¼
+23,dlth_1895.txt,1895-02,30,2,future|No. 1 Hard|Feb.|close,59,59
+24,dlth_1895.txt,1895-03,8,8,future|No. 1 Northern|May|low,59,59
+25,dlth_1895.txt,1895-03,14,9,future|No. 1 Northern|May|close,59¾,59¾
+26,dlth_1895.txt,1895-03,27,1,cash|No. 1 Hard|close,60½,60½
+27,dlth_1895.txt,1895-03,28,1,cash|No. 1 Hard|close,61,61
+28,dlth_1895.txt,1895-03,32,10,future|No. 1 Northern|July|close,61⅞,61⅞
+29,dlth_1895.txt,1895-04,11,6,future|No. 1 Northern|May|open,60½,60½
+30,dlth_1895.txt,1895-04,12,7,future|No. 1 Northern|May|high,60⅝-60¾,60⅝-60¾
+31,dlth_1895.txt,1895-04,22,2,future|No. 1 Hard|April|close,62⅛,62⅛
+32,dlth_1895.txt,1895-04,23,4,cash|No. 1 Northern|close,62,62
+33,dlth_1895.txt,1895-04,25,10,future|No. 1 Northern|July|close,63¾,63¾
+34,dlth_1895.txt,1895-04,26,2,future|No. 1 Hard|April|close,65,65
+35,dlth_1895.txt,1895-04,26,6,future|No. 1 Northern|May|open,63⅜,63⅜
+36,dlth_1895.txt,1895-04,27,9,future|No. 1 Northern|May|close,65¾,65¾
+37,dlth_1895.txt,1895-04,29,9,future|No. 1 Northern|May|close,64¼,64¼
+38,dlth_1895.txt,1895-04,30,11,future|No. 1 Northern|Sept.|close,63⅞,63⅞
+39,dlth_1895.txt,1895-04,34,9,future|No. 1 Northern|May|close,66¼,66¼
+40,dlth_1895.txt,1895-05,9,8,future|No. 1 Northern|July|low,67⅝,67⅝
+41,dlth_1895.txt,1895-05,11,1,cash|No. 1 Hard|close,68½,68½
+42,dlth_1895.txt,1895-05,12,1,cash|No. 1 Hard|close,67⅞,67⅞
+43,dlth_1895.txt,1895-05,12,9,future|No. 1 Northern|July|close,67⅞,67⅞
+44,dlth_1895.txt,1895-05,17,10,future|No. 1 Northern|May|close,65¾,65¾
+45,dlth_1895.txt,1895-05,18,1,cash|No. 1 Hard|close,67¾,67¾
+46,dlth_1895.txt,1895-05,18,8,future|No. 1 Northern|July|low,66,66
+47,dlth_1895.txt,1895-05,29,11,future|No. 1 Northern|Sept.|close,76½,76½
+48,dlth_1895.txt,1895-05,30,4,cash|No. 1 Northern|close,80,80
+49,dlth_1895.txt,1895-06,9,7,future|No. 1 Northern|July|high,79⅞,79⅞
+50,dlth_1895.txt,1895-06,13,9,future|No. 1 Northern|July|close,80½,80½
+51,dlth_1895.txt,1895-06,18,2,future|No. 1 Hard|June|close,79½,79½
+52,dlth_1895.txt,1895-06,21,2,future|No. 1 Hard|June|close,77,77
+53,dlth_1895.txt,1895-06,23,9,future|No. 1 Northern|July|close,76⅝,76⅝
+54,dlth_1895.txt,1895-06,25,9,future|No. 1 Northern|July|close,74⅛,74⅛
+55,dlth_1895.txt,1895-06,32,2,future|No. 1 Hard|June|close,73⅛,73⅛
+56,dlth_1895.txt,1895-07,11,10,future|No. 1 Northern|July|close,71⅞,71⅞
+57,dlth_1895.txt,1895-07,12,2,future|No. 1 Hard|July|close,71⅝,71⅝
+58,dlth_1895.txt,1895-07,14,4,cash|No. 1 Northern|close,68,68
+59,dlth_1895.txt,1895-07,19,10,future|No. 1 Northern|July|close,67¾,67¾
+60,dlth_1895.txt,1895-07,21,1,cash|No. 1 Hard|close,69¼,69¼
+61,dlth_1895.txt,1895-07,28,9,future|No. 1 Northern|Sept.|close,70½,70½
+62,dlth_1895.txt,1895-07,32,11,future|No. 1 Northern|Dec.|close,72⅛,72⅛
+63,dlth_1895.txt,1895-08,9,1,cash|No. 1 Hard|close,70,70
+64,dlth_1895.txt,1895-08,11,11,future|No. 1 Northern|Dec.|close,67¾,67¾
+65,dlth_1895.txt,1895-08,12,10,future|No. 1 Northern|Aug.|close,68⅞,68⅞
+66,dlth_1895.txt,1895-08,12,11,future|No. 1 Northern|Dec.|close,68¼,68¼
+67,dlth_1895.txt,1895-08,17,2,future|No. 1 Hard|Aug.|close,69¼,69¼
+68,dlth_1895.txt,1895-08,18,10,future|No. 1 Northern|Aug.|close,66¾,66¾
+69,dlth_1895.txt,1895-08,30,9,future|No. 1 Northern|Sept.|close,59⅜,59⅜
+70,dlth_1895.txt,1895-08,34,9,future|No. 1 Northern|Sept.|close,60,60
+71,dlth_1895.txt,1895-09,15,9,future|No. 1 Northern|Dec.|close,57,57
+72,dlth_1895.txt,1895-09,20,11,future|No. 1 Northern|May|close,60¾,60¾
+73,dlth_1895.txt,1895-09,27,10,future|No. 1 Northern|Sept.|close,56⅜,56⅜
+74,dlth_1895.txt,1895-10,9,11,future|No. 1 Northern|May|close,62⅞,62⅞
+75,dlth_1895.txt,1895-10,10,4,cash|No. 1 Northern|close,57⅜,57⅜
+76,dlth_1895.txt,1895-10,11,9,future|No. 1 Northern|Dec.|close,57,57
+77,dlth_1895.txt,1895-10,17,9,future|No. 1 Northern|Dec.|close,57¼,57¼
+78,dlth_1895.txt,1895-10,20,10,future|No. 1 Northern|Oct.|close,57,57
+79,dlth_1895.txt,1895-10,21,9,future|No. 1 Northern|Dec.|close,57,57
+80,dlth_1895.txt,1895-10,22,1,cash|No. 1 Hard|close,58¾,58¾
+81,dlth_1895.txt,1895-10,25,10,future|No. 1 Northern|Oct.|close,56⅞,56⅞
+82,dlth_1895.txt,1895-10,31,1,cash|No. 1 Hard|close,58½,58½
+83,dlth_1895.txt,1895-10,33,4,cash|No. 1 Northern|close,56,56
+84,dlth_1895.txt,1895-10,33,11,future|No. 1 Northern|May|close,60,60
+85,dlth_1895.txt,1895-10,34,11,future|No. 1 Northern|May|close,60¾,60¾
+86,dlth_1895.txt,1895-11,22,11,future|No. 1 Northern|May|close,58¾,58¾
+87,dlth_1895.txt,1895-11,31,10,future|No. 1 Northern|Nov.|close,54,54
+88,dlth_1895.txt,1895-12,23,2,future|No. 1 Hard|Dec.|close,53¾,53¾
+89,dlth_1895.txt,1895-12,31,2,future|No. 1 Hard|Dec.|close,54½,54½
+90,dlth_closes_1892_1894.txt,1892-01,4,May,close May (pdf 104),92¼,92¼
+91,dlth_closes_1892_1894.txt,1892-01,20,May,close May (pdf 104),91,91
+92,dlth_closes_1892_1894.txt,1892-02,11,May,close May (pdf 105),88,88
+93,dlth_closes_1892_1894.txt,1892-02,24,May,close May (pdf 105),91B,91B
+94,dlth_closes_1892_1894.txt,1892-03,3,March,close March (pdf 106),84,84
+95,dlth_closes_1892_1894.txt,1892-03,16,March,close March (pdf 106),81⅝,81⅝
+96,dlth_closes_1892_1894.txt,1892-04,23,July,close July (pdf 107),83¼,83¼
+97,dlth_closes_1892_1894.txt,1892-05,13,May,close May (pdf 108),82½,82½
+98,dlth_closes_1892_1894.txt,1892-05,17,July,close July (pdf 108),82⅝,82⅝
+99,dlth_closes_1892_1894.txt,1892-05,24,May,close May (pdf 108),83¾S,83¾S
+100,dlth_closes_1892_1894.txt,1892-05,25,May,close May (pdf 108),83½,83½
+101,dlth_closes_1892_1894.txt,1892-06,25,July,close July (pdf 109),79¼B,79¼B
+102,dlth_closes_1892_1894.txt,1892-07,26,Dec.,close Dec. (pdf 110),80,80
+103,dlth_closes_1892_1894.txt,1892-08,4,Sept.,close Sept. (pdf 111),79,79
+104,dlth_closes_1892_1894.txt,1892-08,13,Dec.,close Dec. (pdf 111),80,80
+105,dlth_closes_1892_1894.txt,1892-09,1,Sept.,close Sept. (pdf 112),74¾,74¾
+106,dlth_closes_1892_1894.txt,1892-10,3,Dec.,close Dec. (pdf 113),72⅝B,72⅝B
+107,dlth_closes_1892_1894.txt,1892-10,7,Dec.,close Dec. (pdf 113),75,75
+108,dlth_closes_1892_1894.txt,1892-10,14,Dec.,close Dec. (pdf 113),72⅝,72⅝
+109,dlth_closes_1892_1894.txt,1892-10,19,May,close May (pdf 113),77¼,77¼
+110,dlth_closes_1892_1894.txt,1892-12,8,May,close May (pdf 115),74½S,74½S
+111,dlth_closes_1892_1894.txt,1892-12,16,Dec.,close Dec. (pdf 115),65⅜,65⅜
+112,dlth_closes_1892_1894.txt,1892-12,19,Dec.,close Dec. (pdf 115),65,65
+113,dlth_closes_1892_1894.txt,1893-03,1,July,close July (pdf 305),72¼B,72¼B
+114,dlth_closes_1892_1894.txt,1893-03,21,May,close May (pdf 305),66½B,66½B
+115,dlth_closes_1892_1894.txt,1893-04,5,July,close July (pdf 306),71⅜B,71⅜B
+116,dlth_closes_1892_1894.txt,1893-04,11,May,close May (pdf 306),68½A,68½A
+117,dlth_closes_1892_1894.txt,1893-04,25,May,close May (pdf 306),65½B,65½B
+118,dlth_closes_1892_1894.txt,1893-05,20,July,close July (pdf 307),70B,70B
+119,dlth_closes_1892_1894.txt,1893-05,22,July,close July (pdf 307),70B,70B
+120,dlth_closes_1892_1894.txt,1893-06,3,July,close July (pdf 308),66B,66B
+121,dlth_closes_1892_1894.txt,1893-07,7,July,close July (pdf 309),63⅛,63⅛
+122,dlth_closes_1892_1894.txt,1893-07,29,Dec.,close Dec. (pdf 309),67A,67A
+123,dlth_closes_1892_1894.txt,1893-08,8,Dec.,close Dec. (pdf 310),64¾A,64¾A
+124,dlth_closes_1892_1894.txt,1893-08,16,Sept.,close Sept. (pdf 310),59¼,59¼
+125,dlth_closes_1892_1894.txt,1893-10,7,Dec.,close Dec. (pdf 312),63½B,63½B
+126,dlth_closes_1892_1894.txt,1893-10,13,May,close May (pdf 312),69B,69B
+127,dlth_closes_1892_1894.txt,1893-10,20,Oct.,close Oct. (pdf 312),61,61
+128,dlth_closes_1892_1894.txt,1893-12,1,May,close May (pdf 314),65⅛,65⅛
+129,dlth_closes_1892_1894.txt,1893-12,7,May,close May (pdf 314),66B,66B
+130,dlth_closes_1892_1894.txt,1894-03,28,May,close May (pdf 317),62B,62B
+131,dlth_closes_1892_1894.txt,1894-04,16,July,close July (pdf 318),63½B,63½B
+132,dlth_closes_1892_1894.txt,1894-04,20,July,close July (pdf 318),62⅜-62½,62⅜-62½
+133,dlth_closes_1892_1894.txt,1894-05,4,July,close July (pdf 319),62¼B,62¼B
+134,dlth_closes_1892_1894.txt,1894-05,15,Sept.,close Sept. (pdf 319),58B,58B
+135,dlth_closes_1892_1894.txt,1894-05,17,Sept.,close Sept. (pdf 319),57⅛A,57⅛A
+136,dlth_closes_1892_1894.txt,1894-05,18,Sept.,close Sept. (pdf 319),57⅛A,57⅛A
+137,dlth_closes_1892_1894.txt,1894-05,29,Sept.,close Sept. (pdf 319),57⅛B,57⅛B
+138,dlth_closes_1892_1894.txt,1894-06,1,July,close July (pdf 320),57⅛A,57⅛A
+139,dlth_closes_1892_1894.txt,1894-06,13,July,close July (pdf 320),61⅝B,61⅝B
+140,dlth_closes_1892_1894.txt,1894-06,22,Sept.,close Sept. (pdf 320),61⅜B,61⅜B
+141,dlth_closes_1892_1894.txt,1894-07,17,Dec.,close Dec. (pdf 321),59¾,59¾
+142,dlth_closes_1892_1894.txt,1894-07,24,Dec.,close Dec. (pdf 321),55⅜A,55⅜A
+143,dlth_closes_1892_1894.txt,1894-07,31,Dec.,close Dec. (pdf 321),55¼A,55¼A
+144,dlth_closes_1892_1894.txt,1894-08,6,Dec.,close Dec. (pdf 322),56¾B,56¾B
+145,dlth_closes_1892_1894.txt,1894-09,11,Dec.,close Dec. (pdf 323),57B,57B
+146,dlth_closes_1892_1894.txt,1894-09,12,May,close May (pdf 323),61¼,61¼
+147,dlth_closes_1892_1894.txt,1894-11,2,May,close May (pdf 325),59¾,59¾
+148,dlth_closes_1892_1894.txt,1894-11,22,May,close May (pdf 325),60⅞A,60⅞A
+149,dlth_closes_1892_1894.txt,1894-12,31,May,close May (pdf 326),62⅜,62⅜

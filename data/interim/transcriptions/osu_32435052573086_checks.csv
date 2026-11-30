@@ -1,0 +1,9 @@
+date,contract_label,pdf_page,row,check,detail,value,note
+1897-08-23,Dec.,98,34,range,low 93.625 high 99.0,93f-99,
+1897-08-24,Dec.,98,35,range,low 89.0 high 95.5,89-95h,
+1897-08-25,Dec.,98,36,range,low 83.375 high 93.25,83t-93q,kept as printed: low 83 3/8 is a misprint (Chicago Dec. low 92 1/2 that day) but 93 3/8 would exceed the high
+1897-08-27,Dec.,98,38,range,low 83.375 high 99.625,83t-99f,printed as read; range 16c
+1897-08-26,Dec.,98,37,jump,low 83.375 -> 93.125 -> 83.375,93e-95,"denominator printed like 3, read as 1/8"
+1897-08-25,Dec.,98,36,chicago,MILW - CBOT -6.44 vs median -1.06 for 1897-12,83t-93q,kept as printed: low 83 3/8 is a misprint (Chicago Dec. low 92 1/2 that day) but 93 3/8 would exceed the high
+1897-08-26,Dec.,98,37,chicago,MILW - CBOT -6.94 vs median -1.06 for 1897-12,93e-95,"denominator printed like 3, read as 1/8"
+1897-08-28,Dec.,98,39,chicago,MILW - CBOT -4.12 vs median -1.06 for 1897-12,87h-89r,

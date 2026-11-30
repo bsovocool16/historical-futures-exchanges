@@ -688,6 +688,12 @@ script (`layouts/make_mpls_1899_1900.py` writes `mpls_1899.json` and `mpls_1900.
     as "72½– 4½" and "67¼–9¼" are entered in full. Broken numerators read from context: 1900-09 rows 16/19 col 11,
     20/21 col 9, 22 col 8, and low-confidence cells 196, 291, 312. 1900-10 uses hand `grid_x`.
 
+## Milwaukee 1886, 1891, 1895, 1897
+
+Read by eye rather than with the glyph model (new typeface, stacked-fraction ranges, about 1,600 cells), with
+row-traced transcriptions, automatic calendar/range/jump/Chicago checks and a blind 120-cell spot check (119 of 120
+agree). Method, coverage, contract grade and the Buffalo-differential freight are in `docs/milwaukee.md`.
+
 ## Adding a volume
 
 1. Fetch the pages and write a layout file (copy `layouts/mpls_1892.json`). For a PDF, record the PDF page with
@@ -696,3 +702,7 @@ script (`layouts/make_mpls_1899_1900.py` writes `mpls_1899.json` and `mpls_1900.
    typeface but the checks show many misreads, label the old model's outliers and extend it with `augment_model.py`.
 3. Run `build_daily_record.py`, review every check, add overrides, repeat until 0 unresolved.
 4. Run `spot_check.py` and read the sample by eye. Record the result here.
+
+Where the classifier cannot be made to work (the Duluth reports' bold, touching type), read the table by eye
+instead: `scripts/hand/` builds the same daily_prices output and checks from a hand-read file, and
+`spot_check_hand.py` draws the sample. See `docs/duluth.md`.
