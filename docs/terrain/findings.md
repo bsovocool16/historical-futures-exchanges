@@ -35,5 +35,7 @@ Two markets 300 miles apart, with different freight routes, rising and falling t
 
 ## Next
 
+- **Minneapolis freight benchmark.** PR #16 (docs/grade_premium.md) finds that grade explains little. Minneapolis No. 1 Northern futures ran 1.75–2.6¢ under Duluth's, under identical Minnesota grades, which puts the effective Minneapolis–Chicago cost nearer 3–4.5¢ than the 7.5¢ tariff. That matches the ~2¢ same-grade cash gap above. A Duluth-route freight basis for the map needs the Minneapolis–Duluth rail rate, which I haven't found yet. The ICC 1902 volume (`cu31924092554231`, Tables CLVIII–CLX) quotes Northern Pacific country-station rates as "to St. Paul or Duluth" and "between St. Paul, Minneapolis, or Duluth": one rate to either. That suggests Duluth and the Twin Cities were common points for country wheat, which would make Duluth plus the lake, not the all-rail tariff, the relevant outlet.
+
 - St. Louis and Toledo No. 2 Red will join the winter layer. That gives a second and third same-grade test of the 4-week half-life, and shows whether the corners stayed confined to Chicago.
 - Milwaukee against Chicago No. 1 Northern from December 1897 is the cleanest spring pair (PR #13), but it needs a Milwaukee cash series.
