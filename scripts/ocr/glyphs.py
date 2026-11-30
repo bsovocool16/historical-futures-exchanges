@@ -38,6 +38,75 @@ INT_PITCH = None  # fixed digit advance (px): a cell that starts with a full-hei
 #                   within +/- PITCH_SLACK px of the nominal one
 INT_DIGITS = 2
 PITCH_SLACK = 3
+LINE_AT_CY = None  # LINE_H set: when fewer than two full-height pieces are found (broken type, where digits
+#                    fall apart into short pieces and the tall pieces are fraction halves), the text line is
+#                    centred on the row centre plus this offset instead of on the tall pieces
+LINE_TALL = 99  # LINE_AT_CY: pieces more than this many px taller than LINE_H (ink run together with the
+#                 neighbouring rows) do not place the line
+FRAC_DESC = None  # INT_PITCH: a number after a dash whose ink reaches this many px below the line and that is no
+#                   wider than FRAC_MAX_W is a fraction on its own (its denominator descends), not two digits
+PITCH_SPECKS = False  # with INT_PITCH: specks (<= 5 px) and thin slivers between the first and last
+#                       piece of the cell are kept as ink of the cut glyphs (faint fraction numerators
+#                       print as specks; MPLS 1897-98); slivers are dropped only near the window edge
+DOLLAR_GAP = None  # with INT_PITCH: a number whose first piece is a narrow full-height '1' (<= DOLLAR_W px)
+DOLLAR_W = 12      # followed by a gap of >= DOLLAR_GAP px (the decimal point, dropped as a speck) is a
+#                    price of $1 or more printed '1.05'; the '1' is its own glyph and the pitch cut starts
+#                    after the point (MPLS 1897-98); what follows must be at least INT_DIGITS digits
+#                    wide. 1898 prints '100 3/4' with no point, so its layout sets a small gap
+INT_SPLIT_GAP = None  # with INT_PITCH: also split a number where its ink has a gap at least this wide; a
+#                       full-height piece no wider than INT_PITCH before such a gap is one glyph (the dollar
+#                       figure of '1 30', set apart by a space; MPLS 1888)
+INT_RUNS = ()  # with INT_PITCH: columns holding whole numbers (receipts '107,730'), which are split at their
+#                commas and each run of figures cut into round(width / INT_PITCH) equal slots (MPLS 1888)
+CELL_COLUMN = None  # column name of the cell being segmented (set by extract_glyphs.py)
+
+
+def _is_comma(c, line, comps):
+    """A small narrow piece in the lower part of the line that no other piece
+    overlaps in x (the bottom piece of a broken figure has its top above it)."""
+    lh = line[1] - line[0]
+    return (c["x1"] - c["x0"] <= 8 and c["y1"] - c["y0"] <= 10 and c["y0"] >= line[0] + 0.55 * lh
+            and not any(d is not c and d["x0"] <= c["x1"] and d["x1"] >= c["x0"] for d in comps))
+
+
+def _int_runs(lab, seg, line):
+    """Plan for a whole number in fixed-pitch broken type: commas are glyphs of
+    their own; the figures between them are cut into slots of INT_PITCH, the
+    last ending at the run's ink (right-aligned figures), each cut moved to
+    the least-inked column within +/- PITCH_SLACK."""
+    plan, run = [], []
+    parts = []
+    for c in sorted(seg, key=lambda c: c["x0"]):
+        if _is_comma(c, line, seg):
+            parts.append(run)
+            parts.append(c)
+            run = []
+        else:
+            run.append(c)
+    parts.append(run)
+    for p in parts:
+        if isinstance(p, dict):
+            plan.append(("ids", [p["id"]]))
+            continue
+        if not p:
+            continue
+        ids = [c["id"] for c in p]
+        m = np.isin(lab, ids)
+        x0 = min(c["x0"] for c in p)
+        x1 = max(c["x1"] for c in p)
+        n = max(1, int(round((x1 - x0 + 3) / INT_PITCH)))
+        if n > 4:
+            return None
+        prof = m[max(line[0] - 2, 0):line[1] + 3].sum(0)
+        start = x1 + 1 - n * INT_PITCH  # figures are set right-aligned: the last slot ends at the ink
+        cuts = [x0]
+        for k in range(1, n):
+            nom = int(round(start + k * INT_PITCH))
+            lo, hi = max(nom - PITCH_SLACK, x0 + 1), min(nom + PITCH_SLACK + 1, x1)
+            cuts.append(min(range(lo, hi), key=lambda x: (prof[x], abs(x - nom))) if hi > lo else nom)
+        cuts.append(x1 + 1)
+        plan += [("cut", m, a, b) for a, b in zip(cuts[:-1], cuts[1:])]
+    return plan
 
 
 def _box(lab, ids):
@@ -59,11 +128,12 @@ def _pitch_cell(lab, comps, line):
 
     def is_dash(c):
         h, w = c["y1"] - c["y0"], c["x1"] - c["x0"]
-        return h <= 6 and w >= 1.4 * h and w >= 5 and line[0] + 0.4 * lh <= (c["y0"] + c["y1"]) / 2 <= line[0] + 0.75 * lh
+        return h <= 6 and w >= 1.4 * h and w >= (6 if PITCH_SPECKS else 5) and line[0] + 0.4 * lh <= (c["y0"] + c["y1"]) / 2 <= line[0] + 0.75 * lh
 
     W = lab.shape[1]
     # leave out slivers of column rules and ink cut by the window edge
-    comps = sorted((c for c in comps if not (c["x1"] - c["x0"] <= 3 and c["y1"] - c["y0"] >= 6)
+    comps = sorted((c for c in comps if not (c["x1"] - c["x0"] <= 3 and c["y1"] - c["y0"] >= 6
+                                             and (not PITCH_SPECKS or c["x0"] <= 6 or c["x1"] >= W - 6))
                     and not ((c["x0"] <= 1 or c["x1"] >= W - 1) and c["x1"] - c["x0"] <= 6)), key=lambda c: c["x0"])
     if not comps:
         return None
@@ -76,28 +146,54 @@ def _pitch_cell(lab, comps, line):
     allm = np.isin(lab, [c["id"] for c in comps])
     if not starts_full(allm, comps[0]["x0"]):
         return None
-    segs, cur = [], []
+    segs, cur, gapped = [], [], set()  # gapped: indices of segments that follow a wide gap ("1 30")
+    plan = []  # ("ids", ids) for a whole component, or ("cut", mask, a, b) for pixels in [a, b)
+    if INT_RUNS and CELL_COLUMN in INT_RUNS:  # a whole number such as receipts '107,730'
+        plan = _int_runs(lab, comps, line)
+        if plan is None:
+            return None
+        comps = []
     for c in comps:
         if is_dash(c):
             segs.append(cur)
             segs.append([c])
             cur = []
+        elif INT_SPLIT_GAP and cur and c["x0"] - max(d["x1"] for d in cur) >= INT_SPLIT_GAP:
+            segs.append(cur)
+            cur = [c]
+            gapped.add(len(segs))
         else:
             cur.append(c)
     segs.append(cur)
-    plan = []  # ("ids", ids) for a whole component, or ("cut", mask, a, b) for pixels in [a, b)
     for si, seg in enumerate(segs):
         if not seg:
             continue
         if len(seg) == 1 and is_dash(seg[0]):
             plan.append(("ids", [seg[0]["id"]]))
             continue
+        if (DOLLAR_GAP and len(seg) > 1 and seg[0]["x1"] - seg[0]["x0"] <= DOLLAR_W
+                and seg[1]["x0"] - seg[0]["x1"] >= DOLLAR_GAP
+                and max(c["x1"] for c in seg[1:]) - seg[1]["x0"] >= INT_DIGITS * INT_PITCH - 4
+                and starts_full(np.isin(lab, [seg[0]["id"]]), seg[0]["x0"])):
+            plan.append(("ids", [seg[0]["id"]]))
+            seg = seg[1:]
+            dollar = True
+        else:
+            dollar = False
         ids = [c["id"] for c in seg]
         m = np.isin(lab, ids)
         x0 = min(c["x0"] for c in seg)
         x1 = max(c["x1"] for c in seg)
         sf = starts_full(m, x0)
-        if sf and x1 - x0 >= INT_DIGITS * INT_PITCH - (4 if si == 0 else 1):
+        if FRAC_DESC is not None and si > 0 and x1 - x0 <= (FRAC_MAX_W or 32) \
+                and max(c["y1"] for c in seg) >= line[1] + FRAC_DESC:
+            sf = False
+        if (INT_SPLIT_GAP and sf and x1 - x0 <= INT_PITCH and si + 1 < len(segs) and segs[si + 1]
+                and not (len(segs[si + 1]) == 1 and is_dash(segs[si + 1][0]))):
+            plan.append(("ids", ids))  # '1' of '1 30'
+            continue
+        if sf and (x1 - x0 >= INT_DIGITS * INT_PITCH - (4 if si == 0 or dollar else 1)
+                   or (si in gapped and x1 - x0 >= INT_PITCH + 8)):  # '11' after '1 ': ones are narrow
             prof = m[max(line[0] - 2, 0):line[1] + 3].sum(0)
             cuts = [x0]
             for k in range(1, INT_DIGITS + 1):
@@ -167,6 +263,7 @@ def segment(win, cy, half_pitch=14.5):
 
     Returns (glyphs, labels, line) where line = (top, bottom) of the row's
     full-height digits, or None when the cell holds no digit-sized ink."""
+    cy0 = cy
     comps, lab = components(win)
     comps = [c for c in comps if not _is_rule(c)]
     tall = [c for c in comps if DIGIT_H[0] <= c["y1"] - c["y0"] <= DIGIT_H[1] and abs(c["cy"] - cy) < half_pitch]
@@ -176,6 +273,14 @@ def segment(win, cy, half_pitch=14.5):
         line = (bot - LINE_H, bot) if LINE_H else (int(np.median([c["y0"] for c in tall])), bot)
     else:
         line = None
+    if LINE_AT_CY is not None and LINE_H and any(c["y1"] - c["y0"] >= 8 and abs(c["cy"] - cy0) < half_pitch for c in comps):
+        full = [c for c in comps if LINE_H - 4 <= c["y1"] - c["y0"] <= LINE_H + LINE_TALL and abs(c["cy"] - cy0) < half_pitch]
+        if len(full) >= 2:
+            bot = int(np.median([c["y1"] for c in full]))
+        else:
+            bot = int(round(cy0 + LINE_AT_CY + LINE_H / 2))
+        line = (bot - LINE_H, bot)
+        cy = bot - LINE_H / 2
     mine = [c for c in comps if abs(c["cy"] - cy) < half_pitch]
     big = [c for c in mine if not _is_dot(c)]
     small = [c for c in mine if _is_dot(c)]
@@ -186,7 +291,15 @@ def segment(win, cy, half_pitch=14.5):
     mid = (line[0] + line[1]) / 2 if line else cy
     groups = []
     if INT_PITCH and line:
-        pitched = _pitch_cell(lab, big, line)
+        whole = INT_RUNS and CELL_COLUMN in INT_RUNS  # commas and specks of broken figures count too
+        pc = big
+        if PITCH_SPECKS and not whole:
+            solid = [c for c in big if not _is_dot(c)]
+            if solid:
+                lo, hi = min(c["x0"] for c in solid), max(c["x1"] for c in solid)
+                have = {c["id"] for c in big}
+                pc = big + [c for c in small if c["id"] not in have and c["x0"] >= lo and c["x1"] <= hi]
+        pitched = _pitch_cell(lab, sorted(mine, key=lambda c: c["x0"]) if whole else pc, line)
         if pitched is not None:
             return pitched, lab, line
     def dash(g):

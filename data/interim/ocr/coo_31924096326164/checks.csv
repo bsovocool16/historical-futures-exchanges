@@ -1,0 +1,80 @@
+month,date,column,check,detail,row,col,resolution
+1895-03,1895-03-22,future|No. 1 Northern|May.|low,range,low 57.75 / high 57.5 read from '573/4-1/2',23,5,printed as a descending range 57 3/4-1/2; kept as printed
+1895-04,1895-04-02,future|No. 1 Northern|May.|high,range,low 58.75 / high 58.5 read from '583/4-1/2',6,4,printed as a descending range 58 3/4-1/2; kept as printed
+1895-04,1895-04-09,future|No. 1 Northern|May.|open,range,low 58.75 / high 58.5 read from '583/4-1/2',12,3,printed as a descending range 58 3/4-1/2 (open); kept as printed
+1895-08,1895-08-17,future|No. 1 Northern|Dec.|close,range,low 63.625 / high 63.25 read from '635/8-1/4',19,7,printed as a descending range 63 5/8-1/4; kept as printed
+1895-05,1895-05-25,wheat|No. 1 Northern|future|1895-07|July.,price_jump,80.5 -> 76.25 -> 81.5,26,3,printed 76 1/4 (clear); kept as printed
+1895-07,1895-07-30,wheat|No. 1 Northern|future|1895-09|September.,price_jump,62.25 -> 67.0 -> 63.875,29,5,Sept. low printed 67-67 1/8 (clear); kept as printed
+1895-07,1895-07-30,wheat|No. 1 Northern|future|1895-09|September.,price_jump,62.875 -> 67.125 -> 64.0,29,5,Sept. low printed 67-67 1/8 (clear); kept as printed
+1895-07,1895-07-29,wheat|No. 1 Northern|future|1895-12|Dec.,price_jump,65.625 -> 69.75 -> 65.375,28,7,Dec. close printed 69 3/4-7/8 (clear); kept as printed
+1895-07,1895-07-29,wheat|No. 1 Northern|future|1895-12|Dec.,price_jump,65.75 -> 69.875 -> 65.5,28,7,Dec. close printed 69 3/4-7/8 (clear); kept as printed
+1895-01,1895-01-11,May. No. 1 Northern,ohlc,close 59.75 outside low 59.875 / high 60.25,16,6,close printed 59 3/4 below low 59 7/8 (both checked by eye); kept as printed
+1895-02,1895-02-05,May. No. 1 Northern,ohlc,close 55.625 outside low 54.875 / high 55.5,8,6,close printed 55 5/8 above high 55 1/2; kept as printed
+1895-04,1895-04-04,May. No. 1 Northern,ohlc,close 58.75 outside low 58.125 / high 58.5,8,6,close printed 58 3/4 above high 58 3/8-1/2; kept as printed
+1895-04,1895-04-09,May. No. 1 Northern,ohlc,open_low 58.75 outside low 58.375 / high 58.625,12,3,printed as a descending range 58 3/4-1/2 (open); kept as printed
+1895-04,1895-04-24,May. No. 1 Northern,ohlc,close 62.875 outside low 61.875 / high 62.75,24,6,close printed 62 7/8 above high 62 3/4; kept as printed
+1895-05,1895-05-07,July. No. 1 Northern,ohlc,open 64.75 outside low 63.5 / high 64.625,10,3,open printed 64 3/4 above high 64 5/8; kept as printed
+1895-07,1895-07-02,September. No. 1 Northern,ohlc,open 68.75 outside low 67.375 / high 68.5,6,3,open printed 68 3/4 above high 68 1/2; kept as printed
+1895-07,1895-07-22,September. No. 1 Northern,ohlc,close 64.875 outside low 63.625 / high 64.375,22,6,close printed 64 7/8 above high 64 3/8; kept as printed
+1895-07,1895-07-26,September. No. 1 Northern,ohlc,close 65.875 outside low 66.875 / high 67.25,26,6,close printed 65 7/8 below low 66 7/8; kept as printed
+1895-07,1895-07-31,September. No. 1 Northern,ohlc,open 66.75 outside low 65.625 / high 66.125,30,3,open printed 66 3/4 above high 66-66 1/8; kept as printed
+1895-08,1895-08-12,September. No. 1 Northern,ohlc,close_low 62.375 outside low 62.875 / high 64.0,14,6,close printed 62 3/8-1/2 below low 62 7/8-63; kept as printed
+1895-08,1895-08-22,September. No. 1 Northern,ohlc,close_low 58.5 outside low 59.0 / high 59.75,23,6,close printed 58 1/2-5/8 below low 59-1/8; kept as printed
+1895-09,1895-09-05,December. No. 1 Northern,ohlc,close_low 56.125 outside low 55.0 / high 55.875,7,6,close printed 56 1/8-1/4 above high 55 3/4-7/8; kept as printed
+1895-09,1895-09-25,December. No. 1 Northern,ohlc,close 54.75 outside low 55.25 / high 55.875,24,6,close printed 54 3/4 below low 55 1/4; kept as printed
+1895-09,1895-09-30,December. No. 1 Northern,ohlc,open 57.875 outside low 57.0 / high 55.375,28,3,"open printed 57 7/8, high printed 55 3/8 (clear); kept as printed"
+1895-01,1895-01-21,Track No. 1 Hard No. 1 Hard vs January. No. 1 Hard,spread,"59.5 vs 59.75: difference -0.250, usually +0.750",25,9/1,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-07,Track No. 1 Hard No. 1 Hard vs June. No. 1 Hard,spread,"78.25 vs 81.125: difference -2.875, usually +0.312",10,10/1,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-07,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"78.25 vs 80.5: difference -2.250, usually +0.750",10,10/11,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-19,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"56.25 vs 54.0: difference +2.250, usually +1.250",21,9/10,both cells read by eye against the page; spread is as printed
+1895-01,1895-01-21,Track No. 1 Hard No. 1 Hard vs January. No. 1 Northern,spread,"59.5 vs 58.75: difference +0.750, usually +1.750",25,9/2,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-07,Track No. 1 Hard No. 1 Hard vs June. No. 1 Northern,spread,"78.25 vs 80.125: difference -1.875, usually +1.312",10,10/2,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-30,Track No. 1 Hard No. 1 Hard vs July. No. 1 Northern,spread,"66.5 vs 66.5: difference +0.000, usually +1.000",29,10/7,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-07,Track No. 1 Hard No. 1 Hard vs July. No. 1 Northern,spread,"78.25 vs 80.125: difference -1.875, usually +1.312",10,10/6,both cells read by eye against the page; spread is as printed
+1895-07,1895-07-22,Track No. 1 Hard No. 1 Hard vs Dec. No. 1 Northern,spread,"68.5 vs 65.375: difference +3.125, usually +1.938",22,9/7,both cells read by eye against the page; spread is as printed
+1895-11,1895-11-16,Track No. 1 Hard No. 1 Hard vs May. No. 1 Northern,spread,"54.875 vs 54.25: difference +0.625, usually -2.562",18,9/7,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-07,Track No. 1 Hard No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"78.25 vs 79.5: difference -1.250, usually +1.750",10,10/12,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-07,Track No. 1 Hard No. 1 Hard vs June. No. 2 Northern,spread,"78.25 vs 79.125: difference -0.875, usually +2.312",10,10/9,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-14,Track No. 1 Hard No. 1 Hard vs June. No. 2 Northern,spread,"80.0 vs 76.75: difference +3.250, usually +2.250",16,10/9,both cells read by eye against the page; spread is as printed
+1895-01,1895-01-21,January. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"59.75 vs 58.5: difference +1.250, usually +0.250",25,1/10,both cells read by eye against the page; spread is as printed
+1895-01,1895-01-21,January. No. 1 Hard vs Track No. 2 Northern No. 2 Northern,spread,"59.75 vs 57.0: difference +2.750, usually +1.750",25,1/11,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-20,April. No. 1 Hard vs Sept. No. 1 Northern,spread,"63.0 vs 62.0: difference +1.000, usually +2.000",21,1/8,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-06,June. No. 1 Hard vs Sept. No. 1 Northern,spread,"80.625 vs 78.625: difference +2.000, usually +3.875",9,1/7,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-14,June. No. 1 Hard vs June. No. 2 Northern,spread,"79.75 vs 76.75: difference +3.000, usually +2.000",16,1/9,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-19,October. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"56.25 vs 54.0: difference +2.250, usually +1.125",21,1/10,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-12,October. No. 1 Hard vs October. No. 1 Northern,spread,"57.75 vs 55.5: difference +2.250, usually +1.250",15,1/2,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-12,October. No. 1 Hard vs October. No. 2 Northern,spread,"57.75 vs 54.5: difference +3.250, usually +2.250",15,1/8,both cells read by eye against the page; spread is as printed
+1895-11,1895-11-16,Nov. No. 1 Hard vs May. No. 1 Northern,spread,"53.875 vs 54.25: difference -0.375, usually -3.250",18,1/7,both cells read by eye against the page; spread is as printed
+1895-12,1895-12-16,Dec. No. 1 Hard vs Dec. No. 1 Northern,spread,"53.25 vs 53.0: difference +0.250, usually +1.250",17,1/2,both cells read by eye against the page; spread is as printed
+1895-12,1895-12-16,Dec. No. 1 Hard vs Dec. No. 2 Northern,spread,"53.25 vs 52.5: difference +0.750, usually +1.750",17,1/7,both cells read by eye against the page; spread is as printed
+1895-01,1895-01-21,Track No. 1 Northern No. 1 Northern vs January. No. 1 Northern,spread,"58.5 vs 58.75: difference -0.250, usually +0.750",25,10/2,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-30,Track No. 1 Northern No. 1 Northern vs July. No. 1 Northern,spread,"65.75 vs 66.5: difference -0.750, usually +0.250",29,11/7,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-19,Track No. 1 Northern No. 1 Northern vs October. No. 1 Northern,spread,"54.0 vs 55.0: difference -1.000, usually +0.000",21,10/2,both cells read by eye against the page; spread is as printed
+1895-07,1895-07-22,Track No. 1 Northern No. 1 Northern vs Dec. No. 1 Northern,spread,"67.75 vs 65.375: difference +2.375, usually +1.125",22,10/7,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-19,Track No. 1 Northern No. 1 Northern vs December. No. 1 Northern,spread,"54.0 vs 55.0: difference -1.000, usually +0.000",21,10/6,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-19,Track No. 1 Northern No. 1 Northern vs May. No. 1 Northern,spread,"54.0 vs 59.125: difference -5.125, usually -4.125",21,10/7,both cells read by eye against the page; spread is as printed
+1895-11,1895-11-16,Track No. 1 Northern No. 1 Northern vs May. No. 1 Northern,spread,"53.625 vs 54.25: difference -0.625, usually -3.750",18,10/7,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-19,Track No. 1 Northern No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"54.0 vs 53.5: difference +0.500, usually +1.500",21,10/11,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-14,Track No. 1 Northern No. 1 Northern vs June. No. 2 Northern,spread,"79.25 vs 76.75: difference +2.500, usually +1.500",16,11/9,both cells read by eye against the page; spread is as printed
+1895-10,1895-10-19,Track No. 1 Northern No. 1 Northern vs October. No. 2 Northern,spread,"54.0 vs 54.0: difference +0.000, usually +1.062",21,10/8,both cells read by eye against the page; spread is as printed
+1895-08,1895-08-10,Track Old No. 1 Northern No. 1 Northern vs Dec. No. 1 Northern,spread,"66.5 vs 62.5: difference +4.000, usually +1.125",13,11/7,both cells read by eye against the page; spread is as printed
+1895-01,1895-01-21,January. No. 1 Northern vs May. No. 1 Northern,spread,"58.75 vs 58.0: difference +0.750, usually -0.250",25,2/6,both cells read by eye against the page; spread is as printed
+1895-01,1895-01-21,January. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"58.75 vs 57.0: difference +1.750, usually +0.750",25,2/11,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-20,April. No. 1 Northern vs Sept. No. 1 Northern,spread,"62.0 vs 62.0: difference +0.000, usually +1.000",21,2/8,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-30,May. No. 1 Northern vs July. No. 1 Northern,spread,"64.875 vs 66.5: difference -1.625, usually -0.625",29,6/7,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-06,June. No. 1 Northern vs Sept. No. 1 Northern,spread,"79.625 vs 78.625: difference +1.000, usually +2.875",9,2/7,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-14,June. No. 1 Northern vs June. No. 2 Northern,spread,"78.75 vs 76.75: difference +2.000, usually +1.000",16,2/9,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-30,July. No. 1 Northern vs Sept. No. 1 Northern,spread,"66.5 vs 63.75: difference +2.750, usually +1.750",29,7/8,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-06,July. No. 1 Northern vs Sept. No. 1 Northern,spread,"79.625 vs 78.625: difference +1.000, usually +2.875",9,6/7,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-30,July. No. 1 Northern vs Track No. 2 Northern No. 2 Northern,spread,"66.5 vs 64.75: difference +1.750, usually +0.750",29,7/12,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-14,July. No. 1 Northern vs June. No. 2 Northern,spread,"78.75 vs 76.75: difference +2.000, usually +1.000",16,6/9,both cells read by eye against the page; spread is as printed
+1895-04,1895-04-20,Sept. No. 1 Northern vs April. No. 2 Northern,spread,"62.0 vs 61.0: difference +1.000, usually +0.000",21,8/9,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-06,Sept. No. 1 Northern vs June. No. 2 Northern,spread,"78.625 vs 78.625: difference +0.000, usually -1.875",9,7/9,both cells read by eye against the page; spread is as printed
+1895-07,1895-07-22,September. No. 1 Northern vs Dec. No. 1 Northern,spread,"64.875 vs 65.375: difference -0.500, usually -1.500",22,6/7,both cells read by eye against the page; spread is as printed
+1895-08,1895-08-10,September. No. 1 Northern vs Dec. No. 1 Northern,spread,"64.125 vs 62.5: difference +1.625, usually -1.500",13,6/7,both cells read by eye against the page; spread is as printed
+1895-11,1895-11-16,Nov. No. 1 Northern vs May. No. 1 Northern,spread,"52.875 vs 54.25: difference -1.375, usually -4.375",18,2/7,both cells read by eye against the page; spread is as printed
+1895-08,1895-08-10,Dec. No. 1 Northern vs Track Old No. 2 Northern No. 2 Northern,spread,"62.5 vs 65.5: difference -3.000, usually -0.125",13,7/12,both cells read by eye against the page; spread is as printed
+1895-12,1895-12-09,Dec. No. 1 Northern vs Dec. No. 2 Northern,spread,"54.375 vs 52.875: difference +1.500, usually +0.500",11,2/7,both cells read by eye against the page; spread is as printed
+1895-11,1895-11-16,December. No. 1 Northern vs May. No. 1 Northern,spread,"52.875 vs 54.25: difference -1.375, usually -4.438",18,6/7,both cells read by eye against the page; spread is as printed
+1895-11,1895-11-16,May. No. 1 Northern vs Nov. No. 2 Northern,spread,"54.25 vs 52.375: difference +1.875, usually +4.938",18,7/8,both cells read by eye against the page; spread is as printed
+1895-06,1895-06-14,Track No. 2 Northern No. 2 Northern vs June. No. 2 Northern,spread,"78.25 vs 76.75: difference +1.500, usually +0.500",16,12/9,both cells read by eye against the page; spread is as printed

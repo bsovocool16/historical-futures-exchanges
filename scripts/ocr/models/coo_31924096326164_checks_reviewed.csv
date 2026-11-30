@@ -1,0 +1,78 @@
+month,row,col,check,resolution
+1895-01,16,6,ohlc,close printed 59 3/4 below low 59 7/8 (both checked by eye); kept as printed
+1895-01,25,1/10,spread,both cells read by eye against the page; spread is as printed
+1895-01,25,1/11,spread,both cells read by eye against the page; spread is as printed
+1895-01,25,10/2,spread,both cells read by eye against the page; spread is as printed
+1895-01,25,2/11,spread,both cells read by eye against the page; spread is as printed
+1895-01,25,2/6,spread,both cells read by eye against the page; spread is as printed
+1895-01,25,9/1,spread,both cells read by eye against the page; spread is as printed
+1895-01,25,9/2,spread,both cells read by eye against the page; spread is as printed
+1895-02,8,6,ohlc,close printed 55 5/8 above high 55 1/2; kept as printed
+1895-03,23,5,range,printed as a descending range 57 3/4-1/2; kept as printed
+1895-04,12,3,ohlc,printed as a descending range 58 3/4-1/2 (open); kept as printed
+1895-04,12,3,range,printed as a descending range 58 3/4-1/2 (open); kept as printed
+1895-04,21,1/8,spread,both cells read by eye against the page; spread is as printed
+1895-04,21,2/8,spread,both cells read by eye against the page; spread is as printed
+1895-04,21,8/9,spread,both cells read by eye against the page; spread is as printed
+1895-04,24,6,ohlc,close printed 62 7/8 above high 62 3/4; kept as printed
+1895-04,29,10/7,spread,both cells read by eye against the page; spread is as printed
+1895-04,29,11/7,spread,both cells read by eye against the page; spread is as printed
+1895-04,29,6/7,spread,both cells read by eye against the page; spread is as printed
+1895-04,29,7/12,spread,both cells read by eye against the page; spread is as printed
+1895-04,29,7/8,spread,both cells read by eye against the page; spread is as printed
+1895-04,6,4,range,printed as a descending range 58 3/4-1/2; kept as printed
+1895-04,8,6,ohlc,close printed 58 3/4 above high 58 3/8-1/2; kept as printed
+1895-05,10,3,ohlc,open printed 64 3/4 above high 64 5/8; kept as printed
+1895-05,26,3,price_jump,printed 76 1/4 (clear); kept as printed
+1895-06,10,10/1,spread,both cells read by eye against the page; spread is as printed
+1895-06,10,10/11,spread,both cells read by eye against the page; spread is as printed
+1895-06,10,10/12,spread,both cells read by eye against the page; spread is as printed
+1895-06,10,10/2,spread,both cells read by eye against the page; spread is as printed
+1895-06,10,10/6,spread,both cells read by eye against the page; spread is as printed
+1895-06,10,10/9,spread,both cells read by eye against the page; spread is as printed
+1895-06,16,1/9,spread,both cells read by eye against the page; spread is as printed
+1895-06,16,10/9,spread,both cells read by eye against the page; spread is as printed
+1895-06,16,11/9,spread,both cells read by eye against the page; spread is as printed
+1895-06,16,12/9,spread,both cells read by eye against the page; spread is as printed
+1895-06,16,2/9,spread,both cells read by eye against the page; spread is as printed
+1895-06,16,6/9,spread,both cells read by eye against the page; spread is as printed
+1895-06,9,1/7,spread,both cells read by eye against the page; spread is as printed
+1895-06,9,2/7,spread,both cells read by eye against the page; spread is as printed
+1895-06,9,6/7,spread,both cells read by eye against the page; spread is as printed
+1895-06,9,7/9,spread,both cells read by eye against the page; spread is as printed
+1895-07,22,10/7,spread,both cells read by eye against the page; spread is as printed
+1895-07,22,6,ohlc,close printed 64 7/8 above high 64 3/8; kept as printed
+1895-07,22,6/7,spread,both cells read by eye against the page; spread is as printed
+1895-07,22,9/7,spread,both cells read by eye against the page; spread is as printed
+1895-07,26,6,ohlc,close printed 65 7/8 below low 66 7/8; kept as printed
+1895-07,28,7,price_jump,Dec. close printed 69 3/4-7/8 (clear); kept as printed
+1895-07,29,5,price_jump,Sept. low printed 67-67 1/8 (clear); kept as printed
+1895-07,30,3,ohlc,open printed 66 3/4 above high 66-66 1/8; kept as printed
+1895-07,6,3,ohlc,open printed 68 3/4 above high 68 1/2; kept as printed
+1895-08,13,11/7,spread,both cells read by eye against the page; spread is as printed
+1895-08,13,6/7,spread,both cells read by eye against the page; spread is as printed
+1895-08,13,7/12,spread,both cells read by eye against the page; spread is as printed
+1895-08,14,6,ohlc,close printed 62 3/8-1/2 below low 62 7/8-63; kept as printed
+1895-08,19,7,range,printed as a descending range 63 5/8-1/4; kept as printed
+1895-08,23,6,ohlc,close printed 58 1/2-5/8 below low 59-1/8; kept as printed
+1895-09,24,6,ohlc,close printed 54 3/4 below low 55 1/4; kept as printed
+1895-09,28,3,ohlc,"open printed 57 7/8, high printed 55 3/8 (clear); kept as printed"
+1895-09,7,6,ohlc,close printed 56 1/8-1/4 above high 55 3/4-7/8; kept as printed
+1895-10,15,1/2,spread,both cells read by eye against the page; spread is as printed
+1895-10,15,1/8,spread,both cells read by eye against the page; spread is as printed
+1895-10,21,1/10,spread,both cells read by eye against the page; spread is as printed
+1895-10,21,10/11,spread,both cells read by eye against the page; spread is as printed
+1895-10,21,10/2,spread,both cells read by eye against the page; spread is as printed
+1895-10,21,10/6,spread,both cells read by eye against the page; spread is as printed
+1895-10,21,10/7,spread,both cells read by eye against the page; spread is as printed
+1895-10,21,10/8,spread,both cells read by eye against the page; spread is as printed
+1895-10,21,9/10,spread,both cells read by eye against the page; spread is as printed
+1895-11,18,1/7,spread,both cells read by eye against the page; spread is as printed
+1895-11,18,10/7,spread,both cells read by eye against the page; spread is as printed
+1895-11,18,2/7,spread,both cells read by eye against the page; spread is as printed
+1895-11,18,6/7,spread,both cells read by eye against the page; spread is as printed
+1895-11,18,7/8,spread,both cells read by eye against the page; spread is as printed
+1895-11,18,9/7,spread,both cells read by eye against the page; spread is as printed
+1895-12,11,2/7,spread,both cells read by eye against the page; spread is as printed
+1895-12,17,1/2,spread,both cells read by eye against the page; spread is as printed
+1895-12,17,1/7,spread,both cells read by eye against the page; spread is as printed
