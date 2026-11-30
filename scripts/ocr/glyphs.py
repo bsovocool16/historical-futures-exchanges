@@ -38,6 +38,14 @@ INT_PITCH = None  # fixed digit advance (px): a cell that starts with a full-hei
 #                   within +/- PITCH_SLACK px of the nominal one
 INT_DIGITS = 2
 PITCH_SLACK = 3
+PITCH_SPECKS = False  # with INT_PITCH: specks (<= 5 px) and thin slivers between the first and last
+#                       piece of the cell are kept as ink of the cut glyphs (faint fraction numerators
+#                       print as specks; MPLS 1897-98); slivers are dropped only near the window edge
+DOLLAR_GAP = None  # with INT_PITCH: a number whose first piece is a narrow full-height '1' (<= DOLLAR_W px)
+DOLLAR_W = 12      # followed by a gap of >= DOLLAR_GAP px (the decimal point, dropped as a speck) is a
+#                    price of $1 or more printed '1.05'; the '1' is its own glyph and the pitch cut starts
+#                    after the point (MPLS 1897-98); what follows must be at least INT_DIGITS digits
+#                    wide. 1898 prints '100 3/4' with no point, so its layout sets a small gap
 INT_SPLIT_GAP = None  # with INT_PITCH: also split a number where its ink has a gap at least this wide; a
 #                       full-height piece no wider than INT_PITCH before such a gap is one glyph (the dollar
 #                       figure of '1 30', set apart by a space; MPLS 1888)
@@ -113,11 +121,12 @@ def _pitch_cell(lab, comps, line):
 
     def is_dash(c):
         h, w = c["y1"] - c["y0"], c["x1"] - c["x0"]
-        return h <= 6 and w >= 1.4 * h and w >= 5 and line[0] + 0.4 * lh <= (c["y0"] + c["y1"]) / 2 <= line[0] + 0.75 * lh
+        return h <= 6 and w >= 1.4 * h and w >= (6 if PITCH_SPECKS else 5) and line[0] + 0.4 * lh <= (c["y0"] + c["y1"]) / 2 <= line[0] + 0.75 * lh
 
     W = lab.shape[1]
     # leave out slivers of column rules and ink cut by the window edge
-    comps = sorted((c for c in comps if not (c["x1"] - c["x0"] <= 3 and c["y1"] - c["y0"] >= 6)
+    comps = sorted((c for c in comps if not (c["x1"] - c["x0"] <= 3 and c["y1"] - c["y0"] >= 6
+                                             and (not PITCH_SPECKS or c["x0"] <= 6 or c["x1"] >= W - 6))
                     and not ((c["x0"] <= 1 or c["x1"] >= W - 1) and c["x1"] - c["x0"] <= 6)), key=lambda c: c["x0"])
     if not comps:
         return None
@@ -155,6 +164,15 @@ def _pitch_cell(lab, comps, line):
         if len(seg) == 1 and is_dash(seg[0]):
             plan.append(("ids", [seg[0]["id"]]))
             continue
+        if (DOLLAR_GAP and len(seg) > 1 and seg[0]["x1"] - seg[0]["x0"] <= DOLLAR_W
+                and seg[1]["x0"] - seg[0]["x1"] >= DOLLAR_GAP
+                and max(c["x1"] for c in seg[1:]) - seg[1]["x0"] >= INT_DIGITS * INT_PITCH - 4
+                and starts_full(np.isin(lab, [seg[0]["id"]]), seg[0]["x0"])):
+            plan.append(("ids", [seg[0]["id"]]))
+            seg = seg[1:]
+            dollar = True
+        else:
+            dollar = False
         ids = [c["id"] for c in seg]
         m = np.isin(lab, ids)
         x0 = min(c["x0"] for c in seg)
@@ -164,7 +182,7 @@ def _pitch_cell(lab, comps, line):
                 and not (len(segs[si + 1]) == 1 and is_dash(segs[si + 1][0]))):
             plan.append(("ids", ids))  # '1' of '1 30'
             continue
-        if sf and (x1 - x0 >= INT_DIGITS * INT_PITCH - (4 if si == 0 else 1)
+        if sf and (x1 - x0 >= INT_DIGITS * INT_PITCH - (4 if si == 0 or dollar else 1)
                    or (si in gapped and x1 - x0 >= INT_PITCH + 8)):  # '11' after '1 ': ones are narrow
             prof = m[max(line[0] - 2, 0):line[1] + 3].sum(0)
             cuts = [x0]
@@ -255,7 +273,14 @@ def segment(win, cy, half_pitch=14.5):
     groups = []
     if INT_PITCH and line:
         whole = INT_RUNS and CELL_COLUMN in INT_RUNS  # commas and specks of broken figures count too
-        pitched = _pitch_cell(lab, sorted(mine, key=lambda c: c["x0"]) if whole else big, line)
+        pc = big
+        if PITCH_SPECKS and not whole:
+            solid = [c for c in big if not _is_dot(c)]
+            if solid:
+                lo, hi = min(c["x0"] for c in solid), max(c["x1"] for c in solid)
+                have = {c["id"] for c in big}
+                pc = big + [c for c in small if c["id"] not in have and c["x0"] >= lo and c["x1"] <= hi]
+        pitched = _pitch_cell(lab, sorted(mine, key=lambda c: c["x0"]) if whole else pc, line)
         if pitched is not None:
             return pitched, lab, line
     def dash(g):

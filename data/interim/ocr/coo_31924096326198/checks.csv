@@ -1,0 +1,87 @@
+month,date,column,check,detail,row,col,resolution
+1898-02,1898-02-01,date,day_number,row aligned to 1898-02-01 but its date cell reads '1-?0?0??11...........',5,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-05,1898-05-21,date,day_number,row aligned to 1898-05-21 but its date cell reads '21..................7..',22,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-07,1898-07-20,date,day_number,row aligned to 1898-07-20 but its date cell reads '24..................................',19,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,1898-08-01,date,day_number,row aligned to 1898-08-01 but its date cell reads '?0???11........',5,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,1898-08-20,date,day_number,row aligned to 1898-08-20 but its date cell reads '29................',23,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,1898-08-23,date,day_number,row aligned to 1898-08-23 but its date cell reads '24............',25,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-08,1898-08-31,future|No. 1 Northern|September.|low,range,low 59.375 / high 59.25 read from '593/8-1/4',32,5,checked against page image: high printed below the low; kept as printed
+1898-11,1898-11-16,date,day_number,row aligned to 1898-11-16 but its date cell reads '10....................',17,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-11,1898-11-21,future|No. 1 Northern|May.|close,range,low 64.75 / high 64.5 read from '643/4-1/2',21,7,checked against page image: high printed below the low; kept as printed
+1898-11,1898-11-28,date,day_number,row aligned to 1898-11-28 but its date cell reads '8........................',26,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-11,1898-11-29,track|No. 1 Hard|close,range,low 64.75 / high 64.5 read from '643/4-1/2',27,9,checked against page image: high printed below the low; kept as printed
+1898-11,1898-11-29,track|No. 1 Northern|close,range,low 63.75 / high 63.5 read from '633/4-1/2',27,10,checked against page image: high printed below the low; kept as printed
+1898-12,1898-12-20,date,day_number,row aligned to 1898-12-20 but its date cell reads '26..............................',21,0,checked against page image: date cell misread (broken or dotted figure); rows run in calendar order
+1898-04,1898-04-26,wheat|No. 1 Northern|future|1898-05|May.,price_jump,115.5 -> 120.0 -> 116.5,25,4,"checked against page image: high printed 120 (Leiter corner, April-June 1898); kept as printed"
+1898-05,1898-05-09,wheat|No. 2 Northern|cash||Track No. 2 Northern,price_jump,131.5 -> 138.25 -> 130.5,11,12,checked against page image: kept as printed
+1898-05,1898-05-16,wheat|No. 2 Northern|cash||Track No. 2 Northern,price_jump,133.75 -> 128.75 -> 133.5,17,12,checked against page image: kept as printed
+1898-05,1898-05-09,wheat|No. 1 Northern|future|1898-12|Dec.,price_jump,82.25 -> 87.5 -> 84.0,11,8,checked against page image: kept as printed
+1898-05,1898-05-10,wheat|No. 1 Northern|future|1898-07|July.,price_jump,141.0 -> 148.0 -> 143.0,12,3,checked against page image: kept as printed
+1898-06,1898-06-02,wheat|No. 1 Northern|future|1898-07|July.,price_jump,131.0 -> 126.0 -> 130.25,6,4,checked against page image: kept as printed
+1898-05,1898-05-10,wheat|No. 1 Northern|future|1898-07|July.,price_jump,138.0 -> 142.0 -> 136.5,12,5,checked against page image: kept as printed
+1898-05,1898-05-12,wheat|No. 1 Northern|future|1898-07|July.,price_jump,136.5 -> 131.0 -> 136.25,14,5,checked against page image: kept as printed
+1898-06,1898-06-08,wheat|No. 1 Northern|future|1898-07|July.,price_jump,125.25 -> 129.0 -> 124.5,11,5,checked against page image: kept as printed
+1898-06,1898-06-20,wheat|No. 1 Northern|future|1898-07|July.,price_jump,83.0 -> 75.0 -> 82.5,21,5,checked against page image: low printed 75; kept as printed
+1898-06,1898-06-04,wheat|No. 2 Northern|future|1898-06|June.,price_jump,125.0 -> 130.0 -> 125.0,8,9,checked against page image: kept as printed
+1898-08,1898-08-06,wheat|No. 1 Northern|future|1898-09|September.,price_jump,62.875 -> 67.125 -> 63.75,10,4,checked against page image: high printed 67 1/8-1/4 among 63s; kept as printed
+1898-08,1898-08-06,wheat|No. 1 Northern|future|1898-09|September.,price_jump,63.0 -> 67.25 -> 63.875,10,4,checked against page image: high printed 67 1/8-1/4 among 63s; kept as printed
+1898-08,1898-08-23,wheat|No. 1 Hard|future|1898-08|August.,price_jump,85.0 -> 76.0 -> 82.0,25,1,"checked against page image: August future closes (No. 1 Hard, No. 1 Nor., No. 2 Nor.) printed 76, 75 and 70 on Aug 23, against 85, 84, 80 the day before (expiring month); kept as printed"
+1898-08,1898-08-23,wheat|No. 1 Northern|future|1898-08|August.,price_jump,84.0 -> 75.0 -> 81.0,25,2,"checked against page image: August future closes printed 76, 75 and 70 on Aug 23 (expiring month); kept as printed"
+1898-08,1898-08-23,wheat|No. 2 Northern|future|1898-08|August.,price_jump,80.0 -> 70.0 -> 78.0,25,9,"checked against page image: August future closes printed 76, 75 and 70 on Aug 23 (expiring month); kept as printed"
+1898-01,1898-01-26,May. No. 1 Northern,ohlc,open 93.0 outside low 91.5 / high 92.5,25,3,checked against page image: open printed 93 above the high 92 3/8-1/2; kept as printed
+1898-02,1898-02-01,May. No. 1 Northern,ohlc,close_low 95.375 outside low 93.0 / high 94.25,5,6,"checked against page image: close printed 95 3/8-3/4 (second figure a 5, compare the 93 beside it) above the high 94 1/4; kept as printed"
+1898-02,1898-02-08,May. No. 1 Northern,ohlc,open 92.25 outside low 92.375 / high 93.5,11,3,checked against page image: open/close outside the printed high-low; kept as printed
+1898-03,1898-03-22,May. No. 1 Northern,ohlc,open 96.5 outside low 96.25 / high 96.125,23,3,checked against page image: high printed 96 1/8 below the open 96 1/2 and the low 96 1/4; kept as printed
+1898-04,1898-04-04,May. No. 1 Northern,ohlc,close_low 96.125 outside low 96.5 / high 97.875,7,6,checked against page image: open/close outside the printed high-low; kept as printed
+1898-04,1898-04-06,May. No. 1 Northern,ohlc,close_low 96.0 outside low 96.5 / high 97.125,9,6,checked against page image: open/close outside the printed high-low; kept as printed
+1898-04,1898-04-07,May. No. 1 Northern,ohlc,close 96.0 outside low 96.5 / high 97.375,10,6,checked against page image: open/close outside the printed high-low; kept as printed
+1898-04,1898-04-09,May. No. 1 Northern,ohlc,close 96.625 outside low 96.75 / high 97.375,11,6,checked against page image: open/close outside the printed high-low; kept as printed
+1898-06,1898-06-20,July. No. 1 Northern,ohlc,open 87.0 outside low 75.0 / high 83.0,21,3,"checked against page image: July printed open 87, high 83, low 75, close 83; kept as printed"
+1898-07,1898-07-07,September. No. 1 Northern,ohlc,open 68.5 outside low 67.625 / high 68.125,8,3,checked against page image: open/close outside the printed high-low; kept as printed
+1898-07,1898-07-12,September. No. 1 Northern,ohlc,open 67.875 outside low 67.0 / high 67.625,12,3,checked against page image: open/close outside the printed high-low; kept as printed
+1898-08,1898-08-08,September. No. 1 Northern,ohlc,open 66.75 outside low 64.75 / high 63.875,11,3,"checked against page image: Sept. printed open 66 3/4, high 63 3/4-7/8, low 64 3/4; kept as printed"
+1898-08,1898-08-17,September. No. 1 Northern,ohlc,open 62.875 outside low 62.375 / high 62.625,20,3,checked against page image: open/close outside the printed high-low; kept as printed
+1898-10,1898-10-10,December. No. 1 Northern,ohlc,open 60.75 outside low 60.625 / high 60.125,12,3,checked against page image: open/close outside the printed high-low; kept as printed
+1898-11,1898-11-09,December. No. 1 Northern,ohlc,close 62.625 outside low 63.25 / high 63.875,11,6,checked against page image: open/close outside the printed high-low; kept as printed
+1898-12,1898-12-16,May. No. 1 Northern,ohlc,open 62.25 outside low 65.125 / high 66.25,18,3,"checked against page image: open printed 62 1/4 (first figure broken but 6, second 2) against a 65 1/8-66 1/4 range; kept as printed"
+1898-12,1898-12-17,May. No. 1 Northern,ohlc,open 66.5 outside low 64.875 / high 65.625,19,3,checked against page image: open/close outside the printed high-low; kept as printed
+1898-11,1898-11-05,Track No. 1 Hard No. 1 Hard vs Nov. No. 1 Hard,spread,"64.5 vs 65.0: difference -0.500, usually +0.500",9,9/1,checked against page image: kept as printed
+1898-05,1898-05-17,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"150.0 vs 149.0: difference +1.000, usually +2.000",18,10/11,checked against page image: kept as printed
+1898-06,1898-06-06,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"132.75 vs 131.75: difference +1.000, usually +2.000",9,10/11,checked against page image: kept as printed
+1898-06,1898-06-07,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"128.75 vs 127.75: difference +1.000, usually +2.000",10,10/11,checked against page image: kept as printed
+1898-06,1898-06-08,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"129.25 vs 128.25: difference +1.000, usually +2.000",11,10/11,checked against page image: kept as printed
+1898-07,1898-07-28,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"88.0 vs 87.0: difference +1.000, usually +2.000",26,9/10,checked against page image: kept as printed
+1898-07,1898-07-30,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"85.75 vs 88.75: difference -3.000, usually +2.000",28,9/10,checked against page image: kept as printed
+1898-08,1898-08-05,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"86.25 vs 85.25: difference +1.000, usually +2.000",9,10/11,checked against page image: kept as printed
+1898-08,1898-08-06,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"89.75 vs 88.75: difference +1.000, usually +2.000",10,10/11,checked against page image: kept as printed
+1898-08,1898-08-13,Track No. 1 Hard No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"86.75 vs 88.75: difference -2.000, usually +2.000",16,10/11,checked against page image: kept as printed
+1898-01,1898-01-14,Track No. 1 Hard No. 1 Hard vs January. No. 2 Northern,spread,"91.25 vs 91.0: difference +0.250, usually +2.000",15,10/9,checked against page image: kept as printed
+1898-04,1898-04-15,April. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"102.75 vs 99.75: difference +3.000, usually +1.938",16,1/12,checked against page image: kept as printed
+1898-04,1898-04-15,April. No. 1 Hard vs April. No. 1 Northern,spread,"102.75 vs 99.75: difference +3.000, usually +2.000",16,1/2,checked against page image: kept as printed
+1898-04,1898-04-15,April. No. 1 Hard vs May. No. 1 Northern,spread,"102.75 vs 98.0: difference +4.750, usually +3.688",16,1/6,checked against page image: kept as printed
+1898-04,1898-04-15,April. No. 1 Hard vs April. No. 2 Northern,spread,"102.75 vs 99.25: difference +3.500, usually +2.500",16,1/10,checked against page image: kept as printed
+1898-06,1898-06-07,June. No. 1 Hard vs June. No. 1 Northern,spread,"130.0 vs 129.0: difference +1.000, usually +2.000",10,1/2,checked against page image: kept as printed
+1898-06,1898-06-28,June. No. 1 Hard vs June. No. 1 Northern,spread,"85.5 vs 82.5: difference +3.000, usually +2.000",28,1/2,checked against page image: kept as printed
+1898-06,1898-06-07,June. No. 1 Hard vs July. No. 1 Northern,spread,"130.0 vs 129.0: difference +1.000, usually +2.000",10,1/6,checked against page image: kept as printed
+1898-06,1898-06-28,June. No. 1 Hard vs July. No. 1 Northern,spread,"85.5 vs 82.5: difference +3.000, usually +2.000",28,1/6,checked against page image: kept as printed
+1898-09,1898-09-13,September. No. 1 Hard vs September. No. 1 Northern,spread,"62.75 vs 60.75: difference +2.000, usually +1.000",14,1/2,checked against page image: kept as printed
+1898-10,1898-10-05,October. No. 1 Hard vs October. No. 2 Northern,spread,"61.0 vs 57.0: difference +4.000, usually +3.000",8,1/8,checked against page image: kept as printed
+1898-11,1898-11-05,Nov. No. 1 Hard vs Track No. 1 Northern No. 1 Northern,spread,"65.0 vs 63.5: difference +1.500, usually +0.500",9,1/10,checked against page image: kept as printed
+1898-11,1898-11-05,Nov. No. 1 Hard vs Nov. No. 1 Northern,spread,"65.0 vs 63.0: difference +2.000, usually +1.000",9,1/2,checked against page image: kept as printed
+1898-11,1898-11-05,Nov. No. 1 Hard vs Nov. No. 2 Northern,spread,"65.0 vs 61.0: difference +4.000, usually +3.000",9,1/8,checked against page image: kept as printed
+1898-11,1898-11-10,Nov. No. 1 Hard vs Nov. No. 2 Northern,spread,"64.0 vs 60.0: difference +4.000, usually +3.000",12,1/8,checked against page image: kept as printed
+1898-12,1898-12-06,December. No. 1 Hard vs December. No. 1 Northern,spread,"63.25 vs 63.25: difference +0.000, usually +1.000",9,1/2,checked against page image: kept as printed
+1898-12,1898-12-17,December. No. 1 Hard vs December. No. 2 Northern,spread,"64.75 vs 61.0: difference +3.750, usually +2.750",19,1/8,checked against page image: kept as printed
+1898-01,1898-01-14,Track No. 1 Northern No. 1 Northern vs January. No. 2 Northern,spread,"90.75 vs 91.0: difference -0.250, usually +1.500",15,11/9,checked against page image: kept as printed
+1898-03,1898-03-17,Track No. 1 Northern No. 1 Northern vs March. No. 2 Northern,spread,"98.25 vs 96.5: difference +1.750, usually +0.500",19,11/9,checked against page image: kept as printed
+1898-11,1898-11-10,Track No. 1 Northern No. 1 Northern vs Nov. No. 2 Northern,spread,"63.75 vs 60.0: difference +3.750, usually +2.500",12,10/8,checked against page image: kept as printed
+1898-01,1898-01-14,January. No. 1 Northern vs January. No. 2 Northern,spread,"90.0 vs 91.0: difference -1.000, usually +0.500",15,2/9,checked against page image: kept as printed
+1898-01,1898-01-14,May. No. 1 Northern vs January. No. 2 Northern,spread,"89.0 vs 91.0: difference -2.000, usually -0.125",15,6/9,checked against page image: kept as printed
+1898-06,1898-06-14,June. No. 1 Northern vs July. No. 1 Northern,spread,"90.0 vs 91.0: difference -1.000, usually +0.000",16,2/6,checked against page image: kept as printed
+1898-06,1898-06-15,June. No. 1 Northern vs July. No. 1 Northern,spread,"91.5 vs 92.5: difference -1.000, usually +0.000",17,2/6,checked against page image: kept as printed
+1898-01,1898-01-14,July. No. 1 Northern vs January. No. 2 Northern,spread,"87.25 vs 91.0: difference -3.750, usually -1.812",15,7/9,checked against page image: kept as printed
+1898-10,1898-10-05,October. No. 1 Northern vs October. No. 2 Northern,spread,"60.0 vs 57.0: difference +3.000, usually +2.000",8,2/8,checked against page image: kept as printed
+1898-11,1898-11-10,Nov. No. 1 Northern vs Nov. No. 2 Northern,spread,"63.0 vs 60.0: difference +3.000, usually +2.000",12,2/8,checked against page image: kept as printed
+1898-12,1898-12-06,December. No. 1 Northern vs May. No. 1 Northern,spread,"63.25 vs 63.75: difference -0.500, usually -1.562",9,2/6,checked against page image: kept as printed
+1898-12,1898-12-17,December. No. 1 Northern vs December. No. 2 Northern,spread,"63.75 vs 61.0: difference +2.750, usually +1.750",19,2/8,checked against page image: kept as printed
+1898-11,1898-11-26,Track No. 2 Northern No. 2 Northern vs Nov. No. 2 Northern,spread,"61.5 vs 62.0: difference -0.500, usually +0.500",25,11/8,checked against page image: kept as printed
