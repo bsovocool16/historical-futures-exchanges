@@ -27,7 +27,19 @@
           "published tariff",
           "reported ruling rate"
         ]
-      }
+      },
+      "mask": [
+        {
+          "date": "1890-11-21",
+          "contract_month": "1891-05",
+          "why": "May printed at 87, same as December; see docs/comparison.md"
+        },
+        {
+          "date": "1899-08-28",
+          "contract_month": "1899-09",
+          "why": "September close printed 97 1/8, misprint for 67 1/8; see docs/comparison.md"
+        }
+      ]
     },
     {
       "code": "DLTH",

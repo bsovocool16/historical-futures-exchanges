@@ -104,6 +104,8 @@ def main():
         if local.empty:
             continue
         j = local.join(chi, how="inner").reset_index()
+        for m in h.get("mask", []):  # known source misprints, listed in hubs.json
+            j = j[~((j.date == m["date"]) & (j.contract_month == m["contract_month"]))]
         rate, kind = freight_for(j.date, h["freight"])
         j["freight"] = j.date.map(rate)
         j["freight_basis"] = j.date.map(kind)

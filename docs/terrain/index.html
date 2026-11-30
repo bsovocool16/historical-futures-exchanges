@@ -186,6 +186,7 @@ function start(D) {
       [sgn(fr[lo]), `deepest point, ${lead.name}, ${fmtDate(D.dates[lo])}`]
     ].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
   }
+  function yearRuns(ys) { const n = ys.map(Number), out = []; for (let i = 0; i < n.length; ) { let j = i; while (j + 1 < n.length && n[j + 1] === n[j] + 1) j++; out.push(j - i >= 2 ? `${n[i]}–${n[j]}` : n.slice(i, j + 1).join(', ')); i = j + 1; } return out.join(', '); }
   $('srcline').textContent = `Source: annual reports of the Chicago Board of Trade (${D.chicago_years[0]}–${D.chicago_years.at(-1)}) the Minneapolis and Milwaukee Chambers of Commerce and the Duluth Board of Trade; ICC, Railways in the United States in 1902, Table LVI (St. Paul rail tariff); Milwaukee, Duluth and Chicago lake rates to Buffalo from the same annual reports. State lines: ${bm.source}. Built by scripts/terrain/build_terrain.py.`;
 
   // hub table
@@ -194,7 +195,7 @@ function start(D) {
     if (h.datum) return `<tr><td>${esc(h.name)}</td><td>Datum (sea level)</td><td class="n">${D.chicago_years[0]}–${D.chicago_years.at(-1)}</td><td>${esc(D.datum_grade)}</td><td>–</td><td class="n">0</td></tr>`;
     if (!h.has_data) return `<tr><td>${esc(h.name)}</td><td>Awaiting daily tables</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>`;
     const m = D.series[h.code].mean.filter(v => v != null);
-    return `<tr><td>${esc(h.name)}</td><td>On the map</td><td class="n">${esc(h.years.join(', '))}</td><td>${esc(h.grade)}</td><td>${esc(h.route)}</td><td class="n">${sgn(m.reduce((a, b) => a + b, 0) / m.length)}</td></tr>`;
+    return `<tr><td>${esc(h.name)}</td><td>On the map</td><td class="n">${esc(yearRuns(h.years))}</td><td>${esc(h.grade)}</td><td>${esc(h.route)}</td><td class="n">${sgn(m.reduce((a, b) => a + b, 0) / m.length)}</td></tr>`;
   }).join('');
 
   // ---------- three.js scene ----------

@@ -299,12 +299,17 @@ def main(cfg_path):
                 commodity = cfg["commodity"]
                 if parts[-1].startswith("commodity="):
                     commodity = parts.pop()[len("commodity="):]
+                unclear = None  # 'unclear=<note>': a heading that does not name the contract (MPLS 1899-07)
+                if parts[-1].startswith("unclear="):
+                    unclear = parts.pop()[len("unclear="):]
                 ptype = parts.pop() if parts[-1] in PRICE_TYPES else None
                 if col == "cash_flax":
                     commodity, grade, market, cmonth, label = "flax", "", "cash", "", "Flax"
                 elif parts[0] == "future":
                     grade, market, label = parts[1], "future", parts[2]
                     cmonth = contract_month(label, year, mon)
+                    if unclear is not None:
+                        cmonth, label = "", label + " (second column)"
                 elif parts[0] == "cash":
                     market, cmonth, label, grade = "cash", "", "Cash " + parts[1], parts[1]
                 elif parts[0] == "arrive":  # cash grain sold for arrival within a few days (Duluth "to arrive")
@@ -312,7 +317,7 @@ def main(cfg_path):
                 else:
                     market, cmonth, label = "cash", "", "Track " + parts[1]
                     grade = parts[1]
-                note = []
+                note = [unclear] if unclear else []
                 if (month, i, c) in cell_ov:
                     note.append("read by hand from page image" + (": " + cell_ov[(month, i, c)][1] if cell_ov[(month, i, c)][1] else ""))
                 if label.lower().startswith("old"):
@@ -337,6 +342,10 @@ def main(cfg_path):
                 rg = parse_range(raw)
                 if rg is not None:
                     n = note + (["high printed abbreviated"] if rg[2] else [])
+                    if parts[0] in cfg.get("falling_range_kinds", ()) and not rg[2] and rg[0] > rg[1]:
+                        # MPLS 1899-1900 track quotes print both figures in full, high first ("69⅞—68⅞")
+                        rg = (rg[1], rg[0], rg[2])
+                        n = n + ["range printed high first"]
                     if not 0 <= rg[1] - rg[0] <= cfg.get("max_daily_range", 5):
                         checks.append({"month": month, "date": day.isoformat(), "column": col, "check": "range",
                                        "detail": f"low {rg[0]} / high {rg[1]} read from {vals[c]!r}", "row": i, "col": c})

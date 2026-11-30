@@ -20,3 +20,9 @@ differences, published vs actual freight, the 1886 rate switch) are on the page.
 
 State outlines: `scripts/terrain/basemap_midwest.json`, cut from us-atlas 3.0.1 (ISC; US Census Bureau) by
 `scripts/terrain/make_basemap.py`.
+
+## Masking source misprints
+
+A hub entry in `hubs.json` can carry `"mask": [{"date", "contract_month", "why"}]`. Those hub quotes are dropped
+before the deviation is computed. Minneapolis masks the two misprints listed in `docs/comparison.md`
+(1890-11-21 May, 1899-08-28 September).

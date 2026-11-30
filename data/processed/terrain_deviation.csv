@@ -5651,7 +5651,6 @@ MPLS,1890-11-19,1891-05,93.625,quote,97.5,7.5,published tariff,90.0,3.625
 MPLS,1890-11-20,1890-12,83.625,quote,91.1875,7.5,published tariff,83.6875,-0.0625
 MPLS,1890-11-20,1891-05,92.625,quote,98.25,7.5,published tariff,90.75,1.875
 MPLS,1890-11-21,1890-12,87.0,quote,91.5,7.5,published tariff,84.0,3.0
-MPLS,1890-11-21,1891-05,87.0,quote,98.375,7.5,published tariff,90.875,-3.875
 MPLS,1890-11-22,1890-12,89.125,quote,93.625,7.5,published tariff,86.125,3.0
 MPLS,1890-11-22,1891-05,97.25,quote,100.4375,7.5,published tariff,92.9375,4.3125
 MPLS,1890-11-24,1890-12,92.0,quote,94.25,7.5,published tariff,86.75,5.25
@@ -10593,3 +10592,1039 @@ MPLS,1898-12-30,1899-05,68.625,close,71.1875,7.5,published tariff,63.6875,4.9375
 MPLS,1898-12-30,1899-07,69.0,close,69.3125,7.5,published tariff,61.8125,7.1875
 MPLS,1898-12-31,1899-05,69.0,close,71.75,7.5,published tariff,64.25,4.75
 MPLS,1898-12-31,1899-07,69.375,close,69.8125,7.5,published tariff,62.3125,7.0625
+MPLS,1899-01-03,1899-05,68.0,close,71.25,7.5,published tariff,63.75,4.25
+MPLS,1899-01-03,1899-07,68.5,close,69.3125,7.5,published tariff,61.8125,6.6875
+MPLS,1899-01-04,1899-05,68.8125,close range midpoint,71.0,7.5,published tariff,63.5,5.3125
+MPLS,1899-01-04,1899-07,69.375,close,68.9375,7.5,published tariff,61.4375,7.9375
+MPLS,1899-01-05,1899-05,68.25,close,71.1875,7.5,published tariff,63.6875,4.5625
+MPLS,1899-01-05,1899-07,68.75,close,69.1875,7.5,published tariff,61.6875,7.0625
+MPLS,1899-01-06,1899-05,67.875,close,70.625,7.5,published tariff,63.125,4.75
+MPLS,1899-01-06,1899-07,68.375,close,68.5625,7.5,published tariff,61.0625,7.3125
+MPLS,1899-01-07,1899-05,67.8125,close range midpoint,70.25,7.5,published tariff,62.75,5.0625
+MPLS,1899-01-07,1899-07,68.375,close,68.0625,7.5,published tariff,60.5625,7.8125
+MPLS,1899-01-09,1899-05,68.4375,close range midpoint,70.8125,7.5,published tariff,63.3125,5.125
+MPLS,1899-01-09,1899-07,69.0,close,68.625,7.5,published tariff,61.125,7.875
+MPLS,1899-01-10,1899-05,68.125,close,70.75,7.5,published tariff,63.25,4.875
+MPLS,1899-01-10,1899-07,68.625,close,68.625,7.5,published tariff,61.125,7.5
+MPLS,1899-01-11,1899-05,68.375,close,70.4375,7.5,published tariff,62.9375,5.4375
+MPLS,1899-01-11,1899-07,69.125,close,68.375,7.5,published tariff,60.875,8.25
+MPLS,1899-01-12,1899-05,68.3125,close range midpoint,71.125,7.5,published tariff,63.625,4.6875
+MPLS,1899-01-12,1899-07,69.0,close,69.0625,7.5,published tariff,61.5625,7.4375
+MPLS,1899-01-13,1899-05,68.4375,close range midpoint,71.0625,7.5,published tariff,63.5625,4.875
+MPLS,1899-01-13,1899-07,69.125,close,69.0625,7.5,published tariff,61.5625,7.5625
+MPLS,1899-01-14,1899-05,68.75,close,70.9375,7.5,published tariff,63.4375,5.3125
+MPLS,1899-01-14,1899-07,69.375,close,69.0,7.5,published tariff,61.5,7.875
+MPLS,1899-01-16,1899-05,68.75,close,71.1875,7.5,published tariff,63.6875,5.0625
+MPLS,1899-01-16,1899-07,69.4375,close range midpoint,69.0625,7.5,published tariff,61.5625,7.875
+MPLS,1899-01-17,1899-05,68.125,close,70.5,7.5,published tariff,63.0,5.125
+MPLS,1899-01-17,1899-07,68.875,close,68.5625,7.5,published tariff,61.0625,7.8125
+MPLS,1899-01-18,1899-05,68.5,close,70.5,7.5,published tariff,63.0,5.5
+MPLS,1899-01-18,1899-07,69.1875,close range midpoint,68.5,7.5,published tariff,61.0,8.1875
+MPLS,1899-01-19,1899-05,68.25,close,70.875,7.5,published tariff,63.375,4.875
+MPLS,1899-01-19,1899-07,69.125,close,68.875,7.5,published tariff,61.375,7.75
+MPLS,1899-01-20,1899-05,68.25,close,70.5,7.5,published tariff,63.0,5.25
+MPLS,1899-01-20,1899-07,68.9375,close range midpoint,68.4375,7.5,published tariff,60.9375,8.0
+MPLS,1899-01-21,1899-05,68.3125,close range midpoint,70.6875,7.5,published tariff,63.1875,5.125
+MPLS,1899-01-21,1899-07,68.875,close,68.5625,7.5,published tariff,61.0625,7.8125
+MPLS,1899-01-23,1899-05,69.125,close,71.5625,7.5,published tariff,64.0625,5.0625
+MPLS,1899-01-23,1899-07,69.625,close,69.3125,7.5,published tariff,61.8125,7.8125
+MPLS,1899-01-24,1899-05,70.25,close,73.0,7.5,published tariff,65.5,4.75
+MPLS,1899-01-24,1899-07,70.875,close,70.375,7.5,published tariff,62.875,8.0
+MPLS,1899-01-25,1899-05,71.9375,close range midpoint,73.8125,7.5,published tariff,66.3125,5.625
+MPLS,1899-01-25,1899-07,72.625,close,71.125,7.5,published tariff,63.625,9.0
+MPLS,1899-01-26,1899-05,74.625,close,77.625,7.5,published tariff,70.125,4.5
+MPLS,1899-01-26,1899-07,75.0,close,74.75,7.5,published tariff,67.25,7.75
+MPLS,1899-01-27,1899-05,74.6875,close range midpoint,78.1875,7.5,published tariff,70.6875,4.0
+MPLS,1899-01-27,1899-07,75.125,close,75.25,7.5,published tariff,67.75,7.375
+MPLS,1899-01-28,1899-05,73.75,close,77.625,7.5,published tariff,70.125,3.625
+MPLS,1899-01-28,1899-07,74.125,close,74.75,7.5,published tariff,67.25,6.875
+MPLS,1899-01-30,1899-05,73.875,close,77.375,7.5,published tariff,69.875,4.0
+MPLS,1899-01-30,1899-07,74.5,close,74.625,7.5,published tariff,67.125,7.375
+MPLS,1899-01-31,1899-05,72.125,close,75.625,7.5,published tariff,68.125,4.0
+MPLS,1899-01-31,1899-07,72.75,close,73.25,7.5,published tariff,65.75,7.0
+MPLS,1899-02-01,1899-05,71.75,close,74.5,7.5,published tariff,67.0,4.75
+MPLS,1899-02-01,1899-07,72.375,close,72.3125,7.5,published tariff,64.8125,7.5625
+MPLS,1899-02-02,1899-05,71.375,close,74.25,7.5,published tariff,66.75,4.625
+MPLS,1899-02-02,1899-07,72.0,close,72.25,7.5,published tariff,64.75,7.25
+MPLS,1899-02-03,1899-05,70.8125,close range midpoint,73.3125,7.5,published tariff,65.8125,5.0
+MPLS,1899-02-03,1899-07,71.5,close,71.375,7.5,published tariff,63.875,7.625
+MPLS,1899-02-04,1899-05,70.0625,close range midpoint,72.6875,7.5,published tariff,65.1875,4.875
+MPLS,1899-02-04,1899-07,70.6875,close range midpoint,70.6875,7.5,published tariff,63.1875,7.5
+MPLS,1899-02-06,1899-05,70.25,close,71.8125,7.5,published tariff,64.3125,5.9375
+MPLS,1899-02-06,1899-07,70.75,close,70.1875,7.5,published tariff,62.6875,8.0625
+MPLS,1899-02-07,1899-05,69.875,close,72.5625,7.5,published tariff,65.0625,4.8125
+MPLS,1899-02-07,1899-07,70.5,close,70.75,7.5,published tariff,63.25,7.25
+MPLS,1899-02-08,1899-05,70.875,close,72.25,7.5,published tariff,64.75,6.125
+MPLS,1899-02-08,1899-07,71.4375,close range midpoint,70.625,7.5,published tariff,63.125,8.3125
+MPLS,1899-02-09,1899-05,71.5,close,73.5,7.5,published tariff,66.0,5.5
+MPLS,1899-02-09,1899-07,72.125,close,72.3125,7.5,published tariff,64.8125,7.3125
+MPLS,1899-02-10,1899-05,70.75,close,73.0,7.5,published tariff,65.5,5.25
+MPLS,1899-02-10,1899-07,71.25,close,71.625,7.5,published tariff,64.125,7.125
+MPLS,1899-02-11,1899-05,71.4375,close range midpoint,73.25,7.5,published tariff,65.75,5.6875
+MPLS,1899-02-11,1899-07,71.875,close,72.0,7.5,published tariff,64.5,7.375
+MPLS,1899-02-14,1899-05,70.9375,close range midpoint,73.4375,7.5,published tariff,65.9375,5.0
+MPLS,1899-02-14,1899-07,71.25,close,72.25,7.5,published tariff,64.75,6.5
+MPLS,1899-02-15,1899-05,70.8125,close range midpoint,72.5,7.5,published tariff,65.0,5.8125
+MPLS,1899-02-15,1899-07,71.125,close,71.5,7.5,published tariff,64.0,7.125
+MPLS,1899-02-16,1899-05,71.0625,close range midpoint,72.75,7.5,published tariff,65.25,5.8125
+MPLS,1899-02-16,1899-07,71.625,close,71.5625,7.5,published tariff,64.0625,7.5625
+MPLS,1899-02-17,1899-05,70.5625,close range midpoint,72.75,7.5,published tariff,65.25,5.3125
+MPLS,1899-02-17,1899-07,70.9375,close range midpoint,71.4375,7.5,published tariff,63.9375,7.0
+MPLS,1899-02-18,1899-05,70.125,close,72.125,7.5,published tariff,64.625,5.5
+MPLS,1899-02-18,1899-07,70.625,close,70.625,7.5,published tariff,63.125,7.5
+MPLS,1899-02-20,1899-05,70.875,close,72.75,7.5,published tariff,65.25,5.625
+MPLS,1899-02-20,1899-07,71.3125,close range midpoint,71.0,7.5,published tariff,63.5,7.8125
+MPLS,1899-02-21,1899-05,70.9375,close range midpoint,73.125,7.5,published tariff,65.625,5.3125
+MPLS,1899-02-21,1899-07,71.375,close,71.375,7.5,published tariff,63.875,7.5
+MPLS,1899-02-23,1899-05,71.125,close,73.5,7.5,published tariff,66.0,5.125
+MPLS,1899-02-23,1899-07,71.5625,close range midpoint,71.5625,7.5,published tariff,64.0625,7.5
+MPLS,1899-02-24,1899-05,71.375,close,73.25,7.5,published tariff,65.75,5.625
+MPLS,1899-02-24,1899-07,71.75,close,71.3125,7.5,published tariff,63.8125,7.9375
+MPLS,1899-02-25,1899-05,70.9375,close range midpoint,73.5,7.5,published tariff,66.0,4.9375
+MPLS,1899-02-25,1899-07,71.3125,close range midpoint,71.625,7.5,published tariff,64.125,7.1875
+MPLS,1899-02-27,1899-05,71.125,close,73.25,7.5,published tariff,65.75,5.375
+MPLS,1899-02-27,1899-07,71.5625,close range midpoint,71.5,7.5,published tariff,64.0,7.5625
+MPLS,1899-02-28,1899-05,71.5625,close range midpoint,73.625,7.5,published tariff,66.125,5.4375
+MPLS,1899-02-28,1899-07,72.0625,close range midpoint,71.8125,7.5,published tariff,64.3125,7.75
+MPLS,1899-03-01,1899-05,71.375,close,73.5625,7.5,published tariff,66.0625,5.3125
+MPLS,1899-03-01,1899-07,71.9375,close range midpoint,71.9375,7.5,published tariff,64.4375,7.5
+MPLS,1899-03-02,1899-05,70.9375,close range midpoint,72.8125,7.5,published tariff,65.3125,5.625
+MPLS,1899-03-02,1899-07,71.4375,close range midpoint,71.25,7.5,published tariff,63.75,7.6875
+MPLS,1899-03-03,1899-05,70.9375,close range midpoint,72.875,7.5,published tariff,65.375,5.5625
+MPLS,1899-03-03,1899-07,71.4375,close range midpoint,71.25,7.5,published tariff,63.75,7.6875
+MPLS,1899-03-04,1899-05,70.5625,close range midpoint,72.5625,7.5,published tariff,65.0625,5.5
+MPLS,1899-03-04,1899-07,71.125,close,71.0625,7.5,published tariff,63.5625,7.5625
+MPLS,1899-03-06,1899-05,70.1875,close range midpoint,72.1875,7.5,published tariff,64.6875,5.5
+MPLS,1899-03-06,1899-07,70.8125,close range midpoint,70.8125,7.5,published tariff,63.3125,7.5
+MPLS,1899-03-07,1899-05,69.6875,close range midpoint,72.0625,7.5,published tariff,64.5625,5.125
+MPLS,1899-03-07,1899-07,70.375,close,70.6875,7.5,published tariff,63.1875,7.1875
+MPLS,1899-03-08,1899-05,68.125,close,70.8125,7.5,published tariff,63.3125,4.8125
+MPLS,1899-03-08,1899-07,68.875,close,69.6875,7.5,published tariff,62.1875,6.6875
+MPLS,1899-03-09,1899-05,69.375,close,70.8125,7.5,published tariff,63.3125,6.0625
+MPLS,1899-03-09,1899-07,67.0,close,69.75,7.5,published tariff,62.25,4.75
+MPLS,1899-03-10,1899-05,68.1875,close range midpoint,70.6875,7.5,published tariff,63.1875,5.0
+MPLS,1899-03-10,1899-07,69.1875,close range midpoint,69.625,7.5,published tariff,62.125,7.0625
+MPLS,1899-03-11,1899-05,67.4375,close range midpoint,69.3125,7.5,published tariff,61.8125,5.625
+MPLS,1899-03-11,1899-07,68.5,close,68.375,7.5,published tariff,60.875,7.625
+MPLS,1899-03-13,1899-05,67.9375,close range midpoint,69.75,7.5,published tariff,62.25,5.6875
+MPLS,1899-03-13,1899-07,68.9375,close range midpoint,68.75,7.5,published tariff,61.25,7.6875
+MPLS,1899-03-14,1899-05,68.5,close,69.875,7.5,published tariff,62.375,6.125
+MPLS,1899-03-14,1899-07,69.5,close,68.9375,7.5,published tariff,61.4375,8.0625
+MPLS,1899-03-15,1899-05,67.6875,close range midpoint,69.8125,7.5,published tariff,62.3125,5.375
+MPLS,1899-03-15,1899-07,68.5625,close range midpoint,69.0,7.5,published tariff,61.5,7.0625
+MPLS,1899-03-16,1899-05,65.625,close,68.6875,7.5,published tariff,61.1875,4.4375
+MPLS,1899-03-16,1899-07,66.5625,close range midpoint,67.6875,7.5,published tariff,60.1875,6.375
+MPLS,1899-03-17,1899-05,65.0,close,67.0,7.5,published tariff,59.5,5.5
+MPLS,1899-03-17,1899-07,65.9375,close range midpoint,66.0,7.5,published tariff,58.5,7.4375
+MPLS,1899-03-18,1899-05,66.25,close,67.5625,7.5,published tariff,60.0625,6.1875
+MPLS,1899-03-18,1899-07,67.25,close,66.5625,7.5,published tariff,59.0625,8.1875
+MPLS,1899-03-20,1899-05,67.0,close,68.0625,7.5,published tariff,60.5625,6.4375
+MPLS,1899-03-20,1899-07,68.0,close,67.4375,7.5,published tariff,59.9375,8.0625
+MPLS,1899-03-21,1899-05,67.125,close,68.25,7.5,published tariff,60.75,6.375
+MPLS,1899-03-21,1899-07,67.875,close,67.625,7.5,published tariff,60.125,7.75
+MPLS,1899-03-22,1899-05,68.1875,close range midpoint,69.125,7.5,published tariff,61.625,6.5625
+MPLS,1899-03-22,1899-07,68.9375,close range midpoint,68.625,7.5,published tariff,61.125,7.8125
+MPLS,1899-03-23,1899-05,67.8125,close range midpoint,68.8125,7.5,published tariff,61.3125,6.5
+MPLS,1899-03-23,1899-07,68.6875,close range midpoint,68.1875,7.5,published tariff,60.6875,8.0
+MPLS,1899-03-24,1899-05,68.25,close,69.25,7.5,published tariff,61.75,6.5
+MPLS,1899-03-24,1899-07,69.875,close,68.4375,7.5,published tariff,60.9375,8.9375
+MPLS,1899-03-25,1899-05,69.4375,close range midpoint,70.875,7.5,published tariff,63.375,6.0625
+MPLS,1899-03-25,1899-07,70.0625,close range midpoint,70.125,7.5,published tariff,62.625,7.4375
+MPLS,1899-03-27,1899-05,70.5,close,71.875,7.5,published tariff,64.375,6.125
+MPLS,1899-03-27,1899-07,71.125,close,71.0,7.5,published tariff,63.5,7.625
+MPLS,1899-03-28,1899-05,69.4375,close range midpoint,71.3125,7.5,published tariff,63.8125,5.625
+MPLS,1899-03-28,1899-07,70.0625,close range midpoint,70.5625,7.5,published tariff,63.0625,7.0
+MPLS,1899-03-29,1899-05,71.3125,close range midpoint,72.3125,7.5,published tariff,64.8125,6.5
+MPLS,1899-03-29,1899-07,72.125,close,71.6875,7.5,published tariff,64.1875,7.9375
+MPLS,1899-03-30,1899-05,71.125,close,73.4375,7.5,published tariff,65.9375,5.1875
+MPLS,1899-03-30,1899-07,72.0,close,73.4375,7.5,published tariff,65.9375,6.0625
+MPLS,1899-04-01,1899-05,70.5625,close range midpoint,73.4375,7.5,published tariff,65.9375,4.625
+MPLS,1899-04-01,1899-07,71.875,close,73.3125,7.5,published tariff,65.8125,6.0625
+MPLS,1899-04-03,1899-05,69.875,close,72.75,7.5,published tariff,65.25,4.625
+MPLS,1899-04-03,1899-07,71.0,close,72.75,7.5,published tariff,65.25,5.75
+MPLS,1899-04-05,1899-05,70.5625,close range midpoint,72.0,7.5,published tariff,64.5,6.0625
+MPLS,1899-04-05,1899-07,71.9375,close range midpoint,71.9375,7.5,published tariff,64.4375,7.5
+MPLS,1899-04-06,1899-05,70.375,close,73.0625,7.5,published tariff,65.5625,4.8125
+MPLS,1899-04-06,1899-07,71.6875,close range midpoint,73.0625,7.5,published tariff,65.5625,6.125
+MPLS,1899-04-07,1899-05,69.625,close,72.3125,7.5,published tariff,64.8125,4.8125
+MPLS,1899-04-07,1899-07,70.9375,close range midpoint,72.4375,7.5,published tariff,64.9375,6.0
+MPLS,1899-04-08,1899-05,69.0625,close range midpoint,71.6875,7.5,published tariff,64.1875,4.875
+MPLS,1899-04-08,1899-07,70.125,close,71.9375,7.5,published tariff,64.4375,5.6875
+MPLS,1899-04-10,1899-05,69.25,close,70.8125,7.5,published tariff,63.3125,5.9375
+MPLS,1899-04-10,1899-07,70.5625,close range midpoint,71.0625,7.5,published tariff,63.5625,7.0
+MPLS,1899-04-11,1899-05,69.25,close,71.25,7.5,published tariff,63.75,5.5
+MPLS,1899-04-11,1899-07,70.375,close,71.3125,7.5,published tariff,63.8125,6.5625
+MPLS,1899-04-12,1899-05,70.0,close,71.9375,7.5,published tariff,64.4375,5.5625
+MPLS,1899-04-12,1899-07,71.1875,close range midpoint,72.0625,7.5,published tariff,64.5625,6.625
+MPLS,1899-04-13,1899-05,71.75,close,73.5625,7.5,published tariff,66.0625,5.6875
+MPLS,1899-04-13,1899-07,73.0,close,73.6875,7.5,published tariff,66.1875,6.8125
+MPLS,1899-04-13,1899-09,70.625,close,72.375,7.5,published tariff,64.875,5.75
+MPLS,1899-04-14,1899-05,70.9375,close range midpoint,74.0625,7.5,published tariff,66.5625,4.375
+MPLS,1899-04-14,1899-07,72.125,close,74.5625,7.5,published tariff,67.0625,5.0625
+MPLS,1899-04-14,1899-09,71.0,close,73.3125,7.5,published tariff,65.8125,5.1875
+MPLS,1899-04-15,1899-05,70.625,close,73.125,7.5,published tariff,65.625,5.0
+MPLS,1899-04-15,1899-07,71.8125,close range midpoint,73.9375,7.5,published tariff,66.4375,5.375
+MPLS,1899-04-15,1899-09,69.625,close,72.625,7.5,published tariff,65.125,4.5
+MPLS,1899-04-17,1899-05,71.4375,close range midpoint,73.125,7.5,published tariff,65.625,5.8125
+MPLS,1899-04-17,1899-07,72.75,close,73.9375,7.5,published tariff,66.4375,6.3125
+MPLS,1899-04-17,1899-09,71.0,close,73.125,7.5,published tariff,65.625,5.375
+MPLS,1899-04-18,1899-05,71.5,close,74.375,7.5,published tariff,66.875,4.625
+MPLS,1899-04-18,1899-07,72.875,close,75.4375,7.5,published tariff,67.9375,4.9375
+MPLS,1899-04-18,1899-09,71.125,close,74.6875,7.5,published tariff,67.1875,3.9375
+MPLS,1899-04-19,1899-05,72.5,close,74.0625,7.5,published tariff,66.5625,5.9375
+MPLS,1899-04-19,1899-07,74.0,close,75.4375,7.5,published tariff,67.9375,6.0625
+MPLS,1899-04-19,1899-09,72.125,close,74.875,7.5,published tariff,67.375,4.75
+MPLS,1899-04-20,1899-05,71.75,close,74.4375,7.5,published tariff,66.9375,4.8125
+MPLS,1899-04-20,1899-07,73.125,close,75.625,7.5,published tariff,68.125,5.0
+MPLS,1899-04-20,1899-09,71.125,close,75.1875,7.5,published tariff,67.6875,3.4375
+MPLS,1899-04-21,1899-05,71.3125,close range midpoint,73.875,7.5,published tariff,66.375,4.9375
+MPLS,1899-04-21,1899-07,72.625,close,75.0625,7.5,published tariff,67.5625,5.0625
+MPLS,1899-04-21,1899-09,70.75,close,74.5625,7.5,published tariff,67.0625,3.6875
+MPLS,1899-04-22,1899-05,70.4375,close range midpoint,72.875,7.5,published tariff,65.375,5.0625
+MPLS,1899-04-22,1899-07,71.75,close,73.875,7.5,published tariff,66.375,5.375
+MPLS,1899-04-22,1899-09,69.625,close,73.25,7.5,published tariff,65.75,3.875
+MPLS,1899-04-24,1899-05,71.125,close,72.625,7.5,published tariff,65.125,6.0
+MPLS,1899-04-24,1899-07,72.5,close,73.5,7.5,published tariff,66.0,6.5
+MPLS,1899-04-24,1899-09,70.125,close,72.6875,7.5,published tariff,65.1875,4.9375
+MPLS,1899-04-25,1899-05,69.8125,close range midpoint,72.375,7.5,published tariff,64.875,4.9375
+MPLS,1899-04-25,1899-07,71.1875,close range midpoint,73.0,7.5,published tariff,65.5,5.6875
+MPLS,1899-04-25,1899-09,68.75,close,72.25,7.5,published tariff,64.75,4.0
+MPLS,1899-04-26,1899-05,69.8125,close range midpoint,71.125,7.5,published tariff,63.625,6.1875
+MPLS,1899-04-26,1899-07,71.4375,close range midpoint,72.0625,7.5,published tariff,64.5625,6.875
+MPLS,1899-04-26,1899-09,68.375,close,71.0625,7.5,published tariff,63.5625,4.8125
+MPLS,1899-04-27,1899-05,69.125,close,71.75,7.5,published tariff,64.25,4.875
+MPLS,1899-04-27,1899-07,70.875,close,72.6875,7.5,published tariff,65.1875,5.6875
+MPLS,1899-04-27,1899-09,68.25,close,71.8125,7.5,published tariff,64.3125,3.9375
+MPLS,1899-04-28,1899-05,69.625,close,71.125,7.5,published tariff,63.625,6.0
+MPLS,1899-04-28,1899-07,71.3125,close range midpoint,72.4375,7.5,published tariff,64.9375,6.375
+MPLS,1899-04-28,1899-09,68.5,close,71.4375,7.5,published tariff,63.9375,4.5625
+MPLS,1899-04-29,1899-05,70.125,close,71.5,7.5,published tariff,64.0,6.125
+MPLS,1899-04-29,1899-07,71.875,close,73.1875,7.5,published tariff,65.6875,6.1875
+MPLS,1899-04-29,1899-09,69.6875,close range midpoint,72.5625,7.5,published tariff,65.0625,4.625
+MPLS,1899-05-01,1899-07,72.0,close,73.6875,7.5,published tariff,66.1875,5.8125
+MPLS,1899-05-01,1899-09,70.0,close,73.375,7.5,published tariff,65.875,4.125
+MPLS,1899-05-02,1899-07,71.8125,close range midpoint,72.875,7.5,published tariff,65.375,6.4375
+MPLS,1899-05-02,1899-09,69.5,close,72.5,7.5,published tariff,65.0,4.5
+MPLS,1899-05-03,1899-07,71.5625,close range midpoint,73.1875,7.5,published tariff,65.6875,5.875
+MPLS,1899-05-03,1899-09,69.625,close,72.5,7.5,published tariff,65.0,4.625
+MPLS,1899-05-04,1899-07,71.4375,close range midpoint,72.8125,7.5,published tariff,65.3125,6.125
+MPLS,1899-05-04,1899-09,69.125,close,72.125,7.5,published tariff,64.625,4.5
+MPLS,1899-05-05,1899-07,70.875,close,72.0625,7.5,published tariff,64.5625,6.3125
+MPLS,1899-05-05,1899-09,68.25,close,71.375,7.5,published tariff,63.875,4.375
+MPLS,1899-05-06,1899-07,71.3125,close range midpoint,72.0625,7.5,published tariff,64.5625,6.75
+MPLS,1899-05-06,1899-09,68.6875,close range midpoint,71.5625,7.5,published tariff,64.0625,4.625
+MPLS,1899-05-08,1899-07,70.75,close,72.125,7.5,published tariff,64.625,6.125
+MPLS,1899-05-08,1899-09,68.375,close,71.5,7.5,published tariff,64.0,4.375
+MPLS,1899-05-09,1899-07,71.375,close,72.125,7.5,published tariff,64.625,6.75
+MPLS,1899-05-09,1899-09,69.0,close,71.5,7.5,published tariff,64.0,5.0
+MPLS,1899-05-10,1899-07,71.0625,close range midpoint,72.125,7.5,published tariff,64.625,6.4375
+MPLS,1899-05-10,1899-09,68.5,close,71.4375,7.5,published tariff,63.9375,4.5625
+MPLS,1899-05-11,1899-07,69.75,close,70.875,7.5,published tariff,63.375,6.375
+MPLS,1899-05-11,1899-09,67.25,close,70.4375,7.5,published tariff,62.9375,4.3125
+MPLS,1899-05-12,1899-07,70.125,close,70.25,7.5,published tariff,62.75,7.375
+MPLS,1899-05-12,1899-09,67.75,close,69.8125,7.5,published tariff,62.3125,5.4375
+MPLS,1899-05-13,1899-07,69.6875,close range midpoint,70.25,7.5,published tariff,62.75,6.9375
+MPLS,1899-05-13,1899-09,67.375,close,69.875,7.5,published tariff,62.375,5.0
+MPLS,1899-05-15,1899-07,69.9375,close range midpoint,70.25,7.5,published tariff,62.75,7.1875
+MPLS,1899-05-15,1899-09,67.625,close,69.8125,7.5,published tariff,62.3125,5.3125
+MPLS,1899-05-16,1899-07,70.5625,close range midpoint,70.625,7.5,published tariff,63.125,7.4375
+MPLS,1899-05-16,1899-09,68.25,close,70.3125,7.5,published tariff,62.8125,5.4375
+MPLS,1899-05-17,1899-07,71.1875,close range midpoint,71.5625,7.5,published tariff,64.0625,7.125
+MPLS,1899-05-17,1899-09,69.0625,close range midpoint,71.25,7.5,published tariff,63.75,5.3125
+MPLS,1899-05-18,1899-07,72.5625,close range midpoint,72.75,7.5,published tariff,65.25,7.3125
+MPLS,1899-05-18,1899-09,70.875,close,72.5625,7.5,published tariff,65.0625,5.8125
+MPLS,1899-05-19,1899-07,72.0,close,73.9375,7.5,published tariff,66.4375,5.5625
+MPLS,1899-05-19,1899-09,70.875,close,73.8125,7.5,published tariff,66.3125,4.5625
+MPLS,1899-05-20,1899-07,71.8125,close range midpoint,73.625,7.5,published tariff,66.125,5.6875
+MPLS,1899-05-20,1899-09,70.5,close,73.5,7.5,published tariff,66.0,4.5
+MPLS,1899-05-22,1899-07,72.75,close,74.1875,7.5,published tariff,66.6875,6.0625
+MPLS,1899-05-22,1899-09,71.4375,close range midpoint,74.0,7.5,published tariff,66.5,4.9375
+MPLS,1899-05-23,1899-07,72.25,close,74.6875,7.5,published tariff,67.1875,5.0625
+MPLS,1899-05-23,1899-09,70.8125,close range midpoint,74.5625,7.5,published tariff,67.0625,3.75
+MPLS,1899-05-24,1899-07,72.625,close,74.5,7.5,published tariff,67.0,5.625
+MPLS,1899-05-24,1899-09,71.0625,close range midpoint,74.25,7.5,published tariff,66.75,4.3125
+MPLS,1899-05-25,1899-07,73.5,close,76.125,7.5,published tariff,68.625,4.875
+MPLS,1899-05-25,1899-09,72.0,close,75.875,7.5,published tariff,68.375,3.625
+MPLS,1899-05-26,1899-07,72.5625,close range midpoint,75.5625,7.5,published tariff,68.0625,4.5
+MPLS,1899-05-26,1899-09,71.0,close,75.375,7.5,published tariff,67.875,3.125
+MPLS,1899-05-27,1899-07,72.6875,close range midpoint,75.3125,7.5,published tariff,67.8125,4.875
+MPLS,1899-05-27,1899-09,71.25,close,75.125,7.5,published tariff,67.625,3.625
+MPLS,1899-05-29,1899-07,73.125,close,76.4375,7.5,published tariff,68.9375,4.1875
+MPLS,1899-05-29,1899-09,71.6875,close range midpoint,76.0,7.5,published tariff,68.5,3.1875
+MPLS,1899-05-31,1899-07,74.4375,close range midpoint,78.75,7.5,published tariff,71.25,3.1875
+MPLS,1899-05-31,1899-09,73.375,close,78.3125,7.5,published tariff,70.8125,2.5625
+MPLS,1899-06-01,1899-07,73.375,close,77.3125,7.5,published tariff,69.8125,3.5625
+MPLS,1899-06-01,1899-09,72.5,close,77.625,7.5,published tariff,70.125,2.375
+MPLS,1899-06-02,1899-07,73.875,close,77.125,7.5,published tariff,69.625,4.25
+MPLS,1899-06-02,1899-09,73.25,close,77.9375,7.5,published tariff,70.4375,2.8125
+MPLS,1899-06-03,1899-07,74.625,close,77.0625,7.5,published tariff,69.5625,5.0625
+MPLS,1899-06-03,1899-09,74.0625,close range midpoint,77.9375,7.5,published tariff,70.4375,3.625
+MPLS,1899-06-05,1899-07,74.1875,close range midpoint,77.5625,7.5,published tariff,70.0625,4.125
+MPLS,1899-06-05,1899-09,73.5625,close range midpoint,78.5,7.5,published tariff,71.0,2.5625
+MPLS,1899-06-06,1899-07,72.875,close,75.6875,7.5,published tariff,68.1875,4.6875
+MPLS,1899-06-06,1899-09,71.8125,close range midpoint,76.6875,7.5,published tariff,69.1875,2.625
+MPLS,1899-06-07,1899-07,73.125,close,75.0625,7.5,published tariff,67.5625,5.5625
+MPLS,1899-06-07,1899-09,72.1875,close range midpoint,75.9375,7.5,published tariff,68.4375,3.75
+MPLS,1899-06-08,1899-07,72.625,close,75.0625,7.5,published tariff,67.5625,5.0625
+MPLS,1899-06-08,1899-09,71.5,close,75.8125,7.5,published tariff,68.3125,3.1875
+MPLS,1899-06-09,1899-07,72.3125,close range midpoint,74.4375,7.5,published tariff,66.9375,5.375
+MPLS,1899-06-09,1899-09,71.1875,close range midpoint,75.1875,7.5,published tariff,67.6875,3.5
+MPLS,1899-06-10,1899-07,73.375,close,74.875,7.5,published tariff,67.375,6.0
+MPLS,1899-06-10,1899-09,72.25,close,75.875,7.5,published tariff,68.375,3.875
+MPLS,1899-06-12,1899-07,73.5,close,76.0625,7.5,published tariff,68.5625,4.9375
+MPLS,1899-06-12,1899-09,72.5,close,77.25,7.5,published tariff,69.75,2.75
+MPLS,1899-06-13,1899-07,74.0625,close range midpoint,75.4375,7.5,published tariff,67.9375,6.125
+MPLS,1899-06-13,1899-09,73.0625,close range midpoint,76.6875,7.5,published tariff,69.1875,3.875
+MPLS,1899-06-14,1899-07,73.625,close,75.8125,7.5,published tariff,68.3125,5.3125
+MPLS,1899-06-14,1899-09,72.5625,close range midpoint,77.0,7.5,published tariff,69.5,3.0625
+MPLS,1899-06-15,1899-07,74.625,close,76.4375,7.5,published tariff,68.9375,5.6875
+MPLS,1899-06-15,1899-09,73.9375,close range midpoint,77.6875,7.5,published tariff,70.1875,3.75
+MPLS,1899-06-16,1899-07,74.125,close,76.6875,7.5,published tariff,69.1875,4.9375
+MPLS,1899-06-16,1899-09,73.5,close,78.125,7.5,published tariff,70.625,2.875
+MPLS,1899-06-17,1899-07,74.5625,close range midpoint,77.1875,7.5,published tariff,69.6875,4.875
+MPLS,1899-06-17,1899-09,74.5625,close range midpoint,78.625,7.5,published tariff,71.125,3.4375
+MPLS,1899-06-19,1899-07,74.125,close,76.5625,7.5,published tariff,69.0625,5.0625
+MPLS,1899-06-19,1899-09,74.125,close,78.0625,7.5,published tariff,70.5625,3.5625
+MPLS,1899-06-20,1899-07,73.25,close,75.75,7.5,published tariff,68.25,5.0
+MPLS,1899-06-20,1899-09,73.1875,close range midpoint,77.375,7.5,published tariff,69.875,3.3125
+MPLS,1899-06-21,1899-07,72.25,close,74.4375,7.5,published tariff,66.9375,5.3125
+MPLS,1899-06-21,1899-09,72.3125,close range midpoint,76.1875,7.5,published tariff,68.6875,3.625
+MPLS,1899-06-22,1899-07,72.75,close,74.8125,7.5,published tariff,67.3125,5.4375
+MPLS,1899-06-22,1899-09,72.9375,close range midpoint,76.5625,7.5,published tariff,69.0625,3.875
+MPLS,1899-06-23,1899-07,72.0625,close range midpoint,74.5,7.5,published tariff,67.0,5.0625
+MPLS,1899-06-23,1899-09,72.375,close,76.25,7.5,published tariff,68.75,3.625
+MPLS,1899-06-24,1899-07,70.6875,close range midpoint,73.375,7.5,published tariff,65.875,4.8125
+MPLS,1899-06-24,1899-09,71.0,close,75.0,7.5,published tariff,67.5,3.5
+MPLS,1899-06-26,1899-07,70.25,close,72.4375,7.5,published tariff,64.9375,5.3125
+MPLS,1899-06-26,1899-09,70.625,close,74.25,7.5,published tariff,66.75,3.875
+MPLS,1899-06-27,1899-07,70.5,close,72.0,7.5,published tariff,64.5,6.0
+MPLS,1899-06-27,1899-09,71.125,close,73.9375,7.5,published tariff,66.4375,4.6875
+MPLS,1899-06-28,1899-07,71.0,close,72.6875,7.5,published tariff,65.1875,5.8125
+MPLS,1899-06-28,1899-09,71.4375,close range midpoint,74.5625,7.5,published tariff,67.0625,4.375
+MPLS,1899-06-29,1899-07,70.8125,close range midpoint,72.75,7.5,published tariff,65.25,5.5625
+MPLS,1899-06-29,1899-09,71.0625,close range midpoint,74.5,7.5,published tariff,67.0,4.0625
+MPLS,1899-06-30,1899-07,70.625,close,72.375,7.5,published tariff,64.875,5.75
+MPLS,1899-06-30,1899-09,71.0,close,74.125,7.5,published tariff,66.625,4.375
+MPLS,1899-07-01,1899-09,72.0,close,75.125,7.5,published tariff,67.625,4.375
+MPLS,1899-07-05,1899-09,70.375,close,74.3125,7.5,published tariff,66.8125,3.5625
+MPLS,1899-07-06,1899-09,70.875,close,74.0625,7.5,published tariff,66.5625,4.3125
+MPLS,1899-07-07,1899-09,70.25,close,73.4375,7.5,published tariff,65.9375,4.3125
+MPLS,1899-07-08,1899-09,70.125,close,73.6875,7.5,published tariff,66.1875,3.9375
+MPLS,1899-07-10,1899-09,69.875,close,73.0625,7.5,published tariff,65.5625,4.3125
+MPLS,1899-07-11,1899-09,69.625,close,73.125,7.5,published tariff,65.625,4.0
+MPLS,1899-07-12,1899-09,70.4375,close range midpoint,73.4375,7.5,published tariff,65.9375,4.5
+MPLS,1899-07-13,1899-09,70.5,close,73.6875,7.5,published tariff,66.1875,4.3125
+MPLS,1899-07-14,1899-09,69.75,close,73.125,7.5,published tariff,65.625,4.125
+MPLS,1899-07-15,1899-09,69.5,close,73.125,7.5,published tariff,65.625,3.875
+MPLS,1899-07-17,1899-09,67.875,close,71.875,7.5,published tariff,64.375,3.5
+MPLS,1899-07-18,1899-09,67.8125,close range midpoint,71.1875,7.5,published tariff,63.6875,4.125
+MPLS,1899-07-19,1899-09,66.625,close,70.6875,7.5,published tariff,63.1875,3.4375
+MPLS,1899-07-20,1899-09,67.1875,close range midpoint,70.875,7.5,published tariff,63.375,3.8125
+MPLS,1899-07-21,1899-09,66.5,close,70.5625,7.5,published tariff,63.0625,3.4375
+MPLS,1899-07-22,1899-09,67.125,close,70.75,7.5,published tariff,63.25,3.875
+MPLS,1899-07-24,1899-09,67.1875,close range midpoint,70.875,7.5,published tariff,63.375,3.8125
+MPLS,1899-07-25,1899-09,67.875,close,70.75,7.5,published tariff,63.25,4.625
+MPLS,1899-07-26,1899-09,68.5,close,71.5,7.5,published tariff,64.0,4.5
+MPLS,1899-07-27,1899-09,67.3125,close range midpoint,70.6875,7.5,published tariff,63.1875,4.125
+MPLS,1899-07-28,1899-09,67.5625,close range midpoint,70.625,7.5,published tariff,63.125,4.4375
+MPLS,1899-07-29,1899-09,67.5625,close range midpoint,71.125,7.5,published tariff,63.625,3.9375
+MPLS,1899-07-31,1899-09,66.3125,close range midpoint,69.9375,7.5,published tariff,62.4375,3.875
+MPLS,1899-08-01,1899-09,65.75,close,69.5,7.5,published tariff,62.0,3.75
+MPLS,1899-08-01,1899-12,67.5,close,71.5,7.5,published tariff,64.0,3.5
+MPLS,1899-08-02,1899-09,66.625,close,69.625,7.5,published tariff,62.125,4.5
+MPLS,1899-08-02,1899-12,68.3125,close range midpoint,71.625,7.5,published tariff,64.125,4.1875
+MPLS,1899-08-03,1899-09,66.1875,close range midpoint,69.625,7.5,published tariff,62.125,4.0625
+MPLS,1899-08-03,1899-12,68.0,close,71.8125,7.5,published tariff,64.3125,3.6875
+MPLS,1899-08-04,1899-09,66.4375,close range midpoint,69.4375,7.5,published tariff,61.9375,4.5
+MPLS,1899-08-04,1899-12,68.375,close,71.6875,7.5,published tariff,64.1875,4.1875
+MPLS,1899-08-04,1900-05,71.375,close,74.75,7.5,published tariff,67.25,4.125
+MPLS,1899-08-05,1899-09,66.25,close,69.4375,7.5,published tariff,61.9375,4.3125
+MPLS,1899-08-05,1899-12,68.0,close,71.6875,7.5,published tariff,64.1875,3.8125
+MPLS,1899-08-05,1900-05,71.0,close,74.875,7.5,published tariff,67.375,3.625
+MPLS,1899-08-07,1899-09,66.25,close,69.1875,7.5,published tariff,61.6875,4.5625
+MPLS,1899-08-07,1899-12,67.8125,close range midpoint,71.5,7.5,published tariff,64.0,3.8125
+MPLS,1899-08-07,1900-05,70.875,close,74.625,7.5,published tariff,67.125,3.75
+MPLS,1899-08-08,1899-09,65.8125,close range midpoint,68.625,7.5,published tariff,61.125,4.6875
+MPLS,1899-08-08,1899-12,67.375,close,70.9375,7.5,published tariff,63.4375,3.9375
+MPLS,1899-08-08,1900-05,70.25,close,74.25,7.5,published tariff,66.75,3.5
+MPLS,1899-08-09,1899-09,66.25,close,69.0625,7.5,published tariff,61.5625,4.6875
+MPLS,1899-08-09,1899-12,67.6875,close range midpoint,71.3125,7.5,published tariff,63.8125,3.875
+MPLS,1899-08-09,1900-05,70.625,close,74.5625,7.5,published tariff,67.0625,3.5625
+MPLS,1899-08-10,1899-09,66.1875,close range midpoint,69.0625,7.5,published tariff,61.5625,4.625
+MPLS,1899-08-10,1899-12,67.625,close,71.375,7.5,published tariff,63.875,3.75
+MPLS,1899-08-10,1900-05,70.375,close,74.5625,7.5,published tariff,67.0625,3.3125
+MPLS,1899-08-11,1899-09,67.9375,close range midpoint,70.1875,7.5,published tariff,62.6875,5.25
+MPLS,1899-08-11,1899-12,69.5,close,72.5625,7.5,published tariff,65.0625,4.4375
+MPLS,1899-08-11,1900-05,72.5,close,75.875,7.5,published tariff,68.375,4.125
+MPLS,1899-08-12,1899-09,68.125,close,70.6875,7.5,published tariff,63.1875,4.9375
+MPLS,1899-08-12,1899-12,69.875,close,72.9375,7.5,published tariff,65.4375,4.4375
+MPLS,1899-08-12,1900-05,72.875,close,76.375,7.5,published tariff,68.875,4.0
+MPLS,1899-08-14,1899-09,69.0,close,71.5625,7.5,published tariff,64.0625,4.9375
+MPLS,1899-08-14,1899-12,70.75,close,73.75,7.5,published tariff,66.25,4.5
+MPLS,1899-08-14,1900-05,73.75,close,77.1875,7.5,published tariff,69.6875,4.0625
+MPLS,1899-08-15,1899-09,67.4375,close range midpoint,70.6875,7.5,published tariff,63.1875,4.25
+MPLS,1899-08-15,1899-12,69.125,close,73.0625,7.5,published tariff,65.5625,3.5625
+MPLS,1899-08-15,1900-05,72.125,close,76.25,7.5,published tariff,68.75,3.375
+MPLS,1899-08-16,1899-09,67.875,close,70.6875,7.5,published tariff,63.1875,4.6875
+MPLS,1899-08-16,1899-12,69.8125,close range midpoint,73.125,7.5,published tariff,65.625,4.1875
+MPLS,1899-08-16,1900-05,72.75,close,76.375,7.5,published tariff,68.875,3.875
+MPLS,1899-08-17,1899-09,68.4375,close range midpoint,71.5,7.5,published tariff,64.0,4.4375
+MPLS,1899-08-17,1899-12,70.3125,close range midpoint,73.875,7.5,published tariff,66.375,3.9375
+MPLS,1899-08-17,1900-05,73.125,close,77.0625,7.5,published tariff,69.5625,3.5625
+MPLS,1899-08-18,1899-09,68.6875,close range midpoint,71.5625,7.5,published tariff,64.0625,4.625
+MPLS,1899-08-18,1899-12,70.5,close,73.8125,7.5,published tariff,66.3125,4.1875
+MPLS,1899-08-18,1900-05,73.5,close,76.875,7.5,published tariff,69.375,4.125
+MPLS,1899-08-19,1899-09,69.375,close,72.4375,7.5,published tariff,64.9375,4.4375
+MPLS,1899-08-19,1899-12,71.0625,close range midpoint,74.5625,7.5,published tariff,67.0625,4.0
+MPLS,1899-08-19,1900-05,74.0,close,77.625,7.5,published tariff,70.125,3.875
+MPLS,1899-08-21,1899-09,68.5,close,72.0,7.5,published tariff,64.5,4.0
+MPLS,1899-08-21,1899-12,70.0625,close range midpoint,74.0625,7.5,published tariff,66.5625,3.5
+MPLS,1899-08-21,1900-05,73.0,close,77.1875,7.5,published tariff,69.6875,3.3125
+MPLS,1899-08-22,1899-09,68.5,close,71.25,7.5,published tariff,63.75,4.75
+MPLS,1899-08-22,1899-12,70.1875,close range midpoint,73.5,7.5,published tariff,66.0,4.1875
+MPLS,1899-08-22,1900-05,73.125,close,76.6875,7.5,published tariff,69.1875,3.9375
+MPLS,1899-08-23,1899-09,69.1875,close range midpoint,72.125,7.5,published tariff,64.625,4.5625
+MPLS,1899-08-23,1899-12,70.625,close,74.375,7.5,published tariff,66.875,3.75
+MPLS,1899-08-23,1900-05,73.625,close,77.5,7.5,published tariff,70.0,3.625
+MPLS,1899-08-24,1899-09,68.625,close range midpoint,72.0625,7.5,published tariff,64.5625,4.0625
+MPLS,1899-08-24,1899-12,70.3125,close range midpoint,74.25,7.5,published tariff,66.75,3.5625
+MPLS,1899-08-24,1900-05,73.3125,close range midpoint,77.3125,7.5,published tariff,69.8125,3.5
+MPLS,1899-08-25,1899-09,68.75,close,71.6875,7.5,published tariff,64.1875,4.5625
+MPLS,1899-08-25,1899-12,70.125,close,73.8125,7.5,published tariff,66.3125,3.8125
+MPLS,1899-08-25,1900-05,72.875,close,76.8125,7.5,published tariff,69.3125,3.5625
+MPLS,1899-08-26,1899-09,67.5,close,70.9375,7.5,published tariff,63.4375,4.0625
+MPLS,1899-08-26,1899-12,68.875,close,72.9375,7.5,published tariff,65.4375,3.4375
+MPLS,1899-08-26,1900-05,71.5,close,75.9375,7.5,published tariff,68.4375,3.0625
+MPLS,1899-08-28,1899-12,68.4375,close range midpoint,72.4375,7.5,published tariff,64.9375,3.5
+MPLS,1899-08-28,1900-05,71.125,close,75.375,7.5,published tariff,67.875,3.25
+MPLS,1899-08-29,1899-09,67.0,close,69.875,7.5,published tariff,62.375,4.625
+MPLS,1899-08-29,1899-12,68.375,close,71.9375,7.5,published tariff,64.4375,3.9375
+MPLS,1899-08-29,1900-05,70.875,close,74.9375,7.5,published tariff,67.4375,3.4375
+MPLS,1899-08-30,1899-09,67.1875,close range midpoint,70.0,7.5,published tariff,62.5,4.6875
+MPLS,1899-08-30,1899-12,68.875,close,72.0625,7.5,published tariff,64.5625,4.3125
+MPLS,1899-08-30,1900-05,71.5625,close range midpoint,75.1875,7.5,published tariff,67.6875,3.875
+MPLS,1899-08-31,1899-09,66.625,close,69.9375,7.5,published tariff,62.4375,4.1875
+MPLS,1899-08-31,1899-12,68.375,close,72.0,7.5,published tariff,64.5,3.875
+MPLS,1899-08-31,1900-05,71.25,close,75.1875,7.5,published tariff,67.6875,3.5625
+MPLS,1899-09-01,1899-12,68.1875,close range midpoint,71.8125,7.5,published tariff,64.3125,3.875
+MPLS,1899-09-01,1900-05,71.0625,close range midpoint,74.9375,7.5,published tariff,67.4375,3.625
+MPLS,1899-09-02,1899-12,67.875,close,71.5,7.5,published tariff,64.0,3.875
+MPLS,1899-09-02,1900-05,70.375,close range midpoint,74.6875,7.5,published tariff,67.1875,3.1875
+MPLS,1899-09-05,1899-12,67.3125,close range midpoint,71.125,7.5,published tariff,63.625,3.6875
+MPLS,1899-09-05,1900-05,70.1875,close range midpoint,74.125,7.5,published tariff,66.625,3.5625
+MPLS,1899-09-06,1899-12,68.0625,close range midpoint,71.375,7.5,published tariff,63.875,4.1875
+MPLS,1899-09-06,1900-05,71.0,close,74.5,7.5,published tariff,67.0,4.0
+MPLS,1899-09-07,1899-12,68.0,close,71.5625,7.5,published tariff,64.0625,3.9375
+MPLS,1899-09-07,1900-05,70.8125,close range midpoint,74.6875,7.5,published tariff,67.1875,3.625
+MPLS,1899-09-08,1899-12,67.75,close,71.25,7.5,published tariff,63.75,4.0
+MPLS,1899-09-08,1900-05,70.625,close,74.25,7.5,published tariff,66.75,3.875
+MPLS,1899-09-09,1899-12,67.625,close,71.0,7.5,published tariff,63.5,4.125
+MPLS,1899-09-09,1900-05,70.5,close,74.125,7.5,published tariff,66.625,3.875
+MPLS,1899-09-11,1899-12,67.5,close,70.875,7.5,published tariff,63.375,4.125
+MPLS,1899-09-11,1900-05,70.375,close,74.0,7.5,published tariff,66.5,3.875
+MPLS,1899-09-12,1899-12,67.625,close,71.5,7.5,published tariff,64.0,3.625
+MPLS,1899-09-12,1900-05,70.3125,close range midpoint,74.5,7.5,published tariff,67.0,3.3125
+MPLS,1899-09-13,1899-12,67.8125,close range midpoint,70.9375,7.5,published tariff,63.4375,4.375
+MPLS,1899-09-13,1900-05,70.4375,close range midpoint,74.0,7.5,published tariff,66.5,3.9375
+MPLS,1899-09-14,1899-12,67.375,close,71.25,7.5,published tariff,63.75,3.625
+MPLS,1899-09-14,1900-05,70.0,close,74.125,7.5,published tariff,66.625,3.375
+MPLS,1899-09-15,1899-12,67.5625,close range midpoint,70.75,7.5,published tariff,63.25,4.3125
+MPLS,1899-09-15,1900-05,70.5,close,73.6875,7.5,published tariff,66.1875,4.3125
+MPLS,1899-09-16,1899-12,67.5,close,71.0,7.5,published tariff,63.5,4.0
+MPLS,1899-09-16,1900-05,69.875,close,73.9375,7.5,published tariff,66.4375,3.4375
+MPLS,1899-09-18,1899-12,67.25,close,70.75,7.5,published tariff,63.25,4.0
+MPLS,1899-09-18,1900-05,69.75,close,73.5625,7.5,published tariff,66.0625,3.6875
+MPLS,1899-09-19,1899-12,67.125,close,70.375,7.5,published tariff,62.875,4.25
+MPLS,1899-09-19,1900-05,69.625,close,73.3125,7.5,published tariff,65.8125,3.8125
+MPLS,1899-09-20,1899-12,67.8125,close range midpoint,70.8125,7.5,published tariff,63.3125,4.5
+MPLS,1899-09-20,1900-05,70.375,close,73.75,7.5,published tariff,66.25,4.125
+MPLS,1899-09-21,1899-12,68.125,close,72.25,7.5,published tariff,64.75,3.375
+MPLS,1899-09-21,1900-05,70.8125,close range midpoint,75.0625,7.5,published tariff,67.5625,3.25
+MPLS,1899-09-22,1899-12,68.9375,close range midpoint,72.375,7.5,published tariff,64.875,4.0625
+MPLS,1899-09-22,1900-05,71.75,close,75.1875,7.5,published tariff,67.6875,4.0625
+MPLS,1899-09-23,1899-12,68.6875,close range midpoint,72.5625,7.5,published tariff,65.0625,3.625
+MPLS,1899-09-23,1900-05,71.4375,close range midpoint,75.1875,7.5,published tariff,67.6875,3.75
+MPLS,1899-09-25,1899-12,69.5,close,72.8125,7.5,published tariff,65.3125,4.1875
+MPLS,1899-09-25,1900-05,72.1875,close range midpoint,75.3125,7.5,published tariff,67.8125,4.375
+MPLS,1899-09-26,1899-12,69.0,close,73.375,7.5,published tariff,65.875,3.125
+MPLS,1899-09-26,1900-05,71.5625,close range midpoint,75.5625,7.5,published tariff,68.0625,3.5
+MPLS,1899-09-27,1899-12,69.4375,close range midpoint,73.5,7.5,published tariff,66.0,3.4375
+MPLS,1899-09-27,1900-05,71.9375,close range midpoint,75.5625,7.5,published tariff,68.0625,3.875
+MPLS,1899-09-28,1899-12,69.875,close,73.6875,7.5,published tariff,66.1875,3.6875
+MPLS,1899-09-28,1900-05,72.5625,close range midpoint,76.0625,7.5,published tariff,68.5625,4.0
+MPLS,1899-09-29,1899-12,69.5625,close range midpoint,73.9375,7.5,published tariff,66.4375,3.125
+MPLS,1899-09-29,1900-05,72.4375,close range midpoint,76.625,7.5,published tariff,69.125,3.3125
+MPLS,1899-09-30,1899-12,69.4375,close range midpoint,73.625,7.5,published tariff,66.125,3.3125
+MPLS,1899-09-30,1900-05,72.25,close,76.375,7.5,published tariff,68.875,3.375
+MPLS,1899-10-02,1899-12,70.75,close,74.375,7.5,published tariff,66.875,3.875
+MPLS,1899-10-02,1900-05,73.6875,close range midpoint,77.1875,7.5,published tariff,69.6875,4.0
+MPLS,1899-10-03,1899-12,70.0625,close range midpoint,74.3125,7.5,published tariff,66.8125,3.25
+MPLS,1899-10-03,1900-05,73.0,close,77.3125,7.5,published tariff,69.8125,3.1875
+MPLS,1899-10-04,1899-12,69.25,close,73.3125,7.5,published tariff,65.8125,3.4375
+MPLS,1899-10-04,1900-05,72.125,close,76.3125,7.5,published tariff,68.8125,3.3125
+MPLS,1899-10-05,1899-12,69.625,close,73.5625,7.5,published tariff,66.0625,3.5625
+MPLS,1899-10-05,1900-05,72.5,close,76.5625,7.5,published tariff,69.0625,3.4375
+MPLS,1899-10-06,1899-12,63.6875,close range midpoint,72.9375,7.5,published tariff,65.4375,-1.75
+MPLS,1899-10-06,1900-05,71.5625,close range midpoint,75.875,7.5,published tariff,68.375,3.1875
+MPLS,1899-10-07,1899-12,68.75,close,72.625,7.5,published tariff,65.125,3.625
+MPLS,1899-10-07,1900-05,71.6875,close range midpoint,75.625,7.5,published tariff,68.125,3.5625
+MPLS,1899-10-10,1899-12,68.375,close,72.0625,7.5,published tariff,64.5625,3.8125
+MPLS,1899-10-10,1900-05,71.5,close,75.25,7.5,published tariff,67.75,3.75
+MPLS,1899-10-11,1899-12,69.125,close,72.625,7.5,published tariff,65.125,4.0
+MPLS,1899-10-11,1900-05,72.375,close,75.75,7.5,published tariff,68.25,4.125
+MPLS,1899-10-13,1899-12,68.25,close,72.3125,7.5,published tariff,64.8125,3.4375
+MPLS,1899-10-13,1900-05,71.625,close,75.375,7.5,published tariff,67.875,3.75
+MPLS,1899-10-14,1899-12,68.25,close,72.1875,7.5,published tariff,64.6875,3.5625
+MPLS,1899-10-14,1900-05,71.5,close,75.25,7.5,published tariff,67.75,3.75
+MPLS,1899-10-16,1899-12,67.875,close,71.4375,7.5,published tariff,63.9375,3.9375
+MPLS,1899-10-16,1900-05,71.25,close,74.625,7.5,published tariff,67.125,4.125
+MPLS,1899-10-17,1899-12,67.0625,close range midpoint,70.75,7.5,published tariff,63.25,3.8125
+MPLS,1899-10-17,1900-05,70.625,close,74.25,7.5,published tariff,66.75,3.875
+MPLS,1899-10-18,1899-12,67.5625,close range midpoint,70.875,7.5,published tariff,63.375,4.1875
+MPLS,1899-10-18,1900-05,71.125,close,74.5625,7.5,published tariff,67.0625,4.0625
+MPLS,1899-10-19,1899-12,67.375,close,70.75,7.5,published tariff,63.25,4.125
+MPLS,1899-10-19,1900-05,71.0625,close range midpoint,74.5,7.5,published tariff,67.0,4.0625
+MPLS,1899-10-20,1899-12,66.875,close,70.5,7.5,published tariff,63.0,3.875
+MPLS,1899-10-20,1900-05,70.4375,close range midpoint,74.25,7.5,published tariff,66.75,3.6875
+MPLS,1899-10-21,1899-12,66.4375,close range midpoint,70.0625,7.5,published tariff,62.5625,3.875
+MPLS,1899-10-21,1900-05,70.0625,close range midpoint,73.875,7.5,published tariff,66.375,3.6875
+MPLS,1899-10-23,1899-12,67.0,close,70.375,7.5,published tariff,62.875,4.125
+MPLS,1899-10-23,1900-05,70.75,close,74.25,7.5,published tariff,66.75,4.0
+MPLS,1899-10-24,1899-12,67.125,close,70.875,7.5,published tariff,63.375,3.75
+MPLS,1899-10-24,1900-05,70.75,close,74.625,7.5,published tariff,67.125,3.625
+MPLS,1899-10-25,1899-12,67.25,close,70.25,7.5,published tariff,62.75,4.5
+MPLS,1899-10-25,1900-05,70.5625,close range midpoint,74.0625,7.5,published tariff,66.5625,4.0
+MPLS,1899-10-26,1899-12,67.375,close,70.9375,7.5,published tariff,63.4375,3.9375
+MPLS,1899-10-26,1900-05,70.6875,close range midpoint,74.5625,7.5,published tariff,67.0625,3.625
+MPLS,1899-10-27,1899-12,67.0,close,70.5625,7.5,published tariff,63.0625,3.9375
+MPLS,1899-10-27,1900-05,70.0,close,74.125,7.5,published tariff,66.625,3.375
+MPLS,1899-10-28,1899-12,66.4375,close range midpoint,70.0,7.5,published tariff,62.5,3.9375
+MPLS,1899-10-28,1900-05,70.0,close,73.6875,7.5,published tariff,66.1875,3.8125
+MPLS,1899-10-30,1899-12,66.3125,close range midpoint,69.8125,7.5,published tariff,62.3125,4.0
+MPLS,1899-10-30,1900-05,70.0,close,73.4375,7.5,published tariff,65.9375,4.0625
+MPLS,1899-10-31,1899-12,66.6875,close range midpoint,70.3125,7.5,published tariff,62.8125,3.875
+MPLS,1899-10-31,1900-05,70.4375,close range midpoint,74.0,7.5,published tariff,66.5,3.9375
+MPLS,1899-11-01,1899-12,65.4375,close range midpoint,69.625,7.5,published tariff,62.125,3.3125
+MPLS,1899-11-01,1900-05,69.4375,close range midpoint,73.5,7.5,published tariff,66.0,3.4375
+MPLS,1899-11-02,1899-12,65.0,close,68.875,7.5,published tariff,61.375,3.625
+MPLS,1899-11-02,1900-05,69.1875,close range midpoint,72.875,7.5,published tariff,65.375,3.8125
+MPLS,1899-11-03,1899-12,64.5625,close range midpoint,68.75,7.5,published tariff,61.25,3.3125
+MPLS,1899-11-03,1900-05,68.75,close,72.75,7.5,published tariff,65.25,3.5
+MPLS,1899-11-04,1899-12,64.25,close,68.1875,7.5,published tariff,60.6875,3.5625
+MPLS,1899-11-04,1900-05,68.3125,close range midpoint,72.25,7.5,published tariff,64.75,3.5625
+MPLS,1899-11-06,1899-12,65.0,close,68.75,7.5,published tariff,61.25,3.75
+MPLS,1899-11-06,1900-05,69.1875,close range midpoint,72.6875,7.5,published tariff,65.1875,4.0
+MPLS,1899-11-07,1899-12,65.0625,close range midpoint,69.0,7.5,published tariff,61.5,3.5625
+MPLS,1899-11-07,1900-05,69.3125,close range midpoint,72.9375,7.5,published tariff,65.4375,3.875
+MPLS,1899-11-08,1899-12,64.3125,close range midpoint,68.5,7.5,published tariff,61.0,3.3125
+MPLS,1899-11-08,1900-05,68.5625,close range midpoint,72.4375,7.5,published tariff,64.9375,3.625
+MPLS,1899-11-09,1899-12,64.1875,close range midpoint,67.9375,7.5,published tariff,60.4375,3.75
+MPLS,1899-11-09,1900-05,68.375,close,71.875,7.5,published tariff,64.375,4.0
+MPLS,1899-11-10,1899-12,63.5625,close range midpoint,67.5625,7.5,published tariff,60.0625,3.5
+MPLS,1899-11-10,1900-05,67.6875,close range midpoint,71.3125,7.5,published tariff,63.8125,3.875
+MPLS,1899-11-11,1899-12,63.1875,close range midpoint,67.375,7.5,published tariff,59.875,3.3125
+MPLS,1899-11-11,1900-05,67.375,close,71.1875,7.5,published tariff,63.6875,3.6875
+MPLS,1899-11-13,1899-12,62.9375,close range midpoint,66.8125,7.5,published tariff,59.3125,3.625
+MPLS,1899-11-13,1900-05,67.375,close,70.8125,7.5,published tariff,63.3125,4.0625
+MPLS,1899-11-14,1899-12,63.25,close,67.0625,7.5,published tariff,59.5625,3.6875
+MPLS,1899-11-14,1900-05,67.625,close,71.0,7.5,published tariff,63.5,4.125
+MPLS,1899-11-15,1899-12,63.4375,close range midpoint,67.125,7.5,published tariff,59.625,3.8125
+MPLS,1899-11-15,1900-05,67.625,close,70.9375,7.5,published tariff,63.4375,4.1875
+MPLS,1899-11-16,1899-12,63.75,close,67.5,7.5,published tariff,60.0,3.75
+MPLS,1899-11-16,1900-05,67.9375,close range midpoint,71.5,7.5,published tariff,64.0,3.9375
+MPLS,1899-11-17,1899-12,63.3125,close range midpoint,67.1875,7.5,published tariff,59.6875,3.625
+MPLS,1899-11-17,1900-05,67.5625,close range midpoint,71.25,7.5,published tariff,63.75,3.8125
+MPLS,1899-11-18,1899-12,63.3125,close range midpoint,67.0625,7.5,published tariff,59.5625,3.75
+MPLS,1899-11-18,1900-05,67.5625,close range midpoint,71.1875,7.5,published tariff,63.6875,3.875
+MPLS,1899-11-20,1899-12,63.3125,close range midpoint,67.1875,7.5,published tariff,59.6875,3.625
+MPLS,1899-11-20,1900-05,67.5,close,71.3125,7.5,published tariff,63.8125,3.6875
+MPLS,1899-11-21,1899-12,63.625,close,67.0,7.5,published tariff,59.5,4.125
+MPLS,1899-11-21,1900-05,67.8125,close range midpoint,71.1875,7.5,published tariff,63.6875,4.125
+MPLS,1899-11-22,1899-12,63.25,close,67.125,7.5,published tariff,59.625,3.625
+MPLS,1899-11-22,1900-05,67.5,close,71.3125,7.5,published tariff,63.8125,3.6875
+MPLS,1899-11-23,1899-12,62.8125,close range midpoint,66.75,7.5,published tariff,59.25,3.5625
+MPLS,1899-11-23,1900-05,67.1875,close range midpoint,70.9375,7.5,published tariff,63.4375,3.75
+MPLS,1899-11-24,1899-12,62.4375,close range midpoint,66.1875,7.5,published tariff,58.6875,3.75
+MPLS,1899-11-24,1900-05,66.8125,close range midpoint,70.5625,7.5,published tariff,63.0625,3.75
+MPLS,1899-11-27,1899-12,61.9375,close range midpoint,65.3125,7.5,published tariff,57.8125,4.125
+MPLS,1899-11-27,1900-05,66.4375,close range midpoint,69.875,7.5,published tariff,62.375,4.0625
+MPLS,1899-11-28,1899-12,62.3125,close range midpoint,65.625,7.5,published tariff,58.125,4.1875
+MPLS,1899-11-28,1900-05,66.8125,close range midpoint,70.125,7.5,published tariff,62.625,4.1875
+MPLS,1899-11-29,1899-12,61.6875,close range midpoint,65.625,7.5,published tariff,58.125,3.5625
+MPLS,1899-11-29,1900-05,66.1875,close range midpoint,70.0,7.5,published tariff,62.5,3.6875
+MPLS,1899-12-01,1900-05,65.4375,close range midpoint,69.4375,7.5,published tariff,61.9375,3.5
+MPLS,1899-12-01,1900-07,67.0,close,70.0625,7.5,published tariff,62.5625,4.4375
+MPLS,1899-12-02,1900-05,64.9375,close range midpoint,68.75,7.5,published tariff,61.25,3.6875
+MPLS,1899-12-02,1900-07,66.0,close,69.375,7.5,published tariff,61.875,4.125
+MPLS,1899-12-04,1900-05,65.75,close,68.6875,7.5,published tariff,61.1875,4.5625
+MPLS,1899-12-04,1900-07,67.25,close,69.1875,7.5,published tariff,61.6875,5.5625
+MPLS,1899-12-05,1900-05,66.5,close,69.3125,7.5,published tariff,61.8125,4.6875
+MPLS,1899-12-05,1900-07,67.6875,close range midpoint,69.9375,7.5,published tariff,62.4375,5.25
+MPLS,1899-12-06,1900-05,66.25,close,69.625,7.5,published tariff,62.125,4.125
+MPLS,1899-12-06,1900-07,67.6875,close range midpoint,70.1875,7.5,published tariff,62.6875,5.0
+MPLS,1899-12-07,1900-05,66.75,close,69.75,7.5,published tariff,62.25,4.5
+MPLS,1899-12-07,1900-07,68.125,close,70.1875,7.5,published tariff,62.6875,5.4375
+MPLS,1899-12-08,1900-05,67.25,close,70.125,7.5,published tariff,62.625,4.625
+MPLS,1899-12-08,1900-07,68.625,close,70.625,7.5,published tariff,63.125,5.5
+MPLS,1899-12-09,1900-05,66.9375,close range midpoint,70.0625,7.5,published tariff,62.5625,4.375
+MPLS,1899-12-09,1900-07,68.25,close,70.6875,7.5,published tariff,63.1875,5.0625
+MPLS,1899-12-11,1900-05,66.25,close,69.5625,7.5,published tariff,62.0625,4.1875
+MPLS,1899-12-11,1900-07,67.5625,close range midpoint,70.1875,7.5,published tariff,62.6875,4.875
+MPLS,1899-12-12,1900-05,66.125,close,69.0625,7.5,published tariff,61.5625,4.5625
+MPLS,1899-12-12,1900-07,67.5625,close range midpoint,69.6875,7.5,published tariff,62.1875,5.375
+MPLS,1899-12-13,1900-05,66.6875,close range midpoint,69.4375,7.5,published tariff,61.9375,4.75
+MPLS,1899-12-13,1900-07,68.125,close,70.125,7.5,published tariff,62.625,5.5
+MPLS,1899-12-14,1900-05,66.6875,close range midpoint,69.4375,7.5,published tariff,61.9375,4.75
+MPLS,1899-12-14,1900-07,68.1875,close range midpoint,70.1875,7.5,published tariff,62.6875,5.5
+MPLS,1899-12-15,1900-05,66.5,close,69.625,7.5,published tariff,62.125,4.375
+MPLS,1899-12-15,1900-07,68.0,close,70.25,7.5,published tariff,62.75,5.25
+MPLS,1899-12-16,1900-05,66.4375,close range midpoint,69.125,7.5,published tariff,61.625,4.8125
+MPLS,1899-12-16,1900-07,67.9375,close range midpoint,69.625,7.5,published tariff,62.125,5.8125
+MPLS,1899-12-18,1900-05,67.875,close,70.5625,7.5,published tariff,63.0625,4.8125
+MPLS,1899-12-18,1900-07,69.1875,close range midpoint,71.0625,7.5,published tariff,63.5625,5.625
+MPLS,1899-12-19,1900-05,67.0625,close range midpoint,70.25,7.5,published tariff,62.75,4.3125
+MPLS,1899-12-19,1900-07,68.3125,close range midpoint,70.6875,7.5,published tariff,63.1875,5.125
+MPLS,1899-12-20,1900-05,66.5,close,69.9375,7.5,published tariff,62.4375,4.0625
+MPLS,1899-12-20,1900-07,67.875,close,70.3125,7.5,published tariff,62.8125,5.0625
+MPLS,1899-12-21,1900-05,66.75,close,69.6875,7.5,published tariff,62.1875,4.5625
+MPLS,1899-12-21,1900-07,68.0,close,70.125,7.5,published tariff,62.625,5.375
+MPLS,1899-12-22,1900-05,66.625,close,69.5625,7.5,published tariff,62.0625,4.5625
+MPLS,1899-12-22,1900-07,67.6875,close range midpoint,69.9375,7.5,published tariff,62.4375,5.25
+MPLS,1899-12-26,1900-05,66.25,close,69.5,7.5,published tariff,62.0,4.25
+MPLS,1899-12-26,1900-07,67.625,close,69.875,7.5,published tariff,62.375,5.25
+MPLS,1899-12-27,1900-05,66.5625,close range midpoint,69.5625,7.5,published tariff,62.0625,4.5
+MPLS,1899-12-27,1900-07,68.0,close,70.0,7.5,published tariff,62.5,5.5
+MPLS,1899-12-28,1900-05,66.375,close,69.25,7.5,published tariff,61.75,4.625
+MPLS,1899-12-28,1900-07,67.75,close,69.625,7.5,published tariff,62.125,5.625
+MPLS,1899-12-29,1900-05,66.5,close,69.4375,7.5,published tariff,61.9375,4.5625
+MPLS,1899-12-29,1900-07,67.875,close,69.875,7.5,published tariff,62.375,5.5
+MPLS,1899-12-30,1900-05,66.5625,close range midpoint,69.375,7.5,published tariff,61.875,4.6875
+MPLS,1899-12-30,1900-07,67.9375,close range midpoint,69.8125,7.5,published tariff,62.3125,5.625
+MPLS,1900-01-02,1900-05,67.25,close,69.9375,7.5,published tariff,62.4375,4.8125
+MPLS,1900-01-02,1900-07,68.5625,close range midpoint,70.375,7.5,published tariff,62.875,5.6875
+MPLS,1900-01-03,1900-05,66.875,close,70.0,7.5,published tariff,62.5,4.375
+MPLS,1900-01-03,1900-07,68.25,close,70.5625,7.5,published tariff,63.0625,5.1875
+MPLS,1900-01-04,1900-05,66.75,close,69.625,7.5,published tariff,62.125,4.625
+MPLS,1900-01-04,1900-07,68.0625,close range midpoint,70.125,7.5,published tariff,62.625,5.4375
+MPLS,1900-01-05,1900-05,65.875,close,69.25,7.5,published tariff,61.75,4.125
+MPLS,1900-01-05,1900-07,67.25,close,69.75,7.5,published tariff,62.25,5.0
+MPLS,1900-01-06,1900-05,65.625,close,68.6875,7.5,published tariff,61.1875,4.4375
+MPLS,1900-01-06,1900-07,66.9375,close range midpoint,69.125,7.5,published tariff,61.625,5.3125
+MPLS,1900-01-08,1900-05,65.0625,close range midpoint,68.3125,7.5,published tariff,60.8125,4.25
+MPLS,1900-01-08,1900-07,66.3125,close range midpoint,68.625,7.5,published tariff,61.125,5.1875
+MPLS,1900-01-09,1900-05,65.4375,close range midpoint,67.875,7.5,published tariff,60.375,5.0625
+MPLS,1900-01-09,1900-07,66.75,close,68.3125,7.5,published tariff,60.8125,5.9375
+MPLS,1900-01-10,1900-05,65.0,close,67.8125,7.5,published tariff,60.3125,4.6875
+MPLS,1900-01-10,1900-07,66.3125,close range midpoint,68.1875,7.5,published tariff,60.6875,5.625
+MPLS,1900-01-11,1900-05,65.0625,close range midpoint,67.9375,7.5,published tariff,60.4375,4.625
+MPLS,1900-01-11,1900-07,66.4375,close range midpoint,68.5,7.5,published tariff,61.0,5.4375
+MPLS,1900-01-12,1900-05,64.8125,close range midpoint,67.6875,7.5,published tariff,60.1875,4.625
+MPLS,1900-01-12,1900-07,66.1875,close range midpoint,68.3125,7.5,published tariff,60.8125,5.375
+MPLS,1900-01-13,1900-05,65.0,close,67.6875,7.5,published tariff,60.1875,4.8125
+MPLS,1900-01-13,1900-07,66.375,close,68.25,7.5,published tariff,60.75,5.625
+MPLS,1900-01-15,1900-05,64.125,close,67.0625,7.5,published tariff,59.5625,4.5625
+MPLS,1900-01-15,1900-07,65.5,close,67.625,7.5,published tariff,60.125,5.375
+MPLS,1900-01-16,1900-05,62.6875,close range midpoint,66.0625,7.5,published tariff,58.5625,4.125
+MPLS,1900-01-16,1900-07,64.125,close,66.75,7.5,published tariff,59.25,4.875
+MPLS,1900-01-17,1900-05,63.1875,close range midpoint,65.75,7.5,published tariff,58.25,4.9375
+MPLS,1900-01-17,1900-07,64.5625,close range midpoint,66.4375,7.5,published tariff,58.9375,5.625
+MPLS,1900-01-18,1900-05,62.6875,close range midpoint,65.3125,7.5,published tariff,57.8125,4.875
+MPLS,1900-01-18,1900-07,64.0625,close range midpoint,66.0,7.5,published tariff,58.5,5.5625
+MPLS,1900-01-19,1900-05,63.125,close,65.5625,7.5,published tariff,58.0625,5.0625
+MPLS,1900-01-19,1900-07,64.4375,close range midpoint,66.1875,7.5,published tariff,58.6875,5.75
+MPLS,1900-01-20,1900-05,63.375,close,65.9375,7.5,published tariff,58.4375,4.9375
+MPLS,1900-01-20,1900-07,64.8125,close range midpoint,66.625,7.5,published tariff,59.125,5.6875
+MPLS,1900-01-22,1900-05,64.0,close,66.75,7.5,published tariff,59.25,4.75
+MPLS,1900-01-22,1900-07,65.375,close,67.5625,7.5,published tariff,60.0625,5.3125
+MPLS,1900-01-23,1900-05,64.375,close,66.75,7.5,published tariff,59.25,5.125
+MPLS,1900-01-23,1900-07,65.75,close,67.5,7.5,published tariff,60.0,5.75
+MPLS,1900-01-24,1900-05,64.25,close,67.125,7.5,published tariff,59.625,4.625
+MPLS,1900-01-24,1900-07,65.5625,close range midpoint,68.0625,7.5,published tariff,60.5625,5.0
+MPLS,1900-01-25,1900-05,64.4375,close range midpoint,67.0625,7.5,published tariff,59.5625,4.875
+MPLS,1900-01-25,1900-07,65.8125,close range midpoint,68.0,7.5,published tariff,60.5,5.3125
+MPLS,1900-01-26,1900-05,65.75,close,68.0,7.5,published tariff,60.5,5.25
+MPLS,1900-01-26,1900-07,67.0625,close range midpoint,69.0,7.5,published tariff,61.5,5.5625
+MPLS,1900-01-27,1900-05,65.625,close,68.5625,7.5,published tariff,61.0625,4.5625
+MPLS,1900-01-27,1900-07,67.0,close,69.4375,7.5,published tariff,61.9375,5.0625
+MPLS,1900-01-29,1900-05,66.625,close,68.8125,7.5,published tariff,61.3125,5.3125
+MPLS,1900-01-29,1900-07,67.9375,close range midpoint,69.625,7.5,published tariff,62.125,5.8125
+MPLS,1900-01-30,1900-05,65.25,close,68.4375,7.5,published tariff,60.9375,4.3125
+MPLS,1900-01-30,1900-07,66.625,close,69.1875,7.5,published tariff,61.6875,4.9375
+MPLS,1900-01-31,1900-05,65.4375,close range midpoint,67.9375,7.5,published tariff,60.4375,5.0
+MPLS,1900-01-31,1900-07,66.875,close,68.6875,7.5,published tariff,61.1875,5.6875
+MPLS,1900-02-01,1900-05,65.0,close,68.125,7.5,published tariff,60.625,4.375
+MPLS,1900-02-01,1900-07,66.5,close,68.875,7.5,published tariff,61.375,5.125
+MPLS,1900-02-02,1900-05,65.8125,close range midpoint,68.1875,7.5,published tariff,60.6875,5.125
+MPLS,1900-02-02,1900-07,67.125,close,69.0,7.5,published tariff,61.5,5.625
+MPLS,1900-02-03,1900-05,65.5625,close range midpoint,68.3125,7.5,published tariff,60.8125,4.75
+MPLS,1900-02-03,1900-07,67.0,close,69.125,7.5,published tariff,61.625,5.375
+MPLS,1900-02-05,1900-05,65.0,close,67.9375,7.5,published tariff,60.4375,4.5625
+MPLS,1900-02-05,1900-07,66.3125,close range midpoint,68.5625,7.5,published tariff,61.0625,5.25
+MPLS,1900-02-06,1900-05,64.5625,close range midpoint,67.375,7.5,published tariff,59.875,4.6875
+MPLS,1900-02-06,1900-07,65.8125,close range midpoint,68.0,7.5,published tariff,60.5,5.3125
+MPLS,1900-02-07,1900-05,65.625,close,68.0,7.5,published tariff,60.5,5.125
+MPLS,1900-02-07,1900-07,67.9375,close range midpoint,68.625,7.5,published tariff,61.125,6.8125
+MPLS,1900-02-08,1900-05,65.8125,close range midpoint,68.75,7.5,published tariff,61.25,4.5625
+MPLS,1900-02-08,1900-07,67.125,close,69.4375,7.5,published tariff,61.9375,5.1875
+MPLS,1900-02-09,1900-05,65.375,close,68.3125,7.5,published tariff,60.8125,4.5625
+MPLS,1900-02-09,1900-07,66.625,close,68.9375,7.5,published tariff,61.4375,5.1875
+MPLS,1900-02-10,1900-05,65.75,close,68.4375,7.5,published tariff,60.9375,4.8125
+MPLS,1900-02-10,1900-07,67.125,close,69.0625,7.5,published tariff,61.5625,5.5625
+MPLS,1900-02-13,1900-05,66.0,close,68.625,7.5,published tariff,61.125,4.875
+MPLS,1900-02-13,1900-07,67.375,close,69.25,7.5,published tariff,61.75,5.625
+MPLS,1900-02-14,1900-05,66.0,close,68.625,7.5,published tariff,61.125,4.875
+MPLS,1900-02-14,1900-07,67.4375,close range midpoint,69.25,7.5,published tariff,61.75,5.6875
+MPLS,1900-02-15,1900-05,66.25,close,68.9375,7.5,published tariff,61.4375,4.8125
+MPLS,1900-02-15,1900-07,67.5625,close range midpoint,69.5,7.5,published tariff,62.0,5.5625
+MPLS,1900-02-16,1900-05,65.75,close,68.5625,7.5,published tariff,61.0625,4.6875
+MPLS,1900-02-16,1900-07,67.1875,close range midpoint,69.1875,7.5,published tariff,61.6875,5.5
+MPLS,1900-02-17,1900-05,65.5,close,68.3125,7.5,published tariff,60.8125,4.6875
+MPLS,1900-02-17,1900-07,66.8125,close range midpoint,68.875,7.5,published tariff,61.375,5.4375
+MPLS,1900-02-19,1900-05,65.6875,close range midpoint,68.1875,7.5,published tariff,60.6875,5.0
+MPLS,1900-02-19,1900-07,67.125,close,68.6875,7.5,published tariff,61.1875,5.9375
+MPLS,1900-02-20,1900-05,65.25,close,68.0,7.5,published tariff,60.5,4.75
+MPLS,1900-02-20,1900-07,66.625,close,68.625,7.5,published tariff,61.125,5.5
+MPLS,1900-02-21,1900-05,65.125,close,67.9375,7.5,published tariff,60.4375,4.6875
+MPLS,1900-02-21,1900-07,66.5,close,68.5625,7.5,published tariff,61.0625,5.4375
+MPLS,1900-02-23,1900-05,63.8125,close range midpoint,66.75,7.5,published tariff,59.25,4.5625
+MPLS,1900-02-23,1900-07,65.25,close,67.375,7.5,published tariff,59.875,5.375
+MPLS,1900-02-24,1900-05,63.5,close,66.25,7.5,published tariff,58.75,4.75
+MPLS,1900-02-24,1900-07,64.875,close,66.875,7.5,published tariff,59.375,5.5
+MPLS,1900-02-26,1900-05,63.1875,close range midpoint,65.8125,7.5,published tariff,58.3125,4.875
+MPLS,1900-02-26,1900-07,64.625,close,66.5,7.5,published tariff,59.0,5.625
+MPLS,1900-02-27,1900-05,63.875,close,66.0,7.5,published tariff,58.5,5.375
+MPLS,1900-02-27,1900-07,65.25,close,66.875,7.5,published tariff,59.375,5.875
+MPLS,1900-02-28,1900-05,63.0625,close range midpoint,65.625,7.5,published tariff,58.125,4.9375
+MPLS,1900-02-28,1900-07,64.1875,close range midpoint,66.4375,7.5,published tariff,58.9375,5.25
+MPLS,1900-03-01,1900-05,63.125,close,65.1875,7.5,published tariff,57.6875,5.4375
+MPLS,1900-03-01,1900-07,64.375,close,66.125,7.5,published tariff,58.625,5.75
+MPLS,1900-03-02,1900-05,63.1875,close range midpoint,65.0,7.5,published tariff,57.5,5.6875
+MPLS,1900-03-02,1900-07,64.5,close,66.0,7.5,published tariff,58.5,6.0
+MPLS,1900-03-03,1900-05,63.75,close,65.75,7.5,published tariff,58.25,5.5
+MPLS,1900-03-03,1900-07,65.0625,close range midpoint,66.625,7.5,published tariff,59.125,5.9375
+MPLS,1900-03-05,1900-05,63.5,close,65.8125,7.5,published tariff,58.3125,5.1875
+MPLS,1900-03-05,1900-07,64.75,close,66.75,7.5,published tariff,59.25,5.5
+MPLS,1900-03-06,1900-05,63.8125,close range midpoint,65.625,7.5,published tariff,58.125,5.6875
+MPLS,1900-03-06,1900-07,65.0625,close range midpoint,66.5625,7.5,published tariff,59.0625,6.0
+MPLS,1900-03-07,1900-05,63.5,close,65.9375,7.5,published tariff,58.4375,5.0625
+MPLS,1900-03-07,1900-07,64.75,close,66.8125,7.5,published tariff,59.3125,5.4375
+MPLS,1900-03-08,1900-05,64.1875,close range midpoint,66.0,7.5,published tariff,58.5,5.6875
+MPLS,1900-03-08,1900-07,65.4375,close range midpoint,66.9375,7.5,published tariff,59.4375,6.0
+MPLS,1900-03-09,1900-05,63.875,close,66.25,7.5,published tariff,58.75,5.125
+MPLS,1900-03-09,1900-07,65.125,close,67.125,7.5,published tariff,59.625,5.5
+MPLS,1900-03-10,1900-05,63.75,close,66.0625,7.5,published tariff,58.5625,5.1875
+MPLS,1900-03-10,1900-07,64.875,close,66.8125,7.5,published tariff,59.3125,5.5625
+MPLS,1900-03-12,1900-05,64.3125,close range midpoint,66.125,7.5,published tariff,58.625,5.6875
+MPLS,1900-03-12,1900-07,65.3125,close range midpoint,66.9375,7.5,published tariff,59.4375,5.875
+MPLS,1900-03-13,1900-05,63.9375,close range midpoint,66.125,7.5,published tariff,58.625,5.3125
+MPLS,1900-03-13,1900-07,65.0,close,67.0,7.5,published tariff,59.5,5.5
+MPLS,1900-03-14,1900-05,64.5,close,66.375,7.5,published tariff,58.875,5.625
+MPLS,1900-03-14,1900-07,65.5625,close range midpoint,67.1875,7.5,published tariff,59.6875,5.875
+MPLS,1900-03-15,1900-05,64.25,close,66.6875,7.5,published tariff,59.1875,5.0625
+MPLS,1900-03-15,1900-07,65.3125,close range midpoint,67.375,7.5,published tariff,59.875,5.4375
+MPLS,1900-03-16,1900-05,65.0,close,67.0625,7.5,published tariff,59.5625,5.4375
+MPLS,1900-03-16,1900-07,66.0,close,67.75,7.5,published tariff,60.25,5.75
+MPLS,1900-03-17,1900-05,65.25,close,67.4375,7.5,published tariff,59.9375,5.3125
+MPLS,1900-03-17,1900-07,66.4375,close range midpoint,68.125,7.5,published tariff,60.625,5.8125
+MPLS,1900-03-19,1900-05,64.3125,close range midpoint,66.875,7.5,published tariff,59.375,4.9375
+MPLS,1900-03-19,1900-07,65.4375,close range midpoint,67.6875,7.5,published tariff,60.1875,5.25
+MPLS,1900-03-20,1900-05,64.5,close,66.375,7.5,published tariff,58.875,5.625
+MPLS,1900-03-20,1900-07,65.625,close,67.25,7.5,published tariff,59.75,5.875
+MPLS,1900-03-21,1900-05,64.1875,close range midpoint,66.5,7.5,published tariff,59.0,5.1875
+MPLS,1900-03-21,1900-07,65.375,close,67.375,7.5,published tariff,59.875,5.5
+MPLS,1900-03-22,1900-05,63.625,close,65.75,7.5,published tariff,58.25,5.375
+MPLS,1900-03-22,1900-07,64.875,close,66.75,7.5,published tariff,59.25,5.625
+MPLS,1900-03-22,1900-09,64.25,close,67.25,7.5,published tariff,59.75,4.5
+MPLS,1900-03-23,1900-05,63.625,close,65.375,7.5,published tariff,57.875,5.75
+MPLS,1900-03-23,1900-07,64.9375,close range midpoint,66.375,7.5,published tariff,58.875,6.0625
+MPLS,1900-03-23,1900-09,63.8125,close range midpoint,66.8125,7.5,published tariff,59.3125,4.5
+MPLS,1900-03-24,1900-05,63.5625,close range midpoint,65.75,7.5,published tariff,58.25,5.3125
+MPLS,1900-03-24,1900-07,64.9375,close range midpoint,66.75,7.5,published tariff,59.25,5.6875
+MPLS,1900-03-24,1900-09,63.75,close,67.3125,7.5,published tariff,59.8125,3.9375
+MPLS,1900-03-26,1900-05,63.5,close,65.875,7.5,published tariff,58.375,5.125
+MPLS,1900-03-26,1900-07,64.875,close,66.875,7.5,published tariff,59.375,5.5
+MPLS,1900-03-26,1900-09,63.875,close,67.3125,7.5,published tariff,59.8125,4.0625
+MPLS,1900-03-27,1900-05,63.8125,close range midpoint,65.6875,7.5,published tariff,58.1875,5.625
+MPLS,1900-03-27,1900-07,65.1875,close range midpoint,66.75,7.5,published tariff,59.25,5.9375
+MPLS,1900-03-27,1900-09,64.25,close,67.25,7.5,published tariff,59.75,4.5
+MPLS,1900-03-28,1900-05,64.8125,close range midpoint,66.375,7.5,published tariff,58.875,5.9375
+MPLS,1900-03-28,1900-07,66.3125,close range midpoint,67.4375,7.5,published tariff,59.9375,6.375
+MPLS,1900-03-28,1900-09,65.25,close,67.875,7.5,published tariff,60.375,4.875
+MPLS,1900-03-29,1900-05,64.75,close,67.0625,7.5,published tariff,59.5625,5.1875
+MPLS,1900-03-29,1900-07,66.25,close,68.125,7.5,published tariff,60.625,5.625
+MPLS,1900-03-29,1900-09,65.25,close,68.5625,7.5,published tariff,61.0625,4.1875
+MPLS,1900-03-30,1900-05,65.0,close,66.9375,7.5,published tariff,59.4375,5.5625
+MPLS,1900-03-30,1900-07,66.5,close,68.0,7.5,published tariff,60.5,6.0
+MPLS,1900-03-30,1900-09,65.25,close,68.375,7.5,published tariff,60.875,4.375
+MPLS,1900-03-31,1900-05,64.5625,close range midpoint,67.0,7.5,published tariff,59.5,5.0625
+MPLS,1900-03-31,1900-07,66.125,close,68.0625,7.5,published tariff,60.5625,5.5625
+MPLS,1900-03-31,1900-09,65.0,close,68.4375,7.5,published tariff,60.9375,4.0625
+MPLS,1900-04-02,1900-05,64.8125,close range midpoint,67.1875,7.5,published tariff,59.6875,5.125
+MPLS,1900-04-02,1900-07,66.4375,close range midpoint,68.375,7.5,published tariff,60.875,5.5625
+MPLS,1900-04-02,1900-09,65.5,close,69.0,7.5,published tariff,61.5,4.0
+MPLS,1900-04-04,1900-05,65.5625,close range midpoint,67.875,7.5,published tariff,60.375,5.1875
+MPLS,1900-04-04,1900-07,67.1875,close range midpoint,69.1875,7.5,published tariff,61.6875,5.5
+MPLS,1900-04-04,1900-09,66.25,close,69.625,7.5,published tariff,62.125,4.125
+MPLS,1900-04-05,1900-05,64.8125,close range midpoint,67.4375,7.5,published tariff,59.9375,4.875
+MPLS,1900-04-05,1900-07,66.4375,close range midpoint,68.75,7.5,published tariff,61.25,5.1875
+MPLS,1900-04-05,1900-09,65.5,close,69.375,7.5,published tariff,61.875,3.625
+MPLS,1900-04-06,1900-05,64.5625,close range midpoint,66.9375,7.5,published tariff,59.4375,5.125
+MPLS,1900-04-06,1900-07,66.1875,close range midpoint,68.3125,7.5,published tariff,60.8125,5.375
+MPLS,1900-04-06,1900-09,65.125,close,68.9375,7.5,published tariff,61.4375,3.6875
+MPLS,1900-04-07,1900-05,64.375,close,66.625,7.5,published tariff,59.125,5.25
+MPLS,1900-04-07,1900-07,65.875,close,67.9375,7.5,published tariff,60.4375,5.4375
+MPLS,1900-04-07,1900-09,64.875,close,68.5625,7.5,published tariff,61.0625,3.8125
+MPLS,1900-04-09,1900-05,64.625,close,67.0,7.5,published tariff,59.5,5.125
+MPLS,1900-04-09,1900-07,66.1875,close range midpoint,68.25,7.5,published tariff,60.75,5.4375
+MPLS,1900-04-09,1900-09,65.25,close,69.0,7.5,published tariff,61.5,3.75
+MPLS,1900-04-10,1900-05,64.8125,close range midpoint,67.125,7.5,published tariff,59.625,5.1875
+MPLS,1900-04-10,1900-07,66.3125,close range midpoint,68.25,7.5,published tariff,60.75,5.5625
+MPLS,1900-04-10,1900-09,65.375,close,68.9375,7.5,published tariff,61.4375,3.9375
+MPLS,1900-04-11,1900-05,65.0,close,67.625,7.5,published tariff,60.125,4.875
+MPLS,1900-04-11,1900-07,66.625,close,68.8125,7.5,published tariff,61.3125,5.3125
+MPLS,1900-04-11,1900-09,65.625,close,69.375,7.5,published tariff,61.875,3.75
+MPLS,1900-04-12,1900-05,64.4375,close range midpoint,66.625,7.5,published tariff,59.125,5.3125
+MPLS,1900-04-12,1900-07,66.0,close,67.9375,7.5,published tariff,60.4375,5.5625
+MPLS,1900-04-12,1900-09,65.0,close,68.6875,7.5,published tariff,61.1875,3.8125
+MPLS,1900-04-14,1900-05,64.375,close,66.25,7.5,published tariff,58.75,5.625
+MPLS,1900-04-14,1900-07,66.0625,close range midpoint,67.625,7.5,published tariff,60.125,5.9375
+MPLS,1900-04-14,1900-09,65.125,close,68.375,7.5,published tariff,60.875,4.25
+MPLS,1900-04-16,1900-05,64.6875,close range midpoint,66.5625,7.5,published tariff,59.0625,5.625
+MPLS,1900-04-16,1900-07,66.375,close,67.875,7.5,published tariff,60.375,6.0
+MPLS,1900-04-16,1900-09,65.5,close,68.5625,7.5,published tariff,61.0625,4.4375
+MPLS,1900-04-17,1900-05,64.3125,close range midpoint,66.4375,7.5,published tariff,58.9375,5.375
+MPLS,1900-04-17,1900-07,65.9375,close range midpoint,67.6875,7.5,published tariff,60.1875,5.75
+MPLS,1900-04-17,1900-09,65.25,close,68.375,7.5,published tariff,60.875,4.375
+MPLS,1900-04-18,1900-05,64.1875,close range midpoint,65.8125,7.5,published tariff,58.3125,5.875
+MPLS,1900-04-18,1900-07,65.8125,close range midpoint,67.125,7.5,published tariff,59.625,6.1875
+MPLS,1900-04-18,1900-09,65.1875,close range midpoint,68.0,7.5,published tariff,60.5,4.6875
+MPLS,1900-04-19,1900-05,63.875,close,65.5,7.5,published tariff,58.0,5.875
+MPLS,1900-04-19,1900-07,65.4375,close range midpoint,66.875,7.5,published tariff,59.375,6.0625
+MPLS,1900-04-19,1900-09,65.0,close,67.8125,7.5,published tariff,60.3125,4.6875
+MPLS,1900-04-20,1900-05,63.625,close,65.1875,7.5,published tariff,57.6875,5.9375
+MPLS,1900-04-20,1900-07,65.25,close,66.5625,7.5,published tariff,59.0625,6.1875
+MPLS,1900-04-20,1900-09,64.625,close,67.4375,7.5,published tariff,59.9375,4.6875
+MPLS,1900-04-21,1900-05,63.6875,close range midpoint,65.5,7.5,published tariff,58.0,5.6875
+MPLS,1900-04-21,1900-07,65.375,close,66.9375,7.5,published tariff,59.4375,5.9375
+MPLS,1900-04-21,1900-09,64.875,close,67.75,7.5,published tariff,60.25,4.625
+MPLS,1900-04-23,1900-05,63.5,close,64.9375,7.5,published tariff,57.4375,6.0625
+MPLS,1900-04-23,1900-07,65.1875,close range midpoint,66.4375,7.5,published tariff,58.9375,6.25
+MPLS,1900-04-23,1900-09,64.375,close,67.4375,7.5,published tariff,59.9375,4.4375
+MPLS,1900-04-24,1900-05,63.8125,close range midpoint,65.0,7.5,published tariff,57.5,6.3125
+MPLS,1900-04-24,1900-07,65.625,close,66.625,7.5,published tariff,59.125,6.5
+MPLS,1900-04-24,1900-09,64.6875,close range midpoint,67.6875,7.5,published tariff,60.1875,4.5
+MPLS,1900-04-25,1900-05,64.3125,close range midpoint,65.875,7.5,published tariff,58.375,5.9375
+MPLS,1900-04-25,1900-07,66.125,close,67.5,7.5,published tariff,60.0,6.125
+MPLS,1900-04-25,1900-09,65.625,close,68.4375,7.5,published tariff,60.9375,4.6875
+MPLS,1900-04-26,1900-05,63.5625,close range midpoint,65.75,7.5,published tariff,58.25,5.3125
+MPLS,1900-04-26,1900-07,65.4375,close range midpoint,67.3125,7.5,published tariff,59.8125,5.625
+MPLS,1900-04-26,1900-09,64.875,close,68.3125,7.5,published tariff,60.8125,4.0625
+MPLS,1900-04-27,1900-05,64.125,close,65.8125,7.5,published tariff,58.3125,5.8125
+MPLS,1900-04-27,1900-07,65.875,close,67.4375,7.5,published tariff,59.9375,5.9375
+MPLS,1900-04-27,1900-09,65.4375,close range midpoint,68.25,7.5,published tariff,60.75,4.6875
+MPLS,1900-04-28,1900-05,63.9375,close range midpoint,65.875,7.5,published tariff,58.375,5.5625
+MPLS,1900-04-28,1900-07,65.6875,close range midpoint,67.5625,7.5,published tariff,60.0625,5.625
+MPLS,1900-04-28,1900-09,65.125,close,68.5,7.5,published tariff,61.0,4.125
+MPLS,1900-04-30,1900-05,63.75,close,65.5625,7.5,published tariff,58.0625,5.6875
+MPLS,1900-04-30,1900-07,65.5625,close range midpoint,67.4375,7.5,published tariff,59.9375,5.625
+MPLS,1900-04-30,1900-09,65.1875,close range midpoint,68.3125,7.5,published tariff,60.8125,4.375
+MPLS,1900-05-02,1900-07,65.9375,close range midpoint,67.5625,7.5,published tariff,60.0625,5.875
+MPLS,1900-05-03,1900-07,65.75,close,67.1875,7.5,published tariff,59.6875,6.0625
+MPLS,1900-05-04,1900-07,65.9375,close range midpoint,67.0625,7.5,published tariff,59.5625,6.375
+MPLS,1900-05-05,1900-07,65.875,close,67.4375,7.5,published tariff,59.9375,5.9375
+MPLS,1900-05-07,1900-07,65.625,close,67.125,7.5,published tariff,59.625,6.0
+MPLS,1900-05-08,1900-07,65.75,close,67.1875,7.5,published tariff,59.6875,6.0625
+MPLS,1900-05-09,1900-07,65.625,close,67.25,7.5,published tariff,59.75,5.875
+MPLS,1900-05-10,1900-07,65.3125,close range midpoint,67.0,7.5,published tariff,59.5,5.8125
+MPLS,1900-05-11,1900-07,64.25,close,66.25,7.5,published tariff,58.75,5.5
+MPLS,1900-05-12,1900-07,64.1875,close range midpoint,65.5625,7.5,published tariff,58.0625,6.125
+MPLS,1900-05-14,1900-07,64.875,close,66.0625,7.5,published tariff,58.5625,6.3125
+MPLS,1900-05-15,1900-07,64.6875,close range midpoint,66.25,7.5,published tariff,58.75,5.9375
+MPLS,1900-05-16,1900-07,65.125,close,66.625,7.5,published tariff,59.125,6.0
+MPLS,1900-05-17,1900-07,64.875,close,66.5625,7.5,published tariff,59.0625,5.8125
+MPLS,1900-05-18,1900-07,65.4375,close range midpoint,66.6875,7.5,published tariff,59.1875,6.25
+MPLS,1900-05-19,1900-07,65.25,close,67.25,7.5,published tariff,59.75,5.5
+MPLS,1900-05-21,1900-07,65.0625,close range midpoint,67.0,7.5,published tariff,59.5,5.5625
+MPLS,1900-05-22,1900-07,65.0,close,66.75,7.5,published tariff,59.25,5.75
+MPLS,1900-05-23,1900-07,65.375,close,66.8125,7.5,published tariff,59.3125,6.0625
+MPLS,1900-05-24,1900-07,65.3125,close range midpoint,67.3125,7.5,published tariff,59.8125,5.5
+MPLS,1900-05-25,1900-07,65.25,close,67.1875,7.5,published tariff,59.6875,5.5625
+MPLS,1900-05-26,1900-07,65.1875,close range midpoint,67.125,7.5,published tariff,59.625,5.5625
+MPLS,1900-05-28,1900-07,65.0625,close range midpoint,66.8125,7.5,published tariff,59.3125,5.75
+MPLS,1900-05-29,1900-07,65.125,close,66.875,7.5,published tariff,59.375,5.75
+MPLS,1900-05-31,1900-07,65.125,close,67.375,7.5,published tariff,59.875,5.25
+MPLS,1900-06-01,1900-07,64.875,close,67.0625,7.5,published tariff,59.5625,5.3125
+MPLS,1900-06-02,1900-07,64.625,close,66.8125,7.5,published tariff,59.3125,5.3125
+MPLS,1900-06-04,1900-07,64.625,close,66.6875,7.5,published tariff,59.1875,5.4375
+MPLS,1900-06-05,1900-07,64.8125,close range midpoint,66.875,7.5,published tariff,59.375,5.4375
+MPLS,1900-06-06,1900-07,65.6875,close range midpoint,67.5625,7.5,published tariff,60.0625,5.625
+MPLS,1900-06-07,1900-07,67.0625,close range midpoint,69.0,7.5,published tariff,61.5,5.5625
+MPLS,1900-06-08,1900-07,69.9375,close range midpoint,71.75,7.5,published tariff,64.25,5.6875
+MPLS,1900-06-09,1900-07,68.375,close,71.625,7.5,published tariff,64.125,4.25
+MPLS,1900-06-11,1900-07,70.9375,close range midpoint,73.0625,7.5,published tariff,65.5625,5.375
+MPLS,1900-06-12,1900-07,71.375,close,73.75,7.5,published tariff,66.25,5.125
+MPLS,1900-06-13,1900-07,71.375,close,73.25,7.5,published tariff,65.75,5.625
+MPLS,1900-06-14,1900-07,71.0,close,73.8125,7.5,published tariff,66.3125,4.6875
+MPLS,1900-06-15,1900-07,72.25,close,73.25,7.5,published tariff,65.75,6.5
+MPLS,1900-06-16,1900-07,72.9375,close range midpoint,75.0,7.5,published tariff,67.5,5.4375
+MPLS,1900-06-18,1900-07,76.75,close,77.375,7.5,published tariff,69.875,6.875
+MPLS,1900-06-19,1900-07,76.6875,close range midpoint,78.125,7.5,published tariff,70.625,6.0625
+MPLS,1900-06-20,1900-07,81.5,close,80.0625,7.5,published tariff,72.5625,8.9375
+MPLS,1900-06-21,1900-07,83.1875,close range midpoint,83.25,7.5,published tariff,75.75,7.4375
+MPLS,1900-06-22,1900-07,83.875,close,83.0625,7.5,published tariff,75.5625,8.3125
+MPLS,1900-06-23,1900-07,87.5,close,86.75,7.5,published tariff,79.25,8.25
+MPLS,1900-06-25,1900-07,88.5,close,86.125,7.5,published tariff,78.625,9.875
+MPLS,1900-06-26,1900-07,83.625,close,83.625,7.5,published tariff,76.125,7.5
+MPLS,1900-06-27,1900-07,84.625,close,82.8125,7.5,published tariff,75.3125,9.3125
+MPLS,1900-06-28,1900-07,81.5,close,81.4375,7.5,published tariff,73.9375,7.5625
+MPLS,1900-06-29,1900-07,84.125,close,80.625,7.5,published tariff,73.125,11.0
+MPLS,1900-06-30,1900-07,81.6875,close range midpoint,80.625,7.5,published tariff,73.125,8.5625
+MPLS,1900-07-02,1900-09,78.625,close,80.0625,7.5,published tariff,72.5625,6.0625
+MPLS,1900-07-03,1900-09,80.0,close,80.25,7.5,published tariff,72.75,7.25
+MPLS,1900-07-05,1900-09,79.625,close,81.25,7.5,published tariff,73.75,5.875
+MPLS,1900-07-06,1900-09,80.125,close,80.125,7.5,published tariff,72.625,7.5
+MPLS,1900-07-07,1900-09,80.1875,close range midpoint,80.5,7.5,published tariff,73.0,7.1875
+MPLS,1900-07-09,1900-09,80.75,close,80.4375,7.5,published tariff,72.9375,7.8125
+MPLS,1900-07-10,1900-09,79.6875,close range midpoint,80.125,7.5,published tariff,72.625,7.0625
+MPLS,1900-07-11,1900-09,81.6875,close range midpoint,82.125,7.5,published tariff,74.625,7.0625
+MPLS,1900-07-12,1900-09,79.6875,close range midpoint,81.125,7.5,published tariff,73.625,6.0625
+MPLS,1900-07-13,1900-09,78.6875,close range midpoint,79.875,7.5,published tariff,72.375,6.3125
+MPLS,1900-07-14,1900-09,77.375,close,78.5,7.5,published tariff,71.0,6.375
+MPLS,1900-07-16,1900-09,76.25,close,77.1875,7.5,published tariff,69.6875,6.5625
+MPLS,1900-07-17,1900-09,76.5,close,76.625,7.5,published tariff,69.125,7.375
+MPLS,1900-07-18,1900-09,75.5,close,77.0625,7.5,published tariff,69.5625,5.9375
+MPLS,1900-07-19,1900-09,76.3125,close range midpoint,76.0625,7.5,published tariff,68.5625,7.75
+MPLS,1900-07-20,1900-09,77.25,close,77.375,7.5,published tariff,69.875,7.375
+MPLS,1900-07-21,1900-09,77.75,close,78.25,7.5,published tariff,70.75,7.0
+MPLS,1900-07-23,1900-09,76.5,close,77.4375,7.5,published tariff,69.9375,6.5625
+MPLS,1900-07-24,1900-09,74.75,close,75.9375,7.5,published tariff,68.4375,6.3125
+MPLS,1900-07-25,1900-09,75.0625,close range midpoint,75.0625,7.5,published tariff,67.5625,7.5
+MPLS,1900-07-26,1900-09,75.0,close,75.375,7.5,published tariff,67.875,7.125
+MPLS,1900-07-27,1900-09,75.75,close,76.125,7.5,published tariff,68.625,7.125
+MPLS,1900-07-28,1900-09,74.5625,close range midpoint,75.5625,7.5,published tariff,68.0625,6.5
+MPLS,1900-07-30,1900-09,74.4375,close range midpoint,74.8125,7.5,published tariff,67.3125,7.125
+MPLS,1900-07-31,1900-09,74.0,close,74.9375,7.5,published tariff,67.4375,6.5625
+MPLS,1900-08-01,1900-09,75.0625,close range midpoint,75.375,7.5,published tariff,67.875,7.1875
+MPLS,1900-08-02,1900-09,74.1875,close range midpoint,75.3125,7.5,published tariff,67.8125,6.375
+MPLS,1900-08-03,1900-09,74.375,close,74.9375,7.5,published tariff,67.4375,6.9375
+MPLS,1900-08-04,1900-09,74.1875,close range midpoint,75.1875,7.5,published tariff,67.6875,6.5
+MPLS,1900-08-06,1900-09,74.75,close,75.1875,7.5,published tariff,67.6875,7.0625
+MPLS,1900-08-07,1900-09,75.375,close,76.125,7.5,published tariff,68.625,6.75
+MPLS,1900-08-08,1900-09,74.5625,close range midpoint,75.625,7.5,published tariff,68.125,6.4375
+MPLS,1900-08-09,1900-09,75.5,close,76.125,7.5,published tariff,68.625,6.875
+MPLS,1900-08-10,1900-09,75.25,close,76.0625,7.5,published tariff,68.5625,6.6875
+MPLS,1900-08-11,1900-09,74.6875,close range midpoint,75.6875,7.5,published tariff,68.1875,6.5
+MPLS,1900-08-13,1900-09,74.5,close,74.75,7.5,published tariff,67.25,7.25
+MPLS,1900-08-14,1900-09,74.3125,close range midpoint,75.0625,7.5,published tariff,67.5625,6.75
+MPLS,1900-08-15,1900-09,74.1875,close range midpoint,74.9375,7.5,published tariff,67.4375,6.75
+MPLS,1900-08-16,1900-09,73.5,close,74.25,7.5,published tariff,66.75,6.75
+MPLS,1900-08-17,1900-09,72.9375,close range midpoint,73.375,7.5,published tariff,65.875,7.0625
+MPLS,1900-08-18,1900-09,71.6875,close range midpoint,72.1875,7.5,published tariff,64.6875,7.0
+MPLS,1900-08-20,1900-09,71.5,close,72.5,7.5,published tariff,65.0,6.5
+MPLS,1900-08-21,1900-09,72.0625,close range midpoint,72.4375,7.5,published tariff,64.9375,7.125
+MPLS,1900-08-22,1900-09,73.375,close,73.25,7.5,published tariff,65.75,7.625
+MPLS,1900-08-23,1900-09,74.25,close,73.9375,7.5,published tariff,66.4375,7.8125
+MPLS,1900-08-24,1900-09,75.25,close,74.6875,7.5,published tariff,67.1875,8.0625
+MPLS,1900-08-25,1900-09,73.4375,close range midpoint,74.25,7.5,published tariff,66.75,6.6875
+MPLS,1900-08-27,1900-09,73.8125,close range midpoint,74.0625,7.5,published tariff,66.5625,7.25
+MPLS,1900-08-29,1900-09,74.375,close,74.6875,7.5,published tariff,67.1875,7.1875
+MPLS,1900-08-30,1900-09,73.75,close,75.0,7.5,published tariff,67.5,6.25
+MPLS,1900-08-31,1900-09,72.9375,close range midpoint,74.25,7.5,published tariff,66.75,6.1875
+MPLS,1900-10-01,1900-12,78.8125,close range midpoint,77.6875,7.5,published tariff,70.1875,8.625
+MPLS,1900-10-02,1900-12,78.3125,close range midpoint,78.0625,7.5,published tariff,70.5625,7.75
+MPLS,1900-10-03,1900-12,79.25,close,78.0625,7.5,published tariff,70.5625,8.6875
+MPLS,1900-10-04,1900-12,79.125,close,78.5625,7.5,published tariff,71.0625,8.0625
+MPLS,1900-10-05,1900-12,79.125,close,78.0,7.5,published tariff,70.5,8.625
+MPLS,1900-10-06,1900-12,78.5,close,78.4375,7.5,published tariff,70.9375,7.5625
+MPLS,1900-10-08,1900-12,78.1875,close range midpoint,77.6875,7.5,published tariff,70.1875,8.0
+MPLS,1900-10-09,1900-12,77.5,close,77.3125,7.5,published tariff,69.8125,7.6875
+MPLS,1900-10-10,1900-12,77.125,close,76.875,7.5,published tariff,69.375,7.75
+MPLS,1900-10-11,1900-12,76.75,close,76.375,7.5,published tariff,68.875,7.875
+MPLS,1900-10-12,1900-12,77.5,close,76.3125,7.5,published tariff,68.8125,8.6875
+MPLS,1900-10-13,1900-12,76.75,close,76.1875,7.5,published tariff,68.6875,8.0625
+MPLS,1900-10-15,1900-12,75.8125,close range midpoint,74.875,7.5,published tariff,67.375,8.4375
+MPLS,1900-10-16,1900-12,76.3125,close range midpoint,75.0,7.5,published tariff,67.5,8.8125
+MPLS,1900-10-17,1900-12,76.4375,close range midpoint,75.3125,7.5,published tariff,67.8125,8.625
+MPLS,1900-10-18,1900-12,75.5625,close range midpoint,74.25,7.5,published tariff,66.75,8.8125
+MPLS,1900-10-19,1900-12,75.6875,close range midpoint,74.375,7.5,published tariff,66.875,8.8125
+MPLS,1900-10-20,1900-12,75.875,close,74.3125,7.5,published tariff,66.8125,9.0625
+MPLS,1900-10-22,1900-12,75.375,close,74.4375,7.5,published tariff,66.9375,8.4375
+MPLS,1900-10-23,1900-12,74.375,close,73.1875,7.5,published tariff,65.6875,8.6875
+MPLS,1900-10-24,1900-12,73.6875,close range midpoint,72.625,7.5,published tariff,65.125,8.5625
+MPLS,1900-10-25,1900-12,74.5625,close range midpoint,73.0,7.5,published tariff,65.5,9.0625
+MPLS,1900-10-26,1900-12,73.5,close,72.8125,7.5,published tariff,65.3125,8.1875
+MPLS,1900-10-29,1900-12,74.4375,close range midpoint,72.9375,7.5,published tariff,65.4375,9.0
+MPLS,1900-10-30,1900-12,74.625,close,73.25,7.5,published tariff,65.75,8.875
+MPLS,1900-10-31,1900-12,75.9375,close range midpoint,74.5,7.5,published tariff,67.0,8.9375
+MPLS,1900-11-01,1900-12,74.875,close,74.25,7.5,published tariff,66.75,8.125
+MPLS,1900-11-01,1901-05,77.875,close,77.75,7.5,published tariff,70.25,7.625
+MPLS,1900-11-02,1900-12,74.5625,close range midpoint,73.8125,7.5,published tariff,66.3125,8.25
+MPLS,1900-11-02,1901-05,77.625,close,77.375,7.5,published tariff,69.875,7.75
+MPLS,1900-11-03,1900-12,74.875,close,73.4375,7.5,published tariff,65.9375,8.9375
+MPLS,1900-11-03,1901-05,77.9375,close range midpoint,77.0,7.5,published tariff,69.5,8.4375
+MPLS,1900-11-05,1900-12,75.625,close,74.0625,7.5,published tariff,66.5625,9.0625
+MPLS,1900-11-05,1901-05,78.8125,close range midpoint,77.75,7.5,published tariff,70.25,8.5625
+MPLS,1900-11-07,1900-12,74.5,close,74.0625,7.5,published tariff,66.5625,7.9375
+MPLS,1900-11-07,1901-05,77.6875,close range midpoint,77.625,7.5,published tariff,70.125,7.5625
+MPLS,1900-11-08,1900-12,74.125,close,73.125,7.5,published tariff,65.625,8.5
+MPLS,1900-11-08,1901-05,77.5,close,76.8125,7.5,published tariff,69.3125,8.1875
+MPLS,1900-11-09,1900-12,74.625,close,73.4375,7.5,published tariff,65.9375,8.6875
+MPLS,1900-11-09,1901-05,78.0,close,77.25,7.5,published tariff,69.75,8.25
+MPLS,1900-11-10,1900-12,75.0625,close range midpoint,74.0,7.5,published tariff,66.5,8.5625
+MPLS,1900-11-10,1901-05,78.3125,close range midpoint,77.6875,7.5,published tariff,70.1875,8.125
+MPLS,1900-11-12,1900-12,75.5,close,74.0625,7.5,published tariff,66.5625,8.9375
+MPLS,1900-11-12,1901-05,78.75,close,77.8125,7.5,published tariff,70.3125,8.4375
+MPLS,1900-11-13,1900-12,74.125,close,73.4375,7.5,published tariff,65.9375,8.1875
+MPLS,1900-11-13,1901-05,77.1875,close range midpoint,77.0,7.5,published tariff,69.5,7.6875
+MPLS,1900-11-14,1900-12,73.5,close,72.6875,7.5,published tariff,65.1875,8.3125
+MPLS,1900-11-14,1901-05,76.625,close,76.25,7.5,published tariff,68.75,7.875
+MPLS,1900-11-15,1900-12,73.6875,close range midpoint,72.3125,7.5,published tariff,64.8125,8.875
+MPLS,1900-11-15,1901-05,76.75,close,75.9375,7.5,published tariff,68.4375,8.3125
+MPLS,1900-11-16,1900-12,72.75,close,71.6875,7.5,published tariff,64.1875,8.5625
+MPLS,1900-11-16,1901-05,75.875,close,75.3125,7.5,published tariff,67.8125,8.0625
+MPLS,1900-11-17,1900-12,72.6875,close range midpoint,71.1875,7.5,published tariff,63.6875,9.0
+MPLS,1900-11-17,1901-05,75.5625,close range midpoint,74.9375,7.5,published tariff,67.4375,8.125
+MPLS,1900-11-19,1900-12,72.125,close,71.0625,7.5,published tariff,63.5625,8.5625
+MPLS,1900-11-19,1901-05,74.9375,close range midpoint,74.75,7.5,published tariff,67.25,7.6875
+MPLS,1900-11-20,1900-12,72.5,close,70.5625,7.5,published tariff,63.0625,9.4375
+MPLS,1900-11-20,1901-05,75.4375,close range midpoint,74.3125,7.5,published tariff,66.8125,8.625
+MPLS,1900-11-21,1900-12,73.0625,close range midpoint,71.0,7.5,published tariff,63.5,9.5625
+MPLS,1900-11-21,1901-05,75.9375,close range midpoint,74.75,7.5,published tariff,67.25,8.6875
+MPLS,1900-11-22,1900-12,73.5,close,71.375,7.5,published tariff,63.875,9.625
+MPLS,1900-11-22,1901-05,76.4375,close range midpoint,75.125,7.5,published tariff,67.625,8.8125
+MPLS,1900-11-23,1900-12,72.8125,close range midpoint,70.5,7.5,published tariff,63.0,9.8125
+MPLS,1900-11-23,1901-05,75.375,close,74.375,7.5,published tariff,66.875,8.5
+MPLS,1900-11-24,1900-12,72.75,close,70.9375,7.5,published tariff,63.4375,9.3125
+MPLS,1900-11-24,1901-05,75.4375,close range midpoint,74.625,7.5,published tariff,67.125,8.3125
+MPLS,1900-11-26,1900-12,72.375,close,70.875,7.5,published tariff,63.375,9.0
+MPLS,1900-11-26,1901-05,75.25,close,74.375,7.5,published tariff,66.875,8.375
+MPLS,1900-11-27,1900-12,72.0,close,70.4375,7.5,published tariff,62.9375,9.0625
+MPLS,1900-11-27,1901-05,74.75,close,74.0,7.5,published tariff,66.5,8.25
+MPLS,1900-11-28,1900-12,71.625,close,70.125,7.5,published tariff,62.625,9.0
+MPLS,1900-11-28,1901-05,74.5625,close range midpoint,73.75,7.5,published tariff,66.25,8.3125
+MPLS,1900-11-30,1900-12,71.3125,close range midpoint,70.0,7.5,published tariff,62.5,8.8125
+MPLS,1900-11-30,1901-05,74.1875,close range midpoint,73.75,7.5,published tariff,66.25,7.9375
+MPLS,1900-12-01,1901-05,74.0,close,73.5,7.5,published tariff,66.0,8.0
+MPLS,1900-12-03,1901-05,74.5,close,73.875,7.5,published tariff,66.375,8.125
+MPLS,1900-12-04,1901-05,75.0,close,74.125,7.5,published tariff,66.625,8.375
+MPLS,1900-12-05,1901-05,75.3125,close range midpoint,74.8125,7.5,published tariff,67.3125,8.0
+MPLS,1900-12-06,1901-05,74.25,close,74.0,7.5,published tariff,66.5,7.75
+MPLS,1900-12-07,1901-05,74.5,close,73.75,7.5,published tariff,66.25,8.25
+MPLS,1900-12-08,1901-05,73.6875,close range midpoint,73.4375,7.5,published tariff,65.9375,7.75
+MPLS,1900-12-10,1901-05,73.375,close,73.125,7.5,published tariff,65.625,7.75
+MPLS,1900-12-11,1901-05,73.875,close,73.3125,7.5,published tariff,65.8125,8.0625
+MPLS,1900-12-12,1901-05,74.4375,close range midpoint,73.625,7.5,published tariff,66.125,8.3125
+MPLS,1900-12-13,1901-05,73.9375,close range midpoint,73.625,7.5,published tariff,66.125,7.8125
+MPLS,1900-12-14,1901-05,74.0,close,73.1875,7.5,published tariff,65.6875,8.3125
+MPLS,1900-12-15,1901-05,74.125,close,73.25,7.5,published tariff,65.75,8.375
+MPLS,1900-12-17,1901-05,74.0625,close range midpoint,73.0,7.5,published tariff,65.5,8.5625
+MPLS,1900-12-18,1901-05,73.5625,close range midpoint,72.9375,7.5,published tariff,65.4375,8.125
+MPLS,1900-12-19,1901-05,73.75,close,72.625,7.5,published tariff,65.125,8.625
+MPLS,1900-12-20,1901-05,73.9375,close range midpoint,72.9375,7.5,published tariff,65.4375,8.5
+MPLS,1900-12-21,1901-05,74.125,close,73.0625,7.5,published tariff,65.5625,8.5625
+MPLS,1900-12-22,1901-05,74.125,close,72.9375,7.5,published tariff,65.4375,8.6875
+MPLS,1900-12-26,1901-05,73.75,close,73.0625,7.5,published tariff,65.5625,8.1875
+MPLS,1900-12-27,1901-05,73.6875,close range midpoint,72.6875,7.5,published tariff,65.1875,8.5
+MPLS,1900-12-28,1901-05,74.0625,close range midpoint,72.875,7.5,published tariff,65.375,8.6875
+MPLS,1900-12-29,1901-05,75.875,close,74.3125,7.5,published tariff,66.8125,9.0625
+MPLS,1900-12-31,1901-05,76.25,close,76.6875,7.5,published tariff,69.1875,7.0625

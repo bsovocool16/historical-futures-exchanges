@@ -637,11 +637,56 @@ has a "Cash." column). Prices from $1 up are printed "1 03½" and recorded in ce
   the layout's existing `columns_from` key; and "New" in the track column on the week-total line after Aug 17, where
   track quotes switch to new-crop wheat; Aug 17 track 92 carries a dagger mark).
 
-## Milwaukee 1886, 1891, 1895, 1897
+## Minneapolis 1899 (`coo_31924096326206`) and 1900 (`coo_31924096326214`)
 
-Read by eye rather than with the glyph model (new typeface, stacked-fraction ranges, about 1,600 cells), with
-row-traced transcriptions, automatic calendar/range/jump/Chicago checks and a blind 120-cell spot check (119 of 120
-agree). Method, coverage, contract grade and the Buffalo-differential freight are in `docs/milwaukee.md`.
+Seventeenth and eighteenth annual reports, HathiTrust coo.31924096326206 and coo.31924096326214 (Cornell copies,
+source_url `https://hdl.handle.net/2027/coo.31924096326206` / `...326214`). Tables "giving the opening, highest,
+lowest and closing price of Minneapolis wheat market", one sideways page per month: 1899 printed pp. 52–63 (PDF
+pp. 57–68), 1900 printed pp. 58–69 (PDF pp. 65–76). The page images are the lossless extracts from Ben's
+HathiTrust PDFs on branch `raw/mpls-table-pages` (`data/raw/hathi/<src>/<src>_<pdf page:04d>.png`, gitignored
+here). Every value carries `page` (printed) and `pdf_page`. Same design as 1893/1894: No. 1 Hard and No. 1
+Northern current month, open/high/low/close of the active contract, one or two further No. 1 Northern contracts,
+No. 2 Northern current month and three track grades (OHLC price types as in 1893). Both years share one layout
+script (`layouts/make_mpls_1899_1900.py` writes `mpls_1899.json` and `mpls_1900.json`) and one model.
+
+- Results:
+  - 1899: 3,867 prices, 96 checks fired, all reviewed against the full-resolution page
+    (`models/coo_31924096326206_checks_reviewed.csv`, 108 rows), 0 unresolved; 298 cell overrides, 103 glyph
+    overrides.
+  - 1900: 3,896 prices, 99 checks fired, all reviewed (`models/coo_31924096326214_checks_reviewed.csv`, 125 rows),
+    0 unresolved; 308 cell overrides, 270 glyph overrides.
+- Review: every glyph read as ⅛, ⅜, ⅝ or ⅞, every low-confidence cell (`spot_check.py low`) and every flagged
+  cell was checked by eye on full-resolution crops (scale 1). The model's typical errors are ⅜/⅛/⅞ confusions
+  (broken numerators) and a broken 0 or 6 read as another digit; corrections are in the cell overrides.
+- Spot checks (150 random price cells each, `read_by_eye` filled by hand from the page crops):
+  - 1899 seed 1899: 149/150 (`data/interim/ocr/coo_31924096326206/spot_check_sample_first.csv`; the miss,
+    1899-01 row 6 col 8, was 66⅞ for 66⅜). A second sample, seed 31899: 147/150
+    (`spot_check_sample.csv`; misses 1899-10 29/4, 1899-01 7/2, 1899-11 26/5). All four misreads are corrected.
+  - 1900 seed 1900: 149/150 (`data/interim/ocr/coo_31924096326214/spot_check_sample.csv`; the miss, 1900-04
+    row 23 col 7, was 65⅛–¾ for 65⅛–¼, corrected). In that sample three cells (1900-10 7/7, 1900-09 17/2,
+    1900-10 9/3) have faint or broken numerators and were read as ⅞ with the neighbouring values as support.
+- Segmentation: the type is condensed and broken as in 1894, so fixed-pitch segmentation (`INT_PITCH` 15.5) with
+  `cell_clip` [13, 17] (new, opt-in, `extract_glyphs.py`: blanks the cell window more than 13 px above or 17 px
+  below the text line, because fractions touch those in the rows above and below). New opt-in `glyph_params` in
+  `glyphs.py`: `SPLIT_LEFT_RUN` (cut a wide glyph whose left edge holds a tall unbroken run: a digit touching a
+  fraction), `SLIVER_W` (a thin full-height piece joins the piece after it: the broken-off left edge of a 6 or 0)
+  and `NUM_DEN_MERGE` (a numerator piece joins the denominator after it). Other layouts set none of these.
+- Models: `models/mpls1899_merge.npz`, `mpls1899_split.npz` and `mpls1899_1900_glyphs.npz`, built from cluster
+  labels with fractions clustered whole (new `label_glyphs.py fracwhole`, since bold and light fractions are mixed
+  and numerator/denominator crops cluster badly). Labels are in `models/labels/mpls1899_1900/`; they index the
+  combined extraction the model was built from (not committed), and the committed model is the one used.
+- New opt-in layout keys (`build_daily_record.py`): `falling_range_kinds: ["track"]` swaps a track range printed
+  high first (note "range printed high first"); a column suffix `|unclear=<note>` leaves the contract month blank
+  and labels the column "(second column)". It is used for 1899-07, where the column after the September block is
+  headed "July." a second time; its contract is not named (it trades about 1–2c over July).
+- Kept as printed (noted in the reviewed checks):
+  - 1899: track quotes in late August and September printed as falling ranges (high first); misprints 97⅛ for
+    67⅛ (March, Aug 29), December close 63⅝–¾ (Oct 9), December open 61¼–⅜ (Nov 5); several opens or closes
+    outside the printed high–low.
+  - 1900: January No. 2 Northern 72¼ on Jan 11 (misprint for 62¼); May open 61⅛–¼ on Feb 1; track No. 2
+    Northern 53¼ on Apr 21 (misprint for 63¼). The June 1900 advance gives wide ranges. Abbreviated highs such
+    as "72½– 4½" and "67¼–9¼" are entered in full. Broken numerators read from context: 1900-09 rows 16/19 col 11,
+    20/21 col 9, 22 col 8, and low-confidence cells 196, 291, 312. 1900-10 uses hand `grid_x`.
 
 ## Adding a volume
 
@@ -651,7 +696,3 @@ agree). Method, coverage, contract grade and the Buffalo-differential freight ar
    typeface but the checks show many misreads, label the old model's outliers and extend it with `augment_model.py`.
 3. Run `build_daily_record.py`, review every check, add overrides, repeat until 0 unresolved.
 4. Run `spot_check.py` and read the sample by eye. Record the result here.
-
-Where the classifier cannot be made to work (the Duluth reports' bold, touching type), read the table by eye
-instead: `scripts/hand/` builds the same daily_prices output and checks from a hand-read file, and
-`spot_check_hand.py` draws the sample. See `docs/duluth.md`.
